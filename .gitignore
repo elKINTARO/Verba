@@ -1,0 +1,33 @@
+# Secrets — every .env anywhere in the repo; only the examples are committed.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Web client exported by `make web` (the Docker image builds its own copy)
+backend/web/
+
+# AI-tester run reports (`make qa-bots`); qa/regression/ IS committed
+backend/qa/runs/
+
+# Database dumps, should one ever land inside the repo
+*.sql.gz
+*.dump
+
+# Node / Expo (mobile/.gitignore covers the rest)
+node_modules/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
