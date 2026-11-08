@@ -115,14 +115,15 @@ Steps:
 3. **Render** — push the repo to GitHub, then *New → Blueprint* and pick it. Render
    asks for the `sync: false` values: `DATABASE_URL` (from step 1) and
    `GEMINI_API_KEY`. The rest may stay empty.
-4. **Let yourself in.** Sign-up is invite-only. Allow your number and make it admin:
+4. **Sign in and become admin.** Sign-up is open (`INVITE_ONLY=false`): any number can
+   sign in at the service URL, and the SMS code is printed in the service's **Logs**
+   tab, since `SMS_PROVIDER=console`. Sign in once, then make your number admin:
    ```bash
    psql 'postgresql://…?sslmode=require' -v admin_phone='+380…' -f scripts/make-admin.sql
    ```
-   (`psql` wants the plain `postgresql://` URL.) Sign in at the service URL; the SMS
-   code is printed in the service's **Logs** tab, since `SMS_PROVIDER=console`.
-   Run the script once more after the first sign-in to grant admin, then invite the
-   others from the admin panel.
+   (`psql` wants the plain `postgresql://` URL.) With sign-up open the "people" part
+   of the admin panel is hidden on purpose; costs, reports and appointing further
+   admins by number still work. Set `INVITE_ONLY=true` to go back to an allow-list.
 5. Put the service URL (e.g. `https://verba.onrender.com` — Render adds a suffix if
    the name is taken) into `mobile/eas.json` before building the mobile app.
 

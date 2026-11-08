@@ -28,6 +28,9 @@ services:
         generateValue: true
       - key: SMS_PROVIDER
         value: console
+      # Anyone with a phone number may sign in; true restricts it to an allow-list.
+      - key: INVITE_ONLY
+        value: "false"
       # Two workers are plenty for a demo and keep a 512 MB instance comfortable.
       - key: TRANSLATION_WORKERS
         value: "2"
