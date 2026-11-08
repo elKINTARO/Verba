@@ -1,0 +1,136 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+
+import { Avatar } from "@/components/Avatar";
+import { Icon } from "@/components/Icon";
+import { avatar, spacing, type, type ThemeColors, font } from "@/constants/theme";
+import { useGoBack } from "@/hooks/useGoBack";
+import { useTheme, useThemedStyles } from "@/hooks/useTheme";
+import { useT } from "@/i18n/useT";
+import { BACK_ICON } from "@/services/layoutDirection";
+
+export function ChatHeader({
+  title,
+  translatedFrom,
+  readingLanguage,
+  typing = null,
+  online = false,
+  onOpenProfile,
+  memberCount = null,
+}: {
+  title: string;
+  translatedFrom?: string;
+  readingLanguage?: string;
+  typing?: string | null;
+  online?: boolean;
+  onOpenProfile?: () => void;
+  memberCount?: number | null;
+}) {
+  const goBack = useGoBack();
+  const t = useT();
+  const { colors } = useTheme();
+  const styles = useThemedStyles(makeStyles);
+
+  const pairLabel = [translatedFrom, readingLanguage]
+    .filter((code): code is string => !!code)
+    .map((code) => code.toUpperCase())
+    .join(" ⇄ ");
+
+  return (
+    <View style={styles.header}>
+      <Pressable
+        testID="screen-back"
+        onPress={goBack}
+        hitSlop={12}
+        accessibilityRole="button"
+        accessibilityLabel={t("action_back")}
+        style={styles.back}
+      >
+        <Ionicons name={BACK_ICON} size={26} color={colors.text} />
+      </Pressable>
+
+      <Pressable
+        testID="chat-header-person"
+        onPress={onOpenProfile}
+        disabled={!onOpenProfile}
+        accessibilityRole={onOpenProfile ? "button" : undefined}
+        accessibilityLabel={onOpenProfile ? title : undefined}
+        style={({ pressed }) => [styles.person, pressed && onOpenProfile && styles.pressed]}
+      >
+        <View>
+          <Avatar
+            name={title}
+            size={avatar.compact}
+            ring={memberCount === null && online}
+            presence={memberCount === null && online}
+          />
+          {memberCount === null && !online ? (
+            <View
+              testID="presence-offline"
+              style={[styles.presenceDot, { backgroundColor: colors.textMuted }]}
+            />
+          ) : null}
+        </View>
+
+        <View style={styles.middle}>
+          <View style={styles.titleRow}>
+            <Text style={styles.title} numberOfLines={1}>
+              {title}
+            </Text>
+            {onOpenProfile ? <Icon name="chevron-down" size={12} color={colors.textSecondary} /> : null}
+          </View>
+          {typing ? (
+            <Text testID="header-typing" style={styles.typing} numberOfLines={1}>
+              {typing}
+            </Text>
+          ) : translatedFrom ? (
+            <View style={styles.subtitleRow}>
+              <Ionicons name="globe-outline" size={11} color={colors.textSecondary} />
+              <Text style={styles.subtitle} numberOfLines={1}>
+                {t("translation_label")} {pairLabel}
+              </Text>
+            </View>
+          ) : memberCount !== null ? (
+            <Text testID="member-count" style={styles.subtitle} numberOfLines={1}>
+              {t("group_member_count").replace("{n}", String(memberCount))}
+            </Text>
+          ) : null}
+        </View>
+      </Pressable>
+
+    </View>
+  );
+}
+
+const makeStyles = (colors: ThemeColors) => StyleSheet.create({
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.sm,
+    paddingHorizontal: spacing.sm,
+    paddingTop: spacing.sm,
+    paddingBottom: spacing.sm,
+    backgroundColor: colors.surface,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border,
+  },
+  back: { paddingHorizontal: 2 },
+  person: { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: spacing.sm },
+  pressed: { opacity: 0.6 },
+  middle: { flex: 1, minWidth: 0, justifyContent: "center" },
+  titleRow: { flexDirection: "row", alignItems: "center", gap: 4 },
+  title: { flexShrink: 1, fontSize: type.body, fontFamily: font.extraBold, color: colors.text },
+  subtitleRow: { flexDirection: "row", alignItems: "center", gap: 4, marginTop: 2 },
+  subtitle: { fontSize: type.micro, color: colors.textSecondary, flexShrink: 1, letterSpacing: 0.2 },
+  typing: { fontSize: type.micro, color: colors.accent, marginTop: 2, letterSpacing: 0.2 },
+  presenceDot: {
+    position: "absolute",
+    bottom: -1,
+    end: -1,
+    width: 12,
+    height: 12,
+    borderRadius: 6,
+    borderWidth: 2,
+    borderColor: colors.surface,
+  },
+});
