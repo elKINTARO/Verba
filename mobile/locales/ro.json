@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "Verba solicită acces la fotografiile tale pentru a le putea trimite într-o conversație.",
+    "NSCameraUsageDescription": "Verba solicită acces la cameră pentru a putea face fotografii direct în conversație.",
+    "NSMicrophoneUsageDescription": "Verba are nevoie de acces la microfon pentru a înregistra mesaje vocale."
+  }
+}

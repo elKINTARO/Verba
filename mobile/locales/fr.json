@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "Verba a besoin d'accéder à vos photos pour les envoyer dans une discussion.",
+    "NSCameraUsageDescription": "Verba a besoin d'accéder à l'appareil photo pour prendre une photo directement dans la discussion.",
+    "NSMicrophoneUsageDescription": "Verba a besoin d'accéder au microphone pour enregistrer des messages vocaux."
+  }
+}

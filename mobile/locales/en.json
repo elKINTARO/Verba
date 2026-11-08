@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "Verba needs access to your photos to send them in a chat.",
+    "NSCameraUsageDescription": "Verba needs access to the camera to take a photo right in the chat.",
+    "NSMicrophoneUsageDescription": "Verba needs access to the microphone to record voice messages."
+  }
+}

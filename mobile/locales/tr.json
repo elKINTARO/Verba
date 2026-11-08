@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "Verba, fotoğraflarınızı bir sohbette gönderebilmek için onlara erişim ister.",
+    "NSCameraUsageDescription": "Verba, doğrudan sohbette fotoğraf çekebilmek için kameraya erişim ister.",
+    "NSMicrophoneUsageDescription": "Verba, sesli mesajları kaydetmek için mikrofona erişmek ister."
+  }
+}

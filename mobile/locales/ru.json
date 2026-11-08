@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "Verba нужен доступ к фото, чтобы отправить их в чат.",
+    "NSCameraUsageDescription": "Verba нужен доступ к камере, чтобы сделать фото прямо в чате.",
+    "NSMicrophoneUsageDescription": "Verba требуется доступ к микрофону, чтобы записывать голосовые сообщения."
+  }
+}

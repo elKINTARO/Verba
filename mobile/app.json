@@ -1,0 +1,91 @@
+{
+  "expo": {
+    "name": "Verba",
+    "slug": "verba",
+    "version": "1.0.0",
+    "scheme": "verba",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.verba.app",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        },
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
+      }
+    },
+    "android": {
+      "package": "com.verba.app",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Verba потребує доступу до фото, щоб надіслати їх у чат.",
+          "cameraPermission": "Verba потребує доступу до камери, щоб зняти фото просто в чаті.",
+          "microphonePermission": false
+        }
+      ],
+      "@sentry/react-native",
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/verba/logo/mark-light.png",
+          "imageWidth": 240,
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "image": "./assets/verba/logo/mark-dark.png",
+            "backgroundColor": "#151A1F"
+          }
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Verba потребує доступу до мікрофона, щоб записувати голосові повідомлення.",
+          "recordAudioAndroid": true
+        }
+      ]
+    ],
+    "extra": {
+      "router": {}
+    },
+    "locales": {
+      "uk": "./locales/uk.json",
+      "en": "./locales/en.json",
+      "fr": "./locales/fr.json",
+      "es": "./locales/es.json",
+      "de": "./locales/de.json",
+      "pl": "./locales/pl.json",
+      "ru": "./locales/ru.json",
+      "it": "./locales/it.json",
+      "nl": "./locales/nl.json",
+      "tr": "./locales/tr.json",
+      "ro": "./locales/ro.json",
+      "ar": "./locales/ar.json"
+    }
+  }
+}
