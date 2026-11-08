@@ -1,0 +1,268 @@
+{
+ "key": "20261015-es-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "es",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ey, buenas! Oye, tío, ¿cómo vas con tus números del informe? Es que lo tengo que entregar mañana a las 9 y me faltan los tuyos, ¿me los puedes pasar hoy? Mil gracias, crack 🙏",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Hej! Słuchaj, stary, jak tam twoje liczby do raportu? Muszę go oddać jutro na 9 i brakuje mi tylko twoich, dasz radę mi je dziś podrzucić? Wielkie dzięki, mistrzu 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1161,
+    "output_tokens": 96,
+    "elapsed_ms": 2094.947958001285,
+    "bot_input_tokens": 322,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "b",
+    "original": "Hej, no właśnie, słuchaj, bo miałem to wysłać już po obiedzie, tylko że jak otworzyłem te dane z działu sprzedaży, to się okazało, że połowa regionów przyszła w starym formacie (nie wiem, kto im tam zmienił szablon, ale pewnie ktoś się „usprawnił\"), więc siedzę i przeklejam to ręcznie, a przy okazji wyszły mi dwie rozbieżności, które muszę jeszcze sprawdzić, żeby ci nie wcisnąć głupot. Dasz radę dać mi jeszcze jeden dzień, to znaczy żebym ci je przysłał jutro rano, powiedzmy do 8, żebyś zdążył wkleić przed dziewiątą?",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Oye, no los tengo. Iba a mandarlos después de comer, pero al abrir los datos del departamento de ventas, la mitad de las regiones llegó en el formato antiguo. No sé quién cambió la plantilla, seguro que alguien \"optimizó\" algo. Los estoy pegando a mano. Además me han salido dos discrepancias y tengo que comprobarlas, para no pasarte datos erróneos. Necesito un día más. Te los envío mañana por la mañana, antes de las 8, y te da tiempo a pegarlos antes de las 9.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1496,
+    "output_tokens": 194,
+    "elapsed_ms": 2458.5517500090646,
+    "bot_input_tokens": 408,
+    "bot_output_tokens": 271
+   },
+   {
+    "side": "a",
+    "original": "Uf, qué rollo lo de la plantilla, tío 😩 Entiendo lo de no pasar datos chungos, pero antes de las 8 me deja justísimo, y si algo falla me quedo vendido. ¿Me puedes mandar hoy lo que ya tengas, aunque sea provisional, y las dos discrepancias las marcas aparte? Así yo voy montando y mañana solo ajusto esas dos cosas, ¿te mola?",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Ech, ale kaszana z tym szablonem, stary 😩 Rozumiem, że nie chcesz mi wciskać gównianych danych, ale przed 8 to mam już bardzo na styk, a jak coś się posypie, to zostanę z ręką w nocniku. Możesz mi dziś rzucić to, co już masz, nawet robocze, a te dwie rozbieżności oznaczyć osobno? Ja bym już składał, a jutro poprawiłbym tylko te dwie rzeczy, pasuje ci?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1769,
+    "output_tokens": 185,
+    "elapsed_ms": 3072.4772500107065,
+    "bot_input_tokens": 608,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "No wiesz, to w sumie rozsądne, tylko że problem jest taki, że te dwie rozbieżności siedzą akurat w regionach, które mają największy udział w sumie (południe i centrum, chyba że się mylę, bo jeszcze nie sprawdzałem do końca), więc jak ci dam roboczą wersję, to całe podsumowanie będzie do przeliczenia, a nie tylko dwie komórki, i potem się okaże, że składałeś coś, co i tak lecieć będzie do kosza. Mogę ci za to dziś wieczorem wrzucić te regiony, które są już pewne, z wyraźnym oznaczeniem, które to, a resztę dosłać jutro o 7:30, bo wstanę wcześniej i dokończę to na świeżo, jak to ma być, co ty na to?",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Es razonable, pero hay un problema. Las dos discrepancias están justo en las regiones que más pesan en el total: sur y centro. Puede que me equivoque, porque aún no lo he comprobado del todo. Si te paso una versión provisional, habrá que recalcular todo el resumen, no solo dos celdas, y acabarás montando algo que irá a la basura. Te propongo esto: esta noche te subo las regiones que ya son seguras, con una marca clara de cuáles son, y el resto te lo mando mañana a las 7:30. Me levanto antes y lo termino con la cabeza fresca. ¿Te vale?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2159,
+    "output_tokens": 216,
+    "elapsed_ms": 2446.9322910008486,
+    "bot_input_tokens": 864,
+    "bot_output_tokens": 286
+   },
+   {
+    "side": "a",
+    "original": "Vale, trato hecho, tío, así por lo menos voy avanzando con lo seguro 🙌 Pero lo de las 7:30 mañana, ¿me lo confirmas por aquí en cuanto lo mandes? Y si esta noche ves que sur y centro se aclaran antes, pásamelos sin esperar, que me salvas la vida. Mil gracias, crack!",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Dobra, umowa stoi, stary, przynajmniej będę mógł jechać z tym, co pewne 🙌 Ale z tą 7:30 jutro, potwierdzisz mi tutaj, jak tylko to wyślesz? A jakby się wieczorem okazało, że południe i centrum wyjaśniły się wcześniej, rzuć mi je od razu, nie czekaj, uratujesz mi życie. Wielkie dzięki, mistrzu!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2384,
+    "output_tokens": 164,
+    "elapsed_ms": 2830.07916698989,
+    "bot_input_tokens": 981,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Jasne, potwierdzę tutaj od razu, jak tylko wyślę, a jakby się okazało wieczorem, że te rozbieżności to jakaś drobna literówka w szablonie (bo coś mi się zdaje, że tak może być, ale nie będę obiecywał), to rzucę ci południe i centrum od razu, nie czekając do rana. Dzięki, że dajesz mi to dodatkowe pół nocy, naprawdę, i sorry za zamieszanie z tym szablonem, następnym razem sprawdzę dane wcześniej, zanim się okaże, że wszystko jest w płonącej formie.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Confirmo aquí en cuanto lo envíe. Si esta noche resulta que las discrepancias son una errata en la plantilla, te mando sur y centro sin esperar a la mañana. Lo sospecho, pero no lo prometo. Gracias por darme esa media noche extra. El lío de la plantilla es cosa mía. La próxima vez reviso los datos antes, no cuando todo ya está hecho un desastre.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2740,
+    "output_tokens": 147,
+    "elapsed_ms": 1997.0628339942778,
+    "bot_input_tokens": 1314,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "a",
+    "original": "Tranqui, tío, que estas cosas pasan, no te rayes 😅 Gracias por avisar con tiempo y por currártelo. Esta noche miro lo seguro y mañana a las 7:30 te espero. ¡Un abrazo, crack!",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Spoko, stary, takie rzeczy się zdarzają, nie przejmuj się 😅 Dzięki, że dałeś znać wcześniej i że tak się starasz. Dziś wieczorem ogarnę to, co pewne, a jutro o 7:30 czekam na resztę. Ściskam, mistrzu!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2678,
+    "output_tokens": 114,
+    "elapsed_ms": 1878.1662080000388,
+    "bot_input_tokens": 1260,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "b",
+    "original": "Dobra, to ustalone, wieczorem wrzucę ci te pewne regiony z oznaczeniem, a jutro o 7:30 resztę, i dam znać tutaj, jak tylko wyślę (a jakby coś miało się opóźnić, to odezwę się od razu, a nie dopiero o dziewiątej, bo wiem, że wtedy byłoby już za późno). Dzięki za cierpliwość, stary, do usłyszenia!",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Hecho. Esta noche te subo las regiones seguras, marcadas. Mañana a las 7:30, el resto. Aviso aquí en cuanto lo envíe. Si algo se retrasa, aviso en el acto, no a las nueve: a esa hora ya sería tarde. Gracias por la paciencia, tío. Hablamos.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2577,
+    "output_tokens": 119,
+    "elapsed_ms": 1876.4288749953266,
+    "bot_input_tokens": 1647,
+    "bot_output_tokens": 163
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "brakuje mi tylko twoich",
+       "explanation": "Додано слово «tylko» («лише»), якого в оригіналі немає, хоча сенс майже не змінився.",
+       "better": "brakuje mi twoich"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Oye, no los tengo.",
+       "explanation": "Фразу «у мене їх немає» додано від себе. Вона випливає з контексту, але в оригіналі її немає.",
+       "better": "Oye, sí, mira."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "gównianych danych",
+       "explanation": "«Chungos» означає просто «сумнівні, погані» дані. Польське «gówniane» — вульгаризм, якого в оригіналі немає.",
+       "better": "lewych danych"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Ja bym już składał, a jutro poprawiłbym",
+       "explanation": "Стать відправника A невідома, а переклад вжив чоловічі форми. Безособове формулювання було б надійнішим.",
+       "better": "Wtedy już zacznę składać, a jutro poprawię tylko"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "będę mógł jechać",
+       "explanation": "Стать A невідома, проте вжито чоловічу форму «mógł».",
+       "better": "da się jechać"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "El lío de la plantilla es cosa mía.",
+       "explanation": "В оригіналі B лише вибачається за плутанину із шаблоном, хоча раніше казав, що шаблон змінив хтось інший. Переклад «es cosa mía» звучить як визнання власної провини або як «це моя справа».",
+       "better": "Perdona el lío con la plantilla."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і живий: іспанський сленг передано природними польськими відповідниками («z ręką w nocniku», «spoko, stary»), а стиль «blunt» для B витримано добре. Слабкі місця — доданий вульгаризм «gówniane», чоловічий рід для A, стать якого невідома, та спотворене вибачення в репліці 6."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6221,
+  "output_tokens": 1966,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,268 @@
+{
+ "key": "20261019-nl-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Goedenavond, buurman. Ik hoop dat ik u niet stoor met dit berichtje, maar ik wilde u vriendelijk vragen of het mogelijk is om na tien uur 's avonds wat meer rekening te houden met het geluid. De afgelopen dagen kwam er tot laat in de nacht muziek door de muur, en ik heb mijn nachtrust hard nodig. Misschien kunnen we samen tot een prettige afspraak komen?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bună seara, domnule vecin. Sper că nu vă deranjez cu acest mesaj, dar aș dori să vă rog, cu toată amabilitatea, dacă ar fi posibil să țineți puțin mai mult cont de zgomot după ora zece seara. În ultimele zile s-a auzit muzică prin perete până târziu în noapte, iar eu am mare nevoie de somn. Poate am putea ajunge împreună la o înțelegere care să ne convină amândurora?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1210,
+    "output_tokens": 170,
+    "elapsed_ms": 2951.0167500120588,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "Bună seara! Păi nu sunt \"domnul\" vecin, sunt vecina 😅 Și da, a fost zi de naștere la mine sâmbătă, normal că a fost și muzică, nu am făcut-o în fiecare seară, nu știu de ce zici de ultimele zile. Dar și la tine se aude des, să știi, cu televizorul ăla dat tare și cu pașii pe tavan, deci hai să fim corecți, nu doar la mine e gălăgie.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Goedenavond. Ik ben niet \"meneer\" de buurman, ik ben de buurvrouw 😅 En ja, ik had zaterdag mijn verjaardag, dus natuurlijk was er muziek. Ik doe dat niet elke avond, dus ik snap niet waarom je het over de laatste dagen hebt. Jij maakt zelf ook vaak lawaai, trouwens: die tv staat hard en ik hoor je stappen op het plafond. Laten we eerlijk zijn: het is niet alleen bij mij lawaaiig.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1390,
+    "output_tokens": 193,
+    "elapsed_ms": 2259.427084005438,
+    "bot_input_tokens": 499,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "a",
+    "original": "Mijn oprechte excuses voor de verwarring, buurvrouw; dat was onhandig van mij, en ik hoop dat u het me niet kwalijk neemt. Gefeliciteerd met uw verjaardag, trouwens, een feestje op zaterdag is volkomen begrijpelijk. Ik neem uw opmerking over mijn tv en mijn voetstappen ter harte, en ik wil daar zeker op letten. Zouden we kunnen afspreken dat het na tien uur 's avonds bij ons allebei rustiger wordt?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Vă rog să-mi acceptați sincerele scuze pentru confuzie, doamnă vecină; a fost neatent din partea mea și sper că nu o să-mi purtați pică. La mulți ani de ziua dumneavoastră, apropo, o petrecere sâmbăta este perfect de înțeles. Țin cont cu atenție de observația dumneavoastră despre televizorul meu și despre pașii mei și voi avea grijă să fiu mai atent la asta. Ați fi de acord să stabilim ca, după ora zece seara, să fie mai liniște la amândoi?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1833,
+    "output_tokens": 203,
+    "elapsed_ms": 2786.0162910073996,
+    "bot_input_tokens": 693,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "b",
+    "original": "Hai, nicio problemă, se întâmplă 😄 Și mulțumesc pentru urare! Da, sunt de acord cu liniștea după zece, dar zic și eu că la sărbători sau în weekend mai putem face o excepție, tot omul vrea să se bucure de o zi de naștere, nu? Zi-mi doar dacă te deranjează ceva, că să-mi dai un mesaj mai bine decât să te superi în tăcere, ok? Și tu fii cool cu televizorul ăla, că uneori chiar se aude tare de tot.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Geen probleem, dat kan gebeuren 😄 Bedankt voor de felicitatie. Ik ga akkoord met rust na tien uur. Bij feestdagen of in het weekend maken we wel een uitzondering, want iedereen wil zijn verjaardag kunnen vieren. Stoort iets je, stuur me dan een bericht. Dat is beter dan dat je er stilletjes chagrijnig om wordt. En zet jij die tv zachter, want soms is hij echt heel hard te horen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1982,
+    "output_tokens": 178,
+    "elapsed_ms": 2520.928958983859,
+    "bot_input_tokens": 870,
+    "bot_output_tokens": 194
+   },
+   {
+    "side": "a",
+    "original": "Dat is een heel redelijke afspraak, buurvrouw, en ik waardeer uw openheid zeer. Ik zal de tv zachter zetten en 's avonds wat voorzichtiger lopen; mocht u er toch last van hebben, dan hoor ik dat graag van u. Zo houden we het gezellig tussen ons, en ik wens u nog een fijne avond.",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Este o înțelegere foarte rezonabilă, doamnă vecină, și apreciez mult sinceritatea dumneavoastră. Voi da televizorul mai încet și voi merge seara cu ceva mai multă grijă; dacă totuși vă deranjează ceva, aș fi bucuros să aflu de la dumneavoastră. Așa păstrăm o atmosferă plăcută între noi și vă doresc în continuare o seară frumoasă.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2375,
+    "output_tokens": 159,
+    "elapsed_ms": 3195.1225840020925,
+    "bot_input_tokens": 1064,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "Perfect, deci ne-am înțeles, mersi că ai luat-o așa frumos 😊 Eu mai dau muzica mai încet seara și îți scriu dacă e vreo problemă. Te pup, noapte bună și somn ușor, că văd că ții la el! 😄",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Goed, dan is het geregeld. Bedankt dat je het zo netjes opvatte 😊 Ik zet 's avonds de muziek zachter en ik schrijf je als er iets is. Doei, welterusten en slaap lekker, want ik zie dat je daar veel waarde aan hecht! 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2414,
+    "output_tokens": 108,
+    "elapsed_ms": 2051.8752920033876,
+    "bot_input_tokens": 1223,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "a",
+    "original": "Dank u wel, buurvrouw, en ik wens u eveneens een zalige nachtrust. Het was een genoegen om dit zo vriendelijk met u te regelen; tot een volgende keer, onder prettiger omstandigheden!",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Vă mulțumesc, doamnă vecină, și vă doresc și eu o noapte liniștită și un somn odihnitor. A fost o plăcere să stabilim acest lucru împreună într-un mod atât de prietenos; ne vedem data viitoare, în împrejurări mai plăcute!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2386,
+    "output_tokens": 105,
+    "elapsed_ms": 2539.026417012792,
+    "bot_input_tokens": 1305,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "b",
+    "original": "Sigur, data viitoare ne vedem pe scară cu o cafea în mână, nu cu reclamații 😄 Baftă și somn ușor, vericule!",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Zeker, de volgende keer ontmoeten we elkaar op de trap met een koffie in de hand, niet met klachten 😄 Veel succes en slaap lekker, neef!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2143,
+    "output_tokens": 64,
+    "elapsed_ms": 1027.2895420202985,
+    "bot_input_tokens": 1427,
+    "bot_output_tokens": 63
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aș dori să vă rog, cu toată amabilitatea, dacă ar fi posibil să țineți",
+       "explanation": "Îmenування «să vă rog... dacă» румунською звучить як калька; природніше «să vă întreb dacă» або «să vă rog să...».",
+       "better": "aș dori să vă rog, cu toată amabilitatea, să țineți, dacă se poate,"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Bij feestdagen of in het weekend maken we wel een uitzondering",
+       "explanation": "В оригіналі це пропозиція («можемо ж зробити виняток, так?»), а в перекладі — вже ухвалене рішення. Різкий стиль це частково виправдовує, але відтінок пропозиції втрачено.",
+       "better": "Bij feestdagen of in het weekend kunnen we een uitzondering maken"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "voi merge seara cu ceva mai multă grijă",
+       "explanation": "Дослівно «ходитиму обережніше» звучить трохи незграбно; румуни сказали б «ступатиму тихіше».",
+       "better": "voi călca mai ușor seara"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Doei, welterusten en slaap lekker",
+       "explanation": "«Te pup» — дружнє «цілую», а «Doei» — просто «бувай», тож теплий відтінок прощання зник.",
+       "better": "Kus, welterusten en slaap lekker"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "neef",
+       "explanation": "«Vericule» — жаргонне «друже/брате», а нідерландське «neef» стриманий літературний читач сприйме буквально як «двоюрідний брат». Це дивно й може заплутати.",
+       "better": "maat"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Veel succes",
+       "explanation": "«Baftă» на прощання — це «щасти» в загальному сенсі, а «Veel succes» звучить так, ніби на співрозмовника чекає якесь завдання.",
+       "better": "Het beste"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає стилі: м'які повідомлення A звучать чемно й тепло, а відповіді B — прямо й чітко; граматичний рід скрізь правильний. Слабкі місця — сленг B: «vericule» перекладено буквально як «neef», а дружнє «te pup» стало сухим «doei». Подекуди трапляються дрібні кальки в румунських реченнях."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5776,
+  "output_tokens": 2310,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

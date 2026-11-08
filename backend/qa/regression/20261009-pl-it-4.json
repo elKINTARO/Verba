@@ -1,0 +1,268 @@
+{
+ "key": "20261009-pl-it-4",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao, senti, volevo scriverti prima di stamattina ma poi è successo che i numeri delle vendite del Nord sono arrivati solo ieri sera tardi, e quelli già erano incompleti, tipo mancavano due filiali (una delle quali poi si è scoperto che aveva mandato il file a un indirizzo sbagliato, vabbè), quindi il report non è pronto e ti chiederei un giorno in più, possibile?",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Cześć, słuchaj, chciałam do Ciebie napisać jeszcze przed dzisiejszym rankiem, ale potem się okazało, że dane sprzedażowe z Północy dotarły dopiero wczoraj późnym wieczorem, i to już niekompletne, tak jakby brakowało dwóch oddziałów (z czego jeden, jak się potem okazało, wysłał plik na zły adres, no cóż), więc raport nie jest gotowy i chciałabym poprosić o jeden dzień więcej, czy to możliwe?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 894,
+    "output_tokens": 192,
+    "elapsed_ms": 2673.2912919978844,
+    "bot_input_tokens": 329,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "a",
+    "original": "Hej, no stary, rozumiem, że dane się posypały, ale sorki, nie mam już dnia zapasu 😅 Raport jest na jutro na 9 i nie przesunę tego. Rzuć mi dziś te liczby, które już masz, nawet niekompletne, to coś z tego sklecę. Dasz radę wysłać do wieczora?",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Ciao, capisco che con i dati sia andato storto un po' tutto, ma mi dispiace, non ho più un giorno di margine 😅 Il report è per domani alle 9 e purtroppo non posso spostare la scadenza. Potresti mandarmi oggi i numeri che hai già, anche se incompleti? Ci costruisco qualcosa sopra io. Ce la fai a inviarmeli entro stasera, per favore?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1334,
+    "output_tokens": 151,
+    "elapsed_ms": 1946.9892080014688,
+    "bot_input_tokens": 498,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Ah ok, no, capisco, e ti ringrazio davvero per la proposta, solo che il punto è che mandarti i numeri incompleti stasera mi mette un po' a disagio, perché se mancano proprio le due filiali più grosse (e mancano, purtroppo) il totale del Nord viene sballato di parecchio e poi qualcuno lo legge come vero, e ci ritroviamo a rincorrere le correzioni, quindi, se riesco a sentire stasera le due filiali e a farmi mandare i file giusti, potrei darti i dati completi domattina presto, tipo entro le 7:30, così hai comunque un'ora e mezza prima delle 9? Ti manderei intanto stasera quello che ho, ben segnato come provvisorio, così puoi già impostare il resto.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Aha, ok, no, rozumiem i naprawdę dziękuję za propozycję, tylko że wysyłanie ci dziś wieczorem niekompletnych liczb trochę mi nie leży, bo jeśli brakuje akurat dwóch największych oddziałów (a niestety brakuje), to suma dla Północy będzie mocno przekłamana, a potem ktoś weźmie ją za prawdziwą i będziemy gonić z poprawkami. Dlatego, jeśli uda mi się jeszcze dziś wieczorem skontaktować z tymi dwoma oddziałami i dostać od nich właściwe pliki, mogłabym przesłać ci komplet danych jutro z samego rana, powiedzmy do 7:30, żebyś miał jeszcze półtorej godziny przed 9? Na razie wyślę ci dziś wieczorem to, co mam, wyraźnie oznaczone jako wstępne, żebyś mógł już ustawić resztę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1359,
+    "output_tokens": 340,
+    "elapsed_ms": 3439.645041995391,
+    "bot_input_tokens": 634,
+    "bot_output_tokens": 274
+   },
+   {
+    "side": "a",
+    "original": "Okej, wstępne dziś wieczorem to spoko, super, że je oznaczysz. Ale 7:30 jutro to dla mnie mega ryzykowne, bo półtorej godziny na wklejenie i sprawdzenie to ciut za mało, jak coś się wysypie 😬 Dasz radę ruszyć tych dwóch dziś i dociągnąć komplet do 21? Jak nie, to daj mi chociaż ich szacunki albo dane z zeszłego miesiąca, to wrzucę jako zastępcze z adnotacją.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Va bene, i dati preliminari stasera vanno benissimo, e ti ringrazio per il fatto che li segnerai come provvisori. Però le 7:30 di domani mattina per me sono piuttosto rischiose, perché un'ora e mezza per incollare e controllare tutto è un po' poco, se dovesse andare storto qualcosa 😬 Ce la faresti a contattare già oggi le due filiali e a farmi avere il quadro completo entro le 21? Se non fosse possibile, potresti mandarmi almeno le loro stime o i dati del mese scorso, così li inserisco come valori sostitutivi con una nota?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1801,
+    "output_tokens": 220,
+    "elapsed_ms": 2971.7648749938235,
+    "bot_input_tokens": 963,
+    "bot_output_tokens": 195
+   },
+   {
+    "side": "b",
+    "original": "Allora, sulle 21 non ti prometto niente di sicuro, perché le due filiali le chiamo subito (anzi, ho già scritto a una delle due, quella del file sbagliato, che di solito risponde in fretta, mentre l'altra boh, dipende se la responsabile è in ufficio o in giro per clienti come al solito), però la tua idea delle stime mi sembra ragionevole, quindi facciamo così: stasera ti mando i dati preliminari più le stime per le due filiali, con la nota ben visibile, e se entro le 21 arrivano i file veri te li giro subito, altrimenti ti do il resto entro le 7:00 di domani, che ti lascia due ore piene, ti va bene?",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "No, to tak: na 21 nie obiecuję nic pewnego, bo do obu oddziałów dzwonię od razu (a właściwie jednej z nich już napisałam, tej od złego pliku, która zwykle odpowiada szybko, a co do drugiej, kto wie, zależy, czy kierowniczka siedzi w biurze, czy jak zwykle jest w terenie u klientów), ale twój pomysł z szacunkami wydaje mi się rozsądny, więc zróbmy tak: wieczorem wyślę ci dane wstępne plus szacunki dla tych dwóch oddziałów, z dobrze widoczną adnotacją, a jeśli przed 21 przyjdą prawdziwe pliki, przekażę ci je od razu, a jak nie, resztę dostaniesz do 7:00 jutro rano, co zostawia ci pełne dwie godziny, pasuje ci?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1798,
+    "output_tokens": 314,
+    "elapsed_ms": 3408.0619999949704,
+    "bot_input_tokens": 1128,
+    "bot_output_tokens": 246
+   },
+   {
+    "side": "a",
+    "original": "Pasuje, git 👌 Wstępne plus szacunki wieczorem, a jak coś przyjdzie przed 21, to wal od razu. Jak do 7:00 nic nie wpadnie, to jadę na szacunkach z adnotacją, żeby nie było paniki. Tylko daj znać jak się dogadasz z tymi oddziałami, spoko?",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Per me va benissimo 👌 Stasera i dati preliminari con le stime, e se prima delle 21 arrivasse qualcosa, mandameli pure subito. Se entro le 7:00 non arriva nulla, vado avanti con le stime, con la nota ben visibile, così nessuno si allarma. Mi faresti solo sapere come ti sei messo d'accordo con quelle filiali, per favore?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2182,
+    "output_tokens": 142,
+    "elapsed_ms": 2064.733958999568,
+    "bot_input_tokens": 1472,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, grazie mille, sei stato gentilissimo (e scusa ancora il casino, che poi la colpa non è nemmeno del tutto mia ma vabbè, non è il momento). Allora ti aggiorno appena ho sentito le filiali, magari già nel pomeriggio, così sai subito se stasera riesco ad avere i file veri o se andiamo con le stime, e comunque entro le 7:00 di domani hai tutto, promesso.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Świetnie, wielkie dzięki, byłeś bardzo miły (i jeszcze raz sorki za ten bałagan, choć tak właściwie to nie do końca moja wina, ale nieważne, to nie czas na to). W takim razie dam Ci znać, jak tylko porozmawiam z oddziałami, może już po południu, żebyś od razu wiedział, czy wieczorem uda mi się zdobyć prawdziwe pliki, czy jedziemy na szacunkach, a tak czy siak do 7:00 jutro masz wszystko, obiecuję.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1927,
+    "output_tokens": 200,
+    "elapsed_ms": 2457.269582999288,
+    "bot_input_tokens": 1516,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "a",
+    "original": "Spoko, luzik, nie ma sprawy 😄 Dzięki za ogarnięcie, daj cynk po południu, jak już się czegoś dowiesz. Jakby coś się sypało, pisz od razu, to coś wykombinujemy. Trzymam kciuki, żeby ta kierowniczka akurat siedziała w biurze 🤞",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Va bene, tranquilla, nessun problema 😄 Grazie per esserti occupata della cosa, se puoi, fammi sapere nel pomeriggio non appena scopri qualcosa. Se dovesse andare storto qualcosa, scrivimi subito, così troviamo una soluzione insieme. Incrocio le dita perché la responsabile sia proprio in ufficio 🤞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2189,
+    "output_tokens": 136,
+    "elapsed_ms": 2095.9209159991588,
+    "bot_input_tokens": 1801,
+    "bot_output_tokens": 129
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "tak jakby brakowało dwóch oddziałów",
+       "explanation": "Італійське «tipo» тут просто розмовна вставка («ну, типу»), а «tak jakby» звучить як «ніби бракувало», тобто ніби не напевно. Насправді двох філій точно бракувало.",
+       "better": "np. brakowało dwóch oddziałów"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "żebyś miał jeszcze półtorej godziny przed 9",
+       "explanation": "Стать A невідома, а переклад звертається до нього в чоловічому роді («miał», «mógł»). Оригінал рід не позначає, тож краще нейтральне формулювання.",
+       "better": "żeby zostało ci jeszcze półtorej godziny przed 9"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ti ringrazio per il fatto che li segnerai come provvisori",
+       "explanation": "Зворот «per il fatto che» звучить важкувато й канцелярськи для дружнього повідомлення.",
+       "better": "grazie per segnarli come provvisori"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "a właściwie jednej z nich już napisałam, tej od złego pliku, która zwykle odpowiada szybko",
+       "explanation": "Польське «oddział» чоловічого роду, а переклад скопіював жіночий рід з італійського «filiale» і пропустив прийменник «do». Виходить граматично ламане речення.",
+       "better": "a właściwie do jednego z nich już napisałam, do tego od złego pliku, który zwykle odpowiada szybko"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "come ti sei messo d'accordo",
+       "explanation": "B — жінка, а дієприкметник стоїть у чоловічому роді. До того ж минулий час спотворює зміст: A просить повідомити, як вона домовиться, тобто йдеться про майбутнє.",
+       "better": "come ti metti d'accordo"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "con la nota ben visibile",
+       "explanation": "В оригіналі лише «з приміткою». Слова «ben visibile» («добре помітною») переклад додав від себе.",
+       "better": "con una nota"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і плавний: довгі заплутані речення B передані природно, а сленг A у стилі «gentle» коректно пом'якшено. Основні вади — граматичний рід: «messo» замість «messa» для жінки, неузгоджений рід «oddziałów» у польській та припущення про чоловічий рід A без підстав. Також трапляються дрібні додавання від себе."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6610,
+  "output_tokens": 2400,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

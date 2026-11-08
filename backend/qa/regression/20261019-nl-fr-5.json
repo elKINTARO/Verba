@@ -1,0 +1,260 @@
+{
+ "key": "20261019-nl-fr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Goedemorgen, ik wil graag een afsparak maken deze week, ik heb al een tijdje last van een pijn dei steeds terugkomt. Is er nog plek?",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Bonjour, je voudrais prendre rendez-vous cette semaine : cela fait déjà un moment que j'ai une douleur qui revient sans cesse. Y a-t-il encore de la place ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 853,
+    "output_tokens": 71,
+    "elapsed_ms": 1253.792915988015,
+    "bot_input_tokens": 395,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "bonjour oui il reste de la place cette semaine, plutôt jeudi apres-midi ou vendredi matin ça vous irait ? et c'est une douleur ou exactement et depuis quand ça dure svp",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Goedemorgen, er is deze week nog plaats. Zou donderdagmiddag of vrijdagochtend u schikken? Kunt u mij daarnaast vertellen waar precies u de pijn voelt en sinds wanneer u er last van heeft?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1195,
+    "output_tokens": 90,
+    "elapsed_ms": 2107.755915989401,
+    "bot_input_tokens": 406,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "a",
+    "original": "Vrijdagochtend past mij goed, dank u. Ik heb al ongeveer drie wekne pijn in mijn onderrug, het komt en gaat maar de laatste dagen wordt het erger.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Vendredi matin me convient très bien, merci. J'ai mal au bas du dos depuis environ trois semaines ; la douleur va et vient, mais ces derniers jours, elle s'aggrave.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1144,
+    "output_tokens": 71,
+    "elapsed_ms": 1368.9823339809664,
+    "bot_input_tokens": 547,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "b",
+    "original": "ok noté bas du dos depuis 3 semaines qui s'aggrave ces derniers jours, vendredi matin j'ai 9h15 ou 10h30 laquelle vous arrange? et c'est à quel nom svp",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Genoteerd: pijn in de onderrug sinds drie weken, die de laatste dagen is verergerd. Voor vrijdagochtend heb ik nog plaats om 9.15 uur of om 10.30 uur. Welk tijdstip komt u het beste uit? En onder welke naam mag ik de afspraak noteren?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1434,
+    "output_tokens": 115,
+    "elapsed_ms": 2499.1095410077833,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "a",
+    "original": "Doe maar 10.30 uur alstublieft, dan hoef ik niet zo vroeg te vetrekken. Mijn naam is Sanne de Vriess, geboren op 4 maart 1987 als u die ook nodig heeft.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "10 h 30, s'il vous plaît, comme cela je n'aurai pas à partir si tôt. Je m'appelle Sanne de Vriess, née le 4 mars 1987, si vous en avez également besoin.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1414,
+    "output_tokens": 76,
+    "elapsed_ms": 1324.5197919895872,
+    "bot_input_tokens": 734,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "parfait c'est noté vendredi 10h30 au nom de sanne de vriess née le 4 mars 1987 pensez à apporter votre carte vitale et si la douleur devient très forte d'ici là ou si vous avez de la fièvre ou des fourmillements dans les jambes appelez nous vite ou allez aux urgences, bonne journée et à vendredi",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Uitstekend, de afspraak is genoteerd voor vrijdag om 10.30 uur op naam van Sanne de Vriess, geboren op 4 maart 1987. Neemt u uw Carte Vitale mee? Mocht de pijn voor die tijd erg hevig worden, of krijgt u koorts of een tintelend gevoel in uw benen, neem dan direct contact met ons op of ga naar de spoedeisende hulp. Ik wens u een prettige dag en tot vrijdag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1779,
+    "output_tokens": 175,
+    "elapsed_ms": 2376.7508330056444,
+    "bot_input_tokens": 706,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Dank u wel! Eén vraagje nog: een Carte Vitale heb ik niet, ik woon in Nederland. Is mijn gewone zorgpas en een iddentiteitsbewijs ook goed?",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Merci beaucoup ! Encore une petite question : je n'ai pas de carte Vitale, car je vis aux Pays-Bas. Ma carte d'assurance maladie habituelle et une pièce d'identité conviennent-elles aussi ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1542,
+    "output_tokens": 87,
+    "elapsed_ms": 2044.44725002395,
+    "bot_input_tokens": 993,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "pas de souci vous venez avec votre carte europeenne d'assurance maladie (cartz bleue CEAM) si vous l'avez et une piece d'identité, sinon la carte d'assurance neerlandaise seule peut pas suffire pour la prise en charge donc dans ce cas il faudra sans doute régler la consultation sur place et vous faire rembourser après de votre côté, à vendredi 10h30",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Dat is geen probleem. Neemt u uw Europese ziekteverzekeringskaart (de blauwe EHIC-kaart, in Frankrijk CEAM genoemd) mee, indien u die heeft, samen met een identiteitsbewijs. Uw Nederlandse zorgpas alleen is mogelijk niet voldoende voor de vergoeding van de behandeling. In dat geval zult u de consultatie waarschijnlijk ter plaatse moeten betalen en de kosten achteraf zelf moeten laten vergoeden. Tot vrijdag om 10.30 uur.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1938,
+    "output_tokens": 207,
+    "elapsed_ms": 2683.8142909982707,
+    "bot_input_tokens": 919,
+    "bot_output_tokens": 145
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zou donderdagmiddag of vrijdagochtend u schikken?",
+       "explanation": "Zo'n woordvolgorde klinkt in het Nederlands stroef en ouderwets. Een Nederlander zou het eenvoudiger formuleren.",
+       "better": "Komt donderdagmiddag of vrijdagochtend u uit?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "pijn in de onderrug sinds drie weken",
+       "explanation": "\"Sinds drie weken\" is een letterlijke vertaling van het Franse \"depuis\". In het Nederlands zeg je gewoonlijk \"al drie weken\".",
+       "better": "al drie weken pijn in de onderrug"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Neemt u uw Carte Vitale mee?",
+       "explanation": "In het origineel staat een aanwijzing (\"denk eraan mee te nemen\"). Door het vraagteken leest het als een vraag, terwijl het een instructie is.",
+       "better": "Wilt u eraan denken uw Carte Vitale mee te nemen?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Uw Nederlandse zorgpas alleen is mogelijk niet voldoende voor de vergoeding van de behandeling.",
+       "explanation": "In het origineel staat dat de Nederlandse zorgpas alleen niet voldoende is. De vertaling maakt daar \"mogelijk niet voldoende\" van en zwakt de waarschuwing dus af.",
+       "better": "Uw Nederlandse zorgpas alleen is niet voldoende voor de vergoeding van het consult."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "de consultatie",
+       "explanation": "Bij een bezoek aan de arts zegt men in het Nederlands meestal \"het consult\". \"Consultatie\" klinkt Belgisch of letterlijk vertaald.",
+       "better": "het consult"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і плавний. Друкарські помилки пацієнтки зрозуміло правильно, а короткі повідомлення реєстраторки послідовно переписано в діловий стиль. Головна вада — в останньому рядку категоричне «не вистачить» пом'якшено до «можливо, не вистачить». Ще трапляються кілька дрібних калік і незграбних формулювань нідерландською."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5225,
+  "output_tokens": 1643,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,253 @@
+{
+ "key": "20261015-it-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba, hoş geldin kardeşim. Yanlış ürün gelmiş diye duydum, çok üzüldüm valla. Sipariş numaranı yazarsan hemen bakayım, istersen ürünü değiştirelim, doğrusunu yollayalım sana, ne dersin?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno e benvenuta. Ho saputo che le è stato recapitato un prodotto errato e me ne dispiace sinceramente. Se mi comunica il numero d'ordine, verifico subito la situazione. Se lo desidera, possiamo sostituire il prodotto e spedirle quello corretto. Che cosa ne pensa?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1078,
+    "output_tokens": 120,
+    "elapsed_ms": 1936.1484999972163,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno, grazie. Il numero ordine è 48213 ma la giaccca che mi avete mandato è una taglia L invce della M che avevo ordinato. Preferirei il cambio con la M, se è ancora disponibile, altrimenti anche il rimborsso va bene.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Günaydın, teşekkür ederim. Sipariş numarası 48213, ancak bana gönderdiğiniz ceket sipariş ettiğim M yerine L beden. Eğer hâlâ stokta varsa M bedenle değişim yapmanızı tercih ederim; yoksa iade de olur, sizin için bir sakıncası yoksa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1335,
+    "output_tokens": 125,
+    "elapsed_ms": 1980.3068329929374,
+    "bot_input_tokens": 503,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "Günaydın kardeşim, sağ ol. 48213 numaralı siparişe bakıyorum hemen, M beden stokta var mı diye kontrol edeyim. Var ise ceketi değiştirelim, kargoyu da biz karşılarız, sen hiç dert etme. Bi' dakka bekler misin, yoksa bi' sıkıntı çıkarsa o zaman iadeyi konuşuruz, tamam mı?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno e grazie a lei. Verifico subito l'ordine numero 48213 e controllo se la taglia M è disponibile a magazzino. In caso affermativo, procederemo alla sostituzione della giacca, con spese di spedizione a nostro carico; non debba quindi preoccuparsi di nulla. Le chiedo gentilmente di attendere un istante. Qualora dovessero sorgere difficoltà, valuteremo insieme il rimborso. Va bene?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1527,
+    "output_tokens": 167,
+    "elapsed_ms": 2083.6174590076553,
+    "bot_input_tokens": 572,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "a",
+    "original": "Va bene, grazie, aspetto. Mi dica solo se devo rispedire io la L e come, perchè non vorrei anticipare le spesse del corriere.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Tamam, teşekkür ederim, bekliyorum. Sadece şunu söyler misiniz: L bedeni ben mi geri göndermem gerekiyor, gerekiyorsa nasıl göndermem gerekiyor? Kargo masraflarını önceden ödemek istemezdim de.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1685,
+    "output_tokens": 106,
+    "elapsed_ms": 1999.42654199549,
+    "bot_input_tokens": 769,
+    "bot_output_tokens": 57
+   },
+   {
+    "side": "b",
+    "original": "Yok kardeşim, sen hiçbir şey ödemeyeceksin. Kargo firmasından kurye çıkarırız, kapından alır, paranı da cebinden çıkarmazsın. Ceketi etiketiyle, poşetine koyup hazır tut yeter. M bedenin de stokta varmış, hemen ayırdım sana. Değişim olsun mu, bakalım?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Non deve anticipare alcuna spesa. Faremo ritirare il pacco da un corriere del servizio di spedizione direttamente presso il suo indirizzo, senza alcun costo a suo carico. Le chiedo soltanto di tenere pronta la giacca con il cartellino, riposta nella sua busta. La taglia M risulta disponibile a magazzino e l'ho già riservata per lei. Desidera che procediamo con la sostituzione?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1909,
+    "output_tokens": 157,
+    "elapsed_ms": 2219.2923330003396,
+    "bot_input_tokens": 832,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Sì, procediamo pure con la sostituzione, grazie mille. Il corriere quando passerebbe più o meno? Così mi assicuro di essere a ccasa.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Evet, değişimle devam edelim lütfen, çok teşekkür ederim. Kurye yaklaşık olarak ne zaman uğrar, öğrenebilir miyim? Evde olduğumdan emin olmak istiyorum da.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1991,
+    "output_tokens": 86,
+    "elapsed_ms": 1897.1142920054263,
+    "bot_input_tokens": 983,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "b",
+    "original": "Tamamdur kardeşim, değişimi başlattım. Kurye yarın ya da en geç öbür gün gelir, genelde gündüz saatlerinde uğrarlar. Kapıdan önce seni arar zaten, telefonun açık olsun yeter. M bedeni de kurye ceketi aldıktan sonra hemen yola çıkarırız, sen hiç merak etme.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Perfetto, ho avviato la procedura di sostituzione. Il corriere passerà domani o, al più tardi, dopodomani, di norma durante le ore diurne. In ogni caso la contatterà telefonicamente prima di arrivare, quindi le chiedo soltanto di tenere il telefono acceso. Spediremo la taglia M subito dopo il ritiro della giacca da parte del corriere; non si preoccupi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2038,
+    "output_tokens": 149,
+    "elapsed_ms": 2262.7404160011793,
+    "bot_input_tokens": 1056,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie mille per la disponibilità e per la rapidità. Terrò il telefono acceso e la giacca pronta con il cartellino nella busta. Buona giornata!",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Harika, ilginiz ve hızlı dönüşünüz için çok teşekkür ederim. Telefonumu açık tutacağım, ceketi de etiketiyle birlikte poşetin içinde hazır edeceğim. İyi günler dilerim!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1957,
+    "output_tokens": 91,
+    "elapsed_ms": 1623.6944159900304,
+    "bot_input_tokens": 1192,
+    "bot_output_tokens": 69
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "yoksa iade de olur, sizin için bir sakıncası yoksa.",
+       "explanation": "Наприкінці додано застереження «якщо для вас це не проблема», якого в оригіналі немає. Клієнтка просто погоджується на повернення коштів і нічого не питає в продавця.",
+       "better": "yoksa iade de olur."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "non debba quindi preoccuparsi di nulla",
+       "explanation": "Тут ужито умовний спосіб (congiuntivo), хоча нічого його не вимагає. Італієць так не скаже: це граматична помилка.",
+       "better": "non deve quindi preoccuparsi di nulla"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "L bedeni ben mi geri göndermem gerekiyor, gerekiyorsa nasıl göndermem gerekiyor?",
+       "explanation": "Речення граматично зламане: має бути «benim mi», а не «ben mi». До того ж «gerekiyor» повторюється тричі, і фраза звучить незграбно.",
+       "better": "L bedeni benim mi geri göndermem gerekiyor, öyleyse nasıl göndermeliyim?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "da un corriere del servizio di spedizione",
+       "explanation": "Вираз «кур'єр служби доставки» трохи надлишковий і важкуватий. Простіше сказати «наш кур'єр».",
+       "better": "dal nostro corriere"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: номери, розміри, умови обміну й доставки передано без втрат. Діловий стиль італійською та м'який стиль турецькою витримано добре. Трапляються граматичні огріхи: зайвий congiuntivo в італійському тексті й зламана конструкція в турецькому (рядок 4)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5418,
+  "output_tokens": 1507,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,261 @@
+{
+ "key": "20261019-nl-fr-1",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hoi, ik zag net dat we dinsdag of woensdag iets in zouden plannen voor dat gesprek, wat me trouwens prima lijkt, al moet ik kijken of ik de ochtend vrij kan maken, maar voordat we dat vastleggen vroeg ik me af of je me alvast kunt vertellen wat het salarisbereik ongeveer is voor de functie, en of er ook ruimte is om (deels) thuis te werken?",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Salut. On doit planifier l'entretien mardi ou mercredi. Ça me va, mais je dois vérifier si je peux libérer la matinée. Avant de fixer la date, dis-moi quelle est la fourchette de salaire pour le poste. Dis-moi aussi s'il est possible de travailler (en partie) à domicile.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1225,
+    "output_tokens": 117,
+    "elapsed_ms": 1638.5493749985471,
+    "bot_input_tokens": 317,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "b",
+    "original": "Bonjour, et merci de votre message. Avant d'aborder ces questions, je voudrais d'abord m'assurer que votre parcours correspond bien au poste : pourriez-vous me résumer brièvement votre expérience la plus pertinente, en particulier vos dernières fonctions ?\n\nPour ce qui est de la rémunération et du télétravail, je vous en parlerai volontiers de manière précise lors de l'entretien. Quant à la date, mardi ou mercredi me conviendrait parfaitement ; dites-moi seulement si la matinée est envisageable pour vous.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Goedendag, en dank voor uw bericht. Voordat ik op deze vragen inga, wil ik eerst vaststellen of uw loopbaan goed aansluit bij de functie. Kunt u mij kort uw meest relevante ervaring samenvatten, met name uw laatste functies?\n\nWat de beloning en het thuiswerken betreft, bespreek ik dat graag uitgebreid tijdens het gesprek. Wat de datum betreft: dinsdag of woensdag past mij uitstekend. Laat mij alleen weten of de ochtend voor u haalbaar is.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1492,
+    "output_tokens": 203,
+    "elapsed_ms": 2300.0611670140643,
+    "bot_input_tokens": 444,
+    "bot_output_tokens": 201
+   },
+   {
+    "side": "a",
+    "original": "Ja, natuurlijk, dat begrijp ik, al vraag ik me even af of we dat niet kunnen combineren, want ik wil niet dat we een hele ochtend plannen en dan blijkt achteraf dat het salaris totaal niet past bij wat ik zoek, wat voor ons allebei zonde van de tijd zou zijn; kort gezegd werk ik de laatste zes jaar als projectcoördinator, eerst bij een logistiek bedrijf en sinds twee jaar bij een softwareleverancier, waar ik teams aanstuur en klantprojecten begeleid, maar kun je me dan in elk geval een globale bandbreedte geven, en of thuiswerken een optie is, al is het maar een ja of nee?",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Je ne veux pas planifier une matinée entière pour découvrir ensuite que le salaire ne correspond pas du tout à ce que je cherche. Ce serait une perte de temps pour nous deux. Je propose donc de régler ça maintenant.\n\nMon parcours : depuis six ans, je suis coordinatrice de projet, d'abord dans une entreprise de logistique, puis depuis deux ans chez un éditeur de logiciels. J'y dirige des équipes et j'accompagne des projets clients.\n\nDonnez-moi une fourchette globale de salaire. Dites-moi aussi si le télétravail est possible : un oui ou un non suffit.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1878,
+    "output_tokens": 226,
+    "elapsed_ms": 2257.7178750070743,
+    "bot_input_tokens": 678,
+    "bot_output_tokens": 257
+   },
+   {
+    "side": "b",
+    "original": "Votre remarque est tout à fait légitime, et je vous remercie pour la clarté de votre parcours : six ans de coordination, dont deux à la tête d'équipes chez un éditeur de logiciels, voilà une expérience qui correspond bien à ce que nous cherchons.\n\nPour le télétravail, la réponse est oui : deux jours par semaine sont possibles. Quant au salaire, la fourchette du poste se situe entre 45 000 et 52 000 euros bruts annuels, selon l'expérience.\n\nCela vous convient-il ? Si oui, dites-moi si mardi ou mercredi matin vous est possible, et je fixerai l'horaire en conséquence.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Uw opmerking is volkomen terecht, en ik dank u voor het heldere overzicht van uw loopbaan: zes jaar coördinatie, waarvan twee jaar als leidinggevende van teams bij een softwareleverancier, is ervaring die goed aansluit bij wat wij zoeken.\n\nWat thuiswerken betreft is het antwoord ja: twee dagen per week zijn mogelijk. Het salaris voor de functie ligt, afhankelijk van ervaring, tussen € 45.000 en € 52.000 bruto per jaar.\n\nKan hiermee akkoord gaan? Zo ja, laat mij dan weten of dinsdag- of woensdagochtend voor u mogelijk is, waarna ik het tijdstip dienovereenkomstig vastleg.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2197,
+    "output_tokens": 275,
+    "elapsed_ms": 3080.7810830010567,
+    "bot_input_tokens": 871,
+    "bot_output_tokens": 235
+   },
+   {
+    "side": "a",
+    "original": "Dank je wel, dat is helder, en eerlijk gezegd een stuk concreter dan ik had verwacht, want twee dagen thuiswerken is precies wat ik zocht en dat salaris zit net in het gebied waar ik ook over nadacht, al hoop ik stiekem dat ik richting de bovenkant kan landen met mijn ervaring; dus ja, daar kan ik mee akkoord gaan, en dinsdagochtend lijkt me prima, als het tijdstip rond tien uur ligt, want eerder wordt lastig door een afspraak die ik dan nog moet verschuiven.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Merci. C'est clair, et plus concret que prévu. Deux jours de télétravail, c'est exactement ce que je cherchais. Le salaire est dans la fourchette que j'envisageais. Avec mon expérience, je vise le haut de la fourchette.\n\nJe suis d'accord. Mardi matin me convient, vers dix heures. Plus tôt, ce n'est pas possible : je dois d'abord déplacer un autre rendez-vous.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2568,
+    "output_tokens": 156,
+    "elapsed_ms": 2360.68741598865,
+    "bot_input_tokens": 1210,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "b",
+    "original": "Voilà qui est parfait : mardi à dix heures me convient tout à fait, et je retiens cet horaire. Quant à votre ambition de vous situer dans le haut de la fourchette, nous pourrons en discuter plus avant lors de l'entretien, à la lumière de votre parcours.\n\nJe vous enverrai une confirmation écrite avec l'adresse et le nom de la personne qui vous accueillera. À mardi, donc, et très bonne fin de journée à vous.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Dat is prima: dinsdag om tien uur past mij uitstekend, en ik leg dit tijdstip vast. Wat uw wens betreft om in het bovenste deel van de bandbreedte uit te komen, kunnen wij daar tijdens het gesprek nader op ingaan, in het licht van uw loopbaan.\n\nIk stuur u een schriftelijke bevestiging met het adres en de naam van de persoon die u zal ontvangen. Tot dinsdag dus, en ik wens u verder een prettige dag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2872,
+    "output_tokens": 183,
+    "elapsed_ms": 2176.41737498343,
+    "bot_input_tokens": 1262,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Fijn, dank je wel, dan zie ik de bevestiging graag tegemoet, en mocht er onderweg nog iets veranderen aan het tijdstip, dan hoor ik het natuurlijk wel, al reken ik erop dat dinsdag tien uur gewoon doorgaat; een prettige dag ook voor jou en tot dinsdag!",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Merci. J'attends la confirmation. Si l'horaire change, prévenez-moi. Je compte sur mardi, dix heures. Bonne journée. À mardi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2744,
+    "output_tokens": 60,
+    "elapsed_ms": 1403.7045419972856,
+    "bot_input_tokens": 1604,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "Je n'y manquerai pas : si le moindre changement survenait, je vous en avertirais sans délai. La confirmation vous parviendra très prochainement. Excellente journée à vous, et à mardi.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Daar zal ik zeker voor zorgen: mocht er ook maar de geringste wijziging optreden, dan breng ik u daar onmiddellijk van op de hoogte. De bevestiging ontvangt u zeer binnenkort. Ik wens u een prettige dag en tot dinsdag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2681,
+    "output_tokens": 105,
+    "elapsed_ms": 1652.2249580011703,
+    "bot_input_tokens": 1487,
+    "bot_output_tokens": 75
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "dis-moi quelle est la fourchette de salaire pour le poste",
+       "explanation": "Тут кандидат звертається до менеджерки на «ти», а в усіх наступних репліках на «ви». Через це тон розмови непослідовний.",
+       "better": "dites-moi quelle est la fourchette de salaire pour le poste"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "bespreek ik dat graag uitgebreid tijdens het gesprek",
+       "explanation": "В оригіналі менеджерка обіцяє розповісти «точно, конкретно», а переклад каже «докладно». Відтінок трохи змістився.",
+       "better": "bespreek ik dat graag concreet tijdens het gesprek"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "je suis coordinatrice de projet",
+       "explanation": "Стать кандидата невідома, але переклад зробив її жінкою через жіночу форму назви посади. Краще було сформулювати нейтрально.",
+       "better": "j'occupe un poste de coordination de projet"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Kan hiermee akkoord gaan?",
+       "explanation": "У реченні пропущено підмет «u», тому воно граматично неправильне і звучить як помилка в діловому листі.",
+       "better": "Kunt u hiermee akkoord gaan?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Plus tôt, ce n'est pas possible : je dois d'abord déplacer un autre rendez-vous.",
+       "explanation": "В оригіналі сказано, що раніше незручно, бо тоді довелося б переносити іншу зустріч. Переклад натомість каже, що зустріч треба перенести в будь-якому разі, тож зміст спотворено.",
+       "better": "Plus tôt, c'est difficile : il faudrait que je déplace un autre rendez-vous."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Обидва стилі витримано добре: розлогі репліки кандидата перетворено на короткі прямі речення, а відповіді менеджерки звучать коректно і по-діловому. Цифри зарплати, дні та час передано точно. Водночас кандидата безпідставно зроблено жінкою, у кандидата непослідовне звертання «ти/ви», в одному нідерландському реченні пропущено підмет, а причину, чому раніше 10-ї незручно, спотворено."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6308,
+  "output_tokens": 2336,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

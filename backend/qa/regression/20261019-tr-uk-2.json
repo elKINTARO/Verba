@@ -1,0 +1,290 @@
+{
+ "key": "20261019-tr-uk-2",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Привіт! Слухай, я щодо звіту, який мав бути готовий сьогодні, і, чесно кажучи, там така історія вийшла, що цифри з відділу продажів прийшли тільки вчора ввечері, хоча я їх просив ще на минулому тижні (і нагадував двічі, між іншим), а потім виявилось, що половина з них не збігається з бухгалтерією, тож я сиджу і зводжу все вручну, тому чи можна мені ще один день, тобто до завтра до обіду?",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Selam! Bak, bugün hazır olması gereken rapor meselesi var. Açıkçası öyle bir durum çıktı ki, satış bölümünün rakamları dün akşam geç saatte geldi, oysa ben bunları geçen hafta istemiştim (hem de iki kez hatırlattım, bu arada). Sonra da yarısının muhasebeyle tutmadığı ortaya çıktı, şimdi oturmuş her şeyi elle birleştiriyorum. Bana bir gün daha verebilir misin, yani yarın öğlene kadar?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1240,
+    "output_tokens": 199,
+    "elapsed_ms": 2626.0311249934603,
+    "bot_input_tokens": 308,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "selam anlıyorum zor durum ama rapor yarın sabah 9da teslim o yüzden öğleye kadar bekleyemem, bugün içinde rakamlarını alabilir miyim sen ne kadarını bitirdiysen onu at şimdilik gerisini akşama tamamlarsın, muhasebeyle tutmayanları da işaretle ben bakarım",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Привіт. Ситуація зрозуміла, але звіт здається завтра о 9:00 ранку. До обіду чекати не можу. Цифри потрібні сьогодні. Те, що встиг зробити, скинь зараз. Решту закінчиш увечері. Дані, які не збігаються з бухгалтерією, познач. Їх я перевірю сам.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1469,
+    "output_tokens": 126,
+    "elapsed_ms": 1879.7407080128323,
+    "bot_input_tokens": 512,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "b",
+    "original": "Добре, розумію, що о дев'ятій уже жорсткий дедлайн (я б і сам на твоєму місці нервував, бо тобі ж теж треба його комусь віддати), тож те, що вже звів, скину за годину-півтори, бо мені ще треба прибрати кілька дублікатів, які з'явились при вивантаженні, а ті цифри, що не збігаються з бухгалтерією, я виділю жовтим і напишу поруч, де саме розбіжність, і закінчу все ввечері, до десятої, якщо дані більше не підкинуть сюрпризів.",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Tamam, anladım, dokuzda artık kesin son tarih (ben de senin yerinde olsam gerilirdim, sonuçta sen de bunu birine teslim edeceksin). O yüzden şimdiye kadar birleştirdiğim kısmı bir saat bir buçuk saate kadar atarım, çünkü dışa aktarırken çıkan birkaç tekrarı daha temizlemem lazım. Muhasebeyle tutmayan rakamları sarıyla işaretleyip yanına farkın tam olarak nerede olduğunu yazacağım. Gerisini de akşam, saat ona kadar bitiririm, tabii verilerde yine bir sürpriz çıkmazsa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1851,
+    "output_tokens": 247,
+    "elapsed_ms": 2991.346208000323,
+    "bot_input_tokens": 613,
+    "bot_output_tokens": 203
+   },
+   {
+    "side": "a",
+    "original": "tamam süper o zaman bir buçuğa kadar ilk kısmı bekliyorum sarı işaretleme de çok iyi olur  akşam ona kadar kalanı da at lütfen çünkü gece son kontrolü yapmam lazım  bir sürpriz çıkarsa da hemen yaz ki birlikte bakalım",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Добре. Першу частину чекаю до пів на другу. Жовте виділення підходить. Решту скинь до десятої вечора. Вночі мені робити останню перевірку. Якщо вилізе щось несподіване, пиши одразу. Розберемося разом.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1937,
+    "output_tokens": 92,
+    "elapsed_ms": 2389.5666250027716,
+    "bot_input_tokens": 890,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "Дякую, що ввійшов у становище, і так, домовились: першу частину скину до пів на другу (спробую навіть раніше, якщо ці дублікати не виявляться глибшими, ніж я думаю), решту до десятої, а якщо щось вилізе, то напишу одразу, не буду мовчки сидіти й сподіватись, що воно саме розсмокчеться, як це я іноді роблю.",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Durumu anladığın için sağ ol, evet, anlaştık: ilk kısmı bir buçuğa kadar atarım (bu tekrarlar sandığımdan derin çıkmazsa daha erken bile atmaya çalışırım), gerisini ona kadar. Bir şey çıkarsa da hemen yazarım, bazen yaptığım gibi sessizce oturup kendiliğinden düzelir diye ummam.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2368,
+    "output_tokens": 151,
+    "elapsed_ms": 2585.2505000075325,
+    "bot_input_tokens": 908,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "tamam anlaştık o zaman bir buçukta ilk kısmı bekliyorum sessiz kalma yeter takılırsan yaz hemen bakarız sağ ol kolay gelsin",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Домовились. Першу частину чекаю о пів на другу. Не мовчи. Якщо застрягнеш, пиши одразу, розберемося. Дякую. Працюй.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2264,
+    "output_tokens": 63,
+    "elapsed_ms": 1176.3115420180839,
+    "bot_input_tokens": 1160,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Ага, усе зрозумів, працюю, і дякую ще раз, що не став гніватись (хоча мав би повне право, бо я ж і сам знаю, що міг раніше підняти тривогу, а не чекати до останнього), тож до пів на другу чекай першу частину, а якщо щось піде не так, то одразу пишу.",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Tamamdır, hepsini anladım, çalışıyorum. Kızmadığın için bir kez daha sağ ol (hakkın da vardı aslında, ben de biliyorum, en son dakikaya kadar beklemeden daha önce haber verebilirdim). Bir buçuğa kadar ilk kısım sende, ters giden bir şey olursa da hemen yazarım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2340,
+    "output_tokens": 134,
+    "elapsed_ms": 2022.7110420237295,
+    "bot_input_tokens": 1112,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "rica ederim sorun yok herkesin başına gelir  bir buçukta görüşürüz kolay gelsin",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Не варто. Таке трапляється з кожним. Побачимось о пів на другу. Працюй.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2038,
+    "output_tokens": 36,
+    "elapsed_ms": 1935.1931659912225,
+    "bot_input_tokens": 1364,
+    "bot_output_tokens": 45
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "dün akşam geç saatte geldi",
+       "explanation": "В оригіналі сказано просто «вчора ввечері». Уточнення «пізно ввечері» додав перекладач.",
+       "better": "dün akşam geldi"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "bir saat bir buçuk saate kadar atarım",
+       "explanation": "Фраза незграбна, і її легко прочитати як «до пів на другу» (bir buçuk). Саме так співрозмовник і зрозумів: у відповіді він чекає першу частину «до 13:30», хоча B мав на увазі «через годину-півтори».",
+       "better": "bir, bilemedin bir buçuk saat içinde atarım"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dokuzda artık kesin son tarih",
+       "explanation": "Дослівно і трохи кострубато. Природніше сказати про жорсткий дедлайн о дев'ятій.",
+       "better": "saat dokuz artık kesin teslim saati"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Вночі мені робити останню перевірку.",
+       "explanation": "Інфінітивна конструкція звучить книжно й незграбно для короткого ділового повідомлення.",
+       "better": "Вночі я роблю фінальну перевірку."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sandığımdan derin çıkmazsa",
+       "explanation": "«Глибші дублікати» — це дослівна калька. Турецькою про проблему, що виявилась серйознішою, кажуть інакше.",
+       "better": "sandığımdan büyük bir sorun çıkmazsa"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Працюй.",
+       "explanation": "«Kolay gelsin» — це побажання легкої роботи, а не наказ. «Працюй» звучить як команда й надто різко навіть для прямого стилю.",
+       "better": "Успіхів."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Не варто.",
+       "explanation": "Окремо у відповідь на подяку так українською не кажуть, це калька з російського «не стоит». Природно — «Нема за що».",
+       "better": "Нема за що."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Таке трапляється з кожним.",
+       "explanation": "Пропущено «sorun yok» — «без проблем». Саме ці слова заспокоюють колегу, і в прямому стилі їх варто зберегти.",
+       "better": "Без проблем. Таке трапляється з кожним."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Працюй.",
+       "explanation": "Побажання «kolay gelsin» знову стало наказом, і тон вийшов різкішим, ніж в оригіналі.",
+       "better": "Успіхів."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: довгі заплутані речення B розбиті на зрозумілі частини, прямий стиль A передано стисло й чітко. Головна вада — незграбне «bir saat bir buçuk saate kadar», через яке «за годину-півтори» перетворилося на «до пів на другу». Ще кілька разів турецьке побажання «kolay gelsin» передано наказом «Працюй», а «Не варто» звучить як калька."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5695,
+  "output_tokens": 3162,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,283 @@
+{
+ "key": "20261015-it-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao! Senti, ti scrivo per la casa: volevo dirti che io esco il 30 del mese, ti va bene? Così ci vediamo per le chiavi e facciamo il giro per vedere che è tutto apposto, poi mi ridai la caparra intera, che l'appartamento lo lascio in ordine, giuro 😄",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Merhaba! Ev konusunda yazıyorum: Ayın 30'unda çıkıyorum, uyar mı? O gün anahtarlar için buluşalım, daireyi birlikte gezip her şeyin yolunda olduğunu kontrol edelim. Sonra depozitoyu tam olarak geri ver. Daireyi tertipli bırakıyorum, yemin ederim 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1101,
+    "output_tokens": 140,
+    "elapsed_ms": 2017.2968749975553,
+    "bot_input_tokens": 346,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "b",
+    "original": "Merhaba, ayın 30'u bana uyar tabii, zaten o hafta biraz yoğunum ama akşama doğru, diyelim beş gibi, buluşabiliriz, yalnız şunu baştan söyleyeyim ki sonra bir yanlış anlaşılma olmasın, depozitoyu tam geri verebilir miyim bilemem çünkü salondaki halıda geçen aylarda fark ettiğim o leke var, hani şu pencere tarafındaki, onu bir göreyim de ona göre bir kesinti yaparız herhalde.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Il 30 va bene. Quella settimana sono impegnato, ma verso sera, diciamo alle cinque, ci vediamo. Te lo dico subito, così non ci sono equivoci: non so se posso restituirti la caparra intera. C'è una macchia sul tappeto del salotto, quella dal lato della finestra, che ho notato qualche mese fa. La guardo e in base a quella faremo una detrazione.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1358,
+    "output_tokens": 145,
+    "elapsed_ms": 2261.9109590013977,
+    "bot_input_tokens": 463,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "Ok per il 30 alle 5, perfetto! Però sulla macchia mi spiazzi, bro: il tappeto è già bello vissuto, e quella macchia c'era da prima che entrassi, almeno secondo me. Posso provare a pulirla io prima del 30, con un po' di smacchiatore ci sta che venga via. Se poi viene via, la caparra me la ridai intera, no?",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "30'u saat 5'te, tamam. Ama lekeyle ilgili beni şaşırttın, kardeşim. Halı zaten epey eskimiş, o leke de ben taşınmadan önce vardı, en azından bana göre. 30'undan önce kendim temizlerim, biraz leke çıkarıcıyla çıkma ihtimali var. Çıkarsa depozitoyu tam geri verirsin, değil mi?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1662,
+    "output_tokens": 151,
+    "elapsed_ms": 2621.656041999813,
+    "bot_input_tokens": 609,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "b",
+    "original": "Bak şimdi, temizlemeyi denemen güzel fikir, çıkarsa benim için de sorun kalmaz tabii, ama o lekenin senden önce olduğunu pek sanmıyorum çünkü sen girmeden önce halıyı ben kendim gözden geçirmiştim, her ne kadar o zamanki fotoğrafları şimdi bulabilir miyim bilmesem de, neyse, 30'unda beraber bakarız, çıkmışsa tam veririm, çıkmamışsa da makul bir kesinti yaparım, yani çok abartmam merak etme.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Prova a pulirla, va bene. Se viene via, per me il problema non esiste. Ma la macchia non c'era prima di te. Ho controllato io il tappeto prima che entrassi. Le foto di allora non so se le trovo. Il 30 guardiamo insieme. Se è sparita, ti rendo tutta la caparra. Se no, faccio una detrazione ragionevole. Non esagero, stai tranquillo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1873,
+    "output_tokens": 148,
+    "elapsed_ms": 2156.8042500002775,
+    "bot_input_tokens": 813,
+    "bot_output_tokens": 208
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie, mi sta bene così! Intanto la pulisco per bene e magari ti mando una foto prima del 30, così vedi com'è venuta. Se non va via del tutto, ne parliamo con calma, ma sono fiducioso 😄 Però se non trovi le foto di allora, mi sa che la questione \"c'era o non c'era\" resta un po' in aria, eh. Quindi se rimane un'ombra, mi aspetto una cifra davvero piccola.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Tamam, bana uyar. Lekeyi iyice temizliyorum, 30'undan önce sana bir fotoğraf atarım, nasıl olduğunu görürsün. Tamamen çıkmazsa konuşuruz, ama çıkacağından eminim 😄 Yalnız o zamanki fotoğrafları bulamazsan, \"vardı mı yoktu mu\" meselesi havada kalır. Gölge kalırsa, çok küçük bir tutar bekliyorum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2199,
+    "output_tokens": 172,
+    "elapsed_ms": 2487.459083000431,
+    "bot_input_tokens": 895,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "b",
+    "original": "Tamam, fotoğraf at tabii, bir bakarım, yalnız fotoğrafta her şey tam anlaşılmayabiliyor, ışığa göre de değişiyor malum, o yüzden asıl kararı 30'unda orada, halının başında verelim, ama gölge kalırsa da gerçekten küçük bir şey keserim, söz, zaten ben de seni üzmek istemem, hem iyi kiracıydın, su faturalarında da hiç sorun çıkarmadın, neyse işte.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Mandami la foto. La guardo. Una foto non basta: dipende dalla luce. La decisione la prendiamo il 30, di persona, davanti al tappeto. Se resta un'ombra, trattengo una cifra davvero piccola. Parola mia. Non voglio fregarti. Sei stato un buon inquilino. Con le bollette dell'acqua non hai mai dato problemi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2381,
+    "output_tokens": 136,
+    "elapsed_ms": 2239.359041006537,
+    "bot_input_tokens": 1193,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "Grazie, apprezzo un sacco 🙏 Ti mando la foto appena finisco di pulire, così intanto vedi com'è messa. Per me il 30 alle 5 è tutto ok, decidiamo lì davanti al tappeto. Mi basta solo che mettiamo in chiaro una cosa: se la macchia va via del tutto, la caparra me la ridai intera quel giorno stesso, tipo con bonifico subito o contanti. Ti va?",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Sağ ol, çok iyi oldu 🙏 Temizliği bitirir bitirmez fotoğrafı atarım, bu arada nasıl durduğuna bakarsın. Bana göre 30'u saat 5'te tamam. Kararı orada, halının başında veririz. Tek bir şeyi netleştirelim: Leke tamamen çıkarsa depozitomu aynı gün tam öderisin, ya hemen havaleyle ya da nakit. Anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2459,
+    "output_tokens": 172,
+    "elapsed_ms": 11496.691041989834,
+    "bot_input_tokens": 1198,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "Anlaştık, leke tamamen çıkarsa depozitoyu aynı gün tam öderim, havale mi nakit mi onu da o gün sana sorarım, ben nakit çekmeye bankaya uğrarım herhalde ama sen havale istersen hemen yaparım, yalnız gölge gibi bir şey kalırsa da az önce dediğim gibi küçük bir kesinti yaparız, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Affare fatto. Se la macchia sparisce del tutto, ti pago l'intera caparra lo stesso giorno. Bonifico o contanti, te lo chiedo quel giorno. Passo in banca a prelevare, ma se vuoi il bonifico lo faccio subito. Se resta qualcosa come un'ombra, applico una detrazione piccola, come ho già detto. Ci stai?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2364,
+    "output_tokens": 139,
+    "elapsed_ms": 2147.1520829945803,
+    "bot_input_tokens": 1546,
+    "bot_output_tokens": 153
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Merhaba! Ev konusunda yazıyorum:",
+       "explanation": "У стилі «blunt» привітання та вступні люб'язності мали б бути прибрані, а тут вони залишилися.",
+       "better": "Ayın 30'unda çıkıyorum, uyar mı?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "30'undan önce kendim temizlerim",
+       "explanation": "В оригіналі «можу спробувати почистити», а в перекладі звучить як тверда обіцянка почистити.",
+       "better": "30'undan önce kendim temizlemeyi denerim"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ama çıkacağından eminim",
+       "explanation": "«Sono fiducioso» означає «я сповнений надії, оптимістичний», а не «я впевнений». Переклад трохи посилює зміст.",
+       "better": "ama umutluyum"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Non voglio fregarti.",
+       "explanation": "В оригіналі сказано «не хочу тебе засмучувати». У перекладі вийшло «не хочу тебе обдурити», тобто з'явився натяк на шахрайство, якого не було.",
+       "better": "Non voglio farti un torto."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Una foto non basta: dipende dalla luce.",
+       "explanation": "Орендодавець казав, що на фото може бути видно не все. Переклад робить із цього категоричне «фото недостатньо».",
+       "better": "In foto non si vede tutto: dipende dalla luce."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "depozitomu aynı gün tam öderisin",
+       "explanation": "Форма «öderisin» граматично неправильна: правильно «ödersin». Крім того, про повернення застави природніше сказати «geri verirsin».",
+       "better": "depozitomu aynı gün tam geri verirsin"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Sağ ol, çok iyi oldu 🙏",
+       "explanation": "«Apprezzo un sacco» означає «дуже ціную», а «çok iyi oldu» звучить як «дуже добре вийшло».",
+       "better": "Sağ ol, çok makbule geçti 🙏"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ti pago l'intera caparra",
+       "explanation": "Про заставу італійською природніше сказати «повертаю», а не «плачу».",
+       "better": "ti restituisco tutta la caparra"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає дати, час, суми й домовленості, а довгі заплутані речення орендодавця вдало зведено до коротких прямих фраз стилю «blunt». Водночас є відтінкові зміщення змісту, найпомітніше «fregarti» замість «засмучувати». Також трапилася граматична помилка «öderisin» у турецькому перекладі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6146,
+  "output_tokens": 2204,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

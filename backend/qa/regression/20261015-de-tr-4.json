@@ -1,0 +1,274 @@
+{
+ "key": "20261015-de-tr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Selam! 👋😊 Oturma izni konusunda sana yardım edebilirim! 🏠📄 Önce şunu söyleyeyim: başvuru için pasaport 🛂, kira sözleşmesi 🏡, sağlık sigortası 🏥, biyometrik fotoğraf 📸 ve harç makbuzu 💳 lazım! ✅ Süre olarak da iznin bitmesine en az 60 gün kala başvur, çünkü geç kalırsan ceza var! ⏰❗ İnsanların en çok yanlış yaptığı şey de randevuyu e-Ikamet üzerinden almadan direkt ofise gitmek! 🙈 Sen hangi izin türü için bakıyorsun? 🤔✨",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Guten Tag! Gerne unterstütze ich Sie bei der Aufenthaltserlaubnis. Zunächst die erforderlichen Unterlagen für den Antrag: Reisepass, Mietvertrag, Krankenversicherungsnachweis, biometrisches Foto und Gebührenquittung. Bitte stellen Sie den Antrag mindestens 60 Tage vor Ablauf der Aufenthaltserlaubnis, da bei verspäteter Antragstellung eine Strafe droht. Ein häufiger Fehler besteht darin, direkt zur Behörde zu gehen, ohne zuvor über e-Ikamet einen Termin vereinbart zu haben. Für welche Art von Aufenthaltserlaubnis informieren Sie sich?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1320,
+    "output_tokens": 272,
+    "elapsed_ms": 2560.549792004167,
+    "bot_input_tokens": 322,
+    "bot_output_tokens": 263
+   },
+   {
+    "side": "a",
+    "original": "Hallo, danke dir erstmal! Das hilft shcon sehr. Ich brauhe eine Verlängerung, ich bin als Arbeitnehmer hier. Wie lange dauert das ugefähr nach dem Termin, bis ich die neue Karte habe? Und muss ich noch was vom Arbeitgeber mitbrignen?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Merhaba, öncelikle teşekkürler! Bu şimdiden çok yardımcı oldu. Uzatma yaptırmam gerekiyor, buraya çalışan olarak geldim. Randevudan sonra yeni kartı elime geçirmem yaklaşık ne kadar sürer? Bir de işverenden getirmem gereken başka bir şey var mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1357,
+    "output_tokens": 132,
+    "elapsed_ms": 2038.3500840107445,
+    "bot_input_tokens": 643,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Rica ederim! 😊🙌 Çalışan olarak uzatma için işverenden şunlar lazım: çalışma izni belgesi 📄, işyeri yazısı veya işveren dilekçesi ✍️, SGK işe giriş bildirgesi 🏢 ve son aylara ait maaş bordroları 💰! ✅ Kartın gelmesi genelde 2-4 hafta sürüyor 📬⏳ ama yoğun dönemde uzayabilir! 😅 Ben tarihi kesin söyleyemem, ofisin kendi takip sistemine bakman en doğrusu! 🔍✨ Başvurunu yaptıktan sonra da makbuzunu sakla, geçici belge gibi işe yarıyor! 🧾👍",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Sehr gern. Für die Verlängerung als Arbeitnehmer benötigen Sie vom Arbeitgeber folgende Unterlagen: die Arbeitserlaubnis, ein Schreiben des Arbeitgebers bzw. ein Antragsschreiben des Arbeitgebers, die Anmeldung zur Sozialversicherung (SGK-Beschäftigungsanzeige) sowie die Gehaltsabrechnungen der letzten Monate. Die Ausstellung der Karte dauert in der Regel zwei bis vier Wochen, in Stoßzeiten kann es jedoch länger dauern. Ein genaues Datum kann ich Ihnen nicht nennen; am besten prüfen Sie den Bearbeitungsstand im Verfolgungssystem der Behörde. Bitte bewahren Sie nach der Antragstellung Ihre Quittung auf, da sie wie ein vorläufiges Dokument verwendet werden kann.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2073,
+    "output_tokens": 340,
+    "elapsed_ms": 3009.270624999772,
+    "bot_input_tokens": 717,
+    "bot_output_tokens": 269
+   },
+   {
+    "side": "a",
+    "original": "Super, vielen Dank! Das ist sehr hilfriech. Noch ene Frage: reicht ein Ausdruck von der Gehaltsabrechnung oder muss die vom Arbeitgeber gestempelt sein? Und kann ich mit der Quittung auch ins Ausland reisen, solange ich auf die Karte warte?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Harika, çok teşekkürler! Çok yardımcı oldu. Bir sorum daha var: maaş bordrosunun çıktısı yeterli mi, yoksa işveren tarafından kaşelenmiş olması mı gerekiyor? Bir de kartı beklerken makbuzla yurt dışına çıkabilir miyim?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1883,
+    "output_tokens": 120,
+    "elapsed_ms": 1899.6685839956626,
+    "bot_input_tokens": 1105,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "b",
+    "original": "Bordroda en güvenlisi işverenden kaşeli ve imzalı almak! ✍️📄✅ Düz çıktı bazen kabul edilmeyebiliyor, o yüzden işverene \"kaşeli olsun\" de! 😉 Yurt dışı konusunda ise dikkatli ol! ✈️⚠️ Makbuz çoğu zaman pasaport yerine geçen bir belge sayılmıyor, dönüşte sorun çıkabilir! 😬🛂 Seyahat planın varsa önce ofise ya da göç idaresine sor, kesin cevabı onlar verir! 📞🙏✨",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Am sichersten ist es, die Gehaltsabrechnung vom Arbeitgeber mit Firmenstempel und Unterschrift zu erhalten. Ein einfacher Ausdruck wird mitunter nicht akzeptiert; bitten Sie Ihren Arbeitgeber daher ausdrücklich um einen Stempel. Bei Auslandsreisen ist Vorsicht geboten: Die Quittung gilt in den meisten Fällen nicht als Ersatz für den Aufenthaltstitel, sodass es bei der Rückreise zu Problemen kommen kann. Falls Sie eine Reise planen, erkundigen Sie sich bitte zuvor bei der Behörde oder bei der Migrationsbehörde; dort erhalten Sie eine verbindliche Auskunft.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2767,
+    "output_tokens": 283,
+    "elapsed_ms": 2647.3704999953043,
+    "bot_input_tokens": 1106,
+    "bot_output_tokens": 362
+   },
+   {
+    "side": "a",
+    "original": "Alles klar, dann lasse ich mir die Abrechnungen vom Arbeitgeber stempeln und unterschreiben. Und die Reise verschiebe ich erstmal, bevor ich bei der Rückrese Ärger bekomme. Vielen Dank für deine Hilfe, das hat mir echt weitergholfen!",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Tamamdır, o zaman bordroları işverenime kaşelettirip imzalatacağım. Seyahati de dönüşte başıma iş açılmasın diye şimdilik erteliyorum. Yardımın için çok teşekkürler, gerçekten çok işime yaradı!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2369,
+    "output_tokens": 100,
+    "elapsed_ms": 1921.3576670008479,
+    "bot_input_tokens": 1507,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Ne demek, rica ederim! 😊🙌 Çok akıllıca karar, seyahati kartı aldıktan sonraya bırakmak en rahatı! ✈️✅ Bir de randevuyu e-Ikamet üzerinden almayı ve iznin bitmesine 60 gün kala başvurmayı unutma! ⏰📅 Hazırlığın tamam, başvurun kolay gelsin! 🍀🎉👏",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Gern geschehen. Das ist eine sehr vernünftige Entscheidung; die Reise auf die Zeit nach Erhalt der Karte zu verschieben, ist die unkomplizierteste Lösung. Bitte denken Sie außerdem daran, den Termin über e-Ikamet zu vereinbaren und den Antrag spätestens 60 Tage vor Ablauf Ihrer Aufenthaltserlaubnis zu stellen. Damit sind Sie gut vorbereitet. Ich wünsche Ihnen einen reibungslosen Verlauf Ihres Antrags.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2789,
+    "output_tokens": 210,
+    "elapsed_ms": 2223.1310829956783,
+    "bot_input_tokens": 1429,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "a",
+    "original": "Dankw dir, ich denk dran und mache den Termin gleihc morgen über e-Ikamet. Schönen Tag noch!",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Teşekkürler, aklımdaydı, randevuyu yarın e-İkamet üzerinden alacağım. İyi günler!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2160,
+    "output_tokens": 48,
+    "elapsed_ms": 1118.0159159994218,
+    "bot_input_tokens": 1834,
+    "bot_output_tokens": 52
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "yeni kartı elime geçirmem",
+       "explanation": "«Elime geçirmek» звучить як «захопити, роздобути». Про отримання картки природніше сказати «elime geçmesi».",
+       "better": "yeni kartın elime geçmesi"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "im Verfolgungssystem der Behörde",
+       "explanation": "«Verfolgungssystem» — дослівна калька, яка німецькою асоціюється з переслідуванням. Носій сказав би про онлайн-перевірку статусу.",
+       "better": "in der Online-Statusabfrage der Behörde"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ein Schreiben des Arbeitgebers bzw. ein Antragsschreiben des Arbeitgebers",
+       "explanation": "«Des Arbeitgebers» повторюється двічі поспіль, через що фраза звучить незграбно.",
+       "better": "ein Schreiben bzw. einen Antrag des Arbeitgebers"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "nicht als Ersatz für den Aufenthaltstitel",
+       "explanation": "В оригіналі сказано, що квитанція не замінює паспорт, а в перекладі — що вона не замінює дозвіл на проживання.",
+       "better": "nicht als Ersatz für den Reisepass"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bei der Behörde oder bei der Migrationsbehörde",
+       "explanation": "«Behörde» і «Migrationsbehörde» стоять поруч і звучать як тавтологія. Читач не розуміє, яку різницю мав на увазі автор.",
+       "better": "beim zuständigen Amt oder bei der Migrationsbehörde"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "aklımdaydı",
+       "explanation": "Автор пише «я пам'ятатиму про це», а переклад означає «я й так про це пам'ятав». Так подяка може прозвучати зверхньо.",
+       "better": "unutmayacağım"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "randevuyu yarın e-İkamet üzerinden alacağım",
+       "explanation": "Загубився наголос «gleich» — що запис буде вже завтра, без зволікань.",
+       "better": "randevuyu hemen yarın e-İkamet üzerinden alacağım"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний. Діловий стиль для B витримано послідовно, неформальний тон A теж передано добре. Проте трапляються незграбні кальки на кшталт «Verfolgungssystem» і тавтології. Є й дрібні смислові зсуви: паспорт замінено на дозвіл на проживання, а «я пам'ятатиму» перетворилося на «я й так пам'ятав»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6459,
+  "output_tokens": 2190,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,261 @@
+{
+ "key": "20261005-fr-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "fr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hej! 👋 Muszę się przyznać, że raport będzie dziś spóźniony 😅📉 Dostałam dane z działu sprzedaży dopiero dziś rano ⏰😩 i muszę je jeszcze sprawdzić, bo część liczb wygląda dziwnie 🤔🔢 Czy mogłabym dostać jeszcze jeden dzień, do jutra do południa? 🙏✨ Obiecuję, że będzie dopięty na ostatni guzik! 💪📊",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Salut ! 👋 Le rapport sera en retard aujourd'hui 😅📉 Le service des ventes m'a envoyé les données ce matin seulement ⏰😩 et je dois encore les vérifier, parce que certains chiffres sont bizarres 🤔🔢 Il me faut un jour de plus, jusqu'à demain midi. 🙏✨ Il sera irréprochable. 💪📊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 816,
+    "output_tokens": 144,
+    "elapsed_ms": 2856.8805000395514,
+    "bot_input_tokens": 333,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "salut merci de prévenir mais demain midi ça passe pas le rapport est dû demain 9h et moi j'ai besoin de tes chiffres aujourd'hui pour finir ma partie. tu peux m'envoyer ce que t'as déjà même si pas vérifié, je marque les bizarres à part. tu peux me les filer d'ici ce soir ?",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Hej, dzięki, że dałaś znać, ale jutro w południe odpada. Raport jest na jutro na 9:00, a ja potrzebuję Twoich liczb już dziś, żeby skończyć swoją część. Możesz mi wysłać to, co już masz, nawet jeśli nie jest sprawdzone? Te dziwne wartości oznaczę osobno. Dasz radę przesłać mi to do wieczora?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 992,
+    "output_tokens": 151,
+    "elapsed_ms": 2575.9525829926133,
+    "bot_input_tokens": 454,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Jasne, rozumiem! 😊 Dam radę wysłać Ci wstępne dane do wieczora, powiedzmy do 18:00 ⏰📤 Te dziwne wartości zaznaczę na żółto, żebyś od razu widział, które to są 🟡🔍 Tylko proszę, potraktuj je jako robocze, bo mogą się jeszcze zmienić! 🙏😅 Wieczorem albo rano przed 9:00 dośle Ci poprawioną wersję, jeśli coś wyjdzie z weryfikacji ✅📊 Może być tak? 🤗",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Compris. Je t'envoie les données préliminaires d'ici 18h. Je marque les valeurs bizarres en jaune, tu les repères tout de suite. Traite-les comme des données de travail : elles peuvent encore changer. Si la vérification révèle des erreurs, je t'envoie la version corrigée ce soir ou demain avant 9h. Ça marche comme ça ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1216,
+    "output_tokens": 133,
+    "elapsed_ms": 2047.6362089975737,
+    "bot_input_tokens": 663,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "a",
+    "original": "ça marche nickel merci 🙏 18h c bon pour moi, jviens de voir que si tu peux aussi me dire en gros l'ampleur des écarts sur les bizarres ça m'aide à savoir si je dois prévoir de la marge, et pour la version corrigée avant 9h c trop tard pour moi, plutôt avant 8h si tu peux sinon je boucle avec les prélim",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Super, dzięki wielkie 🙏 18:00 mi pasuje. Właśnie mi się przypomniało: jakbyś mogła mi jeszcze z grubsza napisać, jak duże są te różnice przy dziwnych liczbach, to mi pomoże ocenić, czy muszę zostawić jakiś zapas. A z poprawioną wersją przed 9:00 to za późno dla mnie, najlepiej przed 8:00, jeśli dasz radę. Jak nie, to zamykam całość na wstępnych danych.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1337,
+    "output_tokens": 188,
+    "elapsed_ms": 2993.396000005305,
+    "bot_input_tokens": 712,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "b",
+    "original": "Jasne, zrobię tak! 😊 Przy żółtych liczbach dopiszę obok orientacyjną skalę różnicy, na razie wygląda to na jakieś 5-10% w górę lub w dół 📈📉🤔 Poprawioną wersję postaram się wysłać przed 8:00, napiszę Ci od razu, jeśli coś się opóźni! ⏰💪 Dzięki za elastyczność, naprawdę to doceniam! 🙏✨😊",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "D'accord, je fais comme ça. À côté des chiffres en jaune, j'ajoute un ordre de grandeur de l'écart : pour l'instant, ça tourne autour de 5 à 10 % en plus ou en moins. J'envoie la version corrigée avant 8h. Si ça prend du retard, je te préviens tout de suite. Merci pour ta souplesse.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1526,
+    "output_tokens": 131,
+    "elapsed_ms": 2185.4111670400016,
+    "bot_input_tokens": 1062,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "a",
+    "original": "parfait merci c clair, j'attends tes prélim à 18h et la version corrigée avant 8h, si ça bouge tu me dis 👍 bonne vérif et à tout à l'heure",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Super, dzięki, wszystko jasne 👍 Czekam na Twoje wstępne dane o 18:00, a poprawioną wersję przed 8:00, a jak coś się zmieni, daj znać. Powodzenia przy sprawdzaniu i do usłyszenia!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1570,
+    "output_tokens": 99,
+    "elapsed_ms": 2206.797250022646,
+    "bot_input_tokens": 981,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "Dziękuję! 🙏😊 Wszystko jasne, wstępne dane o 18:00 📤⏰, a poprawiona wersja przed 8:00 ✅📊 Jakby coś się opóźniało, od razu dam znać! 💪✨ Do usłyszenia! 👋😄",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Merci. C'est clair : données préliminaires à 18h 📤⏰, version corrigée avant 8h ✅📊. Si ça prend du retard, je te préviens tout de suite. 💪 À plus tard ! 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1525,
+    "output_tokens": 80,
+    "elapsed_ms": 5427.526084007695,
+    "bot_input_tokens": 1331,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "top merci à toute 👋",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Super, dzięki wam wszystkim! 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1081,
+    "output_tokens": 16,
+    "elapsed_ms": 4416.408208024222,
+    "bot_input_tokens": 1128,
+    "bot_output_tokens": 15
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Twoich liczb",
+       "explanation": "Wielka litera w „Twoich” to zwyczaj z oficjalnych listów, w luźnym czacie między kolegami wygląda trochę sztywno.",
+       "better": "twoich liczb"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Właśnie mi się przypomniało:",
+       "explanation": "W oryginale jest „właśnie zauważyłem/am”, a nie „przypomniało mi się”. To drobne przesunięcie sensu.",
+       "better": "Właśnie zauważyłem:"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "J'envoie la version corrigée avant 8h.",
+       "explanation": "Nadawczyni napisała „postaram się”, a tłumaczenie brzmi jak pewna obietnica. Styl bezpośredni usuwa złagodzenia, ale zobowiązanie jest tu mocniejsze niż w oryginale.",
+       "better": "J'essaie d'envoyer la version corrigée avant 8h."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "a poprawioną wersję przed 8:00, a jak coś się zmieni",
+       "explanation": "Dwa razy „a” w jednym zdaniu brzmi trochę niezgrabnie.",
+       "better": "i poprawioną wersję przed 8:00. Jak coś się zmieni, daj znać."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "critical",
+       "quote": "dzięki wam wszystkim!",
+       "explanation": "Francuskie „à toute” to potoczny skrót od „à tout à l'heure” („do później”), a nie „wszystkim”. Pożegnanie zginęło, a pojawiło się dziwne podziękowanie dla grupy osób, choć rozmówczyni jest tylko jedna.",
+       "better": "Super, dzięki, do później!"
+      }
+     ]
+    }
+   ],
+   "summary": "Tłumaczenie dobrze oddaje liczby, godziny i ustalenia, a styl bezpośredni i luźny jest w większości konsekwentnie zachowany. Rodzaj gramatyczny jest poprawny: tam, gdzie płeć A nie jest znana, francuski tekst pozostał neutralny. Poważny błąd jest w ostatniej wiadomości: slangowe „à toute” zrozumiano dosłownie jako „wszystkim”. Drobne niedociągnięcia to wzmocnienie obietnicy w wiadomości 5 i kilka niezgrabności."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5549,
+  "output_tokens": 2125,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

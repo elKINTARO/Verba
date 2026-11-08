@@ -1,0 +1,370 @@
+{
+ "key": "20261009-ru-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba! 👋😊 Taşınma tarihini netleştirelim mi? 📦🏠 Anahtar teslimi için hangi gün uygun olur? 🔑✨ Ayrıca halıdaki lekeyi 🧼😬 gördüm, depozitodan bir kısmını kesmem gerekecek gibi görünüyor! 💶 Detayları konuşalım mı? 🙏",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! 👋😊 Давайте уточним дату переезда? 📦🏠 В какой день вам будет удобно передать ключи? 🔑✨ Кроме того, я заметил пятно на ковре 🧼😬, похоже, мне придётся удержать часть суммы из залога! 💶 Давайте обсудим детали? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 902,
+    "output_tokens": 124,
+    "elapsed_ms": 1847.3585419997107,
+    "bot_input_tokens": 320,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "a",
+    "original": "Здравствуйте! Насчёт даты я бы предложил пятницу, пятнадцатое, хотя если вам удобнее в субботу, утром, я в принципе тоже могу подстроиться, просто тогда придётся договариваться с грузчиками, а они у меня, честно говоря, ненадёжные. А вот про пятно на ковре я немного удивлён, потому что, насколько я помню, этот ковёр уже был с пятнами, когда я заезжал (у меня даже фото остались с первого дня), так что давайте сначала сравним снимки, а потом уже говорить об удержании, ладно?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Merhaba. Tarih olarak 15'i Cuma günü diyorum. Cumartesi sabahı sana uyuyorsa ona da ayak uydurabilirim, ama o zaman hamallarla anlaşmam gerekir ve hamallarım güvenilmez. Halıdaki lekeye gelince, şaşırdım. Ben taşındığımda halı zaten lekeliydi. İlk günden fotoğraflarım var. Önce fotoğrafları karşılaştıralım, depozito kesintisini ondan sonra konuşuruz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1330,
+    "output_tokens": 195,
+    "elapsed_ms": 2949.0997920001973,
+    "bot_input_tokens": 446,
+    "bot_output_tokens": 208
+   },
+   {
+    "side": "b",
+    "original": "Tamam, 15'i Cuma günü olur! 👍🔑 Cumartesiye gerek yok, Cuma'yı kesinleştirelim! 📅✅\n\nFotoğraflar konusunda anlayışlıyım 😊📸 Sen fotoğrafları at, ben de teslim sırasında çektiklerimi bakayım! 🔍 Ama leke şu an çok net görünüyor 😬🧼 ve temizlik de pahalı! 💸 Yine de karşılaştıralım, adil bir çözüm bulalım! 🤝✨",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Хорошо, пятнадцатое, пятница, подходит! 👍🔑 В субботу нет необходимости, давай зафиксируем пятницу! 📅✅\n\nЧто касается фотографий, я отношусь с пониманием 😊📸 Ты пришли свои фото, а я посмотрю, что снимал при передаче квартиры! 🔍 Но пятно сейчас видно очень чётко 😬🧼, а чистка стоит дорого! 💸 Тем не менее давай сравним и найдём справедливое решение! 🤝✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1376,
+    "output_tokens": 189,
+    "elapsed_ms": 2255.4799999998068,
+    "bot_input_tokens": 659,
+    "bot_output_tokens": 198
+   },
+   {
+    "side": "a",
+    "original": "Отлично, значит пятница, пятнадцатое, фиксируем, спасибо! Фотографии я сейчас поищу в телефоне, они где-то в альбоме за прошлый год, я их тогда сделал сразу при заезде, ещё до того как занёс коробки, и там как раз виден этот ковёр у окна, с тем самым тёмным пятном, которое, по-моему, и есть то, что вы сейчас видите, хотя могу и ошибаться, поэтому давайте сверим. И если окажется, что оно старое, то я рассчитываю на возврат залога целиком, без удержаний, договорились?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Tamam, Cuma, on beşi. Kesinleştirdik. Fotoğrafları şimdi telefonda arıyorum. Geçen yılın albümünde bir yerdeler. Eve girerken, koliler içeri girmeden önce çektim. Pencerenin yanındaki halı orada net görünüyor, üzerinde o koyu leke var. Sanırım şu an gördüğünüz leke de bu. Yanılıyor olabilirim, o yüzden karşılaştıralım. Leke eskiyse depozitonun tamamını kesintisiz iade etmenizi bekliyorum. Anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1742,
+    "output_tokens": 220,
+    "elapsed_ms": 2983.7113750036224,
+    "bot_input_tokens": 843,
+    "bot_output_tokens": 212
+   },
+   {
+    "side": "b",
+    "original": "Fotoğrafları bekliyorum! 📸👀 Karşılaştıralım, eğer leke gerçekten eskiyse haksızlık etmek istemem! 🙏😊\n\nAma şunu da söyleyeyim: pencere yanındaki leke dışında başka bir leke varsa 🧐🧼 onun için kesinti yapmam gerekebilir! 💶 Önce fotoğrafları görelim, sonra konuşuruz! 🤝✨",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Жду фотографии! 📸👀 Давайте сравним, и если пятно действительно старое, я не хочу поступать несправедливо! 🙏😊\n\nНо сразу скажу: если, кроме пятна у окна, есть ещё какое-то пятно 🧐🧼, то за него мне, возможно, придётся сделать удержание! 💶 Давайте сначала посмотрим фотографии, а потом поговорим! 🤝✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1748,
+    "output_tokens": 152,
+    "elapsed_ms": 1846.796291996725,
+    "bot_input_tokens": 1077,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "Да, конечно, сейчас всё найду и пришлю, только я сначала хочу уточнить одну вещь: вы говорите про какое-то второе пятно, а я, честно говоря, никакого другого не замечал (может, вы про то, что возле дивана, но оно вроде бы тоже было раньше, хотя тут я уже не уверен), так что давайте вы мне пришлёте фото этого второго пятна, и я сравню его со своими снимками, а потом мы уже решим по деталям и по залогу, хорошо?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Fotoğrafları şimdi bulup göndereceğim. Önce bir şeyi netleştir: İkinci bir lekeden söz ediyorsun, ben başka bir leke görmedim. Divanın yanındaki olabilir, ama o da eskiden vardı, bundan emin değilim. İkinci lekenin fotoğrafını gönder. Kendi fotoğraflarımla karşılaştıracağım, sonra ayrıntıları ve depozitoyu konuşacağız.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2090,
+    "output_tokens": 172,
+    "elapsed_ms": 2536.1543749968405,
+    "bot_input_tokens": 1207,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "Haklısın, net konuşayım! 😊🙏 Ben şu an tek bir lekeyi gördüm, o da pencere yanındaki koyu leke 🧼😬 İkinci bir leke dediğim şey varsayımdı, kusura bakma! 🙈 Fotoğrafını göndereceğim, teslim tutanağındaki fotoğraflara bakıp bulayım! 📸🔍\n\nSen de fotoğrafları gönder, leke eskiyse kesinti yapmam! 🤝✨ Cuma günü anahtar teslimi sırasında birlikte bakarız! 🔑🏠",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Вы правы, скажу прямо! 😊🙏 Пока я заметил только одно пятно, то самое тёмное у окна 🧼😬 А когда я упомянул второе пятно, это было просто предположение, прошу прощения! 🙈 Фото я пришлю, сначала посмотрю снимки в акте приёма-передачи и найду его! 📸🔍\n\nВы тоже пришлите свои фотографии: если пятно окажется старым, я ничего удерживать не буду! 🤝✨ В пятницу при передаче ключей посмотрим вместе! 🔑🏠",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1996,
+    "output_tokens": 203,
+    "elapsed_ms": 2876.930208003614,
+    "bot_input_tokens": 1413,
+    "bot_output_tokens": 217
+   },
+   {
+    "side": "a",
+    "original": "Отлично, спасибо за честность, это сразу всё упрощает! Значит так: пятница, пятнадцатое, передаём ключи и вместе смотрим ковёр, а свои фотографии я пришлю вам ещё до этого, как только найду, возможно уже сегодня вечером, если не уйду в какие-нибудь дела (у меня всегда так: сядешь искать одно, а находишь совсем другое). И давайте тогда закрепим, что если пятно у окна на моих снимках есть, то залог возвращается полностью, в тот же день при передаче ключей или переводом сразу после, как вам удобнее, согласны?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Dürüstlüğün için sağ ol, işi kolaylaştırdı. Şöyle yapıyoruz: Cuma, 15'i, anahtarları teslim ediyoruz ve halıya birlikte bakıyoruz. Fotoğraflarımı bundan önce göndereceğim, bulur bulmaz, belki bu akşam. Başka işlere dalmazsam tabii. Bende hep böyle oluyor: birini aramaya oturuyorsun, bambaşka bir şey buluyorsun. Şunu da netleştirelim: pencere yanındaki leke benim fotoğraflarımda varsa depozito tamamen iade edilecek. Aynı gün anahtar tesliminde ya da hemen sonrasında havaleyle, hangisi sana uygunsa. Kabul mü?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2162,
+    "output_tokens": 283,
+    "elapsed_ms": 3621.1577920039417,
+    "bot_input_tokens": 1590,
+    "bot_output_tokens": 217
+   },
+   {
+    "side": "b",
+    "original": "Teşekkürler, ben de rahat konuşmana sevindim! 😊🙏 Cuma 15'i anahtar teslimi ve halıya birlikte bakmak tamam! 🔑👀\n\nFotoğraflarda pencere yanındaki leke gerçekten eskiyse o lekeden dolayı kesinti yapmam, kabul! 🤝✅ Ama başka bir hasar çıkarsa onu da o gün birlikte konuşuruz! 🧼💶 Havaleyi de teslimden sonra 1-2 gün içinde yaparım, olur mu? 🏦✨",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Спасибо, я тоже рад, что мы можем говорить откровенно! 😊🙏 Пятница, 15-е, передача ключей и совместный осмотр ковра — договорились! 🔑👀\n\nЕсли на фотографиях пятно у окна действительно окажется старым, из-за него я ничего не удержу, согласен! 🤝✅ Но если обнаружится какое-то другое повреждение, обсудим и его в тот же день вместе! 🧼💶 Перевод залога сделаю в течение 1–2 дней после передачи, подойдёт? 🏦✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2010,
+    "output_tokens": 198,
+    "elapsed_ms": 2226.5734580068965,
+    "bot_input_tokens": 1913,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "a",
+    "original": "Да, про перевод в течение одного-двух дней я в принципе согласен, только давайте уточним, что если при осмотре в пятницу ничего нового не найдётся (а я квартиру перед сдачей ещё и уберу как следует, так что надеюсь, что не найдётся), то вы переводите весь залог целиком, без всяких вычетов, и желательно не позже понедельника, потому что мне эти деньги как раз нужны на оплату новой квартиры. А если вдруг что-то всплывёт, то мы это сразу при осмотре записываем в акт, с конкретной суммой, чтобы потом не было неясностей, договорились?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Havaleyi bir iki gün içinde yapman olur. Ama şunu netleştirelim: Cuma günkü incelemede yeni bir şey çıkmazsa tüm depozitoyu eksiksiz, kesintisiz havale edeceksin. Daireyi teslimden önce düzgünce temizleyeceğim, o yüzden çıkmaz diye düşünüyorum. Parayı en geç pazartesiye kadar gönder, çünkü yeni dairenin ödemesi için tam bu paraya ihtiyacım var. Bir şey çıkarsa incelemede hemen tutanağa yazarız, tutarıyla birlikte, sonradan belirsizlik kalmasın. Anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2194,
+    "output_tokens": 254,
+    "elapsed_ms": 3377.0314590001362,
+    "bot_input_tokens": 2005,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "b",
+    "original": "Anlaştık! 🤝😊 Cuma günü incelemede yeni bir şey çıkmazsa depozitonun tamamını kesintisiz iade ederim! 💶✅ Havaleyi de en geç pazartesiye kadar yaparım, söz! 🏦🙏\n\nBir şey çıkarsa da tutanağa tutarıyla birlikte yazarız, sonradan belirsizlik olmasın! 📝👍 Cuma görüşürüz, kolay gelsin taşınmada! 📦🚚✨",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Договорились! 🤝😊 Если в пятницу при осмотре ничего нового не найдётся, верну весь залог полностью, без вычетов! 💶✅ Перевод сделаю самое позднее к понедельнику, обещаю! 🏦🙏\n\nЕсли что-то найдётся, запишем это в акт вместе с суммой, чтобы потом не было неясностей! 📝👍 До пятницы, удачи с переездом! 📦🚚✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2050,
+    "output_tokens": 158,
+    "elapsed_ms": 2046.115084005578,
+    "bot_input_tokens": 2378,
+    "bot_output_tokens": 191
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я заметил пятно на ковре",
+       "explanation": "Пол арендодателя невідомий, а переклад робить його чоловіком. Цього можна було уникнути безособовою конструкцією.",
+       "better": "на ковре есть пятно"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Tarih olarak 15'i Cuma günü diyorum.",
+       "explanation": "Фраза звучить трохи незграбно, турок сказав би простіше.",
+       "better": "Tarih için 15 Cuma'yı öneriyorum."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "sana uyuyorsa",
+       "explanation": "Тут до орендодавця звертаються на «ти», а в наступному повідомленні вже на «ви». Звертання стрибає.",
+       "better": "size uyuyorsa"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "что снимал при передаче квартиры",
+       "explanation": "Відправнику знову без підстав приписано чоловічий рід.",
+       "better": "свои снимки с передачи квартиры"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Что касается фотографий, я отношусь с пониманием",
+       "explanation": "Звучить канцелярсько і незграбно. Крім того, тут раптом з'являється «ти» після «ви» в першому повідомленні.",
+       "better": "Насчёт фотографий — понимаю"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Önce bir şeyi netleştir:",
+       "explanation": "Орендар хотів сам дещо уточнити, а в перекладі вийшов наказ орендодавцю «уточни». Саме на це орендодавець і відповів «скажу прямо».",
+       "better": "Önce bir şeyi netleştirmek istiyorum:"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Divanın yanındaki",
+       "explanation": "Звичайний диван турецькою — «kanepe». «Divan» означає іншу, низьку лаву-тахту.",
+       "better": "Kanepenin yanındaki"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ama o da eskiden vardı, bundan emin değilim",
+       "explanation": "Спершу сказано впевнено «була раніше», а відразу після цього «не впевнений». Виходить суперечливо, бо в оригіналі було обережне «здається, теж була».",
+       "better": "ama o da galiba önceden vardı, emin değilim"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "birini aramaya oturuyorsun",
+       "explanation": "«Birini» означає «когось», а мова про пошук якоїсь речі.",
+       "better": "bir şeyi aramaya oturuyorsun"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я тоже рад",
+       "explanation": "Пол арендодавця невідомий, а переклад знову обирає чоловічий рід (також у слові «согласен»).",
+       "better": "мне тоже приятно"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "из-за него я ничего не удержу",
+       "explanation": "Форма «не удержу» звучить як «не втримаю». Природніше сказати «не буду удерживать».",
+       "better": "за него я ничего удерживать не буду"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, суми й домовленості передані правильно, а прямий стиль орендаря витримано добре. Основні вади такі: орендодавцю невідомої статі постійно приписується чоловічий рід, звертання на «ти»/«ви» стрибає, а в рядку 6 прохання про уточнення перетворилося на наказ співрозмовнику."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8283,
+  "output_tokens": 3384,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

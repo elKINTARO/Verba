@@ -1,0 +1,267 @@
+{
+ "key": "20261015-it-tr-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "ei questo weekend che fai?? dimmi che sei libera xk ho un piano geniale tipo mare sabato sole spiaggia e gelato e tu mi devi accompagnare sennò vado da sola a fare la sirena triste",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Hey, bu hafta sonu ne yapıyorsun?? Söyle bana boşsun, çünkü dahice bir planım var: cumartesi deniz, güneş, plaj, dondurma, bir de sen bana eşlik edeceksin. Yoksa tek başıma gidip hüzünlü deniz kızı olurum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1043,
+    "output_tokens": 117,
+    "elapsed_ms": 2464.226750002126,
+    "bot_input_tokens": 350,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "b",
+    "original": "Vay, hüzünlü deniz kızı tehdidi mi? Bu kadar dramatik bir şantaja karşı koymak hiç kolay değil, itiraf etmeliyim. Ancak \"dahice\" dediğin planda yalnızca dondurmadan söz edilmiş; ben ise karnı doymadan güneşin altında yanmaya pek gönüllü değilim. Öğle yemeğine dair ne düşünüyorsun, taze balık ya da güzel bir meze sofrası var mı bu büyük planda?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ah, la minaccia della sirena triste? Non è facile resistere a un ricatto così drammatico, devo ammetterlo. Però nel tuo piano \"geniale\" si parla solo di gelato, e io non ho nessuna voglia di arrostirmi sotto il sole a stomaco vuoto. Che ne dici del pranzo? In questo grande piano c'è del pesce fresco o una bella tavolata di antipasti?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1147,
+    "output_tokens": 149,
+    "elapsed_ms": 1858.5877919977065,
+    "bot_input_tokens": 441,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "a",
+    "original": "ahah ok ok hai ragione il piano aveva un buco enorme 😂 certo che c'è il pranzo, pesce fresco in un posticino sul porto che conosco io e antipasti a volontà, offro io il primo giro di spritz, quindi ti basta dire sì e metti solo il costume",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Haha tamam tamam, haklısın, planda kocaman bir açık varmış 😂 Tabii ki öğle yemeği de var, limanda benim bildiğim küçük bir yerde taze balık ve doyasıya mezeler, ilk tur spritz'ler benden, yani sana sadece \"evet\" demek kalıyor, bir de mayonu al gel yeter.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1538,
+    "output_tokens": 131,
+    "elapsed_ms": 2881.918917002622,
+    "bot_input_tokens": 580,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "Taze balık, doyasıya mezeler ve üstüne spritz'ler mi? Şimdi bu, planın gerçekten dahiyane olduğunu kabul etmemi gerektiriyor; bu kadar ikna edici bir teklife direnmek haksızlık olurdu. Evet, geliyorum! Mayomu da yanıma alırım, yeter ki o küçük yerin mezeleri vaat edildiği kadar bereketli olsun, yoksa hüzünlü deniz kızı sen değil ben olurum. 😄",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Pesce fresco, antipasti a volontà e per giunta gli spritz? Ora mi tocca ammettere che il piano è davvero geniale: resistere a una proposta così convincente sarebbe ingiusto. Sì, vengo! Mi porto anche il costume, basta che gli antipasti di quel localino siano abbondanti come promesso, altrimenti la sirena triste sarò io, non tu. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1607,
+    "output_tokens": 144,
+    "elapsed_ms": 2317.154208998545,
+    "bot_input_tokens": 758,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "a",
+    "original": "siii evvai!! 🎉 giuro sugli antipasti se non ti saziano il secondo giro di spritz è gratis 😂 partiamo presto però tipo 9 così troviamo posto in spiaggia e non ci sdraiamo sopra un tizio random ok?? ti passo a prendere io",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Yaşasın, süper!! 🎉 Yemin ederim mezeler seni doyurmazsa ikinci tur spritz bedava 😂 Ama erken çıkalım, mesela 9'da, plajda yer bulalım da gidip ortadan rastgele bir herifin üstüne yatmayalım, tamam mı?? Seni ben alırım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1988,
+    "output_tokens": 126,
+    "elapsed_ms": 2020.1002079993486,
+    "bot_input_tokens": 828,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Anlaştık, dokuzda hazır olurum; yeter ki sabah sabah kapıma gelirken uykulu bir zombi gibi görünmeyeyim, o zaman plaj değil, yatak çağırır beni. 😄 Rastgele bir beyefendinin üstüne serilmek de benim planlarım arasında yok, söz veriyorum. Ama ikinci tur spritz vaadini not ettim, mezeler yetersiz kalırsa hesap sorarım, haberin olsun!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Affare fatto, alle nove sono pronta; basta che quando arrivi sotto casa la mattina presto non mi trovi ridotta a una zombie assonnata, perché in quel caso a chiamarmi non sarà la spiaggia, ma il letto. 😄 Anche stendermi addosso a un signore a caso non rientra nei miei piani, te lo prometto. Però il secondo giro di spritz promesso l'ho segnato: se gli antipasti non bastano ti chiederò il conto, sappilo!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2052,
+    "output_tokens": 178,
+    "elapsed_ms": 2393.0834579950897,
+    "bot_input_tokens": 1073,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "ahah affare fatto allora 😂 se sei zombie ti porto il caffè in macchina e ti trascino lo stesso, domani ti scrivo quando sono sotto ok? porta crema solare e un cappello xk il sole di sabato spacca",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Haha o zaman tamamdır 😂 Zombi olursan arabada kahveni getiririm, yine de seni sürükleyip götürürüm. Yarın altına gelince yazarım, olur mu? Güneş kremi ve şapka da al, çünkü cumartesi güneşi çok sert vuruyor.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2175,
+    "output_tokens": 111,
+    "elapsed_ms": 2449.698415992316,
+    "bot_input_tokens": 1112,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "Olur, yarın altıya geldiğinde yaz bana; kahve sözün de ayrıca kayda geçti, zombi olursam seni sorumlu tutarım. 😄 Güneş kremimi de şapkamı da çantaya koyarım, merak etme; bu sefer karides gibi kıpkırmızı dönmeyeceğim. Cumartesiye kadar iyi geceler, deniz kızı!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Perfetto, domani scrivimi quando arrivi alle sei; anche la promessa del caffè è registrata, se divento una zombie ti ritengo responsabile. 😄 Crema solare e cappello li metto in borsa, tranquilla; stavolta non tornerò rossa come un gambero. Buonanotte, sirena, a sabato!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2043,
+    "output_tokens": 120,
+    "elapsed_ms": 1912.291875007213,
+    "bot_input_tokens": 1361,
+    "bot_output_tokens": 150
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Söyle bana boşsun",
+       "explanation": "Italyan kalıbı kelimesi kelimesine aktarılmış. Türkçede bu yapı biraz kırık duruyor.",
+       "better": "Boş olduğunu söyle bana"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "sen bana eşlik edeceksin",
+       "explanation": "«Eşlik etmek» arkadaşlar arası rahat sohbet için fazla resmi.",
+       "better": "sen de benimle geliyorsun"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "gidip ortadan rastgele bir herifin üstüne yatmayalım",
+       "explanation": "«Gidip ortadan» fazlalık ve tuhaf duruyor. Cümle daha akıcı olabilirdi.",
+       "better": "rastgele bir tipin üstüne yatmayalım"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "ti chiederò il conto",
+       "explanation": "«Chiedere il conto» italyancada «hesabı istemek» anlamına gelir. Kaynaktaki «hesap sormak» ise «bunun hesabını vereceksin» demek, yani anlam kayıyor.",
+       "better": "me ne renderai conto"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "Yarın altına gelince yazarım",
+       "explanation": "«Sotto casa» (evinin önünde) «altına» diye çevrilmiş. Bu belirsiz ifade yüzünden okur «altıya», yani saat altıda diye anladı ve bir sonraki mesajında saat altıdan söz etti. Oysa buluşma dokuzdaydı.",
+       "better": "Yarın kapının önüne gelince yazarım"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "arabada kahveni getiririm",
+       "explanation": "«Arabada getirmek» Türkçede doğal bir ifade değil.",
+       "better": "arabaya sana kahve getiririm"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Çeviriler genel olarak akıcı, şakaları ve esprileri iyi aktarıyor, B'nin edebi üslubu da İtalyancada korunmuş. En ciddi hata 7. satırda: «sotto» kelimesi «altına» diye çevrilmiş ve bu yüzden okur buluşma saatini altı olarak anladı. Bunun dışında birkaç küçük doğallık ve üslup kusuru, ayrıca «chiedere il conto» kalıbında küçük bir anlam kayması var."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5703,
+  "output_tokens": 2187,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

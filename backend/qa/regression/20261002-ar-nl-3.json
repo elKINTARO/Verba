@@ -1,0 +1,320 @@
+{
+ "key": "20261002-ar-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "ar",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "السلام عليكم ورحمة الله وبركاته، أرجو أن تكون بخير. أكتب إليك بشأن الشقة التي أستأجرها منك؛ فقد قررتُ إنهاء العقد وأودّ أن نتفق على موعد الإخلاء، وأقترح أن يكون في الخامس عشر من الشهر القادم، على أن أسلّمك المفاتيح بعد معاينة الشقة معًا، وأن تعيد إليّ مبلغ التأمين كاملًا في اليوم نفسه. فما رأيك؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hoi, ik hoop dat het goed met je gaat. Ik schrijf je over het appartement dat ik van je huur; ik heb besloten om het contract te beëindigen en ik wil graag met je afspreken wanneer ik het opleverb. Ik stel voor dat dit op de vijftiende van volgende maand is, waarbij ik je de sleutels geef nadat we samen het appartement hebben bekeken, en jij me diezelfde dag de volledige borg terugbetaalt. Wat vind je ervan?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 894,
+    "output_tokens": 180,
+    "elapsed_ms": 2935.0561249884777,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 201
+   },
+   {
+    "side": "b",
+    "original": "Hoi, dank je, met mij gaat het goed hoor. De vijftiende van volgende maand is voor mij prima, dan kom ik graag samen met jou door het appartement. Alleen die volledige borg ga ik je niet zomaar beloven, want dat tapijt in de woonkamer heeft een flinke vlek en daar hou ik een deel van in. Laten we eerst maar eens kijken hoe het er dan bij ligt, dan praten we over het bedrag.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "أهلاً، شكرًا، أنا بخير. الخامس عشر من الشهر القادم مناسب لي، سآتي معك لمعاينة الشقة. أما التأمين كاملًا فلن أعدك به، فالسجادة في غرفة المعيشة فيها بقعة كبيرة، وسأقتطع جزءًا من المبلغ بسببها. ننتظر لنرى حالة الشقة حينها، وبعدها نتحدث عن المبلغ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1132,
+    "output_tokens": 170,
+    "elapsed_ms": 2493.156832992099,
+    "bot_input_tokens": 508,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "شكرًا لك على قبول الموعد، فهو يريحني كثيرًا. أما بشأن السجادة، فأودّ أن أوضح أن البقعة قديمة، وقد كانت موجودة قبل أن أسكن الشقة، ولديّ صور التُقطت عند استلامي لها تثبت ذلك. ثم إن السجادة تتأثر بالاستعمال العادي مع مرور الوقت، وهذا لا يجيز الاقتطاع من التأمين. فهل يمكنك أن تراجع الصور معي، ثم نتفق على إعادة المبلغ كاملًا؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Bedankt dat je akkoord gaat met de datum, dat komt me echt goed uit. Over dat tapijt wil ik even duidelijk zijn: die vlek is al oud en zat er al voordat ik in het appartement trok. Ik heb foto's die ik maakte toen ik de sleutels kreeg, die bewijzen dat. Bovendien slijt een tapijt gewoon door normaal gebruik, en dat is geen reden om iets van de borg af te trekken. Zou je die foto's samen met mij willen bekijken, zodat we kunnen afspreken dat je het hele bedrag terugbetaalt?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1339,
+    "output_tokens": 216,
+    "elapsed_ms": 3259.6298750140704,
+    "bot_input_tokens": 715,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "b",
+    "original": "Dat je foto's hebt, is goed, stuur ze maar door, dan kijk ik ze rustig na. Maar ik weet nog goed dat dat tapijt er netjes bij lag toen jij erin kwam, dus ik ben benieuwd wat je me gaat laten zien. Normale slijtage ga ik je niet aanrekenen, maar een vlek is wat anders dan slijtage. Als de foto's echt laten zien dat die vlek er al zat, dan praten we verder, maar anders hou ik er een stuk van in.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "كونك عندك صور، أمر جيد، أرسليها لأراجعها بهدوء. لكنني أتذكر جيدًا أن السجادة كانت نظيفة ومرتبة حين سكنتِ الشقة، لذا أنا مهتم برؤية ما ستُرينيه. الاستعمال العادي لن أحاسبك عليه، لكن البقعة شيء آخر غير الاستعمال العادي. إذا أثبتت الصور فعلًا أن البقعة كانت موجودة من قبل، سنتحدث في الموضوع أكثر، وإلا سأقتطع جزءًا من المبلغ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1539,
+    "output_tokens": 225,
+    "elapsed_ms": 3275.1479169819504,
+    "bot_input_tokens": 888,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "a",
+    "original": "حسنًا، سأرسل إليك الصور الآن لتراجعها على مهل، وقد التُقطت جميعها يوم استلمتُ الشقة، وتظهر فيها البقعة بوضوح عند زاوية السجادة قرب النافذة. وأرجو أن تنتبه إلى تاريخ التقاط كل صورة، فهو مدوَّن في بياناتها. فإن تبيّن لك ما ذكرتُه، فأظن أننا نتفق على أن يُعاد التأمين كاملًا يوم التسليم.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Oké, ik stuur je de foto's nu door, dan kun je ze rustig bekijken. Ze zijn allemaal gemaakt op de dag dat ik het appartement kreeg, en de vlek is er goed op te zien, bij de hoek van het tapijt vlakbij het raam. Let even op de datum bij elke foto, die staat erbij. Als je ziet dat het klopt wat ik zeg, denk ik dat we het erover eens zijn dat de borg volledig wordt teruggegeven op de dag van de overdracht.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1715,
+    "output_tokens": 186,
+    "elapsed_ms": 3162.934457999654,
+    "bot_input_tokens": 1159,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "b",
+    "original": "Goed, ik heb ze gekregen en ik kijk ze straks even rustig na. Ik ga er niet op voorhand van uit dat het klopt, hè. Op de dag van de overdracht lopen we samen de woonkamer in en dan zien we wel hoe die vlek erbij ligt, ook in vergelijking met je foto's. Dan beslis ik pas over het bedrag, dus ik beloof je nu nog niks.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "طيب، وصلتني الصور وسأراجعها لاحقًا بهدوء. لكن لا تفترضي مسبقًا أن كلامك صحيح. يوم التسليم ندخل معًا إلى غرفة المعيشة ونرى حال البقعة عندها، ونقارنها بصورك. عندها فقط أقرر بشأن المبلغ، فأنا لا أعدك بشيء الآن.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1889,
+    "output_tokens": 149,
+    "elapsed_ms": 2552.074624982197,
+    "bot_input_tokens": 1260,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "a",
+    "original": "حسنًا، لا مانع لديّ من أن نعاين غرفة المعيشة معًا يوم التسليم ونقارن حالها بالصور، فهذا منصفٌ للطرفين. غير أنني أرجو أن نتفق الآن على أنه إذا ثبت أن البقعة هي نفسها الظاهرة في الصور، فسيُعاد إليّ التأمين كاملًا في اليوم ذاته، حتى لا يبقى الأمر معلّقًا. هل يناسبك ذلك؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Oké, prima, dan bekijken we samen de woonkamer op de dag van de overdracht en vergelijken we het met de foto's, dat is eerlijk voor ons allebei. Maar ik wil nu wel alvast afspreken dat als blijkt dat die vlek dezelfde is als op de foto's, ik dan diezelfde dag de volledige borg terugkrijg, zodat het niet blijft hangen. Kan je daarmee akkoord gaan?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1862,
+    "output_tokens": 161,
+    "elapsed_ms": 3084.252375003416,
+    "bot_input_tokens": 1504,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "b",
+    "original": "Ja, dat is redelijk: als die vlek echt dezelfde is als op je foto's en de datum klopt, dan krijg je diezelfde dag de volle borg, daar kan je op rekenen. Maar blijkt het een nieuwe of grotere vlek te zijn, dan hou ik daar een deel voor in, en dan kijken we samen wat een redelijk bedrag is. Zo is het duidelijk voor ons allebei, ja?",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "نعم، هذا معقول: إذا كانت البقعة هي نفسها الظاهرة في صورك والتاريخ مطابق، فستحصلين على التأمين كاملًا في اليوم نفسه، وهذا مؤكد. أما إذا تبيّن أنها بقعة جديدة أو أكبر، فسأقتطع جزءًا منها، وعندها نتفق معًا على مبلغ معقول. بهذا يكون الأمر واضحًا لكلينا، أليس كذلك؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1860,
+    "output_tokens": 181,
+    "elapsed_ms": 2769.9917090358213,
+    "bot_input_tokens": 1571,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "a",
+    "original": "بلى، الأمر واضح ومنصف، فأنا موافقة على ما ذكرتَه: إذا كانت البقعة هي نفسها في الصور والتاريخ مطابقًا، يُعاد التأمين كاملًا في يوم التسليم، وإن تبيّن غير ذلك تحدثنا في مبلغ معقول. إذن نلتقي في الخامس عشر من الشهر القادم عند الشقة، وسأتواصل معك قبل الموعد بيومين لنثبّت الساعة. شكرًا لك على تفهّمك وحسن تعاملك.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Ja, dat is duidelijk en eerlijk, ik ga akkoord met wat je zegt: als de vlek dezelfde is als op de foto's en de datum klopt, krijg ik de volle borg terug op de dag van de overdracht, en blijkt het anders te zijn, dan bespreken we samen een redelijk bedrag. Dan spreken we af op de vijftiende van volgende maand bij de woning, ik laat je twee dagen van tevoren nog weten hoe laat precies. Bedankt voor je begrip en de fijne samenwerking.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1838,
+    "output_tokens": 193,
+    "elapsed_ms": 2843.194416956976,
+    "bot_input_tokens": 1872,
+    "bot_output_tokens": 214
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "wanneer ik het opleverb",
+       "explanation": "Слово «opleverb» містить друкарську помилку, такого слова в нідерландській немає. Читач зрозуміє зміст, але помилка помітна.",
+       "better": "wanneer ik het oplever"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "waarbij ik je de sleutels geef nadat we samen het appartement hebben bekeken",
+       "explanation": "Конструкція з «waarbij» звучить книжно й довго для розмовного стилю, про який просила відправниця.",
+       "better": "Dan geef ik je de sleutels als we samen door het appartement zijn gelopen"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "أهلاً، شكرًا، أنا بخير.",
+       "explanation": "Прямий стиль передбачає, що люб'язності прибирають, а тут привітання й подяку залишено.",
+       "better": "أنا بخير."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "كونك عندك صور، أمر جيد",
+       "explanation": "Фраза поєднує книжну конструкцію з розмовним «عندك», тому звучить незграбно.",
+       "better": "جيد أن لديك صورًا"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "أنا مهتم برؤية ما ستُرينيه",
+       "explanation": "У «benieuwd» є відтінок сумніву: «цікаво, що ти мені покажеш». Слово «مهتم» цей скепсис втрачає.",
+       "better": "وأنا أشك فيما ستُرينيه"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "die staat erbij",
+       "explanation": "В оригіналі сказано, що дату записано в метаданих фото. «Staat erbij» звучить так, ніби дату видно просто на знімку.",
+       "better": "die staat in de gegevens van de foto"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "vlakbij het raam",
+       "explanation": "За правилами правопису тут пишуть окремо: «vlak bij».",
+       "better": "vlak bij het raam"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "لكن لا تفترضي مسبقًا أن كلامك صحيح.",
+       "explanation": "Орендодавець сказав, що сам не вважатиме заздалегідь, що вона має рацію. Переклад натомість велить їй не вважати себе правою, а це спотворює зміст і може образити.",
+       "better": "لن أفترض مسبقًا أن كلامك صحيح."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "فسأقتطع جزءًا منها",
+       "explanation": "Займенник «منها» граматично відсилає до плями, а не до застави, тому фраза звучить двозначно.",
+       "better": "فسأقتطع جزءًا من التأمين"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "de fijne samenwerking",
+       "explanation": "Вираз «حسن تعاملك» означає «за вашу доброзичливу поведінку», а не «за співпрацю». Відтінок дещо змінився.",
+       "better": "dat je zo correct met me omgaat"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає дати, умови повернення застави та аргументи сторін, а розмовний стиль для орендаря витримано добре. Найсерйозніша помилка в рядку 6: слова орендодавця про власну позицію перетворилися на докір співрозмовниці. Трапляються також друкарська помилка, незграбні звороти й залишені люб'язності в прямому стилі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6894,
+  "output_tokens": 2340,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

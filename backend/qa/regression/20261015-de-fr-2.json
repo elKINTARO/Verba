@@ -1,0 +1,284 @@
+{
+ "key": "20261015-de-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bonjour ! Alors, c'est vous qui avez postulé pour le poste, pas vrai ? Dites-moi un peu, vous avez déjà bossé dans quel genre de boîte jusqu'ici ? Et dites donc, on pourrait se voir un de ces quatre pour papoter en vrai, ça vous dirait ?",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Guten Tag! Sie waren es doch, der sich auf die Stelle beworben hat, nicht wahr? Würden Sie mir bitte kurz erzählen, in was für Unternehmen Sie bisher gearbeitet haben? Und wenn es Ihnen recht ist, könnten wir uns bei Gelegenheit einmal persönlich zu einem Gespräch treffen. Wie würde Ihnen das gefallen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1136,
+    "output_tokens": 152,
+    "elapsed_ms": 1991.6609159990912,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "a",
+    "original": "Hey, jo, genau, das war ich! Hab bisher in einer kleinen Marketingbude und danach bei nem mittelgroßen Online-Händler gearbeitet. Ein Treffen passt mir grundsätzlich voll, aber vorab kurz gefragt: In welchem Gehaltsrahmen bewegt sich die Stelle denn ungefähr? Und is Homeoffice bei euch möglich?",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Salut, ouais, exactement, c'était moi ! J'ai bossé jusqu'ici dans une petite agence de marketing, puis chez un e-commerçant de taille moyenne. Une rencontre me convient tout à fait en principe, mais avant ça, une petite question : dans quelle fourchette de salaire se situe le poste, à peu près ? Et est-ce que le télétravail est possible chez vous ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1124,
+    "output_tokens": 143,
+    "elapsed_ms": 2063.424959007534,
+    "bot_input_tokens": 482,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "Ah bon, une agence de marketing puis l'e-commerce, c'est pas mal du tout, ça ! Pour le salaire, on est sur une fourchette de 32 à 38 000 € brut par an, selon l'expérience, bien sûr. Et le télétrava il, on fait deux jours par semaine à la maison, pas plus, faut bien qu'on se voie un peu quand même ! Dites-moi, dans l'e-commerce, vous faisiez quoi au juste, au quotidien ? Et on se cale ça quand, notre p'tit rendez-vous ? Plutôt en début ou en fin de semaine ?",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Ach so, eine Marketingagentur und danach der E-Commerce, das klingt doch ganz gut! Beim Gehalt bewegen wir uns in einem Rahmen von 32.000 bis 38.000 € brutto im Jahr, je nach Erfahrung natürlich. Und was das Homeoffice betrifft: Es sind zwei Tage pro Woche von zu Hause aus möglich, mehr leider nicht, wir möchten uns ja doch ein wenig persönlich sehen. Würden Sie mir bitte noch erzählen, was Sie im E-Commerce im Alltag genau gemacht haben? Und wann sollen wir unser kleines Treffen ansetzen? Wäre Ihnen eher der Wochenanfang oder das Wochenende recht?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1737,
+    "output_tokens": 272,
+    "elapsed_ms": 3017.0351669949014,
+    "bot_input_tokens": 602,
+    "bot_output_tokens": 216
+   },
+   {
+    "side": "a",
+    "original": "Okay, 32 bis 38k und zwei Tage Homeoffice, das klingt für mich echt solide, merci für die klare Ansage! Beim Online-Händler hab ich hauptsächlich Newsletter und Social Media gemacht, dazu bissl Kampagnen-Auswertung und Zusammenarbeit mit dem Shop-Team. Wochenende is eher nix, lieber Wochenanfang, Montag oder Dienstag ginge bei mir klar.",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Okay, 32 à 38 k€ et deux jours de télétravail, ça me paraît vraiment solide, merci pour la réponse claire ! Chez l'e-commerçant, je m'occupais surtout des newsletters et des réseaux sociaux, avec un peu d'analyse de campagnes et de collaboration avec l'équipe boutique. Pas le week-end, plutôt en début de semaine : lundi ou mardi, ça marche pour moi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1662,
+    "output_tokens": 158,
+    "elapsed_ms": 2105.7764170109294,
+    "bot_input_tokens": 901,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Ah ben voilà, ça me va bien tout ça ! Les newsletters et les réseaux, c'est pile ce qu'il nous faut. Alors mardi, ça m'arrangerait mieux, on dit mardi en fin de matinée, vers 10 h 30 ? Ça vous convient, ou vous préférez l'après-midi ?",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Ah, das freut mich, das passt für mich sehr gut! Newsletter und Social Media sind genau das, was wir brauchen. Dienstag würde mir tatsächlich besser passen. Wäre Ihnen Dienstag gegen Ende des Vormittags recht, etwa um 10:30 Uhr? Wäre das für Sie in Ordnung, oder wäre Ihnen der Nachmittag lieber?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2308,
+    "output_tokens": 148,
+    "elapsed_ms": 2252.7921660075663,
+    "bot_input_tokens": 976,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Dienstag um 10:30 passt bei mir perfekt, das zieh ich so durch! Wo genau treffen wir uns denn, bei euch im Büro? Schick mir gern die Adresse, dann bin ich pünktlich am Start.",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Mardi à 10 h 30, ça me convient parfaitement, c'est noté ! On se retrouve où exactement, chez vous au bureau ? Envoyez-moi l'adresse, et je serai là à l'heure.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2052,
+    "output_tokens": 78,
+    "elapsed_ms": 1739.2416250077076,
+    "bot_input_tokens": 1216,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "b",
+    "original": "Ben oui, au bureau, pardi ! Je vous envoie l'adresse dans la foulée par mail, avec le nom de la personne à demander à l'accueil. Venez avec votre CV et deux ou trois exemples de vos campagnes, ça fera causer ! Alors c'est dit, mardi 10 h 30, et à mardi, hein !",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Ja, natürlich bei uns im Büro! Ich würde Ihnen die Adresse gleich im Anschluss per Mail schicken, zusammen mit dem Namen der Person, nach der Sie am Empfang fragen können. Wenn es Ihnen recht ist, bringen Sie bitte Ihren Lebenslauf und zwei, drei Beispiele Ihrer Kampagnen mit, das gibt bestimmt Gesprächsstoff. Dann also Dienstag um 10:30 Uhr, und bis Dienstag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2405,
+    "output_tokens": 191,
+    "elapsed_ms": 2480.2329579979414,
+    "bot_input_tokens": 1174,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Mega, passt, bring ich alles mit! Lebenslauf und paar Kampagnen-Beispiele hab ich am Start. Dann bis Dienstag, freu mich! 👍",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Super, parfait, j'apporte tout ! J'ai mon CV et quelques exemples de campagnes sous la main. Alors à mardi, je me réjouis ! 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1901,
+    "output_tokens": 62,
+    "elapsed_ms": 1673.4262910031248,
+    "bot_input_tokens": 1493,
+    "bot_output_tokens": 71
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Wie würde Ihnen das gefallen?",
+       "explanation": "Фраза звучить трохи незграбно для такої пропозиції; німець сказав би простіше.",
+       "better": "Wäre Ihnen das recht?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Une rencontre me convient tout à fait en principe",
+       "explanation": "Сленгове «passt mir voll» передано надто книжно, тому розмовний тон оригіналу тут втрачено.",
+       "better": "Pour se voir, ça me va carrément"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "oder das Wochenende recht?",
+       "explanation": "«Fin de semaine» означає кінець робочого тижня (четвер–п'ятниця), а не вихідні. Переклад запропонував кандидату суботу чи неділю.",
+       "better": "oder eher das Ende der Woche recht?"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Wäre Ihnen eher der Wochenanfang oder das Wochenende recht?",
+       "explanation": "Через цю помилку кандидат відповів «Wochenende is eher nix», тобто відмовився від вихідних, яких менеджер не пропонував.",
+       "better": "Wäre Ihnen eher der Anfang oder das Ende der Woche recht?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Dienstag würde mir tatsächlich besser passen.",
+       "explanation": "Слово «tatsächlich» тут зайве і звучить дивно, ніби щось підтверджується.",
+       "better": "Dienstag würde mir besser passen."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Envoyez-moi l'adresse, et je serai là à l'heure.",
+       "explanation": "Невимушений сленговий тон («am Start», «gern») переданий досить нейтрально, і повідомлення звучить менш розмовно.",
+       "better": "Envoyez-moi l'adresse, et je serai là pile à l'heure."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ich würde Ihnen die Adresse gleich im Anschluss per Mail schicken",
+       "explanation": "В оригіналі менеджер твердо обіцяє надіслати адресу. Умовний спосіб робить обіцянку гіпотетичною, а м'якість мала торкатися тону, не фактів.",
+       "better": "Ich schicke Ihnen die Adresse gleich im Anschluss per Mail"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "je me réjouis",
+       "explanation": "Це калька з німецького «freu mich». У Франції так кажуть рідко, природніше «j'ai hâte».",
+       "better": "j'ai hâte"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дні й час передано правильно, а м'який стиль для менеджера витримано добре. Головна помилка: «fin de semaine» перекладено як «Wochenende» (вихідні), через що кандидат відмовився від вихідних, яких ніхто не пропонував. Сленг кандидата місцями передано надто нейтрально, а в рядку 7 умовний спосіб послабив твердість обіцянки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5728,
+  "output_tokens": 2245,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,283 @@
+{
+ "key": "20261009-ru-fr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрый вечер! Простите, что беспокою Вас в столь поздний час. Я Ваша соседка снизу и, к сожалению, уже довольно долго слышу громкую музыку и шум. Не могли бы Вы сделать потише? Мне завтра рано вставать, а уснуть совершенно не удаётся.",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Bonsoir. Je vous prie de m'excuser de vous importuner à une heure aussi tardive. Je suis votre voisine du dessous et, malheureusement, j'entends depuis un bon moment déjà de la musique forte ainsi que du bruit. Pourriez-vous baisser le volume, je vous prie ? Je dois me lever tôt demain et je ne parviens absolument pas à m'endormir.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 996,
+    "output_tokens": 143,
+    "elapsed_ms": 1875.1027499965858,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Ah salut, ouais désolé pour le bruit hein, c'est l'anniv de ma pote ce soir, on s'est un peu lâchés. On va baisser, promis. Mais bon franchement, vous aussi des fois ça tape grave chez vous le week-end, j'dis pas ça pour balancer mais voilà quoi 😅",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "А, привет, да, извините за шум, у подруги сегодня день рождения, мы немного разошлись. Сделаем потише, обещаю. Но, честно говоря, у вас по выходным тоже иногда жутко стучат, я не к тому, чтобы на вас жаловаться, просто, ну, как бы так 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1041,
+    "output_tokens": 111,
+    "elapsed_ms": 1922.3468330019386,
+    "bot_input_tokens": 445,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас за понимание и за обещание, это очень любезно с Вашей стороны. И поздравляю Вашу подругу с днём рождения! Что до стука по выходным, то Вы совершенно правы, что сказали об этом прямо: я не всегда замечаю, как звук разносится по дому. Если он Вас беспокоит, пожалуйста, пишите мне без стеснения, я постараюсь это учесть. А могу ли я рассчитывать, что после 22:00 в будни и в выходные у Вас будет тише? Мне было бы очень спокойно с этим условием.",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Je vous remercie de votre compréhension et de votre promesse ; c'est très aimable de votre part. Et je souhaite un bon anniversaire à votre amie ! Quant aux bruits de choc le week-end, vous avez tout à fait raison de me le signaler directement : je ne remarque pas toujours à quel point le son se propage dans l'immeuble. S'il vous dérange, n'hésitez pas à m'écrire, je m'efforcerai d'en tenir compte. Puis-je également compter sur un peu plus de calme chez vous après 22 heures, en semaine comme le week-end ? Cette condition me rassurerait beaucoup.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1379,
+    "output_tokens": 223,
+    "elapsed_ms": 2279.158750003262,
+    "bot_input_tokens": 562,
+    "bot_output_tokens": 203
+   },
+   {
+    "side": "b",
+    "original": "Ok ouais carrément, merci c'est cool de votre part 🙏 Pour 22h en semaine ça passe, pas de souci. Le week-end par contre c'est chaud de promettre ça à 100%, genre si j'ai des potes ou une soirée j'peux pas jurer. Mais j'vous préviens avant et on fait gaffe à pas pousser la musique, ça vous va ?",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Ладно, да, конечно, спасибо, это очень мило с Вашей стороны 🙏 Насчёт 22:00 по будням — без проблем. А вот на выходных обещать это на все сто сложновато: если придут друзья или будет вечеринка, я ничего не могу гарантировать. Но я предупрежу Вас заранее, и мы будем следить, чтобы не включать музыку слишком громко. Вас это устроит?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1385,
+    "output_tokens": 150,
+    "elapsed_ms": 2409.7395000062534,
+    "bot_input_tokens": 786,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас, это уже очень много, и я искренне ценю Ваше желание идти навстречу. Предупреждение заранее меня вполне устроит, тогда я смогу подготовиться: например, лечь пораньше или вставить беруши. Позвольте лишь одну небольшую просьбу: пусть даже в выходные после 23:00 музыка и громкие голоса стихают, ведь стены у нас, увы, очень тонкие. А со своей стороны я постараюсь не стучать и не шуметь по вечерам. Договорились?",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Je vous remercie, c'est déjà beaucoup, et j'apprécie sincèrement votre volonté de trouver un terrain d'entente. Que vous me préveniez à l'avance me convient tout à fait : je pourrai ainsi m'organiser, par exemple me coucher plus tôt ou mettre des bouchons d'oreilles. Permettez-moi seulement une petite requête : même le week-end, pourriez-vous faire en sorte que la musique et les voix fortes cessent après 23 heures ? Les murs de notre immeuble sont malheureusement très fins. De mon côté, je m'efforcerai de ne pas faire de bruit en soirée et d'éviter de taper. Sommes-nous d'accord ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1700,
+    "output_tokens": 251,
+    "elapsed_ms": 2605.3387920037494,
+    "bot_input_tokens": 915,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "b",
+    "original": "Ouais ça marche, 23h le week-end c'est carré, j'dis pas non 👍 Si j'préviens avant et qu'on coupe la zik à cette heure-là, on est bon. Et de mon côté j'vais faire gaffe aussi pour pas faire trop de bruit après. Bonne nuit et désolé encore pour ce soir hein, on baisse direct !",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Ага, окей, в выходные до 23:00 — вполне нормально, не возражаю 👍 Если я заранее предупрежу и мы вырубим музыку в это время, то мы в расчёте. И со своей стороны я тоже постараюсь не шуметь слишком сильно после этого. Спокойной ночи и ещё раз извините за сегодняшний вечер, сейчас же сделаем потише!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1700,
+    "output_tokens": 140,
+    "elapsed_ms": 2565.9318329999223,
+    "bot_input_tokens": 1174,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас, мы обо всём договорились, и я очень рада, что мы так легко нашли общий язык. Приятного Вам вечера и ещё раз поздравления имениннице! Спокойной ночи.",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Je vous remercie : nous nous sommes mis d'accord sur tous les points, et je suis très heureuse que nous ayons trouvé si facilement un terrain d'entente. Je vous souhaite une excellente soirée et vous prie de transmettre une nouvelle fois mes félicitations à la personne dont c'est l'anniversaire. Bonne nuit.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1804,
+    "output_tokens": 126,
+    "elapsed_ms": 1725.619207994896,
+    "bot_input_tokens": 1243,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "b",
+    "original": "Merci beaucoup, c'est sympa, j'transmets à ma pote 😄 Bonne nuit à vous et merci d'avoir été cool, on s'tient au courant si y'a un souci !",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Большое спасибо, это мило с Вашей стороны, передам подруге 😄 Спокойной ночи Вам и спасибо, что отнеслись с пониманием. Если что-то будет не так, держим друг друга в курсе!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1624,
+    "output_tokens": 81,
+    "elapsed_ms": 1830.032834004669,
+    "bot_input_tokens": 1431,
+    "bot_output_tokens": 74
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "у вас по выходным тоже иногда жутко стучат",
+       "explanation": "Розмовне «ça tape grave» найчастіше означає, що гучно гупає музика (баси), а не що хтось стукає. Через це сусідка зрозуміла скаргу як стукіт.",
+       "better": "у вас по выходным тоже иногда музыка так долбит"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "просто, ну, как бы так",
+       "explanation": "Кінцівка звучить незграбно й не передає зневажливо-примирливого «voilà quoi».",
+       "better": "просто вот так, ну"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Quant aux bruits de choc le week-end",
+       "explanation": "«Bruits de choc» — технічний акустичний термін, у листі сусідові він звучить дивно.",
+       "better": "Quant aux bruits de coups le week-end"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "это очень мило с Вашей стороны 🙏",
+       "explanation": "Відправник пише сленгом («c'est cool», «c'est chaud», «faire gaffe»), а переклад вийшов ввічливим і майже офіційним, з «Вы» з великої літери. Для стилю «auto» розмовний тон оригіналу мав зберегтися.",
+       "better": "круто, спасибо 🙏"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "я ничего не могу гарантировать",
+       "explanation": "«J'peux pas jurer» — невимушена фраза, а переклад звучить як офіційна відмова.",
+       "better": "зуб не дам"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "то мы в расчёте",
+       "explanation": "«Мы в расчёте» означає «ми квити», а «on est bon» тут означає «тоді все гаразд, домовились». Зміст спотворено.",
+       "better": "то всё норм, договорились"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "à la personne dont c'est l'anniversaire",
+       "explanation": "Громіздкий описовий зворот. Простіше й природніше сказати «вашій подрузі».",
+       "better": "à votre amie"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "это мило с Вашей стороны",
+       "explanation": "Невимушене «c'est sympa» передано занадто ввічливо й офіційно, тож сленговий тон відправника губиться.",
+       "better": "это приятно"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з російської на французьку точно передають зміст і витримують діловий стиль, лише з кількома незграбними зворотами. Переклади з французької на російську здебільшого правильні за змістом, але часто згладжують сленг відправника до ввічливо-нейтрального тону. Є й помилка: «on est bon» перекладено як «мы в расчёте», а це означає «ми квити»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5748,
+  "output_tokens": 2628,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

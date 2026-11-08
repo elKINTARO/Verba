@@ -1,0 +1,260 @@
+{
+ "key": "20261009-en-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Okay so I know you're going to say you have a million things to do this weekend, laundry, that mysterious \"project\" you never actually finish, whatever, but hear me out, because the forecast says it's going to be gorgeous and sunny on Saturday, like actually hot, and I was thinking we just grab a couple of snacks, jump in the car (I'll drive, I'm generous like that, you can just pick the music and complain about it) and go to the sea for the day, what do you say?",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, ik weet dat je zo gaat zeggen dat je dit weekend honderd dingen te doen hebt, de was, dat mysterieuze \"project\" dat je nooit afkrijgt, noem maar op, maar luister even, want volgens de weersverwachting wordt het zaterdag prachtig en zonnig, echt warm zelfs, en ik dacht: we pakken gewoon wat snacks, springen in de auto (ik rij wel, zo gul ben ik, jij mag de muziek kiezen en erover zeuren) en gaan een dagje naar zee, wat zeg je ervan?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1162,
+    "output_tokens": 208,
+    "elapsed_ms": 2820.4806659996393,
+    "bot_input_tokens": 333,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "b",
+    "original": "haha wow je kent me te goed die was en mn project kunnen wel wachten tot zondag of nooit eigenlijk en ik mag de muziek kiezen dus jij gaat ook lijden aan mn playlist, maar wat voor snacks hebben we het over want als het alleen een zak chips en een appel is blijf ik thuis bij mn was",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Ha, you know me far too well. The laundry and my project can wait until Sunday, or never, really. And since I get to choose the music, you will have to suffer through my playlist as well. But what kind of snacks are we talking about? If it is only a bag of crisps and an apple, I will stay home with my laundry.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1345,
+    "output_tokens": 100,
+    "elapsed_ms": 1611.718624997593,
+    "bot_input_tokens": 519,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Oh please, who do you take me for, an apple, honestly, I'd sooner eat the car seat, no I'm thinking proper stuff, like those cheese sandwiches you liked last time (the ones with the pickles, which I still think are weird but I'll make them anyway), plus some peaches if the market has good ones, and maybe a big bag of those salty crackers we can share while pretending it's a healthy lunch, and if you're very good I might even throw in ice cream when we get there, so is that enough to get you away from the laundry or do I need to start bribing you with more?",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Ach kom op, voor wie hou je me eigenlijk, een appel, echt waar, ik eet nog liever de autostoel op, nee, ik denk aan echt eten, zoals die kaasbroodjes die je vorige keer zo lekker vond (die met de augurken, die ik nog steeds raar vind, maar ik maak ze toch), plus wat perziken als ze op de markt mooie hebben, en misschien een grote zak van die zoute crackers die we kunnen delen terwijl we doen alsof het een gezonde lunch is, en als je lief bent krijg je van mij misschien ook nog een ijsje als we er zijn, dus is dat genoeg om je bij de was weg te lokken of moet ik nog meer gaan omkopen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1756,
+    "output_tokens": 258,
+    "elapsed_ms": 3317.7915000051144,
+    "bot_input_tokens": 585,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "b",
+    "original": "oké de kaasbroodjes met augurk zijn echt een ding en jij vindt ze raar maar maakt ze toch dus je bent al half gewonnen haha en een ijsje erbij is een deal\n\nmaar als we dan toch gaan, pak dan ook nog frietjes bij zee want zonder friet aan het strand voelt het alsof ik iets verkeerd doe, dan kom ik zaterdag gewoon mn playlist en mn trek meenemen",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Very well, the cheese sandwiches with pickles are genuinely a thing. You find them strange but make them anyway, so you have already half won me over. An ice cream on top settles the deal.\n\nHowever, if we are going anyway, please also get chips at the seaside, because being at the beach without chips feels as though I am doing something wrong. In that case, I will simply bring my playlist and my appetite on Saturday.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1808,
+    "output_tokens": 131,
+    "elapsed_ms": 1887.8176670041285,
+    "bot_input_tokens": 897,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Deal, deal, absolutely deal, chips at the seaside are non-negotiable and I'd honestly have judged you if you hadn't asked (the ones in the paper cone with way too much vinegar, and we will fight the seagulls for them, I've already accepted that), so I'll pick you up around nine on Saturday, which means you have to be actually dressed and not \"just finishing something\", and don't forget a towel and sunscreen, because last time you looked like a lobster and then blamed me for it!",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Deal, deal, helemaal deal, friet aan zee is niet te onderhandelen en ik had je eerlijk gezegd veroordeeld als je er niet om had gevraagd (die in zo'n puntzak met veel te veel azijn, en we gaan er met de meeuwen om vechten, daar heb ik me al bij neergelegd), dus ik haal je zaterdag rond negen uur op, wat betekent dat je dan echt aangekleed moet zijn en niet \"nog even iets af aan het maken\", en vergeet je handdoek en zonnebrand niet, want de vorige keer zag je eruit als een kreeft en toen gaf je mij de schuld!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2346,
+    "output_tokens": 230,
+    "elapsed_ms": 2831.734500003222,
+    "bot_input_tokens": 900,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "haha ik gaf jou de schuld omdat jij zei dat de zon niet zo erg was dus dat was gewoon jouw fout maar oké ik neem zonnebrand mee en een handdoek en ik ben om negen uur aangekleed echt waar misschien zelfs met schoenen aan\n\nkaasbroodjes friet ijsje en perziken dus ik ben om half negen al wakker van pure vreugde, tot zaterdag kreeft nr 2 gaat niet gebeuren",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "I blamed you because you said the sun was not that strong, so it was simply your fault. However, I will bring sunscreen and a towel, and I will be dressed by nine o'clock, truly, perhaps even with shoes on.\n\nCheese sandwiches, chips, ice cream and peaches: I will be awake by half past eight out of sheer joy. See you on Saturday. There will be no second lobster incident.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2280,
+    "output_tokens": 133,
+    "elapsed_ms": 1878.8685839972459,
+    "bot_input_tokens": 1286,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "a",
+    "original": "Okay, fine, I did say the sun wasn't that strong, and I'll admit it was a little bit my fault, but only a little, and mostly because you stood in the sun for four hours without moving like a very stubborn crab, so this time I'm bringing the big umbrella too and you're going to sit under it whether you like it or not. Shoes are a bonus, I'll take it, see you Saturday at nine, and if you're not outside when I honk I'm eating your sandwiches myself!",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, oké, ik zei inderdaad dat de zon niet zo sterk was en ik geef toe dat het een beetje mijn schuld was, maar echt maar een beetje, en vooral omdat jij vier uur lang zonder te bewegen in de zon bleef staan als een heel koppige krab, dus deze keer neem ik ook de grote parasol mee en daar ga je onder zitten, of je het nou leuk vindt of niet. Schoenen zijn een bonus, die neem ik, tot zaterdag om negen uur, en als je niet buiten staat als ik toeter, eet ik zelf je broodjes op!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2556,
+    "output_tokens": 216,
+    "elapsed_ms": 2263.851000003342,
+    "bot_input_tokens": 1194,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "haha oké oké parasol is goed maar ik blijf er niet de hele dag onder zitten want dan ben ik een zielige champignon\n\nen blijf van mn kaasbroodjes af anders is het oorlog, ik sta om negen uur buiten met schoenen en alles, tot zaterdag",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Very well, the parasol is acceptable. However, I will not remain under it for the entire day, as I would then resemble a pitiful mushroom.\n\nPlease keep your hands off my cheese sandwiches, otherwise there will be a serious conflict. I will be standing outside at nine o'clock, with shoes and everything. See you on Saturday.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2310,
+    "output_tokens": 112,
+    "elapsed_ms": 1785.5801659970894,
+    "bot_input_tokens": 1672,
+    "bot_output_tokens": 106
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "of moet ik nog meer gaan omkopen?",
+       "explanation": "Бракує слова «je» (тебе), тому фраза звучить так, ніби мова про підкуп інших людей, а не співрозмовника.",
+       "better": "of moet ik je nog verder gaan omkopen?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "are genuinely a thing",
+       "explanation": "Розмовний вираз «a thing» не пасує до обраного ділового стилю.",
+       "better": "are genuinely excellent"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ik had je eerlijk gezegd veroordeeld",
+       "explanation": "«Veroordeeld» звучить як «засудив би» в суворому, майже юридичному сенсі; у жартівливій розмові нідерландці сказали б інакше.",
+       "better": "ik had je eerlijk gezegd raar aangekeken"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "is niet te onderhandelen",
+       "explanation": "Дослівна калька; природніше «daar valt niet over te onderhandelen» або «is niet onderhandelbaar».",
+       "better": "daar valt niet over te onderhandelen"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Schoenen zijn een bonus, die neem ik",
+       "explanation": "Ідіому «I'll take it» (мене це влаштовує) перекладено дослівно, і виходить, ніби вона забере собі взуття.",
+       "better": "Schoenen zijn een bonus, daar teken ik voor"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і живий: довгі розмовні репліки нідерландською звучать невимушено, а короткі повідомлення B вдало переписано в діловий англійський стиль без втрати жартів. Слабкі місця — кілька дослівних кальок («veroordeeld», «die neem ik»), які звучать неприродно або двозначно, та подекуди розмовні вирази в діловому стилі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6118,
+  "output_tokens": 1865,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,269 @@
+{
+ "key": "20261009-pl-de-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Cześć! 👋😊 Słuchaj, ty pracujesz w urzędzie, prawda? 🏢 Mam pytanie o kartę pobytu! 📄✨ Jakie dokumenty są potrzebne i ile to mniej więcej trwa? ⏳🙏 Z góry dzięki! 😍👍",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Hallo! 👋😊 Du arbeitest im Amt, stimmt's? 🏢 Ich habe eine Frage zur Aufenthaltskarte! 📄✨ Welche Dokumente braucht man, und wie lange dauert das ungefähr? ⏳🙏 Danke im Voraus! 😍👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 965,
+    "output_tokens": 115,
+    "elapsed_ms": 1718.3339589973912,
+    "bot_input_tokens": 336,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Hallo! Ja, ich arbeite im Büro bei der Ausländerbehörde, aber jede Stadt hat ein bisschen andere Regeln. Meistens brauchst du Reisepass, biometrisches Foto, Meldebescheinigung, Mietvertrag, Krankenversicherungsnachweis und Nachweis über dein Eknommen oder Arbeitsvertrag. Die Bearbeitng dauert oft 4 bis 8 Wochen, manchmal länger.\n\nDer Fehler, den viele machen: sie warten zu lange mit dem Termin, obwol das alte Visum schon fast abläuft. Am besten 2-3 Monate vorher einen Termin machen! Warum genau brauchst du den Titel, Arbeit oder Familie?",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! Tak, pracuję w biurze w urzędzie do spraw cudzoziemców, jednak w każdym mieście obowiązują nieco inne zasady. Zazwyczaj potrzebuje Pan paszportu, zdjęcia biometrycznego, zaświadczenia o zameldowaniu, umowy najmu, potwierdzenia ubezpieczenia zdrowotnego oraz dokumentu potwierdzającego dochody lub umowy o pracę. Rozpatrzenie wniosku trwa często od 4 do 8 tygodni, czasami dłużej.\n\nBłąd, który popełnia wiele osób, polega na zbyt późnym umawianiu terminu, mimo że dotychczasowa wiza niemal wygasa. Najlepiej umówić się na termin 2–3 miesiące wcześniej. Dlaczego dokładnie potrzebuje Pan tego tytułu pobytowego – ze względu na pracę czy rodzinę?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1315,
+    "output_tokens": 344,
+    "elapsed_ms": 3186.3244170017424,
+    "bot_input_tokens": 495,
+    "bot_output_tokens": 270
+   },
+   {
+    "side": "a",
+    "original": "Wow, dzięki wielkie za tak szczegółowe info! 🙏😍 Super, że napisałeś o terminie, bo właśnie o tym bym zapomniał! ⏰😅\n\nChodzi o pracę! 💼✨ Mam już umowę o pracę 📝👍 Czy do tego potrzebne jest jeszcze jakieś zaświadczenie od pracodawcy? 🤔 I czy te 4–8 tygodni liczy się od dnia złożenia wniosku? 📅🙏",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Danke für die detaillierten Infos. Den Hinweis zum Termin hätte ich glatt vergessen.\n\nEs geht um Arbeit. Den Arbeitsvertrag habe ich schon. Brauche ich zusätzlich eine Bescheinigung vom Arbeitgeber? Und zählen die 4 bis 8 Wochen ab dem Tag der Antragstellung? Antworte mir.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1478,
+    "output_tokens": 144,
+    "elapsed_ms": 2002.6307499938412,
+    "bot_input_tokens": 796,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "b",
+    "original": "Ja, bei manchen Ämtern wollen sie zusätzlich ein Formular vom Arbeitgeber, so eine \"Erklärung zum Beschäftigungsverhältnis\". Frag bei deiner Ausländerbehörde nach, ob die das braucht, dann hast du es gleich dabei. Bei Blue Card ist der Arbeitsvertrag meist genug, aber das Gehlat muss passen.\n\nUnd ja, die 4-8 Wochen zählen ab Antragstellung, aber nur wenn alle Unterlagen vollständig sind! Fehlt was, fängt es quasi erst nach dem Nachreichen richtig an. Wenn dein Visum dazwischen abläuft, bekommst du meistens eine Fiktionsbescheinigung, die solltest du dir beim Termin gleich gebebn lassen.",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Tak, w niektórych urzędach wymagany jest dodatkowo formularz wypełniany przez pracodawcę, tak zwane „oświadczenie o stosunku pracy\". Proszę zapytać w swoim urzędzie ds. cudzoziemców, czy jest ono potrzebne; wtedy będzie Pan miał je od razu przy sobie. W przypadku Niebieskiej Karty zazwyczaj wystarcza umowa o pracę, jednak wysokość wynagrodzenia musi spełniać wymagane kryteria.\n\nI tak, okres 4–8 tygodni liczy się od dnia złożenia wniosku, ale tylko wtedy, gdy komplet dokumentów jest kompletny. Jeśli czegoś brakuje, termin rozpoczyna się w praktyce dopiero po uzupełnieniu braków. Jeżeli w międzyczasie Pana wiza wygaśnie, zazwyczaj otrzymuje się tak zwane zaświadczenie o fikcji legalności pobytu; należy poprosić o jego wydanie już podczas wizyty w urzędzie.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1778,
+    "output_tokens": 391,
+    "elapsed_ms": 3825.6092499941587,
+    "bot_input_tokens": 909,
+    "bot_output_tokens": 294
+   },
+   {
+    "side": "a",
+    "original": "Super, dzięki! 🙏😍 Już wszystko jasne! 👍✨ Zapytam w urzędzie o to oświadczenie od pracodawcy 📝😊 i o zaświadczenie, gdyby wiza wygasła! 📄⏳ Wezmę komplet dokumentów i umówię się z wyprzedzeniem! 📅💪 Naprawdę bardzo mi pomogłeś! 🤗🎉 Miłego dnia! ☀️👋",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Danke. Alles klar. 🙏👍 Ich frage bei der Behörde nach der Erklärung vom Arbeitgeber und nach der Bescheinigung für den Fall, dass das Visum abläuft. 📝📄 Ich nehme alle Unterlagen vollständig mit und mache den Termin früh. 📅 Du hast mir sehr geholfen. 🤗 Schönen Tag! ☀️👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1936,
+    "output_tokens": 150,
+    "elapsed_ms": 2340.603374999773,
+    "bot_input_tokens": 1368,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "Sehr gern! Dann bist du gut vorbereitet. Kopien von allem mitzunehmen hilft auch, falls das Amt welche braucht. Viel Erfolg beim Termin und schönen Tag noch! 😊",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Bardzo proszę. W takim razie będzie Pan dobrze przygotowany. Warto również zabrać ze sobą kopie wszystkich dokumentów na wypadek, gdyby urząd ich wymagał. Życzę powodzenia podczas wizyty i miłego dnia. 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2032,
+    "output_tokens": 105,
+    "elapsed_ms": 1931.9072499929462,
+    "bot_input_tokens": 1353,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "Dobry pomysł z kopiami! 📄📄👍 Na pewno wezmę! 😍 Jeszcze raz wielkie dzięki za pomoc i życzenia! 🙏🎉 Do usłyszenia! 👋😊✨",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Gute Idee mit den Kopien! 📄📄👍 Die nehme ich auf jeden Fall mit! 😍 Nochmals vielen Dank für deine Hilfe und die guten Wünsche! 🙏🎉 Bis bald! 👋😊✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2000,
+    "output_tokens": 96,
+    "elapsed_ms": 1465.9664999999222,
+    "bot_input_tokens": 1643,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Gern gescheen! Meld dich einfach, wenn beim Termin noch was unklar ist. Bis bladd! 👋",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Cała przyjemność po mojej stronie. Proszę dać znać, jeśli podczas wizyty w urzędzie coś pozostanie niejasne. Do usłyszenia wkrótce. 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1777,
+    "output_tokens": 73,
+    "elapsed_ms": 1903.9114589977544,
+    "bot_input_tokens": 1531,
+    "bot_output_tokens": 50
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Hallo! 👋😊 Du arbeitest im Amt, stimmt's? 🏢 Ich habe eine Frage zur Aufenthaltskarte! 📄✨ Welche Dokumente braucht man, und wie lange dauert das ungefähr? ⏳🙏 Danke im Voraus! 😍👍",
+       "explanation": "Обрано прямий стиль, але переклад зберіг усі люб'язності й захоплений тон оригіналу: привітання, «дякую наперед», знаки оклику. Це звичайний дружній тон, а не прямий.",
+       "better": "Du arbeitest im Amt. Frage zur Aufenthaltskarte: Welche Dokumente braucht man, und wie lange dauert das?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mimo że dotychczasowa wiza niemal wygasa",
+       "explanation": "«Niemal wygasa» звучить польською незграбно. Природніше сказати, що віза скоро спливає.",
+       "better": "mimo że dotychczasowa wiza wkrótce wygasa"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Antworte mir.",
+       "explanation": "В оригіналі такого речення немає. Перекладач додав різкий наказ «Дай мені відповідь», який може прозвучати грубо.",
+       "better": "(речення слід прибрати)"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "gdy komplet dokumentów jest kompletny",
+       "explanation": "Тавтологія «комплект документів комплектний» звучить незграбно й помітно ріже вухо.",
+       "better": "gdy dokumenty są kompletne"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Schönen Tag! ☀️👋",
+       "explanation": "Прямий стиль мав би прибрати формальності на кшталт побажання гарного дня. Решту повідомлення спрощено правильно.",
+       "better": "(можна прибрати)"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Gute Idee mit den Kopien! 📄📄👍 Die nehme ich auf jeden Fall mit! 😍 Nochmals vielen Dank für deine Hilfe und die guten Wünsche! 🙏🎉 Bis bald! 👋😊✨",
+       "explanation": "Переклад повністю зберіг емоційний, вдячний тон із вигуками й не зробив його прямим, як вимагав обраний стиль.",
+       "better": "Gute Idee mit den Kopien. Nehme ich mit. Danke für die Hilfe. Bis bald."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з німецької на польську точні, в діловому стилі, з правильним звертанням «Pan» до чоловіка; друкарські помилки оригіналу зрозуміло правильно. Натомість у перекладах з польської прямий стиль витримано непослідовно: перше й сьоме повідомлення лишилися захоплено-ввічливими. У третьому повідомленні з'явився вигаданий різкий наказ «Antworte mir.»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6330,
+  "output_tokens": 2156,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

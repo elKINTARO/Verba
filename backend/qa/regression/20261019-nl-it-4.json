@@ -1,0 +1,276 @@
+{
+ "key": "20261019-nl-it-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "ciao! allora x il permesso di soggiorno ti servono passaporto, 4 foto tessera, marca da bollo da 16€ e il contratto di lavoro o d'affitto, poi il kit postale va consegnato entro 8 giorni dall'ingresso se è la prima richiesta. lo sbaglio che fanno tutti è non tenere la ricevuta delle poste, senza quella nn dimostri niente se ti fermano. dimmi che tipo di permesso ti serve così ti dico meglio",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hoi! Voor je verblijfsvergunning heb je dit nodig: je paspoort, 4 pasfoto's, een belastingzegel van 16 euro en je arbeids- of huurcontract. Het postkit moet je binnen 8 dagen na aankomst inleveren als het je eerste aanvraag is. Wat iedereen fout doet, is het ontvangstbewijs van het postkantoor niet bewaren. Zonder dat bewijs kun je niks aantonen als je gecontroleerd wordt. Zeg maar welk soort vergunning je nodig hebt, dan kan ik je er meer over vertellen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1231,
+    "output_tokens": 218,
+    "elapsed_ms": 2539.727708994178,
+    "bot_input_tokens": 332,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "a",
+    "original": "Ah top, thanks man! Dat is al best duidelijk 🙌 Ik moet er eentje voor werk, dus ik denk met dat arbeidscontract. Moet ik nog iets extra's hebben, zoals een vertaling of zo? En hoe lang duurt het eigenlijk voordat ik 'm echt binnen heb, want ik snap dat die 8 dagen alleen voor het inleveren zijn?",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "La ringrazio, le informazioni sono già piuttosto chiare. Mi serve il permesso per motivi di lavoro, quindi presumo si tratti del caso con il contratto di lavoro. Occorre qualche documento aggiuntivo, ad esempio una traduzione? Inoltre vorrei sapere quanto tempo passi, in realtà, prima di ricevere effettivamente il permesso, dato che ho capito che gli 8 giorni riguardano soltanto la consegna della documentazione.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1448,
+    "output_tokens": 174,
+    "elapsed_ms": 2399.232291994849,
+    "bot_input_tokens": 523,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "ok x lavoro allora ti serve anche il contratto di soggiorno firmato allo sportello unico, e se il contratto è in un'altra lingua sì traduzione in italiano. poi codice fiscale e passaporto in copia completa di tutte le pagine\n\nx i tempi sulla carta sono 60 gg ma nella pratica di solito 3-6 mesi dipende dalla questura, nel frattempo la ricevuta delle poste vale come permesso provvisorio quindi non perderla, poi ti chiamano x le impronte e dopo aspetti la tessera",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Oké, voor werk heb je ook het verblijfscontract nodig, ondertekend bij het Sportello Unico (het loket voor immigratie). Als je arbeidscontract in een andere taal is, heb je ook een Italiaanse vertaling nodig. Verder heb je een codice fiscale (Italiaans belastingnummer) nodig en een kopie van je paspoort met alle pagina's erin.\n\nQua tijd: op papier is het 60 dagen, maar in de praktijk meestal 3 tot 6 maanden, afhankelijk van de questura (de lokale politiebureau-afdeling die de vergunningen afhandelt). Ondertussen geldt het ontvangstbewijs van het postkantoor als voorlopige vergunning, dus raak dat niet kwijt. Daarna word je gebeld voor je vingerafdrukken en dan wacht je op de pas zelf.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1869,
+    "output_tokens": 308,
+    "elapsed_ms": 3102.211624995107,
+    "bot_input_tokens": 681,
+    "bot_output_tokens": 195
+   },
+   {
+    "side": "a",
+    "original": "Oké top, dat helpt echt! 🙏 Dus 3 tot 6 maanden in de praktijk, jeetje, dat is lang. Even checken: die codice fiscale, die kan ik zelf aanvragen of moet dat via m'n werkgever? En moet die vertaling van zo'n beëdigde vertaler zijn, of kan een gewone vertaling ook?",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "La ringrazio, queste informazioni sono davvero utili. Quindi in pratica occorrono da tre a sei mesi, un periodo piuttosto lungo. Vorrei verificare un ultimo punto: il codice fiscale posso richiederlo personalmente oppure deve essere richiesto tramite il mio datore di lavoro? Inoltre, la traduzione deve essere effettuata da un traduttore giurato oppure è sufficiente una traduzione ordinaria?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1959,
+    "output_tokens": 165,
+    "elapsed_ms": 2255.734125006711,
+    "bot_input_tokens": 978,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "il codice fiscale lo chiedi tu all'agenzia delle entrate col passaporto e il visto, gratis e lo fanno subito, il datore nn serve. la traduzione di solito basta quella semplice ma meglio se asseverata cioè giurata in tribunale, alcuni uffici la pretendono e così nn rischi di rifare tutto. chiedi allo sportello unico prima cosa vogliono",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Je codice fiscale vraag je zelf aan bij de Agenzia delle Entrate (de Italiaanse belastingdienst), met je paspoort en visum. Het is gratis en ze regelen het meteen, dus je werkgever hoeft er niks voor te doen. Een gewone vertaling is meestal genoeg, maar een beëdigde vertaling (die onder ede is bekrachtigd bij de rechtbank) is beter, want sommige kantoren eisen die en dan hoef je niet alles opnieuw te doen. Vraag eerst even bij het Sportello Unico wat ze willen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2471,
+    "output_tokens": 209,
+    "elapsed_ms": 2388.3642500150017,
+    "bot_input_tokens": 1041,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "a",
+    "original": "Top, duidelijk man! 🙌 Dan bel ik eerst even het Sportello Unico over die vertaling, scheelt gedoe achteraf. Dankjewel voor al je tips, echt chill dat je zo meedenkt 🙏",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "La ringrazio, è tutto chiaro. Contatterò quindi per prima cosa lo Sportello Unico per chiedere informazioni sulla traduzione, in modo da evitare complicazioni in seguito. La ringrazio molto per tutti i suoi consigli e per la disponibilità con cui mi ha seguito.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2377,
+    "output_tokens": 113,
+    "elapsed_ms": 1747.8161669860128,
+    "bot_input_tokens": 1319,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "figurati, in bocca al lupo x tutto! se hai dubbi scrivimi pure e ricorda di tenere sempre la ricevuta delle poste",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Graag gedaan, succes met alles! Stuur gerust een berichtje als je vragen hebt, en hou die ontvangstbewijs van het postkantoor goed bij.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2434,
+    "output_tokens": 62,
+    "elapsed_ms": 1062.7499999827705,
+    "bot_input_tokens": 1296,
+    "bot_output_tokens": 59
+   },
+   {
+    "side": "a",
+    "original": "Doe ik, thx man! 😎 Dat ontvangstbewijs leg ik meteen in een mapje, no stress. Laat ik je weten hoe het gaat, tot snel! 🙌",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Così farò, la ringrazio. Riporrò subito la ricevuta in una cartellina, senza alcuna preoccupazione. La terrò aggiornata sugli sviluppi. A presto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2115,
+    "output_tokens": 69,
+    "elapsed_ms": 2549.1589170123916,
+    "bot_input_tokens": 1468,
+    "bot_output_tokens": 74
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Het postkit",
+       "explanation": "Слово «kit» у нідерландській чоловічого/спільного роду, тож «het postkit» звучить неприродно.",
+       "better": "De postkit"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "quanto tempo passi, in realtà, prima di ricevere effettivamente il permesso",
+       "explanation": "«In realtà» та «effettivamente» в одному реченні дублюють одне одного, і фраза звучить громіздко.",
+       "better": "quanto tempo occorra effettivamente per ricevere il permesso"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Vorrei verificare un ultimo punto:",
+       "explanation": "У перекладі додано «останнє питання», хоча далі йдуть два питання, а в оригіналі просто «перевірю».",
+       "better": "Vorrei verificare alcuni punti:"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "La ringrazio molto per tutti i suoi consigli",
+       "explanation": "«La ringrazio» повторюється двічі в короткому повідомленні, тому текст звучить одноманітно.",
+       "better": "Grazie ancora per tutti i suoi consigli"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "hou die ontvangstbewijs",
+       "explanation": "«Ontvangstbewijs» середнього роду, тому має бути «dat», а не «die». Це помітна граматична помилка.",
+       "better": "hou dat ontvangstbewijs altijd goed bij"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "hou die ontvangstbewijs van het postkantoor goed bij",
+       "explanation": "Пропущено «завжди» (sempre) з оригіналу.",
+       "better": "hou dat ontvangstbewijs van het postkantoor altijd goed bij"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "senza alcuna preoccupazione",
+       "explanation": "Дослівно передане «no stress» звучить у діловому листі дивно.",
+       "better": "così non avrò problemi"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад точно передає всі документи, строки й поради, а пояснення італійських термінів у дужках корисні для нідерландського читача. Діловий стиль для A витримано послідовно, хоча подекуди фрази громіздкі й містять повтори. Є дрібні граматичні помилки з родом у нідерландських репліках (het postkit, die ontvangstbewijs)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5878,
+  "output_tokens": 1952,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,268 @@
+{
+ "key": "20261009-pl-es-2",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Oye, que me acabo de acordar de que el finde se acerca y yo sin un solo plan, bueno, miento, tenía uno que era quedarme en el sofá en modo croqueta hasta el lunes, pero me da que tú vas a venir a arruinármelo con alguna idea rara, ¿a que sí? Dime qué se te ha ocurrido, pero ojo, que si no hay comida buena de por medio ni me muevo, que ya sabes cómo me pongo.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Słuchaj, właśnie sobie przypomniałem, że zbliża się weekend, a ja nie mam ani jednego planu, no dobra, kłamię, miałem jeden: wylegiwać się na kanapie jak kluska aż do poniedziałku, ale coś mi mówi, że ty zaraz przyjdziesz mi to zepsuć jakimś dziwnym pomysłem, no nie? Mów, co ci strzeliło do głowy, ale uwaga, bo jak nie będzie w tym porządnego jedzenia, to się nawet nie ruszę, przecież wiesz, jaki wtedy jestem.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 925,
+    "output_tokens": 220,
+    "elapsed_ms": 2838.3752910012845,
+    "bot_input_tokens": 311,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "Haha znasz mnie za dobrze! No wiec tak: morze. Tak, MORZE, w ten weekend, ja prowadze a ty tylko siedzisz i jesz 😄 Smazona ryba, gofry, frytki z solą i ten zapach w powietrzu, no kto by sie oparł? Kanapa nigdzie ci nie ucieknie, obiecuje.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "¡Jaja, me conoces demasiado bien! Pues mira, la idea es esta: el mar. Sí, el MAR, este fin de semana; yo conduzco y tú solo te sientas y comes 😄 Pescado frito, gofres, patatas fritas con sal y ese olorcillo en el aire, ¿quién se resistiría? El sofá no se te va a escapar a ninguna parte, te lo prometo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1351,
+    "output_tokens": 146,
+    "elapsed_ms": 2070.6379170005675,
+    "bot_input_tokens": 596,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "b",
+    "original": "Ay, pero qué lista eres, me has metido el pescado frito por delante como quien tira una galleta a un perro, y yo aquí babeando como un tonto, que además ahora no puedo dejar de pensar en esas patatas con sal, aunque ojo, que el gofre a media tarde me parece un poco sospechoso, ¿es de esos con nata y fresas o de los tristes con azúcar glas que parecen una pizarra? Porque si es lo primero, me convences, pero si encima conduces tú, ya me parece directamente un chollo, ¿y a qué hora sería, que yo en modo croqueta me levanto tarde?",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Ojej, ale jesteś sprytna, podsunęłaś mi tę smażoną rybę pod nos jak psu ciastko, a ja tu ślinię się jak głupek, no i teraz nie mogę przestać myśleć o tych frytkach z solą. Ale uwaga, gofr w środku popołudnia wydaje mi się trochę podejrzany, to jeden z tych z bitą śmietaną i truskawkami czy raczej z tych smutnych z cukrem pudrem, co wyglądają jak tablica? Bo jeśli to pierwsze, przekonałaś mnie, a skoro jeszcze ty prowadzisz, to już w ogóle super okazja. A o której godzinie by to było, bo ja w trybie kanapowego leniucha wstaję późno?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1341,
+    "output_tokens": 273,
+    "elapsed_ms": 3339.123500001733,
+    "bot_input_tokens": 621,
+    "bot_output_tokens": 217
+   },
+   {
+    "side": "a",
+    "original": "Haha, tylko ten z bitą śmietaną i trusakwkami, inaczej nie wjezdzam na parking 😄 Smutne gofry z cukrem pudrem zostaw dla turystów. A godzina? Dla ciebie leniucha wyjzad o 10, bedziesz miał czas na kawe i wstanie z kanapy. Na miejscu bedziemy koło pory obiadu, wiec ryba przed goflem, wszystko po kolei.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Jaja, solo el de nata montada y fresas, que si no ni aparco 😄 Los gofres tristes con azúcar glas déjaselos a los turistas. ¿Y la hora? Para ti, que eres un perezoso, saldríamos a las 10, así tendrás tiempo de tomarte un café y levantarte del sofá. Llegaremos a la hora de comer, así que primero el pescado y luego el gofre, todo por orden.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1735,
+    "output_tokens": 153,
+    "elapsed_ms": 2247.7889159999904,
+    "bot_input_tokens": 1004,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "b",
+    "original": "Vale, vale, que me has ganado, a las 10 ya es una hora que casi respeto, aunque ojo, que \"casi\" es la palabra clave, que como me pase el café por la cara y siga dormido me tendrás que sacar del sofá tú en plan grúa, pero bueno, pescado frito primero y gofre con nata y fresas después, que eso es orden y es lo que hace falta en esta vida. Cuenta conmigo, y si de paso encontramos unas patatas con sal de las buenas en el chiringuito, ya me caso contigo directamente.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Dobra, dobra, wygrałaś, 10 to już godzina, którą prawie szanuję, ale uwaga, \"prawie\" to tu słowo klucz, bo jak wyleję sobie kawę na twarz i dalej będę spał, to będziesz musiała wyciągnąć mnie z kanapy sama, niczym dźwig. No ale dobra, najpierw smażona ryba, a potem gofr z bitą śmietaną i truskawkami, bo to jest porządek i właśnie tego potrzeba w tym życiu. Licz na mnie, a jak przy okazji znajdziemy w jakiejś budce nad morzem porządne frytki z solą, to od razu się z tobą żenię.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1694,
+    "output_tokens": 245,
+    "elapsed_ms": 3001.6968339987216,
+    "bot_input_tokens": 991,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "a",
+    "original": "Haha umowa stoi! Ale z tym zenieniem to uwazaj, bo ja zapamietuje takie obietnice 😄 W sobote o 10 stoje pod twoim blokiem, jak nie otworze drzwi to dzwonie az wstaniesz. Wez tylko bluze, bo nad morzem zawsze wieje, i jakies okulary przeciwsloneczne.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Jaja, ¡trato hecho! Pero con eso de casarte ten cuidado, que yo me acuerdo de estas promesas 😄 El sábado a las 10 estaré en tu portal, y si no me abres, te llamaré hasta que te levantes. Eso sí, ¿podrías traerte una sudadera, por favor? Es que en la playa siempre sopla el viento, y unas gafas de sol también.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2067,
+    "output_tokens": 144,
+    "elapsed_ms": 1945.7533340028021,
+    "bot_input_tokens": 1412,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Jajaja, anotado lo del casamiento, ya me veo en el juzgado con la boca llena de patatas y tú de testigo contigo misma, bueno, qué lío, el caso es que sudadera y gafas de sol llevo, que además tengo una sudadera gris horrorosa que me da un aire de náufrago elegante, y si me llamas mil veces te cojo a la décima, que a la primera me hago el muerto, pero tranqui que a las 10 estaré abajo, con cara de zombi pero abajo. Nos vemos el sábado, pues, y tú guárdame sitio para ese gofre.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Hahaha, zapisane z tym ślubem, już widzę siebie w urzędzie z buzią pełną frytek, a ty świadkiem samej siebie, no, ale się porobiło. W każdym razie bluzę i okulary przeciwsłoneczne wezmę, mam nawet okropną szarą bluzę, przez którą wyglądam jak elegancki rozbitek, a jak będziesz do mnie dzwonić tysiąc razy, odbiorę za dziesiątym, bo za pierwszym udaję trupa, ale spokojnie, o 10 będę na dole, z miną zombie, ale będę. To widzimy się w sobotę, a ty zachowaj mi miejsce na tego gofra.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1872,
+    "output_tokens": 249,
+    "elapsed_ms": 2976.3585420005256,
+    "bot_input_tokens": 1327,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "a",
+    "original": "Super, to jestesm umowione! Gofr z truskwkami zarezerwowany, a ty tylko nie zapomnij tej szarej bluzy rozbitka 😄 W sobote o 10 pod blokiem, zombie czy nie. Do zobaczenia nad morzem!",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "¡Genial, entonces quedamos! El gofre con fresas queda reservado, y tú, por favor, no te olvides de esa sudadera gris de náufrago 😄 El sábado a las 10 abajo, en tu portal, con cara de zombi o sin ella. ¡Nos vemos en el mar!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2069,
+    "output_tokens": 107,
+    "elapsed_ms": 1769.2309580015717,
+    "bot_input_tokens": 1799,
+    "bot_output_tokens": 104
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "wylegiwać się na kanapie jak kluska",
+       "explanation": "«Modo croqueta» — це жартівливий образ людини, що валяється на дивані. «Jak kluska» (як галушка) звучить польською дивно; природніше сказати «leżeć plackiem».",
+       "better": "leżeć plackiem na kanapie"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Para ti, que eres un perezoso",
+       "explanation": "У м'якому стилі дружнє «leniuch» варто передати лагідніше. «Que eres un perezoso» звучить як пряма характеристика.",
+       "better": "Para ti, dormilón"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Llegaremos a la hora de comer",
+       "explanation": "Загубилося «приблизно» (koło): авторка обіцяла приїхати десь до обіду, а не точно в цей час.",
+       "better": "Llegaremos más o menos a la hora de comer"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "jak wyleję sobie kawę na twarz",
+       "explanation": "Іспанською сказано, що кава «пройде повз» і не розбудить. У перекладі вийшло, що він виллє каву собі на обличчя, а це інший, дивний образ.",
+       "better": "jak kawa nic nie da"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Es que en la playa siempre sopla el viento, y unas gafas de sol también.",
+       "explanation": "Окуляри прикріплено в кінці речення про вітер, тому фраза звучить незграбно.",
+       "better": "¿podrías traerte una sudadera y unas gafas de sol, por favor? Es que en la playa siempre sopla el viento."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "¡Nos vemos en el mar!",
+       "explanation": "«Nad morzem» означає «на морі, на узбережжі», а «en el mar» буквально означає «у морі».",
+       "better": "¡Nos vemos en la playa!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий і точний: жарти, образи та дружній тон передано добре, а м'який стиль для A витримано через ввічливі прохання. Є кілька неточностей: дивна «kluska» на місці «croqueta», хибно зрозумілий вислів про каву в репліці 5 і незграбна будова речення в репліці 6."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6513,
+  "output_tokens": 2222,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

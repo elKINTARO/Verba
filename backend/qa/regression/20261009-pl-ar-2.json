@@ -1,0 +1,281 @@
+{
+ "key": "20261009-pl-ar-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "شوف يا جاري، أنا سمعت إنك اشتكيت من الصوت أمس، وبصراحة كنت ناوي أمر عليك أشرح بس الوقت فاتني، المهم إنها كانت حفلة عيد ميلاد بنتي الصغيرة، يعني مرة في السنة، وبعدين لو نحكي عن الإزعاج فأنت نفسك كل ليلة تقريباً تشغّل التلفزيون بصوت عالي أو تجرّ الكراسي فوق راسنا، وما قلنا شي!",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Słuchaj, sąsiadko, słyszałem, że wczoraj skarżyłaś się na hałas. Miałem do ciebie zajść i wytłumaczyć, ale zabrakło mi czasu. Chodzi o to, że to były urodziny mojej małej córki, raz w roku. A skoro mowa o hałasie, ty sama prawie co wieczór włączasz telewizor na full albo przesuwasz krzesła nad naszymi głowami, i nic nie mówiliśmy!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1126,
+    "output_tokens": 175,
+    "elapsed_ms": 2453.8089170018793,
+    "bot_input_tokens": 311,
+    "bot_output_tokens": 198
+   },
+   {
+    "side": "a",
+    "original": "Ojej, sąsiedzie, no to urodziny córeczki to całkiem co innego, to ja rozumiem, raz w roku się należy! Gwoli ścisłości, ja ni mam nic przeciwko jednej imprezie. Ale za te krzesła i telewizor to przepraszam, szczerze, nie wiedziałam, że tak słychać, to sie postaram pilnować. Może się tak dogadamy po sąsiedzku, że po dwudziestej drugiej jedno i drugie zachowuje ciszę? Co wy na to?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "يا إلهي يا جاري، حفلة عيد ميلاد ابنتك الصغيرة أمر مختلف تماماً، أنا أتفهّم ذلك، فمرة في السنة من حقكم! وللتوضيح، ليس عندي أي مانع من حفلة واحدة. أما بخصوص الكراسي والتلفزيون، فأنا آسفة فعلاً، لم أكن أعلم أن الصوت يُسمع بهذا الشكل، وسأحاول الانتباه من الآن. ما رأيكم أن نتفق كجيران على أن نلتزم الهدوء بعد العاشرة مساءً، أنا وأنتم؟ ما رأيكم؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 248,
+    "elapsed_ms": 3288.974540999334,
+    "bot_input_tokens": 500,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "b",
+    "original": "والله كلامك طيب يا جارتي، وأنا ما كنت أتوقع تردّين بهالهدوء، يعني توقعت نتخانق وكذا، بس الحمد لله إنك متفهمة، وأكيد العاشرة مناسبة لي، يعني إحنا عندنا الأولاد ينامون بدري أصلاً وما نحب الضجة بعد هالوقت، بس لو صار شي استثنائي مثل عيد ميلاد ثاني أو ضيوف فجأة، أنبّهك قبلها بيوم وبنتفاهم، اتفقنا؟",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Mówisz do rzeczy, sąsiadko. Nie spodziewałem się, że odpowiesz tak spokojnie. Myślałem, że się pokłócimy. Dobrze, że rozumiesz. Dziesiąta mi pasuje. Nasze dzieci i tak kładą się wcześnie, a po tej godzinie hałas nam nie odpowiada. Jeśli zdarzy się coś wyjątkowego, na przykład kolejne urodziny albo nagle goście, uprzedzę cię dzień wcześniej i się dogadamy. Umowa?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1593,
+    "output_tokens": 202,
+    "elapsed_ms": 2549.220916997001,
+    "bot_input_tokens": 757,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "a",
+    "original": "Umowa, sąsiedzie! Jak mnie uprzedzicie, to ja żech się nie będę czepiać, w razie czego sama też dam znać, jakbym kiedyś gości miała. A jakby co było nie tak, to pukajcie śmiało, bez żadnych fochów, my się przecie znamy. Pozdrówcie córeczkę ode mnie i spóźnione sto lat dla niej!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "اتفقنا يا جاري! إذا نبّهتني قبلها فلن أعترض، وأنا كذلك سأخبرك إن جاءني ضيوف يوماً ما. وإن حدث شيء لا يعجبك، فاطرق بابي بلا حرج ولا زعل، فنحن نعرف بعضنا جيداً. سلّم لي على الصغيرة، وكل عام وهي بخير، وأعتذر عن تأخري في تهنئتها!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2005,
+    "output_tokens": 169,
+    "elapsed_ms": 2421.181000005163,
+    "bot_input_tokens": 894,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "b",
+    "original": "الله يسلمك يا جارتي، ويبارك فيك، والله إنك طلعتِ أطيب مما كنت أتخيل، وبصراحة أنا كمان كنت أفكر أطرق بابك قبل لا أقرأ رسالتك، بس تعرفين، الدنيا وزحمتها والشغل وكذا، المهم بوصّل سلامك للصغيرة وبتفرح، وإذا تحبين تعالي مرة نشرب قهوة عندنا وتشوفينها، اتفقنا وما في زعل أبداً!",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dziękuję, sąsiadko. Okazałaś się milsza, niż myślałem. Sam też chciałem do ciebie zapukać, zanim przeczytałem twoją wiadomość, ale wiesz, jak jest: gonitwa, praca i tak dalej. Przekażę twoje pozdrowienia małej, ucieszy się. Wpadnij kiedyś na kawę, zobaczysz ją. Umowa stoi, żadnych pretensji.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1938,
+    "output_tokens": 164,
+    "elapsed_ms": 2284.8739999972167,
+    "bot_input_tokens": 1139,
+    "bot_output_tokens": 202
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję wam bardzo, sąsiedzie, to miłe! Na kawę to chętnie wpadnę, jak się tylko wyrobię z robotą, może w sobotę po obiedzie? A umowa stoi, żadnych pretensji, już się nie ma co gryźć. Dobrej nocki wam życzę i buziaczki dla małej!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "شكرًا جزيلًا يا جاري، كلامك لطيف! سآتي لشرب القهوة بكل سرور بمجرد أن أنتهي من عملي، ربما يوم السبت بعد الغداء؟ والاتفاق قائم، ولا عتب بيننا، لا داعي لأن نتخاصم بعد اليوم. أتمنى لكم ليلة سعيدة، وقبلات للصغيرة!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2321,
+    "output_tokens": 155,
+    "elapsed_ms": 2565.228624996962,
+    "bot_input_tokens": 1203,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "يا هلا والله يا جارتي، السبت بعد الغداء ممتاز، يعني أنا غالباً بكون في البيت إلا إذا طلعت أجيب شي من السوبرماركت أو أمرّ على أمي، بس حتى لو طلعت برجع بسرعة وأخلي أم البنات تجهّز القهوة والحلويات، وبوصّل قبلاتك للصغيرة، ليلة سعيدة لك وللأهل، ونورتينا مقدماً!",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Sobota po obiedzie pasuje. Zwykle jestem w domu, chyba że wyjdę do supermarketu albo wpadnę do matki. Nawet jak wyjdę, wrócę szybko. Żona przygotuje kawę i słodycze. Przekażę Pani buziaki małej. Dobrej nocy dla Pani i rodziny. Zapraszam z góry.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2036,
+    "output_tokens": 136,
+    "elapsed_ms": 2147.93470800214,
+    "bot_input_tokens": 1492,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję pięknie, to w sobotę do was zajrzę, jak się zmówiliśmy! Przyniosę jakieś ciasto, niech żona sie nie męczy sama. Do zobaczenia i dobrej nocki wszystkim, sąsiedzie!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "شكرًا جزيلًا، إذن سأمرّ عليكم يوم السبت كما اتفقنا! سأحضر معي كعكة، فلا داعي لأن تتعب زوجتك وحدها. إلى اللقاء، وليلة سعيدة للجميع يا جاري!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2208,
+    "output_tokens": 105,
+    "elapsed_ms": 2120.425749999413,
+    "bot_input_tokens": 1465,
+    "bot_output_tokens": 102
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "na full",
+       "explanation": "В оригіналі просто «голосно»; молодіжний сленг «na full» додає розмовності, якої в джерелі немає і яку прямий стиль не вимагає.",
+       "better": "bardzo głośno"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "przesuwasz krzesła",
+       "explanation": "В оригіналі стільці «тягають» із шумом; «szurasz» точніше передає галас, ніж нейтральне «przesuwasz».",
+       "better": "szurasz krzesłami"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ما رأيكم أن نتفق كجيران على أن نلتزم الهدوء بعد العاشرة مساءً، أنا وأنتم؟ ما رأيكم؟",
+       "explanation": "Два однакові «ما رأيكم» поспіль звучать по-арабськи незграбно й надто повторювано.",
+       "better": "فلنتفق كجيران على أن نلتزم الهدوء بعد العاشرة مساءً، نحن وأنتم. ما رأيكم؟"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Mówisz do rzeczy, sąsiadko.",
+       "explanation": "В оригіналі «твої слова добрі/приємні», а не «ти говориш слушно»; відтінок теплоти трохи зміщено.",
+       "better": "Miło to słyszeć, sąsiadko."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "nagle goście",
+       "explanation": "Польською так не кажуть; природніше «несподівані гості».",
+       "better": "niespodziewani goście"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Przekażę Pani buziaki małej. Dobrej nocy dla Pani i rodziny.",
+       "explanation": "Раптом з'являється офіційне «Pani», хоча весь діалог ішов на «ти»; це звучить холодно й непослідовно, а прямий стиль не вимагає офіційності.",
+       "better": "Przekażę małej buziaki. Dobrej nocy tobie i rodzinie."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zapraszam z góry.",
+       "explanation": "Арабське «ти вже заздалегідь прикрасила наш дім» передано дивною калькою, яка польською майже нічого не означає.",
+       "better": "Już się cieszymy na twoją wizytę."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "wpadnę do matki",
+       "explanation": "«Matki» звучить сухо й відсторонено; про власну маму в побуті кажуть «do mamy».",
+       "better": "wpadnę do mamy"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: зміст, числа (22:00, субота) і рід співрозмовників передано правильно, арабська — чиста стандартна, прямий стиль у польських репліках витримано. Слабкі місця — дрібні кальки й незграбності («nagle goście», «Zapraszam z góry») та раптовий перехід на офіційне «Pani» в сьомій репліці, що порушує тон розмови."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6250,
+  "output_tokens": 2593,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

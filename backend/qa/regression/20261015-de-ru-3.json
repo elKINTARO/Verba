@@ -1,0 +1,326 @@
+{
+ "key": "20261015-de-ru-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "de",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hallo, ich bin wegen der stelle bei ihnen im kontakt und wollte kurz den interviewtermin klären, hätten sie diese woche noch zeit? außerdem wüsste ich gern vorab wie die gehaltsspanne aussieht und ob remote arbeit möglich ist",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! Я обращаюсь к вам по поводу вакансии и хотел бы ненадолго уточнить, когда может пройти собеседование. Не могли бы вы сказать, найдётся ли у вас время на этой неделе? Кроме того, если вас не затруднит, мне бы хотелось заранее узнать, какова зарплатная вилка и возможна ли удалённая работа. Заранее благодарю!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1240,
+    "output_tokens": 147,
+    "elapsed_ms": 2205.693958007032,
+    "bot_input_tokens": 329,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "Здрасьте! Да, на неделе окно найдём, в четверг после обеда или в пятницу с утра могу. Только скажите сперва, какой у вас опыт по этой части и сколько лет в профессии? А про вилку и удалёнку на собеседовании расскажу, там всё и обсудим, не по переписке.",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Guten Tag! Ja, im Laufe der Woche lässt sich ein Termin finden: Ich hätte am Donnerstagnachmittag oder am Freitagvormittag Zeit. Zuvor würde ich jedoch gern erfahren, über welche Erfahrung Sie in diesem Bereich verfügen und wie viele Jahre Sie bereits im Beruf tätig sind. Zur Gehaltsspanne und zur Möglichkeit des Remote-Arbeitens werde ich im Vorstellungsgespräch Auskunft geben; wir können beides dann gemeinsam besprechen, nicht schriftlich.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1324,
+    "output_tokens": 223,
+    "elapsed_ms": 2762.0245840080315,
+    "bot_input_tokens": 453,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "a",
+    "original": "okay donnerstag nachmittag passt mir gut, so ab 14 uhr wäre top. zu meiner erfahrung: hab ca 5 jahre im bereich gearbeitet, zuletzt als projektkoordinator. kann ich die gehaltsspanne trotzdem grob vorab wissen? wär einfach wichtig um zu sehen ob sich das für uns beide lohnt und dann nicht zeit verschwendet wird, und remote wenigstens ja oder nein",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Хорошо, четверг во второй половине дня мне подходит, было бы отлично примерно с 14:00. Что касается моего опыта: я проработал в этой сфере около пяти лет, последняя должность — координатор проектов. Не могли бы вы всё же хотя бы примерно назвать зарплатную вилку заранее? Мне просто важно понять, подходит ли это нам обоим, чтобы потом не тратить впустую время. И по удалённой работе, если можно, хотя бы «да» или «нет». Заранее благодарю!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1748,
+    "output_tokens": 185,
+    "elapsed_ms": 2647.6201659970684,
+    "bot_input_tokens": 656,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "b",
+    "original": "Ну, в два часа в четверг — добро, запишу вас. Давайте на 14:30, мне так сподручнее, а то до того совещание тянется.\n\nВилку по телефону называть не стану, не в моих правилах, а вот по удалёнке скажу: гибрид у нас, два дня из дома, остальное в офисе. А вы что координировали-то, какие проекты, много народу в подчинении было?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Gut, Donnerstag um 14 Uhr, dann trage ich Sie ein. Ich möchte den Termin allerdings gern auf 14:30 Uhr legen, da das Meeting davor erfahrungsgemäß länger dauert.\n\nDie Gehaltsspanne nenne ich telefonisch grundsätzlich nicht; das entspricht nicht meiner Vorgehensweise. Zur Frage des Remote-Arbeitens kann ich Ihnen jedoch bereits jetzt Auskunft geben: Wir arbeiten hybrid, also zwei Tage im Homeoffice und die übrige Zeit im Büro. Darf ich fragen, was Sie konkret koordiniert haben, um welche Projekte es sich handelte und wie viele Personen Ihnen unterstellt waren?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1868,
+    "output_tokens": 284,
+    "elapsed_ms": 2838.9109170093434,
+    "bot_input_tokens": 749,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "14:30 passt, alles gut. hybrid mit 2 tagen homeoffice ist ok für mich, danke fürs klare ja\n\nzu den projekten: meist it-rollouts und interne prozessumstellungen, so 3-4 gleichzeitig, budget bis ca 200k. unterstellt war mir niemand direkt, eher fachlich koordiniert mit teams von 6-8 leuten\n\ndas mit der gehaltsspanne versteh ich nicht ganz, es ist ja kein telefonat sondern chat, und ich frag nur grob die größenordnung. ohne die kann ich schlecht einschätzen ob das interview sinn macht",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "14:30 мне подходит, всё в порядке. Гибрид с двумя днями удалённой работы меня устраивает, спасибо за чёткий ответ.\n\nЧто касается проектов: в основном это внедрение ИТ-систем и перестройка внутренних процессов, примерно 3–4 проекта одновременно, бюджет до 200 тысяч. Прямых подчинённых у меня не было, скорее я координировал работу команд по профессиональной линии, в командах было по 6–8 человек.\n\nНасчёт зарплатной вилки я не совсем понимаю: ведь это не телефонный разговор, а переписка, и я прошу назвать лишь примерный порядок суммы. Без этого мне трудно оценить, имеет ли смысл собеседование. Не могли бы вы всё же подсказать хотя бы ориентир?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2312,
+    "output_tokens": 284,
+    "elapsed_ms": 2891.0553750029067,
+    "bot_input_tokens": 1108,
+    "bot_output_tokens": 224
+   },
+   {
+    "side": "b",
+    "original": "Ишь ты, и правда не телефон, переписка, тут вы меня подловили! Ну ладно, скажу так: на руки выходит где-то от 90 до 110, смотря по тому, что вы покажете. Точнее уже на собеседовании.\n\nОпыт у вас годный, мне подходит. Значит, в четверг в 14:30 ждём вас, адрес и пропуск я вам скину накануне. Добро?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Sie haben recht, es handelt sich nicht um ein Telefonat, sondern um einen Chat; das war ein berechtigter Einwand. Ich nenne Ihnen daher eine grobe Größenordnung: Das Nettogehalt liegt bei etwa 90 bis 110, je nachdem, was Sie im Gespräch vorweisen können. Genauere Angaben folgen im Vorstellungsgespräch.\n\nIhre Erfahrung passt gut zu der Position. Wir erwarten Sie daher am Donnerstag um 14:30 Uhr. Die Adresse und die Zutrittsberechtigung sende ich Ihnen am Vortag zu. Ist das für Sie in Ordnung?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2544,
+    "output_tokens": 251,
+    "elapsed_ms": 2569.313707994297,
+    "bot_input_tokens": 1172,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "klingt gut, donnerstag 14:30 passt und adresse am vortag ist ok\n\nkurze rückfrage zur gehaltsspanne: 90 bis 110 was genau, tausend im jahr oder im monat, und netto oder brutto? netto im jahr wäre bei 90-110 ja eher ungewöhnlich, will nur sicher gehen dass ich das richtig verstehe",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Отлично, четверг в 14:30 мне подходит, и адрес накануне тоже устраивает.\n\nХотел бы коротко уточнить по зарплатной вилке: 90–110 — это что именно, тысячи в год или в месяц, и на руки или до вычета налогов? Если речь о сумме на руки за год, то при 90–110 это было бы довольно необычно, поэтому хочу просто убедиться, что правильно вас понял.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2627,
+    "output_tokens": 152,
+    "elapsed_ms": 2488.5374170116847,
+    "bot_input_tokens": 1583,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Да что вы, какой там год! Тысяч рублей в месяц, и именно на руки, чистыми. Годовая-то сумма была бы курам на смех, ясное дело.\n\nЗначит, договорились: в четверг в 14:30, адрес и пропуск накануне скину. Добро?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Aber nein, es handelt sich selbstverständlich nicht um einen Jahresbetrag. Gemeint sind tausend Rubel pro Monat, und zwar netto, also der Auszahlungsbetrag. Eine Jahressumme in dieser Höhe wäre offensichtlich unrealistisch.\n\nWir haben uns somit auf Donnerstag, 14:30 Uhr, verständigt. Die Adresse und die Zutrittsberechtigung sende ich Ihnen am Vortag zu. Ist das in Ordnung?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2596,
+    "output_tokens": 191,
+    "elapsed_ms": 2023.9087920053862,
+    "bot_input_tokens": 1469,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "a",
+    "original": "ah rubel, okay das hab ich nicht erwartet, also 90-110 tausend rubel netto im monat, hab ich das richtig? dann ist die firma wohl in russland, hatte ich so nicht auf dem schirm\n\ntermin donnerstag 14:30 ist soweit ok, aber ich muss kurz überlegen ob das für mich passt und melde mich dann bis morgen zur bestätigung, ist das ok",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "А, рубли, вот этого я не ожидал. Значит, 90–110 тысяч рублей на руки в месяц, я правильно понял? Тогда компания, видимо, находится в России, я этого не учитывал.\n\nВ целом четверг в 14:30 мне подходит, но мне нужно немного подумать, устраивает ли меня это, и я дам вам знать до завтра, чтобы подтвердить. Если можно, пожалуйста.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2565,
+    "output_tokens": 151,
+    "elapsed_ms": 2337.0889999932842,
+    "bot_input_tokens": 1910,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "Да, всё верно: от 90 до 110 тысяч рублей в месяц на руки, и компания у нас в России. Странно, что вы этого не учли, вакансия-то у нас по-русски висела.\n\nНу подумайте, дело хозяйское. Только до завтра до обеда дайте знать, а то у меня и другие кандидаты на очередь стоят. Четверг в 14:30 пока за вами придержу.",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Ja, das ist korrekt: Das Gehalt beträgt 90 bis 110 Tausend Rubel netto pro Monat, und unser Unternehmen hat seinen Sitz in Russland. Ich wundere mich ein wenig, dass Sie das nicht berücksichtigt haben, denn die Stellenanzeige war auf Russisch veröffentlicht.\n\nNehmen Sie sich gern Zeit für Ihre Überlegung; die Entscheidung liegt bei Ihnen. Ich bitte Sie lediglich, mir bis morgen Mittag Bescheid zu geben, da weitere Kandidaten auf der Warteliste stehen. Den Termin am Donnerstag um 14:30 Uhr halte ich vorerst für Sie frei.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2481,
+    "output_tokens": 271,
+    "elapsed_ms": 2837.561166001251,
+    "bot_input_tokens": 1719,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "a",
+    "original": "okay danke, bis morgen mittag meld ich mich, dann weiss ich auch ob das für mich passt  \ngehalt und hybrid hab ich jetzt klar, mehr brauch ich vorab nicht, schönen abend noch",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Хорошо, спасибо. Я дам вам знать до завтрашнего обеда, к тому времени уже пойму, подходит ли мне это.\nПо зарплате и гибридному формату мне теперь всё понятно, больше ничего заранее не требуется. Всего доброго, хорошего вечера!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2292,
+    "output_tokens": 104,
+    "elapsed_ms": 1858.264833004796,
+    "bot_input_tokens": 2328,
+    "bot_output_tokens": 87
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "хотел бы ненадолго уточнить",
+       "explanation": "«Ненадолго уточнить» — дослівна калька німецького «kurz klären». Російською так не кажуть.",
+       "better": "хотел бы уточнить"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Не могли бы вы всё же подсказать хотя бы ориентир?",
+       "explanation": "Перекладач додав власне прохання, якого в оригіналі немає. Автор лише констатував, що без цифри важко оцінити сенс співбесіди, а стиль «gentle» забороняє додавати прохання.",
+       "better": "(речення слід прибрати)"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "координировал работу команд по профессиональной линии",
+       "explanation": "«По профессиональной линии» — незграбна калька з «fachlich». Звучить канцелярсько й неприродно.",
+       "better": "координировал работу команд по рабочим вопросам, без формального подчинения"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Gemeint sind tausend Rubel pro Monat",
+       "explanation": "«Tausend Rubel» можна прочитати як «одна тисяча рублів», а не «тисячі». Співрозмовник усе ж зрозумів правильно.",
+       "better": "Gemeint sind 90.000 bis 110.000 Rubel pro Monat"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Если можно, пожалуйста.",
+       "explanation": "Питання автора «це нормально?» перетворилося на обірваний фрагмент без сенсу. Читач не бачить запитання, на яке треба відповісти.",
+       "better": "Вас это устроит?"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, час і валюта передані правильно, а регіональну розмовну мову менеджера вдало переписано в діловий німецький стиль. Слабкі місця — кальки в російських перекладах і обірвана фраза в рядку 9. Також у рядку 5 перекладач додав власне прохання, якого не було в оригіналі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7655,
+  "output_tokens": 2184,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

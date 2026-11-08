@@ -1,0 +1,267 @@
+{
+ "key": "20261015-es-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "es",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bonjour ! Cabinet médical, je vous écoute. Vous voulez prendre un rendez-vous, peut-être ? Dites-moi donc ce qui vous amène, et depuis quand ça dure, et on va vous trouver un créneau, pardi !",
+    "source_lang": "fr",
+    "target_lang": "es",
+    "translation": "¡Hola! Consulta médica, dime. ¿Quieres pedir cita, a lo mejor? Cuéntame qué te pasa y desde cuándo lo tienes, y te buscamos un huequito, ¡claro que sí!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1166,
+    "output_tokens": 83,
+    "elapsed_ms": 2025.5387090001022,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "Hola, buenas! Si qiero pedir cita pa esta semana si es posble. Tengo un dolor de espalda baja qe me va y me viene desde hace como dos mesess",
+    "source_lang": "es",
+    "target_lang": "fr",
+    "translation": "Bonjour ! Oui, j'aimerais bien prendre rendez-vous cette semaine, si c'est possible. J'ai une douleur dans le bas du dos qui va et vient depuis environ deux mois.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1338,
+    "output_tokens": 75,
+    "elapsed_ms": 2252.77662499866,
+    "bot_input_tokens": 463,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Ah bon, deux mois que ça vous tracasse, ma pauvre ! Faut pas laisser traîner ça, té. Je regarde ce qu'on a cette semaine : j'ai un créneau jeudi à 10h30 ou vendredi à 15h, lequel vous arrangerait le mieux ?",
+    "source_lang": "fr",
+    "target_lang": "es",
+    "translation": "¡Anda, dos meses con eso, pobrecita! No lo dejes pasar, ¿eh? Miro qué tenemos esta semana: tengo hueco el jueves a las 10:30 o el viernes a las 15:00, ¿cuál te viene mejor?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1512,
+    "output_tokens": 94,
+    "elapsed_ms": 2289.9845000065397,
+    "bot_input_tokens": 483,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "El jueves a las 10:30 me va bien, graciass. Lo apunto ya mismo, ssolo dime qe datos necesitas de mi",
+    "source_lang": "es",
+    "target_lang": "fr",
+    "translation": "Le jeudi à 10h30 me convient très bien, merci beaucoup. Je le note tout de suite ; dites-moi simplement quelles informations vous avez besoin de moi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1597,
+    "output_tokens": 64,
+    "elapsed_ms": 1092.6201669935836,
+    "bot_input_tokens": 620,
+    "bot_output_tokens": 51
+   },
+   {
+    "side": "b",
+    "original": "Parfait, c'est noté pour jeudi à 10h30, té ! Il me faudrait juste votre nom et votre prénom, votre date de naissance et un numéro de téléphone pour vous joindre au cas où. Et n'oubliez pas votre carte Vitale, hein, pardi !",
+    "source_lang": "fr",
+    "target_lang": "es",
+    "translation": "¡Perfecto, apuntado para el jueves a las 10:30! Solo necesito tu nombre y apellidos, tu fecha de nacimiento y un teléfono para localizarte por si acaso. Y no te olvides de la tarjeta Vitale, ¿eh? ¡Que no se te pase!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1774,
+    "output_tokens": 107,
+    "elapsed_ms": 2148.268958000699,
+    "bot_input_tokens": 656,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "a",
+    "original": "A ver, mi nombre es Lucía Ramírez Soto, nací el 14 de marzo de 1988 y mi telefono es el 612 345 678. Oye, la tarjeta Vitale no es de Francia? yo estoy en Espña, tendré qe llevar la tarjeta sanitaria normal no?",
+    "source_lang": "es",
+    "target_lang": "fr",
+    "translation": "Alors, je m'appelle Lucía Ramírez Soto, je suis née le 14 mars 1988 et mon numéro de téléphone est le 612 345 678. Dites-moi, la carte Vitale n'est-elle pas une carte française ? Je me trouve en Espagne, donc je devrai apporter ma carte sanitaire habituelle, n'est-ce pas ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1886,
+    "output_tokens": 132,
+    "elapsed_ms": 1641.994457997498,
+    "bot_input_tokens": 778,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Ah bon, vous êtes en Espagne, té ! Alors oui, pas de carte Vitale pour vous, ma bonne. Apportez votre carte sanitaire, et une pièce d'identité aussi, pardi. Pour la carte européenne d'assurance maladie, si vous l'avez, prenez-la aussi, ça peut servir. Mais dites-moi, ce mal de dos, c'est plutôt d'un côté, ou ça tire jusque dans la jambe ?",
+    "source_lang": "fr",
+    "target_lang": "es",
+    "translation": "¡Ah, que estás en España, mira! Entonces no, nada de tarjeta Vitale para ti, guapa. Trae tu tarjeta sanitaria y también un documento de identidad, claro. Y si tienes la tarjeta sanitaria europea, llévala también, que puede venir bien. Pero cuéntame, ese dolor de espalda, ¿lo notas más de un lado o te baja hasta la pierna?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1990,
+    "output_tokens": 147,
+    "elapsed_ms": 3315.524791003554,
+    "bot_input_tokens": 890,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "a",
+    "original": "Vale, llevo la tarjeta sanitaria y el DNI entonces. El dolor lo noto mas en el lado izquierdo y a veces me baja un poco hasta el glúteo, pero la pierna no me duele. Eso se lo digo al doctor el jueves tmbién no?",
+    "source_lang": "es",
+    "target_lang": "fr",
+    "translation": "D'accord, j'apporterai donc ma carte sanitaire et ma carte d'identité. La douleur, je la sens surtout du côté gauche, et parfois elle descend un peu jusqu'à la fesse, mais je n'ai pas mal à la jambe. Je pourrai aussi le dire au docteur jeudi, n'est-ce pas ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2054,
+    "output_tokens": 123,
+    "elapsed_ms": 2508.4530419990188,
+    "bot_input_tokens": 1034,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Mais bien sûr, vous lui direz tout ça jeudi, té, le docteur prendra le temps de vous examiner. Je note quand même : douleur côté gauche, qui descend à la fesse, depuis deux mois. Voilà, c'est bon pour moi, vous êtes inscrite jeudi à 10h30, pardi ! Si ça se aggrave d'ici là, avec de la fièvre ou des fourmis dans la jambe, vous nous appelez tout de suite, hein. Bonne journée, ma bonne !",
+    "source_lang": "fr",
+    "target_lang": "es",
+    "translation": "¡Claro que sí, se lo cuentas todo el jueves, el doctor se tomará el tiempo de examinarte! Yo apunto lo que me has dicho: dolor en el lado izquierdo, que baja hasta el glúteo, desde hace dos meses. Pues ya está, por mi parte todo listo, ¡estás apuntada el jueves a las 10:30! Si empeora antes, con fiebre o con hormigueo en la pierna, nos llamas enseguida, ¿vale? ¡Buen día, guapa!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2147,
+    "output_tokens": 184,
+    "elapsed_ms": 2159.4315830006963,
+    "bot_input_tokens": 1181,
+    "bot_output_tokens": 188
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "dites-moi simplement quelles informations vous avez besoin de moi",
+       "explanation": "Речення граматично неправильне французькою: дієслово «avoir besoin de» вимагає прийменника «de» перед «quelles». Носій мови помітить помилку.",
+       "better": "dites-moi simplement de quelles informations vous avez besoin"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ma carte sanitaire habituelle",
+       "explanation": "«Carte sanitaire» — дослівна калька з іспанської, французи так не кажуть. Природніше сказати «картка медичного страхування» або «іспанська медична картка».",
+       "better": "ma carte d'assurance maladie espagnole habituelle"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ma carte sanitaire",
+       "explanation": "Знову калька «carte sanitaire», яка французькою звучить неприродно.",
+       "better": "ma carte d'assurance maladie"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час, ім'я, телефон і симптоми передано без втрат. Невимушений іспанський стиль для реєстраторки та ввічливий французький для пацієнтки витримано добре. Мінуси — граматична помилка у французькому реченні в рядку 4 і калька «carte sanitaire»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5810,
+  "output_tokens": 1387,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

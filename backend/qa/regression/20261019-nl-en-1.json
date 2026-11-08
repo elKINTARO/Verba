@@ -1,0 +1,274 @@
+{
+ "key": "20261019-nl-en-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Joo, wat gaan we dit weekend doen? Ik zeg: naar zee! Het wordt zon en 22 graden, dus we hebebn echt geen excuus mmeer 😄",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Yo, so what are we doing this weekend? I say: the beach! It's going to be sunny and 22 degrees, so we really have no excuses left 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1094,
+    "output_tokens": 52,
+    "elapsed_ms": 993.8281250069849,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Okay first of all, \"no excuses left\" is a bold thing to say to someone who once cancelled a beach day because the sand looked \"too sandy,\" which, fine, was a weird day, I was in a mood, but anyway 22 degrees is basically perfect so I'm not going to fight you on it, as long as we're talking about actual food here and not just a sad bag of chips that's been baking in the car, because if there's grilled stuff or fish tacos or even a decent sandwich situation I'm so in, so what's the food plan, Mr. Sunshine?",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, allereerst: \"geen excuses meer\" is nogal gedurfd om te zeggen tegen iemand die ooit een stranddag heeft afgeblazen omdat het zand \"te zanderig\" leek, wat, vooruit, een vreemde dag was, ik had een bui, maar goed, 22 graden is eigenlijk perfect, dus ik ga er niet tegenin, zolang we het wel over echt eten hebben en niet over een zielig zakje chips dat in de auto liggen te bakken is, want als er iets van de grill is of vistaco's of zelfs een fatsoenlijke broodjesoptie, ben ik zó in, dus wat is het eetplan, meneer Zonneschijn?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1234,
+    "output_tokens": 245,
+    "elapsed_ms": 3636.2100830010604,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "Haha \"te zanderig\", die ga ik nooit vergeten 😂 Maar goed, eetplan: ik zeg vers gebakken vis in een strandtent en daarna een ijsje, dus geen zielig chipszakje in de auto, belooft!. Ik rij als jij de snacks voor onderweg regelt, deall?",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Haha \"too sandy\", I'm never gonna forget that 😂 Anyway, food plan: I'm thinking fresh fried fish at a beach café and then an ice cream after, so no sad bag of chips in the car, promise! I'll drive if you sort out the snacks for the road, deal?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1524,
+    "output_tokens": 98,
+    "elapsed_ms": 1373.4820410027169,
+    "bot_input_tokens": 702,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "Okay fried fish at a beach café is honestly a very respectable plan, I'm not even going to pretend I'm not impressed, and the ice cream after is a nice touch too, though if it's one of those places where the fish is more batter than fish I'm going to have opinions, loud ones, probably in front of the waiter, but anyway deal, I'll sort the snacks, and don't worry, I'll bring actual good stuff, like maybe those little salty crackers and some fruit so we look like responsible adults, and if you drive then I'm picking the music, no arguments, that's the tax.",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, gebakken vis in een strandtent is eerlijk gezegd een zeer respectabel plan, ik ga niet eens doen alsof ik niet onder de indruk ben, en het ijsje erna is ook een mooie toevoeging, al ga ik er wel een mening over hebben als het zo'n tent is waar de vis meer beslag is dan vis, en dan een luide, waarschijnlijk recht in het gezicht van de ober, maar goed, deal, ik regel de snacks, en geen zorgen, ik neem echt lekkere dingen mee, zoals misschien van die kleine zoute crackers en wat fruit, zodat we eruitzien als verantwoordelijke volwassenen, en als jij rijdt, dan kies ik de muziek, geen discussie, dat is de prijs.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1805,
+    "output_tokens": 277,
+    "elapsed_ms": 2994.6462080115452,
+    "bot_input_tokens": 622,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "a",
+    "original": "Haha oké, muziek is van jou, maar alleen als het geen drie uur lang sad indie is, dan stap ik bij de eerste afrit uit 😂 En als de vis meer beslag is dan vis, dan klaag ik gewoon met je mee, beloofd! Dus zaterdag vertrekken we rond 10en? Dan zijn we er voor de lunch en hebebn we nog de hele middag.",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Haha okay, you get the music, but only if it's not three hours of sad indie, otherwise I'm hopping out at the first exit 😂 And if the fish is more batter than fish, I'll complain right along with you, promise! So we're leaving Saturday around 10? That way we'll be there for lunch and still have the whole afternoon.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1970,
+    "output_tokens": 110,
+    "elapsed_ms": 2433.618375012884,
+    "bot_input_tokens": 1094,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "b",
+    "original": "Okay first, \"three hours of sad indie\" is slander, it's maybe ninety minutes of sad indie and the rest is very upbeat stuff with one or two sad songs hiding in it like vegetables in a pasta sauce, but fine, I'll behave, and yes Saturday at 10 works for me, that gets us there for lunch which is the whole point anyway, so I'm in, just text me when you're outside because I will absolutely be hunting for my sunglasses at 9:58 like I do every single time.",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, eerst even dit: \"drie uur lang sad indie\" is laster, het is hooguit anderhalf uur sad indie en de rest is heel vrolijk spul met af en toe een droevig nummertje ertussen, zoals groente in een pastasaus, maar goed, ik zal me gedragen, en ja, zaterdag om 10 uur past me prima, dan zijn we er voor de lunch en dat is toch het hele punt, dus ik ben erbij, stuur me gewoon een appje als je buiten staat, want ik ga om 9:58 gegarandeerd mijn zonnebril zoeken, zoals elke keer.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2399,
+    "output_tokens": 219,
+    "elapsed_ms": 2688.9964580186643,
+    "bot_input_tokens": 921,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "a",
+    "original": "Haha \"groente in een pastasaus\", dat ga ik onthouden 😂 Top, dan is het geregeld: zaterdag 10 uur, ik app als ik buiten sta. Leg die zonnebril alvast bij je sleutels, anders staan we hier om 11en nog 😄 Tot zaterdag, strandbeest!",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Haha \"veggies in a pasta sauce,\" I'm keeping that one 😂 Great, so it's settled: Saturday at 10, I'll text when I'm outside. Put those sunglasses with your keys now, or we'll still be standing here at 11 😄 See you Saturday, beach bum!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2247,
+    "output_tokens": 100,
+    "elapsed_ms": 2462.324667023495,
+    "bot_input_tokens": 1456,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Okay that is genuinely good advice and I hate it, because I'm going to put them next to my keys tonight and then tomorrow morning I'll move the keys, forget why, and end up wearing the sunglasses on my head like a true professional, but anyway Saturday at 10, fried fish, ice cream, my music, your driving, see you then, Captain Sunshine!",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Oké, dat is eerlijk gezegd echt goed advies en ik haat het, want ik ga ze vanavond naast mijn sleutels leggen, dan verplaats ik morgenochtend de sleutels, vergeet ik waarom, en loop ik uiteindelijk met de zonnebril op mijn hoofd rond als een echte prof, maar goed, zaterdag om 10 uur, gebakken vis, ijsje, mijn muziek, jouw rijkunsten, tot dan, Kapitein Zonneschijn!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2376,
+    "output_tokens": 185,
+    "elapsed_ms": 2302.5932910095435,
+    "bot_input_tokens": 1187,
+    "bot_output_tokens": 124
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "dat in de auto liggen te bakken is",
+       "explanation": "Ця конструкція граматично неправильна нідерландською, носій мови так не скаже.",
+       "better": "dat in de auto ligt te bakken"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ben ik zó in",
+       "explanation": "Це дослівна калька з англійського «I'm so in», вона звучить неприродно.",
+       "better": "ben ik er helemaal bij"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "recht in het gezicht van de ober",
+       "explanation": "В оригіналі сказано «при офіціантові», а в перекладі вийшло «просто в обличчя офіціантові», тобто трохи різкіше.",
+       "better": "waarschijnlijk waar de ober bij staat"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "een zeer respectabel plan",
+       "explanation": "Слово «zeer» звучить надто офіційно для дружньої розмови.",
+       "better": "echt een heel respectabel plan"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "het is hooguit anderhalf uur sad indie",
+       "explanation": "«Maybe» означає «можливо», а «hooguit» означає «щонайбільше», тож відтінок трохи змінився.",
+       "better": "het is misschien anderhalf uur sad indie"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "met af en toe een droevig nummertje ertussen",
+       "explanation": "Загубився образ пісень, що «ховаються», як овочі в соусі, і через це порівняння слабшає.",
+       "better": "met een of twee droevige nummers erin verstopt"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "jouw rijkunsten",
+       "explanation": "В оригіналі сказано просто «ти за кермом», а переклад додає жартівливий натяк на «водійські навички».",
+       "better": "jij rijdt"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і живий: жарти, числа та домовленості передано правильно, а невимушений тон розмови збережено. Головна вада — граматична помилка в рядку 2 і кілька калькованих або трохи зміщених формулювань у відповідях англомовного співрозмовника."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5920,
+  "output_tokens": 1545,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

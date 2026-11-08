@@ -1,0 +1,268 @@
+{
+ "key": "20261019-nl-es-2",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hola, qué tal, oye, me dijeron que estabas preguntando por lo del permiso de residencia, y bueno, yo trabajo en una oficina donde vemos bastante de eso (aunque no soy la que decide nada, ojo, solo veo lo que pasa por las mesas), así que si quieres te cuento lo básico de los documentos y los plazos, que luego hay un paso en el que casi todo el mundo se equivoca y es una pena porque te hace perder semanas, ¿te parece si empiezo por ahí o prefieres decirme primero tu situación?",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Hoi. Ik hoorde dat je vragen stelde over de verblijfsvergunning. Ik werk op een kantoor waar we daar veel mee te maken hebben. Ik beslis zelf niets, ik zie alleen wat er over de bureaus gaat. Ik vertel je de basis over de documenten en de termijnen. Er is één stap waar bijna iedereen de fout in gaat, en dat kost je weken. Zonde. Ik begin daarmee, of je vertelt eerst je situatie. Kies.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1265,
+    "output_tokens": 181,
+    "elapsed_ms": 2849.3090409901924,
+    "bot_input_tokens": 318,
+    "bot_output_tokens": 195
+   },
+   {
+    "side": "a",
+    "original": "Hallo, hartelijk dank voor je aanbod; dat stel ik bijzonder op prijs. Begin maar met die stap waarin bijna iedereen de fout ingaat, want weken verliezen wil ik zeker vermijden. Mijn situatie licht ik daarna graag toe, zodat je de rest van de documenten en de termijnen op mijn geval kunt toespitsen.",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Hola, muchas gracias por tu ofrecimiento; te lo agradezco de verdad. Si te parece bien, empieza por ese paso en el que casi todo el mundo se equivoca, porque perder semanas es justo lo que quisiera evitar. Después, con gusto te cuento mi situación, para que puedas adaptar al mío el resto de los documentos y los plazos.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1549,
+    "output_tokens": 131,
+    "elapsed_ms": 1970.0829579960555,
+    "bot_input_tokens": 481,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Vale, pues mira, el error que más veo, y te lo digo porque pasa casi cada semana, es que la gente reúne todos los papeles con muchísimo cuidado, el pasaporte, el empadronamiento, los certificados, lo que sea, y luego presenta la solicitud sin haber comprobado que los documentos extranjeros estén traducidos por un traductor jurado y legalizados o con la apostilla (según el país de donde vengan, que eso cambia), y claro, te lo devuelven pidiéndote subsanar, y entre buscar traductor, esperar la apostilla y volver a pedir cita se te van semanas sin darte cuenta. Así que lo primero, antes de nada, es mirar qué papeles tuyos vienen de fuera y empezar ya con eso, ¿de qué país vienes tú, por cierto?",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Dit is de fout die ik het vaakst zie. Het gebeurt bijna elke week. Mensen verzamelen al hun papieren heel zorgvuldig: paspoort, inschrijving in de gemeente, certificaten, noem maar op. Daarna dienen ze de aanvraag in zonder te controleren of de buitenlandse documenten door een beëdigd vertaler zijn vertaald en gelegaliseerd zijn of een apostille hebben. Dat hangt af van het land waar ze vandaan komen. Dan krijg je de aanvraag terug met het verzoek om die aan te vullen. Een vertaler zoeken, wachten op de apostille en een nieuwe afspraak maken kost je weken, zonder dat je het doorhebt. Dus eerst: kijk welke van je papieren uit het buitenland komen en begin daar nu mee. Uit welk land kom je eigenlijk?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1952,
+    "output_tokens": 314,
+    "elapsed_ms": 3167.304666014388,
+    "bot_input_tokens": 644,
+    "bot_output_tokens": 286
+   },
+   {
+    "side": "a",
+    "original": "Dank je wel, dat is een uiterst nuttige waarschuwing; ik ga meteen nakijken welke van mijn papieren uit het buitenland komen. Ik kom oorspronkelijk uit Marokko, en ik wil hier graag een verblijfsvergunning aanvragen voor werk. Zou je mij kunnen zeggen welke documenten in mijn geval een apostille of legalisatie nodig hebben, en hoe lang de procedure daarna ongeveer duurt?",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Muchas gracias, es una advertencia muy útil; voy a revisar ahora mismo cuáles de mis papeles vienen del extranjero. Soy originario de Marruecos y quisiera solicitar aquí un permiso de residencia por trabajo. ¿Podrías decirme qué documentos necesitarían en mi caso una apostilla o una legalización, y cuánto suele durar el procedimiento después?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2151,
+    "output_tokens": 142,
+    "elapsed_ms": 2254.057666985318,
+    "bot_input_tokens": 931,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Pues mira, en el caso de Marruecos, que ojo, Marruecos no está en el convenio de la Apostilla de La Haya (bueno, creo que no, pero compruébalo con el consulado por si ha cambiado algo), así que lo normal es la legalización por la vía diplomática, o sea que el documento pasa por el ministerio de exteriores marroquí y luego por el consulado de España allí, y eso afecta sobre todo al certificado de antecedentes penales y, según lo que te pidan, al certificado de nacimiento o al de estado civil, además de la titulación si la vas a usar para el trabajo, y todo eso luego con traducción jurada si no está en español.\n\nLo del plazo es lo que más varía, porque la resolución suele rondar los tres meses desde que te admiten la solicitud (aunque yo he visto casos más largos, depende de la oficina y de la época), y los antecedentes penales suelen tener que ser recientes, normalmente de menos de tres meses cuando los presentas, así que no los pidas demasiado pronto, que es otra manera de perder tiempo, y sobre todo confirma con tu empleador que ya ha iniciado su parte, porque en un permiso por trabajo la solicitud suele depender de la oferta y del contrato.",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Marokko zit niet in het Apostilleverdrag van Den Haag. Controleer dat bij het consulaat, want dat kan veranderd zijn. Normaal is legalisatie via diplomatieke weg. Het document gaat langs het Marokkaanse ministerie van Buitenlandse Zaken en daarna langs het Spaanse consulaat daar. Dat geldt vooral voor het bewijs van goed gedrag. Afhankelijk van wat ze vragen geldt het ook voor de geboorteakte of het bewijs van burgerlijke staat, en voor je diploma als je dat voor het werk gebruikt. Alles krijgt daarna een beëdigde vertaling als het niet in het Spaans is.\n\nDe termijn verschilt het meest. De beslissing duurt meestal ongeveer drie maanden vanaf het moment dat je aanvraag in behandeling wordt genomen. Ik heb ook langere gevallen gezien. Dat hangt af van het kantoor en de periode. Het bewijs van goed gedrag moet meestal recent zijn, gewoonlijk jonger dan drie maanden op het moment van indienen. Vraag het dus niet te vroeg aan, want ook dat kost tijd. Controleer vooral bij je werkgever of die zijn deel al heeft ingediend. Bij een werkvergunning hangt de aanvraag meestal af van het aanbod en het contract.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2889,
+    "output_tokens": 488,
+    "elapsed_ms": 4144.426499988185,
+    "bot_input_tokens": 1072,
+    "bot_output_tokens": 432
+   },
+   {
+    "side": "a",
+    "original": "Hartelijk dank, dat is bijzonder verhelderend. Eén ding verbaast me echter: je noemt het Spaanse consulaat, terwijl ik in Nederland meende te moeten aanvragen. Gaat jouw uitleg over Spanje, en zo ja, geldt dit dan ook voor mijn situatie? Zo niet, dan hoor ik graag welke instantie in Nederland de legalisatie verzorgt.",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Muchas gracias, eso me ha aclarado mucho. Sin embargo, hay algo que me extraña: mencionas el consulado de España, cuando yo creía que tenía que hacer la solicitud en los Países Bajos. ¿Tu explicación se refiere a España y, si es así, también vale para mi situación? Si no es así, te agradecería que me dijeras qué organismo se encarga en los Países Bajos de la legalización.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2889,
+    "output_tokens": 150,
+    "elapsed_ms": 2049.2977910034824,
+    "bot_input_tokens": 1590,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "b",
+    "original": "Ay, perdona, qué fallo, di por hecho que estabas en España porque yo hablo desde aquí y ni te pregunté, y claro, todo lo del consulado español y los plazos de tres meses era de España, así que para los Países Bajos no te lo tomes al pie de la letra, aunque la idea general de legalizar y traducir lo de fuera sí suele valer.\n\nPor lo que sé (y esto ya es más de oídas, que yo de ahí no veo expedientes), la solicitud la gestiona el IND, y en un permiso por trabajo normalmente es el empleador quien la inicia si es patrocinador reconocido, pero lo de la legalización de documentos marroquíes lo tendrías que confirmar directamente con el IND o con la embajada de los Países Bajos en Rabat, porque ahí no quiero inventarme el procedimiento y que luego pierdas tiempo por mi culpa.",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Mijn fout. Ik ging ervan uit dat je in Spanje zat, omdat ik zelf vanuit Spanje praat, en ik heb het je niet gevraagd. Alles over het Spaanse consulaat en de termijn van drie maanden gold voor Spanje. Neem het voor Nederland dus niet letterlijk. Het algemene principe klopt wel meestal: buitenlandse documenten legaliseren en laten vertalen.\n\nVoor zover ik weet, en dat is meer van horen zeggen, want ik zie hier geen dossiers, behandelt de IND de aanvraag. Bij een werkvergunning start meestal de werkgever de aanvraag, als die een erkende referent is. Voor de legalisatie van Marokkaanse documenten moet je zelf navragen bij de IND of bij de Nederlandse ambassade in Rabat. Ik verzin die procedure niet en laat je er geen tijd door verliezen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3467,
+    "output_tokens": 327,
+    "elapsed_ms": 3687.8148339746986,
+    "bot_input_tokens": 1654,
+    "bot_output_tokens": 311
+   },
+   {
+    "side": "a",
+    "original": "Hartelijk dank voor je eerlijkheid en voor deze rechtzettingen; het is een geruststelling dat je de grenzen van je kennis zo helder aangeeft. Dan zal ik de IND en de Nederlandse ambassade in Rabat raadplegen over de legalisatie en de vertaling van mijn Marokkaanse documenten, en tevens mijn werkgever vragen of hij erkend referent is. Mocht je nog iets weten over de gebruikelijke behandeltermijn in Nederland, dan hoor ik dat graag, maar ik begrijp het volledig als je dat niet met zekerheid kunt zeggen.",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Muchas gracias por tu sinceridad y por aclararme estos puntos; me tranquiliza que indiques con tanta claridad hasta dónde llega lo que sabes. Entonces consultaré al IND y a la embajada de los Países Bajos en Rabat sobre la legalización y la traducción de mis documentos marroquíes, y también le preguntaré a mi empleador si es patrocinador reconocido. Si supieras algo sobre el plazo habitual de tramitación en los Países Bajos, te lo agradecería mucho, pero entiendo perfectamente que no puedas decirlo con certeza.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3119,
+    "output_tokens": 209,
+    "elapsed_ms": 2698.42412500293,
+    "bot_input_tokens": 2071,
+    "bot_output_tokens": 229
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Kies.",
+       "explanation": "Окреме слово «Kies.» звучить як різкий наказ, якого в оригіналі немає. Для стилю «blunt» досить простого прямого речення без такої команди.",
+       "better": "Ik begin daarmee, tenzij je eerst je situatie wilt vertellen."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "para que puedas adaptar al mío el resto de los documentos y los plazos",
+       "explanation": "«al mío» посилається на «mi caso», якого в перекладі немає, а «situación» жіночого роду. Тому фраза звучить граматично невдало.",
+       "better": "para que puedas adaptar a mi caso el resto de los documentos y los plazos"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Soy originario de Marruecos",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Краще обрати нейтральне формулювання.",
+       "better": "Vengo de Marruecos"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Marokko zit niet in het Apostilleverdrag van Den Haag.",
+       "explanation": "В оригіналі є застереження «здається, ні», а переклад подає це як точний факт. Пізніша порада перевірити лише частково передає цю невпевненість.",
+       "better": "Marokko zit volgens mij niet in het Apostilleverdrag van Den Haag."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "want ik zie hier geen dossiers",
+       "explanation": "В оригіналі сказано, що справ із Нідерландів вона не бачить. «hier» («тут») створює враження, що в її офісі взагалі немає справ, а це суперечить сказаному раніше.",
+       "better": "want dossiers uit Nederland zie ik niet"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ik verzin die procedure niet en laat je er geen tijd door verliezen.",
+       "explanation": "В оригіналі йдеться про те, що вона не хоче вигадувати процедуру, щоб співрозмовник не втратив через неї час. Переклад звучить як дивне твердження і втрачає цей зміст.",
+       "better": "Ik wil die procedure niet verzinnen, zodat je door mij geen tijd verliest."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає складну юридичну інформацію, а стилі «gentle» і «blunt» витримано послідовно. Недоліки: прийнято чоловічий рід для відправника невідомої статі, є кілька незграбних фраз, а в рядку 7 зміст подекуди спотворено."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7413,
+  "output_tokens": 2071,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

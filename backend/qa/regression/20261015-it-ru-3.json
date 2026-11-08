@@ -1,0 +1,260 @@
+{
+ "key": "20261015-it-ru-3",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao! 👋😊 Scusa se ti disturbo, ma il report è in ritardo e va consegnato domani alle 9! ⏰😱 Riesci a mandarmi i tuoi numeri oggi? 🙏📊 Mi servono per chiuderlo! 💪✨",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Привет! Отчёт задерживается, сдать его нужно завтра к 9:00. Пришли мне свои цифры сегодня. Они нужны, чтобы закрыть отчёт.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1162,
+    "output_tokens": 67,
+    "elapsed_ms": 1725.9624159923987,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Привет! Прекрасно понимаю, что срок поджимает, и мне крайне неловко, что я вас задерживаю. Дело в том, что часть исходных данных от смежного отдела поступила лишь сегодня утром, и мне пришлось пересчитывать почти все показатели заново. Не могли бы вы дать мне ещё один день? Я пришлю цифры завтра к 9:00 утра, чтобы вы успели их внести до сдачи отчёта.",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Ciao! Capisco perfettamente che i tempi sono stretti e mi dispiace molto di farti aspettare. Il fatto è che una parte dei dati di partenza dal reparto collegato è arrivata solo stamattina e ho dovuto ricalcolare quasi tutti gli indicatori da capo. Potresti concedermi ancora un giorno? Ti manderò i numeri domani entro le 9:00, così potrai inserirli prima della consegna del report.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1493,
+    "output_tokens": 162,
+    "elapsed_ms": 2150.0447500002338,
+    "bot_input_tokens": 361,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Capisco, grazie per la spiegazione! 😊🙏 Però domani alle 9 il report deve essere già consegnato, quindi se arrivano alle 9 è troppo tardi! 😱⏰ Riesci a mandarmi almeno una versione provvisoria oggi? 📊✨ Anche i numeri non definitivi vanno benissimo, poi li aggiorno io! 💪😅",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Понятно. Отчёт нужно сдать завтра в 9:00. Цифры в 9:00 придут слишком поздно. Пришли предварительную версию сегодня. Неокончательные цифры подойдут, я обновлю их сама.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1618,
+    "output_tokens": 84,
+    "elapsed_ms": 1879.173291992629,
+    "bot_input_tokens": 604,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Благодарю вас за такой компромисс, это действительно выход. Сегодня к концу рабочего дня я пришлю предварительные цифры и отдельно отмечу те показатели, которые могут измениться после пересчёта. Окончательную версию отправлю завтра рано утром, к 8:00, чтобы у вас оставался запас времени на обновление.",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Grazie mille per aver trovato questo compromesso, è davvero una buona soluzione. Oggi a fine giornata lavorativa ti manderò i numeri provvisori e ti segnalerò a parte gli indicatori che potrebbero cambiare dopo il ricalcolo. La versione definitiva te la invierò domani di prima mattina, entro le 8:00, così avrai un margine di tempo per l'aggiornamento.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1925,
+    "output_tokens": 149,
+    "elapsed_ms": 2244.3904579995433,
+    "bot_input_tokens": 606,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie mille! 🎉🙏 Allora ti aspetto a fine giornata con i provvisori! 📊😊 E mi raccomando segnalami gli indicatori che possono cambiare! 👀✨ Domani alle 8 per la versione definitiva va benissimo, sei un tesoro! 💖💪",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Хорошо. Жду предварительные цифры в конце рабочего дня. Отметь показатели, которые могут измениться. Окончательную версию жду завтра в 8:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1956,
+    "output_tokens": 62,
+    "elapsed_ms": 1737.5523749942658,
+    "bot_input_tokens": 893,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Договорились. Предварительные цифры пришлю сегодня до конца рабочего дня с пометками, а окончательную версию отправлю завтра к 8:00. Спасибо вам за понимание и терпение.",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Perfetto, allora siamo d'accordo. Ti manderò i numeri provvisori oggi entro fine giornata, con le note del caso, e la versione definitiva domani entro le 8:00. Grazie mille per la comprensione e la pazienza.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2283,
+    "output_tokens": 88,
+    "elapsed_ms": 1819.4039160007378,
+    "bot_input_tokens": 790,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "a",
+    "original": "Grazie a te! 😊🙏 Allora a dopo con i provvisori! 📊✨ Buon lavoro e a domani alle 8! 💪🎉",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Спасибо! 😊🙏 Тогда до вечера с предварительными цифрами! 📊✨ Удачи в работе и до завтра в 8:00! 💪🎉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1987,
+    "output_tokens": 63,
+    "elapsed_ms": 1320.6802909990074,
+    "bot_input_tokens": 1097,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Благодарю вас, до вечера! Постараюсь не подвести и отправить всё в срок. Хорошего вам дня!",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Grazie mille, ci sentiamo stasera! Farò del mio meglio per consegnare tutto nei tempi. Buona giornata!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2051,
+    "output_tokens": 50,
+    "elapsed_ms": 6235.8999170101015,
+    "bot_input_tokens": 926,
+    "bot_output_tokens": 49
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dal reparto collegato",
+       "explanation": "«Reparto collegato» — дослівна калька з «смежный отдел». Італієць сказав би інакше.",
+       "better": "dall'altro reparto"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Пришли предварительную версию сегодня.",
+       "explanation": "Пропало «хоча б» (almeno), тобто те, що попередня версія — це мінімальна поступка.",
+       "better": "Пришли сегодня хотя бы предварительную версию."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Perfetto, allora siamo d'accordo.",
+       "explanation": "Додано «Perfetto», якого в оригіналі немає. Там лише сухе «Домовилися».",
+       "better": "D'accordo."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Спасибо! 😊🙏 Тогда до вечера с предварительными цифрами! 📊✨ Удачи в работе и до завтра в 8:00! 💪🎉",
+       "explanation": "Обрано прямий стиль, але переклад зберіг емодзі, знаки оклику та побажання. Решта реплік перекладена сухо, а ця — ні.",
+       "better": "Спасибо. Жду предварительные цифры вечером. До завтра, 8:00."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Тогда до вечера с предварительными цифрами!",
+       "explanation": "Дослівна калька з італійської. Російською так не кажуть.",
+       "better": "Тогда жду предварительные цифры вечером!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає числа, терміни й домовленості. Прямий стиль здебільшого витримано, ніжний теж. Головна вада — сьома репліка, де прямий стиль раптом зник і повернулися емодзі та побажання. Є також кілька дрібних кальок і пропусків."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5150,
+  "output_tokens": 1710,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

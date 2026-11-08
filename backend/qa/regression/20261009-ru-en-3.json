@@ -1,0 +1,371 @@
+{
+ "key": "20261009-ru-en-3",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! 👋😊 Мне привезли куртку не того размера! 😱👎 Я заказывала M, а в посылке лежит L 📦❗ Можно оформить возврат денег 💸 или обмен на правильный размер? 🙏✨",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Hello! 👋😊 You delivered the wrong size jacket! 😱👎 I ordered M, and the package contains L 📦❗ Process a refund 💸 or an exchange for the right size. 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 943,
+    "output_tokens": 74,
+    "elapsed_ms": 1559.3737910021446,
+    "bot_input_tokens": 346,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "Hi there! So sorry abuot that mixup 😔 Thanks for letting me know. I can sned out the right size M jacket as an exchnage right away, and you can just ship the L back. Would that work for you?",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! Мне очень жаль, что так получилось 😔 Спасибо, что сообщили. Я могу сразу отправить вам куртку правильного размера M в качестве обмена, а вы просто вернёте нам размер L. Вам такой вариант подойдёт?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1161,
+    "output_tokens": 98,
+    "elapsed_ms": 2042.6979170006234,
+    "bot_input_tokens": 450,
+    "bot_output_tokens": 70
+   },
+   {
+    "side": "a",
+    "original": "Да, обмен мне подойдёт! 😊👍 Только скажите, пожалуйста, кто оплачивает обратную доставку? 📦🚚 И куртка размера M точно есть в наличии? 🙏✨ Не хочется снова ждать зря! 😅❗",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Exchange works for me. 😊👍 Tell me who pays for return shipping. 📦🚚 Confirm the M jacket is in stock. 🙏✨ I'm not waiting for nothing again. 😅❗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1168,
+    "output_tokens": 75,
+    "elapsed_ms": 1807.742833996599,
+    "bot_input_tokens": 535,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "b",
+    "original": "Totally fair, and again sorry for the hassle! Since the mixup was our fualt, we cover the return shipping, I'll email you a prepaid labbel. Let me just chekc the stock for the M real quick, one sec 🙏",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Вы совершенно правы, ещё раз прошу прощения за доставленные неудобства! Поскольку ошибка произошла по нашей вине, обратную доставку мы оплачиваем сами, я отправлю вам на почту оплаченную этикетку для возврата. Если вы не против, я быстро проверю наличие размера M, одну минуточку 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1326,
+    "output_tokens": 124,
+    "elapsed_ms": 1892.1302090020617,
+    "bot_input_tokens": 595,
+    "bot_output_tokens": 78
+   },
+   {
+    "side": "a",
+    "original": "Конечно, не против, проверяйте! 😊🙏 Буду ждать, спасибо вам большое! 💐✨ И этикетку на почту жду 📧👍",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Of course, go ahead and check! 😊🙏 I'll wait, thank you so much! 💐✨ And I'm waiting for the label in my email 📧👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1304,
+    "output_tokens": 56,
+    "elapsed_ms": 799.9597090019961,
+    "bot_input_tokens": 756,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "b",
+    "original": "Good news, the M is in stock! 🎉 I'll resrve it for you now and send it out as soon as the order is procesed. The prepaid label is going to your email too, shuold arrive in a few minutes. Can you confrim the email adress on your order?",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Хорошие новости: размер M есть в наличии! 🎉 Я сейчас зарезервирую его для вас и отправлю, как только заказ будет обработан. Предоплаченная этикетка тоже уходит на вашу почту, она должна прийти через несколько минут. Не могли бы вы, пожалуйста, подтвердить адрес электронной почты, указанный в вашем заказе?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1475,
+    "output_tokens": 136,
+    "elapsed_ms": 1871.4208750025136,
+    "bot_input_tokens": 729,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "a",
+    "original": "Ура, отлично! 🎉😍 Спасибо огромное! 🙏💐 Только я не вижу, какой именно адрес у вас указан в заказе 🤔📧 Можете подсказать его хотя бы частично, например первые буквы и домен? 😊✨ Тогда я сразу подтвержу, мой он или нет! 👍",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Great, thanks! 🎉 I can't see which email address is on the order. Tell me the first letters and the domain. I'll confirm right away whether it's mine. 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1413,
+    "output_tokens": 57,
+    "elapsed_ms": 1566.269666000153,
+    "bot_input_tokens": 952,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Sure! For security I can only show a part of it, it starts with \"an\" and the domain is gmail.com 😊 If thats yours, just confrim and I'll send the labl there. If not, tell me the corect one and I'll update it.",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Конечно! В целях безопасности я могу показать только часть адреса: он начинается с «an», домен — gmail.com 😊 Если это ваш адрес, пожалуйста, подтвердите, и я отправлю этикетку туда. Если нет, подскажите, пожалуйста, правильный, и я с удовольствием его обновлю.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 117,
+    "elapsed_ms": 1788.8768329939921,
+    "bot_input_tokens": 869,
+    "bot_output_tokens": 285
+   },
+   {
+    "side": "a",
+    "original": "Да, это мой адрес! 😊✅ Он начинается с «an» и заканчивается на gmail.com 📧👍 Отправляйте этикетку туда, пожалуйста! 🙏✨ Спасибо вам огромное за помощь! 💐😍",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Yes, that's my address. ✅ It starts with \"an\" and ends with gmail.com. 📧 Send the label there. Thanks for the help. 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1421,
+    "output_tokens": 53,
+    "elapsed_ms": 1818.727083002159,
+    "bot_input_tokens": 1189,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "Perfect, thank you! 😊 I'm sending the labal to that adress now, it should be in your inbox in a few minutes. Once the L is on its way back, your new M will ship out too. Anything esle I can help with?",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Отлично, спасибо! 😊 Сейчас отправляю этикетку на этот адрес, она должна прийти к вам на почту в течение нескольких минут. Как только L будет возвращён, мы отправим вам и новый M. Могу ли я ещё чем-нибудь вам помочь?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 103,
+    "elapsed_ms": 1945.5616249979357,
+    "bot_input_tokens": 997,
+    "bot_output_tokens": 73
+   },
+   {
+    "side": "a",
+    "original": "Ой, секундочку! 😅🤔 Вы же раньше говорили, что отправите M сразу, а L я просто верну 📦➡️🏠 Теперь выходит, что M придёт только после возврата L? 😳❗ Это ведь намного дольше! ⏳😢 Можно всё-таки отправить M сейчас, как вы и обещали? 🙏✨",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Hold on. 😅 You said earlier that you'd send the M right away and that I'd just return the L. Now you're saying the M ships only after the L is back. That takes much longer. ⏳ Send the M now, as you promised. 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1482,
+    "output_tokens": 79,
+    "elapsed_ms": 1709.289999998873,
+    "bot_input_tokens": 1384,
+    "bot_output_tokens": 240
+   },
+   {
+    "side": "b",
+    "original": "You're right, sorry for the confusion, that was my mistake 😔 I'll ship the M right away, no need to wait for the L to come back. Just send the L back with the prepaid labl whenever you can. Does that work?",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Вы абсолютно правы, прошу прощения за путаницу, это моя ошибка 😔 Я отправлю размер M прямо сейчас, ждать, пока вернётся L, не нужно. Когда вам будет удобно, пожалуйста, отправьте L обратно с предоплаченной этикеткой. Вас это устраивает?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1558,
+    "output_tokens": 118,
+    "elapsed_ms": 1959.8238749968004,
+    "bot_input_tokens": 1149,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "a",
+    "original": "Да, конечно, меня это полностью устраивает! 😊🎉 Спасибо вам огромное за помощь и терпение! 🙏💐 Жду и этикетку на почте 📧, и новую куртку M 🧥✨ Хорошего вам дня! 👋😍",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Yes, that works for me. 😊🎉 Thanks for your help and patience. 🙏💐 I'm waiting for the label in my email 📧 and the new jacket in size M 🧥✨ Have a good day. 👋😍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1456,
+    "output_tokens": 79,
+    "elapsed_ms": 1558.8972920013475,
+    "bot_input_tokens": 1632,
+    "bot_output_tokens": 101
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "I'm not waiting for nothing again.",
+       "explanation": "В оригіналі клієнтка лише каже, що не хоче знову чекати марно. Переклад звучить як рішуча заява чи погроза, а подвійне заперечення «not… nothing» до того ж граматично неправильне.",
+       "better": "I don't want to wait for nothing again."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Of course, go ahead and check! 😊🙏 I'll wait, thank you so much!",
+       "explanation": "Обрано стиль «blunt», але переклад зберіг усю теплоту, вигуки й люб'язності оригіналу. Мав би бути короткий рівний текст без пом'якшень.",
+       "better": "Go ahead and check. I'll wait. I'm expecting the label by email."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Tell me the first letters and the domain.",
+       "explanation": "Загубилося «хоча б частково, наприклад». У перекладі перші літери й домен звучать як єдина вимога, а не як приклад.",
+       "better": "Tell me at least part of it, for example the first letters and the domain."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "и я с удовольствием его обновлю",
+       "explanation": "Слова «с удовольствием» додано від себе. Стиль «gentle» не дозволяє додавати нового змісту.",
+       "better": "и я его обновлю"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Как только L будет возвращён",
+       "explanation": "В оригіналі нову куртку відправлять, щойно L буде в дорозі назад, а не вже повернута. Переклад робить очікування довшим, ніж обіцяно.",
+       "better": "Как только L будет отправлен обратно"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 12,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 13,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади загалом точні: цифри, розміри й адреса передані правильно, а лагідний стиль у російських повідомленнях витримано добре. Слабкі місця — подвійне заперечення, яке змінює тон у рядку 3, і нестабільний «прямий» стиль: рядок 5 лишився теплим і люб'язним. Є й дрібні зсуви змісту (рядки 7, 8, 10)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6521,
+  "output_tokens": 2137,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

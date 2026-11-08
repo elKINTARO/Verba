@@ -1,0 +1,252 @@
+{
+ "key": "20261015-de-ar-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "de",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Guten Tag! Vielen Dank für Ihre Einladung zum Vorstellungsgespräch; ich freue mich sehr darüber. Bevor wir einen Termin festlegen, hätte ich zwei kurze Fragen: In welchem Gehaltsrahmen bewegt sich die Stelle, und besteht die Möglichkeit, zumindest teilweise im Homeoffice zu arbeiten?",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "مرحبًا بكِ! أشكركِ جزيل الشكر على دعوتكِ لي إلى مقابلة العمل، وأنا سعيد بذلك للغاية. وقبل أن نحدّد موعدًا، هل يمكنني أن أطرح عليكِ سؤالين مختصرين؟ ما هو نطاق الراتب المخصّص لهذه الوظيفة؟ وهل هناك إمكانية للعمل من المنزل، ولو جزئيًا؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 176,
+    "elapsed_ms": 3040.781709001749,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "اهلا وسهلا نورت 😊 اكيد تفضل اسال بس خليني اتاكد اول من خبرتك كم سنة اشتغلت في المجال وفي اي شركات اخر شي؟ بالنسبة للراتب والعمل عن بعد جزئيا فيه مرونة وبنفصل التفاصيل في المقابلة نفسها",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Herzlich willkommen, schön, dass Sie sich gemeldet haben 😊 Selbstverständlich, fragen Sie gern. Zuvor würde ich mich allerdings gern kurz über Ihre Erfahrung informieren: Wie viele Jahre haben Sie in dem Bereich gearbeitet, und bei welchen Unternehmen waren Sie zuletzt tätig? Was das Gehalt und die teilweise Arbeit im Homeoffice betrifft, gibt es Spielraum, und die Einzelheiten besprechen wir dann im Vorstellungsgespräch selbst.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1372,
+    "output_tokens": 214,
+    "elapsed_ms": 2269.909791997634,
+    "bot_input_tokens": 517,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "Sehr gern gebe ich Ihnen einen kurzen Überblick: Ich bin seit rund sechs Jahren in diesem Bereich tätig, zuletzt bei einem mittelständischen Softwareunternehmen, davor bei einer Agentur. Die Details erläutere ich gern im Gespräch. Für meine Planung wäre es mir allerdings sehr hilfreich, vorab zumindest eine ungefähre Gehaltsspanne zu erfahren; ebenso würde mich interessieren, an wie vielen Tagen pro Woche Homeoffice möglich wäre.",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "يسعدني جدًا أن أقدّم لكِ لمحة موجزة: أعمل في هذا المجال منذ نحو ست سنوات، وكان آخر عمل لي في شركة برمجيات متوسطة الحجم، وقبلها في وكالة. وسأشرح لكِ التفاصيل بكل سرور خلال المقابلة. ومع ذلك، سيكون من المفيد لي كثيرًا، من أجل تخطيطي، لو تكرّمتِ بإطلاعي مسبقًا على نطاق تقريبي للراتب على الأقل؛ كما يهمّني أن أعرف كم يومًا في الأسبوع يمكن العمل فيها من المنزل، إن لم يكن في ذلك مشقّة عليكِ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2101,
+    "output_tokens": 274,
+    "elapsed_ms": 3621.938832991873,
+    "bot_input_tokens": 700,
+    "bot_output_tokens": 209
+   },
+   {
+    "side": "b",
+    "original": "تمام ست سنوات ممتازة 👍 بالنسبة للعمل عن بعد عادة يومين في الأسبوع والباقي من المكتب اما الراتب بالتحديد ما اقدر اعطيك رقم قبل المقابلة بس هو يعتمد على الخبرة وانت خبرتك مناسبة ان شاء الله. وش رايك نخليها يوم الاحد الساعة ١٠ الصبح او الاثنين الساعة ٢ العصر",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Gut, sechs Jahre, das ist hervorragend 👍 Was das Homeoffice betrifft, sind es in der Regel zwei Tage pro Woche, die übrigen Tage arbeiten Sie im Büro. Das genaue Gehalt kann ich Ihnen vor dem Gespräch leider nicht nennen, es hängt aber von der Erfahrung ab, und Ihre Erfahrung passt, so Gott will, gut. Wäre es Ihnen recht, wenn wir den Termin auf Sonntag um 10 Uhr morgens oder auf Montag um 14 Uhr legen? Sagen Sie mir gern, was Ihnen besser passt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1982,
+    "output_tokens": 239,
+    "elapsed_ms": 2472.9130000050645,
+    "bot_input_tokens": 922,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "a",
+    "original": "Vielen Dank für die Auskunft zum Homeoffice; zwei Tage pro Woche klingen für mich sehr annehmbar. Der Montag um 14 Uhr passt mir besser, da ein Sonntagstermin für mich eher ungewöhnlich wäre. Dürfte ich Sie dennoch noch einmal um eine grobe Orientierung beim Gehalt bitten, etwa eine Spanne, in der sich vergleichbare Positionen bei Ihnen bewegen? Es geht mir lediglich darum, dass wir beide unsere Zeit sinnvoll nutzen.",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "أشكركِ جزيل الشكر على إفادتكِ بشأن العمل من المنزل؛ فيومان في الأسبوع يبدوان لي مقبولين جدًا. ويناسبني يوم الاثنين الساعة الثانية بعد الظهر أكثر، لأن موعد يوم الأحد سيكون غير معتاد بالنسبة لي. ومع ذلك، هل يمكنني أن أرجو منكِ مرة أخرى أن تُطلعيني على تصوّر تقريبي للراتب، كنطاق تتراوح فيه الوظائف المماثلة لديكم؟ فكلّ ما أبتغيه أن نستثمر وقتنا نحن الاثنين استثمارًا مفيدًا.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2775,
+    "output_tokens": 266,
+    "elapsed_ms": 2589.4577910075895,
+    "bot_input_tokens": 1148,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "b",
+    "original": "تمام الاثنين الساعة ٢ العصر ثبتناه 👍 بالنسبة للراتب اعذرني ما اقدر اعطي رقم قبل المقابلة هذي سياسة الشركة بس اوعدك انه بيكون مناسب لخبرتك وبنتكلم فيه بوضوح اول ما نتقابل. ارسلك العنوان والتفاصيل قبلها بيوم ان شاء الله",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Gut, dann haben wir es für Montag um 14 Uhr festgehalten 👍 Beim Gehalt bitte ich Sie um Verständnis, dass ich Ihnen vor dem Gespräch leider keine Zahl nennen kann, das ist eine Vorgabe des Unternehmens. Ich kann Ihnen aber zusichern, dass es zu Ihrer Erfahrung passen wird, und wir sprechen ganz offen darüber, sobald wir uns treffen. Die Adresse und die Einzelheiten schicke ich Ihnen, so Gott will, einen Tag vorher zu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2611,
+    "output_tokens": 216,
+    "elapsed_ms": 2475.6182499986608,
+    "bot_input_tokens": 1361,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Ich danke Ihnen für Ihre Offenheit und respektiere selbstverständlich die Vorgabe Ihres Unternehmens. Dann bleibt es bei Montag um 14 Uhr, und ich freue mich auf das Gespräch. Die Homeoffice-Regelung ist mir damit ja bereits klar; über das Gehalt sprechen wir dann persönlich. Bis Montag!",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "أشكركِ جزيل الشكر على صراحتكِ، وأحترم بطبيعة الحال ما تقتضيه سياسة شركتكم. إذن يبقى الموعد يوم الاثنين الساعة الثانية بعد الظهر، ويسرّني كثيرًا أن ألقاكِ. أما ترتيب العمل من المنزل فقد اتضح لي بالفعل، وسنتحدث عن الراتب وجهًا لوجه. إلى اللقاء يوم الاثنين!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3023,
+    "output_tokens": 184,
+    "elapsed_ms": 2483.4255000023404,
+    "bot_input_tokens": 1577,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "b",
+    "original": "تمام الاثنين الساعة ٢ العصر ان شاء الله وبرسلك العنوان قبلها بيوم الله يوفقك 😊",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Gut, dann Montag um 14 Uhr, so Gott will. Ich schicke Ihnen die Adresse einen Tag vorher. Gottes Segen für Sie! 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2540,
+    "output_tokens": 66,
+    "elapsed_ms": 1110.787124998751,
+    "bot_input_tokens": 1702,
+    "bot_output_tokens": 60
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "مرحبًا بكِ!",
+       "explanation": "«مرحبًا بكِ» означає «ласкаво просимо», а так зазвичай вітає господар, а не кандидат. Звичайне привітання тут звучало б природніше.",
+       "better": "مرحبًا!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Sagen Sie mir gern, was Ihnen besser passt.",
+       "explanation": "Цього речення в оригіналі немає. Перекладач додав власне прохання, хоча стиль «gentle» забороняє додавати нові речення.",
+       "better": ""
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "und Ihre Erfahrung passt, so Gott will, gut",
+       "explanation": "Дослівне «so Gott will» посеред оцінки досвіду звучить німецькою дивно. Природніше передати цей відтінок словом «hoffentlich» або «sicherlich».",
+       "better": "und Ihre Erfahrung passt sicherlich gut"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "Gottes Segen für Sie!",
+       "explanation": "«الله يوفقك» у такій ситуації означає побажання успіху. Дослівне «Божого благословення» звучить надто урочисто.",
+       "better": "Viel Erfolg!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад точно передає зміст: цифри, дні, час і рід співрозмовників скрізь правильні. М'який стиль витримано добре, а розмовний арабський оригінал менеджерки перетворено на ввічливу німецьку. Мінуси: одне додане від себе речення та кілька надто дослівних релігійних формул."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6479,
+  "output_tokens": 1581,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

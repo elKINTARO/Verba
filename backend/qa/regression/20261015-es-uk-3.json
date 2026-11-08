@@ -1,0 +1,261 @@
+{
+ "key": "20261015-es-uk-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "es",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hola! Perdona q te moleste, sé que trabajas en una oficna de extranjeria o algo asi. Me puedes decri q documentos hacen falta para la residencia y mas o menos cuanto tarda?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Привіт! Пробач, що турбую, знаю, що ти працюєш в якомусь відділі у справах іноземців чи щось таке. Можеш підказати, які документи потрібні для резиденції і приблизно скільки це займає?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1147,
+    "output_tokens": 82,
+    "elapsed_ms": 1634.9489999993239,
+    "bot_input_tokens": 389,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Привіт! Та яке турбуєш, нормально все, тільки я зараз трохи в роботі, тому пишу між справами, але скажу так: для посвідки на проживання зазвичай треба закордонний паспорт з чинною візою чи легальним перебуванням, заяву, кольорові фото (їх, до речі, часто роблять не за розміром, і потім переробляють), документ про підставу, чи то робота, чи навчання, чи сім'я, плюс підтвердження житла і страховку, а подекуди ще й довідку про несудимість, яка має бути з апостилем чи легалізована, і от це вже окрема пригода.\n\nА скажи, на якій підставі ти подаєшся, бо від цього залежить і список, і строки, які в мене в голові крутяться десь від місяця до трьох, але це якщо всі папери одразу правильні?",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¡Hola! Qué va a molestar, tranquilo, todo bien; solo que ahora estoy un poco liado con el trabajo, así que te escribo entre una cosa y otra. Pero te lo cuento así: para el permiso de residencia normalmente hace falta el pasaporte con visado en vigor o estancia legal, la solicitud, fotos en color (que, por cierto, muchas veces se hacen con un tamaño que no es el correcto y luego hay que repetirlas), un documento que acredite el motivo, ya sea trabajo, estudios o familia, además de un justificante de alojamiento y un seguro, y en algunos casos también un certificado de antecedentes penales, que tiene que llevar la apostilla o estar legalizado, y eso ya es una aventura aparte.\n\n¿Y tú por qué motivo lo solicitas? Porque de eso dependen tanto la lista como los plazos, que yo calculo más o menos de uno a tres meses, pero eso si toda la documentación está bien desde el principio, ¿vale?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1360,
+    "output_tokens": 354,
+    "elapsed_ms": 3795.246749999933,
+    "bot_input_tokens": 387,
+    "bot_output_tokens": 290
+   },
+   {
+    "side": "a",
+    "original": "Genial, mil gracias! Lo pido por trabajo, tengo una oferta de contrto en una empresa y ya estoy aqui con visdo de turista. Eso cambia algo? Ahora me preocupa lo del antecedentes penals, donde se pide y como se apostilla?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Супер, дякую велике! Подаюсь через роботу: мені запропонували контракт у компанії, а я вже тут з туристичною візою. Це щось змінює? І тепер мене турбує довідка про несудимість: де її брати і як апостилювати?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1707,
+    "output_tokens": 89,
+    "elapsed_ms": 2622.122666987707,
+    "bot_input_tokens": 818,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "Ой, от це якраз змінює багато, бо в більшості країн з туристичної візи просто так на робочу посвідку не переходять, треба або мати спеціальну робочу візу, яку оформлюють у себе вдома, або діє виняток, і це я тобі точно скажу тільки коли знатиму, яка в тебе країна і до якої дати діє віза (до речі, подаватись треба ще до її закінчення, бо найчастіша помилка в тому, що люди чекають останнього тижня, а потім уже пізно і починається весела історія з виїздом).\n\nА довідку про несудимість беруть у країні, громадянином якої ти є, у МВС чи в аналогічному органі, апостиль ставлять там само, зазвичай в МЗС чи юстиції, а переклад робиться вже після, і важливо дивитись, щоб їй не було більше трьох-шести місяців, бо інакше не приймуть.",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Uy, eso sí que cambia bastante, porque en la mayoría de los países no se pasa de un visado de turista a un permiso de trabajo así como así: hace falta o bien un visado de trabajo específico, que se tramita desde tu país, o bien que se aplique alguna excepción, y eso solo te lo podré decir con certeza cuando sepa en qué país estás y hasta qué fecha vale tu visado (por cierto, hay que presentar la solicitud antes de que caduque, porque el error más típico es esperar a la última semana, y luego ya es tarde y empieza el lío de tener que salir del país).\n\nEn cuanto al certificado de antecedentes penales, se pide en el país del que eres ciudadano, en el Ministerio del Interior o en un organismo equivalente; la apostilla se pone en el mismo sitio, normalmente en el Ministerio de Asuntos Exteriores o en el de Justicia, y la traducción se hace después, y es importante fijarse en que no tenga más de tres a seis meses de antigüedad, porque si no, no lo aceptan.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2147,
+    "output_tokens": 367,
+    "elapsed_ms": 3472.7412079955684,
+    "bot_input_tokens": 766,
+    "bot_output_tokens": 539
+   },
+   {
+    "side": "a",
+    "original": "Vale, entiendo. Estoy en España y el visado de turista vale hasta fin de mes, creo q unos 20 días mas. Soy de Argentina, asi q supongo q el certifcado se pide en el Registro Nacional de Reincidencia no? Hay alguna excepcion para q no tenga q salir del pais?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Ясно, зрозумів. Я в Іспанії, а туристична віза діє до кінця місяця, здається, ще днів двадцять. Я з Аргентини, тож, мабуть, довідку беруть у Національному реєстрі рецидивістів, так? А є якийсь виняток, щоб не довелося виїжджати з країни?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2226,
+    "output_tokens": 117,
+    "elapsed_ms": 2653.827624992118,
+    "bot_input_tokens": 1283,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Так, в Аргентині це Registro Nacional de Reincidencia, і, наскільки я знаю, його замовляють онлайн, а апостиль потім ставить Cancillería (там теж, здається, є електронний варіант, але перевір на їхньому сайті, бо я не аргентинський експерт, а тільки тут сиджу між двома чужими справами). А от з винятком усе хитріше: в Іспанії зазвичай заявку на робочу посвідку подає роботодавець, і людина мала б бути за кордоном, хоча для висококваліфікованих спеціалістів чи великих компаній є окремі шляхи, які можна оформити, не виїжджаючи, але це залежить від твоєї посади й зарплати.\n\nТому спершу спитай у компанії, чи в них є юрист із міграції (бо це їхня робота так само, як і твоя), і чи вони взагалі знають, під яку саме категорію тебе беруть, адже якщо ні, то ті двадцять днів зникнуть, а виїзд і заново подача будуть найгіршим варіантом.",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Sí, en Argentina es el Registro Nacional de Reincidencia y, que yo sepa, se pide online; luego la apostilla la pone la Cancillería (parece que ahí también hay una opción electrónica, pero compruébalo en su web, porque yo no soy experto en Argentina, solo estoy aquí sentado entre dos asuntos ajenos). En cambio, lo de la excepción es más complicado: en España normalmente es el empleador quien presenta la solicitud del permiso de trabajo, y la persona debería estar fuera del país, aunque para los profesionales altamente cualificados o las grandes empresas hay vías especiales que se pueden tramitar sin salir, pero eso depende de tu puesto y de tu salario.\n\nPor eso, lo primero es preguntar en la empresa si tienen un abogado de extranjería (porque eso es trabajo suyo, igual que el tuyo es el que es) y si siquiera saben bajo qué categoría concreta te contratan, ya que, si no, esos veinte días se esfumarán, y salir del país y volver a presentar todo sería el peor escenario.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3007,
+    "output_tokens": 379,
+    "elapsed_ms": 3259.7089170012623,
+    "bot_input_tokens": 1195,
+    "bot_output_tokens": 788
+   },
+   {
+    "side": "a",
+    "original": "Vale, muchisimas gracias, me has ayudado un monton. Mañana le pregunto a la empresa si tienen abogdo de extranjeria y cual es la categoria de mi puesot. Si me sale algo raro te escribo, ok?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Окей, величезне дякую, ти мені дуже допоміг. Завтра спитаю в компанії, чи є в них юрист з міграційних питань і яка категорія в моєї посади. Якщо вилізе щось дивне, напишу тобі, добре?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2647,
+    "output_tokens": 90,
+    "elapsed_ms": 1786.579999999958,
+    "bot_input_tokens": 1774,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Так, звісно, пиши, тільки май на увазі, що я не юрист, а просто людина з офісу, яка бачила, як ці історії зазвичай розвиваються, тож якщо компанія скаже щось зовсім незрозуміле, краще ще й до офіційної консультації піти, наприклад в Extranjería, бо вони по-іспанськи й по-своєму бачать усе трохи інакше, ніж я з моїх спогадів.\n\nІ ще одне, поки не забув, коли будеш питати в компанії: одразу запитай дату, до якої вони реально встигнуть подати, бо ці двадцять днів стискаються швидше, ніж здається, особливо з апостилем з Аргентини, який може тягнутися довше, ніж обіцяють, тож почни замовляти довідку вже сьогодні, не чекаючи відповіді. Удачі!",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Sí, claro, escríbeme, pero ten en cuenta que no soy abogado, sino simplemente una persona de oficina que ha visto cómo suelen desarrollarse estas historias, así que si la empresa te dice algo que no entiendas del todo, mejor acude también a una consulta oficial, por ejemplo en Extranjería, porque allí lo ven todo en español y a su manera, un poco distinto de como lo recuerdo yo.\n\nY una cosa más, antes de que se me olvide, cuando le preguntes a la empresa: pídeles enseguida la fecha límite en la que realmente les dará tiempo a presentar la solicitud, porque esos veinte días se acortan más rápido de lo que parece, sobre todo con la apostilla de Argentina, que puede tardar más de lo que prometen, así que empieza a pedir el certificado hoy mismo, sin esperar su respuesta. ¡Suerte!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3041,
+    "output_tokens": 317,
+    "elapsed_ms": 9992.139667010633,
+    "bot_input_tokens": 1652,
+    "bot_output_tokens": 300
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "потрібні для резиденції",
+       "explanation": "«Резиденція» тут звучить як калька з іспанської; українською кажуть «посвідка на проживання» або «дозвіл на проживання».",
+       "better": "потрібні для посвідки на проживання"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "pero eso si toda la documentación está bien desde el principio, ¿vale?",
+       "explanation": "Наприкінці додано «¿vale?», якого в оригіналі немає. Сенс від цього не змінюється, але це зайве доповнення.",
+       "better": "pero eso si toda la documentación está bien desde el principio."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Національному реєстрі рецидивістів",
+       "explanation": "Назву установи перекладено дослівно, і «рецидивістів» звучить дивно. Краще залишити оригінальну назву або передати її зміст.",
+       "better": "Registro Nacional de Reincidencia (Національному реєстрі судимостей)"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "igual que el tuyo es el que es",
+       "explanation": "Фраза незграбна й незрозуміла. В оригіналі сказано просто, що це така сама їхня справа, як і твоя.",
+       "better": "porque eso les toca a ellos tanto como a ti"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "величезне дякую",
+       "explanation": "Так українською не кажуть. Природно звучить «величезне спасибі» або «дуже-дуже дякую».",
+       "better": "Величезне спасибі"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: передано всі документи, строки й поради, а довгі розлогі речення B збережено в розмовному тоні. Недоліки дрібні: кілька кальок і незграбних висловів («резиденції», «величезне дякую», «реєстрі рецидивістів») та одна неясна фраза в шостому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7113,
+  "output_tokens": 1734,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

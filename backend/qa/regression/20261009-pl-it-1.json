@@ -1,0 +1,341 @@
+{
+ "key": "20261009-pl-it-1",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry, pisze do Pana w sprawie mieszkania, bo właśnie przeglądałem umowę i widzę, że wypowiedzenie mam na koniec miesiąca, ale tak sobie myślałem, że gdyby Panu pasowało, to mógłbym wyprowadzić się już 28., choć wiem, że to może być kłopot, bo pewnie ktoś będzie chciał obejrzeć mieszkanie wcześniej, no i przy okazji chciałbym ustalić, kiedy możemy się umówić na przekazanie kluczy i zwrot całej kaucji, bo mieszkanie zostawię w naprawdę dobrym stanie.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Buongiorno, le scrivo in merito all'appartamento: stavo rileggendo il contratto e vedo che il preavviso scade a fine mese, ma pensavo che, se per lei fosse comodo, potrei andarmene già il 28, anche se so che potrebbe essere un problema, perché probabilmente qualcuno vorrà visitare l'appartamento prima. Già che ci sono, vorrei anche concordare quando possiamo vederci per la consegna delle chiavi e la restituzione dell'intera cauzione, perché lascerò l'appartamento davvero in ottime condizioni.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 993,
+    "output_tokens": 206,
+    "elapsed_ms": 2511.226834001718,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "b",
+    "original": "Buongiorno, la ringrazio per la sollecitudine con cui mi ha scritto. Il 28 per me va benissimo: le visite potranno svolgersi con calma, anche se lei non fosse ancora andato via del tutto. Quanto alla cauzione, preferirei non prendere impegni prima di aver verificato di persona lo stato dell'appartamento: ricordo infatti una macchia piuttosto vistosa sulla moquette del soggiorno, che temo non sia facile da rimuovere. Potremmo incontrarci la mattina del 28, intorno alle dieci, per un sopralluogo insieme e per la consegna delle chiavi; in quell'occasione valuteremo con serenità l'entità di un'eventuale trattenuta.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, dziękuję bardzo za tak szybką wiadomość. Dwudziesty ósmy bardzo mi odpowiada: oglądanie mieszkania będzie można spokojnie zorganizować, nawet gdyby Pan nie zdążył się jeszcze całkiem wyprowadzić. Jeśli chodzi o kaucję, wolałabym nie podejmować żadnych zobowiązań, zanim osobiście nie sprawdzę stanu mieszkania: przypominam sobie bowiem dość widoczną plamę na wykładzinie w salonie, która, obawiam się, może być trudna do usunięcia. Czy mógłby Pan spotkać się ze mną rano 28., około dziesiątej, żebyśmy razem obejrzeli mieszkanie i przekazali sobie klucze? Przy tej okazji spokojnie ocenimy, jak wysoki mógłby być ewentualny potrącony kwotą z kaucji.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1539,
+    "output_tokens": 339,
+    "elapsed_ms": 3623.7103329985985,
+    "bot_input_tokens": 534,
+    "bot_output_tokens": 259
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, dwudziesta ósma o dziesiątej mi pasuje, tylko że z tą plamą to się trochę zdziwiłem, bo ona była już w mieszkaniu, kiedy się wprowadzałem, i pamiętam, że jeszcze wtedy mówiłem o niej Pani przy odbiorze kluczy, no i chyba nawet gdzieś mam zdjęcia, które zrobiłem pierwszego dnia, więc je poszukam i Pani wyślę, żebyśmy nie musieli o tym dyskutować na miejscu.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Va bene, il 28 alle dieci mi va bene, solo che sulla macchia sono rimasto un po' sorpreso, perché era già nell'appartamento quando mi sono trasferito, e ricordo che gliene avevo parlato già allora, al momento del ritiro delle chiavi; credo anzi di avere da qualche parte le foto che ho scattato il primo giorno, quindi le cerco e gliele mando, così non dovremo discuterne sul posto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1523,
+    "output_tokens": 161,
+    "elapsed_ms": 2742.5057090003975,
+    "bot_input_tokens": 891,
+    "bot_output_tokens": 201
+   },
+   {
+    "side": "b",
+    "original": "La ringrazio per la precisione, e le sarò grata se vorrà inviarmi quelle fotografie: le esaminerò con attenzione. A dire il vero non ho memoria di una macchia preesistente, né ne trovo traccia nel verbale di consegna, ma non escludo di essere io a ricordare male. Se le immagini dimostreranno che il danno era già presente, naturalmente ne terrò conto; in caso contrario, mi vedrò costretta a trattenere una somma adeguata per la pulizia o la sostituzione della moquette. Ci vediamo dunque il 28 alle dieci, e nel frattempo attendo le foto.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Dziękuję za dokładność, a jeśli byłby Pan tak uprzejmy i przesłał mi te zdjęcia, będę wdzięczna – przyjrzę się im uważnie. Szczerze mówiąc, nie przypominam sobie wcześniejszej plamy i nie widzę o niej wzmianki w protokole zdawczo-odbiorczym, ale nie wykluczam, że to ja źle pamiętam. Jeśli zdjęcia pokażą, że uszkodzenie było już wcześniej, oczywiście wezmę to pod uwagę; w przeciwnym razie będę musiała, niestety, zatrzymać odpowiednią kwotę na czyszczenie lub wymianę wykładziny. Widzimy się więc 28. o dziesiątej, a tymczasem czekam na zdjęcia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1967,
+    "output_tokens": 292,
+    "elapsed_ms": 2781.2985419950564,
+    "bot_input_tokens": 954,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "a",
+    "original": "Jasne, zaraz wieczorem siadam i szukam tych zdjęć w telefonie, bo mam wrażenie, że były gdzieś w folderze z przeprowadzki, chociaż mogły też wylądować w chmurze, i od razu Pani je wyślę, choć szczerze mówiąc, skoro w protokole nie ma o plamie wzmianki, to może jednak sprawdzę jeszcze, czy mam swój egzemplarz protokołu, bo tam, o ile dobrze pamiętam, dopisałem coś odręcznie na dole, i wtedy będziemy mieć jasność, że ta plama była przed moim wprowadzeniem.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Certo, stasera stessa mi metto a cercare quelle foto nel telefono, perché ho l'impressione che fossero in una cartella del trasloco, anche se potrebbero essere finite nel cloud, e gliele mando subito; anzi, a dire il vero, dato che nel verbale non si fa menzione della macchia, forse è meglio che controlli anche se ho la mia copia del verbale, perché lì, se ricordo bene, avevo aggiunto qualcosa a mano in fondo, e così avremo la certezza che la macchia c'era già prima del mio ingresso.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1979,
+    "output_tokens": 200,
+    "elapsed_ms": 2364.6674579940736,
+    "bot_input_tokens": 1384,
+    "bot_output_tokens": 233
+   },
+   {
+    "side": "b",
+    "original": "La ringrazio, è una buona idea: se nella sua copia del verbale figura un'annotazione manuale, sarà opportuno che la confronti con l'originale in mio possesso, che cercherò a mia volta stasera. Qualora le foto e l'annotazione concordassero, riconoscerei senza difficoltà che la macchia era preesistente e non vi sarebbe alcuna ragione di trattenere somme. Attendo dunque con interesse quanto vorrà inviarmi, e ci vediamo il 28 alle dieci.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Dziękuję, to dobry pomysł: jeśli w Pana egzemplarzu protokołu jest odręczna adnotacja, warto by ją Pan porównał z oryginałem, który mam u siebie i którego ja również poszukam dziś wieczorem. Jeśli zdjęcia i adnotacja będą się ze sobą zgadzać, bez trudu przyznam, że plama była tam już wcześniej, i nie będzie żadnego powodu, by cokolwiek potrącać. Będę więc czekała na to, co Pan zechce mi przesłać, a do zobaczenia 28. o dziesiątej.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2378,
+    "output_tokens": 217,
+    "elapsed_ms": 2923.6747919931076,
+    "bot_input_tokens": 1377,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "a",
+    "original": "Świetnie, dziękuję, to w takim razie wieczorem wszystko wyszukam, zrobię zdjęcia tej adnotacji w protokole (o ile ją znajdę, bo jak to ja, mogłem wsadzić go do jakiejś teczki z rachunkami, które miałem dawno wyrzucić) i wyślę Pani razem z fotkami z pierwszego dnia, a jeśli wszystko się zgadza, to rozumiem, że 28. o dziesiątej oddaję klucze i kaucja wraca do mnie w całości, tak? Tylko jeszcze pytanie, czy przelew mogłaby Pani zrobić od razu na miejscu, czy potrzebuje Pani kilku dni, bo wolałbym znać termin, żeby się zorientować z kolejnym czynszem.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Perfetto, la ringrazio. Stasera cercherò tutto, farò le foto dell'annotazione sul verbale (sempre che la trovi, perché, da quello sbadato che sono, potrei averlo infilato in qualche cartella insieme alle bollette che avrei dovuto buttare da un pezzo) e gliele invierò insieme alle foto del primo giorno. Se tutto torna, capisco che il 28 alle dieci restituirò le chiavi e la cauzione mi verrà restituita per intero, giusto? Ancora una domanda: potrebbe effettuare il bonifico direttamente sul posto, oppure le servono alcuni giorni? Vorrei conoscere la tempistica per organizzarmi con il prossimo affitto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2210,
+    "output_tokens": 260,
+    "elapsed_ms": 3088.749499998812,
+    "bot_input_tokens": 1834,
+    "bot_output_tokens": 291
+   },
+   {
+    "side": "b",
+    "original": "Se le prove concordano, la cauzione le sarà restituita per intero, glielo confermo volentieri. Quanto alla tempistica, preferisco non promettere un bonifico immediato sul posto: mi riservo qualche giorno, diciamo entro una settimana dalla consegna delle chiavi, così da poter chiudere con serenità anche le eventuali altre verifiche. Se però il sopralluogo si concludesse senza alcuna questione, farei il possibile per accelerare. Attendo le sue fotografie, e ci vediamo il 28 alle dieci.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Jeśli dowody się zgadzają, kaucja zostanie Panu zwrócona w całości, chętnie to potwierdzam. Co do terminu, wolałabym nie obiecywać przelewu od razu na miejscu: zostawiam sobie kilka dni, powiedzmy do tygodnia od przekazania kluczy, żebym mogła spokojnie zamknąć także ewentualne inne sprawdzenia. Gdyby jednak oględziny zakończyły się bez żadnych kwestii spornych, postaram się to przyspieszyć. Czekam na Pana zdjęcia i widzimy się 28. o dziesiątej.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2365,
+    "output_tokens": 225,
+    "elapsed_ms": 2682.1475830001873,
+    "bot_input_tokens": 1821,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, tydzień od przekazania kluczy mi odpowiada, tylko że skoro ma Pani jeszcze \"inne sprawdzenia\", to chciałbym wiedzieć, co dokładnie Pani ma na myśli, bo poza tą plamą, która jak się okaże była wcześniej, nie widzę niczego, co by wymagało dłuższego zastanawiania, więc może po prostu ustalmy, że jeśli 28. wszystko obejrzymy razem i spiszemy w protokole, że nie ma uwag, to przelew pójdzie najpóźniej do siedmiu dni, a wcześniej, jeśli się da, i wtedy obie strony będą spokojne.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Va bene, una settimana dalla consegna delle chiavi per me è accettabile, ma dato che parla ancora di \"altre verifiche\", vorrei sapere che cosa intende esattamente, perché, a parte quella macchia che, come si vedrà, era già presente prima, non vedo nulla che richieda una lunga riflessione. Perciò potremmo semplicemente stabilire che, se il 28 esamineremo tutto insieme e metteremo a verbale che non ci sono rilievi, il bonifico partirà al più tardi entro sette giorni, e prima, se possibile, così entrambe le parti saranno tranquille.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2184,
+    "output_tokens": 216,
+    "elapsed_ms": 2542.6919579986134,
+    "bot_input_tokens": 2346,
+    "bot_output_tokens": 244
+   },
+   {
+    "side": "b",
+    "original": "Ha ragione a chiedermi chiarezza: con «altre verifiche» intendevo soltanto il controllo dei contatori e il saldo delle ultime utenze, nulla di più. Concordo dunque con la sua proposta: se il 28 esamineremo insieme l'appartamento e metteremo a verbale l'assenza di rilievi, il bonifico partirà entro sette giorni, e prima, se mi sarà possibile. Resta inteso che, sulla questione della macchia, deciderò dopo aver visto le fotografie e confrontato il verbale. Ci vediamo il 28 alle dieci.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Ma Pan rację, prosząc o wyjaśnienie, i dziękuję za to pytanie: przez „inne sprawdzenia\" miałam na myśli wyłącznie kontrolę liczników i rozliczenie ostatnich rachunków, nic więcej. Zgadzam się więc z Pana propozycją: jeśli 28. wspólnie obejrzymy mieszkanie i wpiszemy do protokołu, że nie ma uwag, przelew zostanie wysłany w ciągu siedmiu dni, a wcześniej, jeśli tylko będzie to możliwe. Pozostaje jednak jasne, że w sprawie plamy zdecyduję dopiero po obejrzeniu zdjęć i porównaniu protokołu. Do zobaczenia 28. o dziesiątej, jeśli będzie Pan tak uprzejmy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2386,
+    "output_tokens": 300,
+    "elapsed_ms": 3033.792665999499,
+    "bot_input_tokens": 2233,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, w takim razie ustalone: 28. o dziesiątej oddaję klucze, razem spisujemy protokół, a przelew idzie w ciągu siedmiu dni, tylko że co do liczników i rachunków to też mam wrażenie, że wszystko jest opłacone na bieżąco (prąd płaciłem w zeszłym tygodniu, a za gaz mam potwierdzenie gdzieś w mailu), więc je też wyślę razem ze zdjęciami plamy, żeby nie było żadnych niespodzianek, i jakby coś Pani jeszcze przyszło do głowy, to proszę dać znać z wyprzedzeniem, a nie na ostatnią chwilę.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Bene, allora siamo d'accordo: il 28 alle dieci consegno le chiavi, redigiamo insieme il verbale e il bonifico parte entro sette giorni. Quanto ai contatori e alle bollette, anch'io ho l'impressione che tutto sia pagato regolarmente (la luce l'ho pagata la settimana scorsa e per il gas ho la conferma da qualche parte nella posta), quindi invierò anche quelle insieme alle foto della macchia, in modo che non ci siano sorprese; e se le venisse in mente qualcos'altro, la prego di farmelo sapere con un certo anticipo e non all'ultimo momento.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2189,
+    "output_tokens": 229,
+    "elapsed_ms": 6124.121457993169,
+    "bot_input_tokens": 2890,
+    "bot_output_tokens": 252
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "jak wysoki mógłby być ewentualny potrącony kwotą z kaucji",
+       "explanation": "Ostatnie речення граматично зламане: «potrącony kwotą» не має сенсу польською, і бракує іменника. Зміст можна вгадати, але фраза звучить як помилка.",
+       "better": "jaka mogłaby być wysokość ewentualnego potrącenia z kaucji"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Va bene, il 28 alle dieci mi va bene",
+       "explanation": "«Va bene» повторюється двічі поспіль, що звучить незграбно.",
+       "better": "D'accordo, il 28 alle dieci mi va bene"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "capisco che il 28 alle dieci restituirò le chiavi e la cauzione mi verrà restituita per intero",
+       "explanation": "«capisco che» — калька з польського «rozumiem, że». До того ж «restituirò» і «restituita» стоять поруч і повторюються.",
+       "better": "se ho ben capito, il 28 alle dieci consegno le chiavi e la cauzione mi verrà restituita per intero"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "żebym mogła spokojnie zamknąć także ewentualne inne sprawdzenia",
+       "explanation": "«Zamknąć sprawdzenia» — незграбний дослівний переклад. Поляк сказав би «dokończyć inne kontrole».",
+       "better": "żebym mogła spokojnie dokończyć także ewentualne inne kontrole"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Do zobaczenia 28. o dziesiątej, jeśli będzie Pan tak uprzejmy.",
+       "explanation": "Просту констатацію зустрічі перетворено на дивне прохання, хоча раніше домовленість уже була. Стиль «gentle» не дозволяє робити з твердження прохання.",
+       "better": "Do zobaczenia 28. o dziesiątej."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "i dziękuję za to pytanie",
+       "explanation": "Подяку за запитання додано від себе, в оригіналі її немає.",
+       "better": "(pominąć)"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "porównaniu protokołu",
+       "explanation": "Бракує того, з чим порівнюють протокол, тому фраза звучить неповно.",
+       "better": "porównaniu obu egzemplarzy protokołu"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади загалом точні: вони добре передають зміст, дати й суми, а також розлогу манеру орендаря й літературний тон орендодавиці. Головні вади — граматично зламана фраза в рядку 2 і кілька незграбних кальок. У рядку 10 стиль «gentle» перестаралися: проста констатація стала дивним проханням, а подяку додано від себе."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 9047,
+  "output_tokens": 2388,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

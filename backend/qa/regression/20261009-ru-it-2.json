@@ -1,0 +1,289 @@
+{
+ "key": "20261009-ru-it-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao! Sono la segreteria della clinica, dimmi pure 😊 Che problema hai, così vediamo subito quando ti riesco a incastrare? E da quanto ti dà fastidio?",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Привет! Это регистратура клиники, слушаю тебя 😊 Что у тебя за проблема? Сразу посмотрим, когда я смогу тебя вписать. И как давно это тебя беспокоит?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 769,
+    "output_tokens": 75,
+    "elapsed_ms": 1627.064624997729,
+    "bot_input_tokens": 346,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "a",
+    "original": "Здраствуйте! У меня переодически возвращаеться боль в пояснице, уже месяца три так. Хотел бы записатсья на эту неделю, если есть окошко",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Ciao! Ho un dolore alla schiena, nella zona lombare, che ogni tanto torna, va avanti così da circa tre mesi. Vorrei prenotare per questa settimana, se hai un buco libero.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1043,
+    "output_tokens": 77,
+    "elapsed_ms": 1625.0167920006788,
+    "bot_input_tokens": 452,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "b",
+    "original": "Ok perfetto, tre mesi è un bel po', meglio guardarci subito! 😊 Questa settimana ho un buco giovedì alle 16:30 o venerdì mattina verso le 10. Quale ti torna meglio? Ah, e il dolore ti dà fastidio anche a gamba o solo in zona lombare?",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Хорошо, отлично! Три месяца — это немало, лучше посмотреть сразу! 😊 На этой неделе у меня есть окошко в четверг в 16:30 или в пятницу утром, около 10. Какое время вам больше подходит? Да, и ещё: боль отдаёт в ногу или беспокоит только в области поясницы?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1005,
+    "output_tokens": 120,
+    "elapsed_ms": 1741.973042000609,
+    "bot_input_tokens": 494,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Четверг в 16:30 мне подходит, спасибо. Боль иногда отдаёт в левую ногу, ближе к ягодице, но не всегда. А к какому врачу это буедт, к неврологу?",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Giovedì alle 16:30 mi va bene, grazie. Il dolore ogni tanto si irradia alla gamba sinistra, vicino al gluteo, ma non sempre. Ma da quale medico sarà, da un neurologo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1228,
+    "output_tokens": 84,
+    "elapsed_ms": 1609.1366659966297,
+    "bot_input_tokens": 633,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, giovedì alle 16:30 ti l'ho segnato! 👍 Per il medico, di solito per 'ste cose si parte da un ortopedico o da un fisiatra, poi se serve ti mandano dal neurologo. Ti metto con l'ortopedico, ok? Mi dai nome e cognome per la prenotazione?",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Отлично, четверг в 16:30 я вам записала! 👍 Что касается врача, при таких проблемах обычно начинают с ортопеда или физиотерапевта, а дальше, если понадобится, направят к неврологу. Запишу вас к ортопеду, хорошо? Назовите, пожалуйста, имя и фамилию для записи.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1206,
+    "output_tokens": 121,
+    "elapsed_ms": 1931.4122089999728,
+    "bot_input_tokens": 693,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Да, к ортопеду нормально, давайте. Меня зовут Андрей Коваленко, телефн 8 912 555 34 21",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Sì, va bene l'ortopedico, grazie! Mi chiamo Andrea Kovalenko, il mio numero è 8 912 555 34 21.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1409,
+    "output_tokens": 56,
+    "elapsed_ms": 818.0690829976811,
+    "bot_input_tokens": 828,
+    "bot_output_tokens": 48
+   },
+   {
+    "side": "b",
+    "original": "Perfetto Andrea, ti ho segnato! 🙌 Giovedì alle 16:30 dall'ortopedico, a nome Andrea Kovalenko. Ti arriverà un messaggio di conferma al numero che mi hai dato. Se per caso non riesci a venire, avvisaci un giorno prima così liberiamo il posto. A giovedì, in bocca al lupo per la schiena! 😊",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Отлично, Андрей, записала вас! 🙌 Четверг, 16:30, к ортопеду, на имя Андрея Коваленко. На номер, который вы мне оставили, придёт сообщение с подтверждением. Если вдруг не сможете прийти, предупредите нас за день, чтобы мы освободили место. До четверга, пусть спина скорее пройдёт! 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1320,
+    "output_tokens": 135,
+    "elapsed_ms": 2154.0052500058664,
+    "bot_input_tokens": 870,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "a",
+    "original": "Спасибо большое! Обязательно предупрежу, если что-то поменяестя. До четверга!",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Grazie mille! Ti avviso di sicuro se cambia qualcosa. A giovedì!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1437,
+    "output_tokens": 36,
+    "elapsed_ms": 804.5506659982493,
+    "bot_input_tokens": 1011,
+    "bot_output_tokens": 40
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Какое время вам больше подходит?",
+       "explanation": "Регістраторка пише неформально, на «ти», і в першому повідомленні переклад теж був на «ти». Тут він раптом переходить на «ви», тож тон стає офіційнішим і непослідовним.",
+       "better": "Какое время тебе больше подходит?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Да, и ещё:",
+       "explanation": "Італійське «Ah» означає «до речі, ледь не забула», а «Да» тут звучить дивно.",
+       "better": "А, и ещё:"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ma da quale medico sarà, da un neurologo?",
+       "explanation": "Фраза трохи незграбна для невимушеної розмови, італієць так спитав би рідко.",
+       "better": "E da che medico vado, dal neurologo?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Отлично, четверг в 16:30 я вам записала!",
+       "explanation": "В оригіналі розмовний тон на «ти» і сленгове «'ste cose». Переклад зробив повідомлення офіційним, на «ви» і з «пожалуйста».",
+       "better": "Отлично, записала тебя на четверг в 16:30!"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Назовите, пожалуйста, имя и фамилию для записи.",
+       "explanation": "Оригінал звучить по-дружньому («Mi dai nome e cognome?»), а переклад — як офіційна вимога.",
+       "better": "Скажешь имя и фамилию для записи?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Mi chiamo Andrea Kovalenko",
+       "explanation": "Ім'я пацієнта «Андрей» замінили італійським «Andrea». Для запису до лікаря ім'я має збігатися точно.",
+       "better": "Mi chiamo Andrej Kovalenko"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "Andrea Kovalenko",
+       "explanation": "Через цей переклад регістраторка записала пацієнта на ім'я «Andrea Kovalenko» і звертається до нього «Andrea». Отже, запис зроблено на неправильне ім'я.",
+       "better": "Andrej Kovalenko"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "записала вас!",
+       "explanation": "Регістраторка пише на «ти» і дуже невимушено, а переклад знову звертається на «ви» й звучить офіційно.",
+       "better": "записала тебя!"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "предупредите нас за день",
+       "explanation": "У джерелі «avvisaci» — неформальне звертання на «ти», а переклад вжив форму на «ви».",
+       "better": "предупреди нас за день"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади точно передають зміст: час, симптоми й лікарів, а повідомлення пацієнта гарно переведено в невимушений стиль. Головна помилка — ім'я «Андрей» замінили на італійське «Andrea», і через це запис зроблено на неправильне ім'я. Крім того, неформальний тон регістраторки на «ти» в російських перекладах непослідовно перетворюється на офіційне «ви»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4969,
+  "output_tokens": 2234,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

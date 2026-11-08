@@ -1,0 +1,252 @@
+{
+ "key": "20261009-ru-uk-5",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здраствуйте! Хотела бы записатся на прием на этой неделе, у меня переодически возвращаеться боль в спине",
+    "source_lang": "ru",
+    "target_lang": "uk",
+    "translation": "Добрий день! Я хотіла б записатися на прийом цього тижня, оскільки в мене періодично повертається біль у спині.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 971,
+    "output_tokens": 47,
+    "elapsed_ms": 1481.5818749993923,
+    "bot_input_tokens": 394,
+    "bot_output_tokens": 46
+   },
+   {
+    "side": "b",
+    "original": "Добрий день! 😊 Звісно, допоможу вам записатися! 📅✨ Підкажіть, будь ласка, на який день і час вам було б зручно? ⏰ І розкажіть, як давно вас турбує біль у спині? 🤕🙏",
+    "source_lang": "uk",
+    "target_lang": "ru",
+    "translation": "Добрый день. Назовите день и время для записи. Скажите, как давно у вас болит спина.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1139,
+    "output_tokens": 35,
+    "elapsed_ms": 1392.1670420022565,
+    "bot_input_tokens": 352,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "Здравствуйте, мне бы лутше в четверг после обеда, или в пятницу утром. Болит уже примерно месяцв, то пройдёт то опять прихватит",
+    "source_lang": "ru",
+    "target_lang": "uk",
+    "translation": "Добрий день. Мені було б зручніше прийти в четвер після обіду або в п'ятницю вранці. Біль триває вже приблизно місяць: то минає, то знову посилюється.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1190,
+    "output_tokens": 67,
+    "elapsed_ms": 1440.0847910001175,
+    "bot_input_tokens": 475,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "b",
+    "original": "Дякую за деталі! 🙏😊 Маю вільні віконця: в четвер о 15:00 ⏰ або в п'ятницю о 9:30 📅 Який варіант вам більше підходить? ✨\n\nІ ще уточню: біль у якій саме ділянці спини — поперек 🔙, між лопатками чи шия? 🤕 Чи віддає кудись, наприклад у ногу? 🦵❓",
+    "source_lang": "uk",
+    "target_lang": "ru",
+    "translation": "Есть свободное время: четверг, 15:00, или пятница, 9:30. Выберите один вариант.\n\nУкажите, где болит спина: поясница, между лопатками или шея. Скажите, отдаёт ли боль куда-нибудь, например в ногу.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1338,
+    "output_tokens": 91,
+    "elapsed_ms": 1678.4817500010831,
+    "bot_input_tokens": 511,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Давайте в четверг на 15:00, пожалуйста. Болит в пояснице, иногда отдаёт в левую ногу, ближе к ягодице</br>",
+    "source_lang": "ru",
+    "target_lang": "uk",
+    "translation": "Прошу записати мене на четвер на 15:00. Біль відчувається в попереку, іноді віддає в ліву ногу, ближче до сідниці.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1382,
+    "output_tokens": 55,
+    "elapsed_ms": 1531.8788750009844,
+    "bot_input_tokens": 627,
+    "bot_output_tokens": 58
+   },
+   {
+    "side": "b",
+    "original": "Чудово, записую вас на четвер о 15:00! ✅📅 Біль у попереку з віддачею в ліву ногу — це добре, що ви вирішили не відкладати! 💪🙏\n\nПідкажіть, будь ласка, ваше прізвище та ім'я, щоб я оформила запис ✍️😊 І, якщо можна, номер телефону 📱 на випадок, якщо треба буде щось уточнити! ✨",
+    "source_lang": "uk",
+    "target_lang": "ru",
+    "translation": "Записываю вас на четверг, 15:00. ✅📅 Вы правильно сделали, что не стали откладывать: боль в пояснице с отдачей в левую ногу — это серьёзный симптом. 💪\n\nНазовите фамилию и имя для записи. ✍️ Назовите номер телефона. 📱 Он нужен на случай, если придётся что-то уточнить.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1544,
+    "output_tokens": 131,
+    "elapsed_ms": 1891.438582999399,
+    "bot_input_tokens": 712,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "a",
+    "original": "Иванова Мария, телефон 8 912 345 67 89. Спасибо что записали, а то я уже волновлаюсь немного</br>",
+    "source_lang": "ru",
+    "target_lang": "uk",
+    "translation": "Іванова Марія, телефон 8 912 345 67 89. Дякую, що записали мене, адже я вже трохи хвилююся.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1541,
+    "output_tokens": 49,
+    "elapsed_ms": 1405.1061249992927,
+    "bot_input_tokens": 816,
+    "bot_output_tokens": 50
+   },
+   {
+    "side": "b",
+    "original": "Дякую, Маріє! ✅😊 Записала вас: четвер, 15:00 📅⏰ Іванова Марія, телефон 📱 збережено!\n\nНе хвилюйтеся, будь ласка! 🤗💛 Лікар усе уважно огляне і підбере лікування 👩‍⚕️✨ Приходьте за 10 хвилин до прийому 🕒 і візьміть з собою попередні обстеження, якщо вони є 📄🙏\n\nЧекаємо на вас! 🌸 Гарного дня! ☀️",
+    "source_lang": "uk",
+    "target_lang": "ru",
+    "translation": "Мария, записала вас: четверг, 15:00. Иванова Мария, телефон сохранён. ✅\n\nНе волнуйтесь. Врач осмотрит вас и подберёт лечение. Приходите за 10 минут до приёма. Возьмите с собой предыдущие обследования, если они есть.\n\nЖдём вас. Хорошего дня.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1641,
+    "output_tokens": 122,
+    "elapsed_ms": 1793.2753330023843,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 195
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "то минає, то знову посилюється",
+       "explanation": "«Прихватит» означає, що біль знову з'являється після паузи, а не що він посилюється. Відтінок трохи змінено.",
+       "better": "то минає, то знову з'являється"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "боль в пояснице с отдачей в левую ногу — это серьёзный симптом.",
+       "explanation": "Реєстраторка не казала, що симптом серйозний. Вона лише похвалила пацієнтку, що та не відкладає візит. Переклад додав тривожну медичну оцінку, якої в оригіналі немає.",
+       "better": "Хорошо, что вы решили не откладывать с болью в пояснице, отдающей в левую ногу."
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "это серьёзный симптом",
+       "explanation": "У наступному повідомленні пацієнтка пише, що вже хвилюється. Ймовірно, її налякала додана фраза про «серйозний симптом».",
+       "better": "Хорошо, что вы решили не откладывать."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "адже я вже трохи хвилююся",
+       "explanation": "«Адже» тут звучить дещо штучно. Природніше передати «а то» через «бо».",
+       "better": "бо я вже трохи хвилююся"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає дати, час, ім'я, телефон і симптоми. Діловий стиль пацієнтки й різкий стиль реєстраторки витримано добре. Головна вада — у шостому повідомленні переклад вигадав, що біль є «серйозним симптомом», і це, схоже, налякало пацієнтку. Решта зауважень дрібні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4948,
+  "output_tokens": 1650,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,276 @@
+{
+ "key": "20261008-uk-pl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "hej sąsiad widziałem ze pisałeś o hałasie wczoraj no ale to były urodziny raz w roku sie zdarza a ty sam czasem puszczasz muzyke do 23 i nikt nic nie mówi",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Доброго дня, сусідко! Бачив, що Ви вчора писали про шум. Це були іменини, а таке трапляється раз на рік. Та й Ви самі інколи вмикаєте музику до 23:00, і ніхто нічого не каже.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 901,
+    "output_tokens": 89,
+    "elapsed_ms": 1833.6100420019648,
+    "bot_input_tokens": 325,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "a",
+    "original": "Доброго дня! Дякую що відписали. Розумію, іменини це свято, я не проти, справді. Але вчора шум тривав майже до півночі, а мені зранку на роботу, тож я майже не спала. Якщо я колись і заважала, то скажіть мені прямо, я зверну увагу. Давайте просто домовимось що після 22:00 буде тихіше?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzień dobry. Odpisał pan, dobrze. Rozumiem, że urodziny to święto, nie mam nic przeciwko. Ale wczoraj hałas trwał prawie do północy. Rano idę do pracy i prawie nie spałam. Jeśli kiedyś przeszkadzałam, niech pan to powie wprost. Zwrócę na to uwagę. Ustalmy: po 22:00 ma być ciszej.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 999,
+    "output_tokens": 155,
+    "elapsed_ms": 2258.645208999951,
+    "bot_input_tokens": 468,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "no ok rozumiem ze rano do pracy i przepraszam ze tak dlugo bylo ale to byly urodziny kumpli wpadli i sie rozkrecilo nie chcialem robic przypalu  po 22 spoko postaram sie ale wy tez czasem tupiecie i drzwiami trzaskacie wiec w dwie strony to ma dzialac ok",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Гаразд, розумію, що вам зранку на роботу, і перепрошую, що так затягнулося. Це були день народження друзів, вони зайшли, і все якось розгулялося, я не хотів створювати незручностей. Після 22:00 добре, я постараюся. Але ви теж інколи тупаєте і грюкаєте дверима, тож, будь ласка, давайте, щоб це працювало в обидва боки, добре?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1228,
+    "output_tokens": 149,
+    "elapsed_ms": 2419.7258749991306,
+    "bot_input_tokens": 562,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "Дякую, що погодились, це справді важливо для мене. І так, ви праві, в обидва боки це чесно. Я не завжди помічаю, як грюкаю дверима, тож буду уважнішою, особливо ввечері. А якщо щось буде заважати, давайте просто писати одне одному спокійно, без образ, добре?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki, że się zgodziłeś. To dla mnie ważne. Masz rację, obie strony mają się pilnować. Nie zawsze zauważam, że trzaskam drzwiami. Będę uważać, zwłaszcza wieczorem. Jak coś będzie przeszkadzać, piszmy do siebie spokojnie, bez pretensji.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1243,
+    "output_tokens": 127,
+    "elapsed_ms": 1769.258834003267,
+    "bot_input_tokens": 747,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "spoko to jestesmy umowieni pisemy jak cos i bez spiny a jak bedzie jeszcze jakas impreza to dam znac wczesniej zeby nie bylo zaskoczenia dzieki za normalna rozmowe",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді ми домовились: якщо що, пишемо одне одному, і без напруги. А якщо знову буде якась вечірка, я попереджу вас заздалегідь, щоб для вас це не було несподіванкою. Дякую вам за нормальну розмову.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1426,
+    "output_tokens": 96,
+    "elapsed_ms": 1827.7056670012826,
+    "bot_input_tokens": 820,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам теж, дуже приємно що так спокійно все обговорили! Буду вдячна за попередження про вечірки, тоді я хоч підготуюсь і не буду нервувати. Гарного вам вечора і всього найкращого!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki, wam też. Dobrze, że spokojnie to obgadaliśmy. Uprzedzaj mnie o imprezach, to się przygotuję i nie będę się denerwować. Miłego wieczoru.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1411,
+    "output_tokens": 79,
+    "elapsed_ms": 2720.011291999981,
+    "bot_input_tokens": 958,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "wzajemnie miłego wieczoru i do usłyszenia w ciszy haha",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Взаємно гарного вечора і до зустрічі в тишечці хаха",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1143,
+    "output_tokens": 29,
+    "elapsed_ms": 921.2560829982976,
+    "bot_input_tokens": 984,
+    "bot_output_tokens": 35
+   },
+   {
+    "side": "a",
+    "original": "Ха-ха, до зустрічі в тишечці! Гарної вам ночі, сусідде)",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ha ha, do zobaczenia w ciszy! Dobrej ci nocy, sąsiedzie)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 985,
+    "output_tokens": 27,
+    "elapsed_ms": 890.6282499992813,
+    "bot_input_tokens": 1071,
+    "bot_output_tokens": 40
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Це були іменини",
+       "explanation": "У польському оригіналі «urodziny» означає день народження, а не іменини. Через переклад сусідка у відповіді теж говорить про іменини.",
+       "better": "Це був день народження"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Odpisał pan, dobrze.",
+       "explanation": "Так поляк не скаже: фраза звучить незграбно й трохи зверхньо. Прямолінійний стиль можна передати природніше.",
+       "better": "Dzięki za odpowiedź."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Це були день народження друзів",
+       "explanation": "Тут граматична помилка: «день народження» в однині, тому має бути «був».",
+       "better": "Це був день народження"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Це були день народження друзів, вони зайшли",
+       "explanation": "Найімовірніше, в оригіналі святкували день народження самого сусіда, а друзі просто зайшли. Переклад робить іменинниками друзів.",
+       "better": "Це був день народження, друзі зайшли"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Dzięki, że się zgodziłeś.",
+       "explanation": "У попередньому повідомленні до сусіда зверталися «pan», а тепер раптом перейшли на «ти». Таке непослідовне звертання помітно.",
+       "better": "Dzięki, że się pan zgodził."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Dzięki, wam też.",
+       "explanation": "В одному повідомленні змішано звертання «wam» (ви) та «uprzedzaj» (ти), і це звучить непослідовно.",
+       "better": "Dzięki, tobie też."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "до зустрічі в тишечці",
+       "explanation": "В оригіналі жарт «do usłyszenia w ciszy» («почуємося в тиші») побудований на слові «почути». «До зустрічі» цю гру слів губить, а здрібніле «тишечці» додає зайвої ніжності.",
+       "better": "до почутого в тиші"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Загалом переклад передає суть суперечки та примирення, а прямолінійний і м'який стилі в основному витримано. Головні недоліки такі: «день народження» перетворився на «іменини», в одному рядку є граматична помилка, а у польських перекладах звертання стрибає між «pan», «ty» та «wy»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5064,
+  "output_tokens": 2804,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

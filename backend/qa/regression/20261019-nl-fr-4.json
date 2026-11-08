@@ -1,0 +1,259 @@
+{
+ "key": "20261019-nl-fr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bonjour ! Alors, pour votre départ, on dit toujours le 30, non ? Je passerai faire l'état des lieux, mais je vous préviens d'avance, vu la tache sur la moquette du salon, je vais devoir garder une petite partie de la caution, pardi.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Goedemiddag! Dan gaan we voor uw vertrek nog steeds uit van de 30e, klopt dat? Ik kom langs voor de oplevering, maar ik wil u er alvast op wijzen dat ik, gezien de vlek op het tapijt in de woonkamer, helaas een klein deel van de borg zal moeten inhouden, dat zult u begrijpen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1150,
+    "output_tokens": 134,
+    "elapsed_ms": 2068.7184589914978,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "a",
+    "original": "Goeiemiddag! Ja, de 30e klopt, dat hebben we zo afgesproken. Maar dat van die borg snap ik eerlijk gezegd niet zo goed, hoor. Die vlek zat er al toen ik introk, da's gewoon normale slijtage. Ik heb er nog foto's van van toen ik erin kwam, die kan ik u wel doorsturen. Ik reken dus op de volle borg terug, hè.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Bonjour. Oui, le 30, c'est bien ce qui était convenu. Votre histoire de caution, je ne la comprends pas. La tache était déjà là à mon emménagement. C'est de l'usure normale. J'ai des photos prises à mon arrivée. Je vous les envoie. Je compte donc sur la restitution intégrale de la caution.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1278,
+    "output_tokens": 124,
+    "elapsed_ms": 1717.2082079923712,
+    "bot_input_tokens": 464,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "b",
+    "original": "Ah bon ? Des photos ? Envoyez-les toujours, mais moi je me souviens pas d'une tache comme ça, hein. Elle est quand même bien grande, té ! Et l'état des lieux d'entrée, il disait quoi, là-dessus ? Parce que si c'est marqué, je dis rien, mais sinon je vais devoir retenir un peu.",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Oh ja? Foto's? Stuurt u ze gerust door, maar ik herinner me eerlijk gezegd niet dat er zo'n vlek zat. Hij is toch behoorlijk groot, vindt u ook niet? En wat stond er eigenlijk over in de inventarisatie bij aanvang van de huur? Want als het daarin vermeld staat, zeg ik er verder niets over, maar anders zal ik helaas een deel moeten inhouden, als u het niet erg vindt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 173,
+    "elapsed_ms": 2433.3595000207424,
+    "bot_input_tokens": 564,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Ja, ik zoek het even op, want ik heb dat inventarislijstje ergens in de map zitten. Ik stuur u de foto's en de lijst vanavond nog door, dan kunt u zelf zien dat die vlek erop staat. Maar als het erop staat, dan houdt u dus niks in, hè? Dat zeg ik er nog maar even bij, want dan is het voor mij gewoon in orde.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Oui, je cherche. L'inventaire est quelque part dans le classeur. Je vous envoie les photos et la liste ce soir. Vous verrez vous-même que la tache y figure. Si elle y figure, vous ne retenez rien. C'est clair ? Dans ce cas, pour moi, c'est réglé.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1694,
+    "output_tokens": 111,
+    "elapsed_ms": 5160.074417013675,
+    "bot_input_tokens": 792,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "b",
+    "original": "Bon, d'accord, envoyez-moi ça ce soir et on regardera ensemble, pas de souci. Mais je vous préviens, si la tache n'y est pas, je retiendrai une partie pour le nettoyage, hein, c'est normal. Et on se retrouve donc le 30 pour l'état des lieux, dites-moi à quelle heure ça vous arrange, peuh !",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Prima, goed, stuurt u mij dat vanavond maar door, dan bekijken we het samen, dat is geen probleem. Ik wil u er wel alvast op wijzen dat ik, als de vlek er niet op staat, helaas een deel van de borg zal moeten inhouden voor het schoonmaken, dat zult u begrijpen. En dan zien we elkaar dus op de 30e voor de oplevering. Wilt u mij laten weten hoe laat het u uitkomt?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2127,
+    "output_tokens": 169,
+    "elapsed_ms": 2516.5042500011623,
+    "bot_input_tokens": 805,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Goed, dan stuur ik het vanavond door. Wat mij betreft kan het om tien uur 's ochtends, dan heb ik tijd genoeg om alles nog even na te lopen. Komt dat u uit? Maar als de vlek er gewoon op staat, dan blijft het bij de volle borg, hè, dat hebben we zo afgesproken.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Bien. Je vous l'envoie ce soir. Pour moi, ce sera dix heures du matin. J'aurai le temps de tout revérifier. Cela vous convient ? Si la tache figure bien sur les documents, la caution est restituée en totalité. C'est ce qui a été convenu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2083,
+    "output_tokens": 103,
+    "elapsed_ms": 1998.7579169974197,
+    "bot_input_tokens": 1105,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Dix heures, ça me va très bien, je serai là, té ! Et d'accord, si la tache est bien sur vos papiers, je ne retiens rien, c'est normal. Sinon, on verra pour le nettoyage. Envoyez-moi ça ce soir, et à lundi... enfin, au 30, pardi !",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Tien uur komt me heel goed uit, ik ben er dan. En akkoord: als de vlek gewoon op uw papieren staat, houd ik niets in, dat spreekt voor zich. Anders bekijken we nog wat er voor het schoonmaken nodig is. Zou u mij dat vanavond willen doorsturen? Dan zie ik u maandag... nou ja, op de 30e natuurlijk!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2297,
+    "output_tokens": 144,
+    "elapsed_ms": 2035.7769170077518,
+    "bot_input_tokens": 1043,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Prima, dan stuur ik het vanavond door, dat komt goed! Dan zien we elkaar op de 30e om tien uur. En voor het schoonmaken maakt u zich geen zorgen, ik laat het hier netjes achter, hoor. Tot dan!",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Bien. Je l'envoie ce soir. On se voit le 30 à dix heures. Pour le nettoyage, pas d'inquiétude : je laisse les lieux propres. À bientôt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2018,
+    "output_tokens": 69,
+    "elapsed_ms": 1720.6909579981584,
+    "bot_input_tokens": 1374,
+    "bot_output_tokens": 98
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Votre histoire de caution, je ne la comprends pas.",
+       "explanation": "«Votre histoire de» звучить дещо зневажливо, наче вигадка орендодавиці. В оригіналі такого відтінку немає, а прямий стиль не дозволяє додавати образливих ноток.",
+       "better": "Je ne comprends pas cette retenue sur la caution."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Je vous les envoie.",
+       "explanation": "В оригіналі це пропозиція («можу вам надіслати»), а в перекладі вийшла обіцянка, що фото вже надсилаються.",
+       "better": "Je peux vous les envoyer."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "als u het niet erg vindt",
+       "explanation": "Тверде рішення утримати частину застави перетворилося на прохання дозволу. М'який стиль не повинен робити з твердження прохання, і звучить це дивно.",
+       "better": "maar anders zal ik helaas een deel moeten inhouden."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "vindt u ook niet?",
+       "explanation": "Вигук «té» перетворився на додаткове запитання до співрозмовниці, якого в оригіналі не було.",
+       "better": "Hij is toch wel behoorlijk groot!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "C'est clair ?",
+       "explanation": "В оригіналі «hè?» — це просто прохання підтвердити, а «C'est clair ?» звучить грубувато, майже як погроза.",
+       "better": "Si elle y figure, vous ne retenez rien. D'accord ?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає дати, час і умови щодо застави, а прямий і м'який стилі загалом витримано. Подекуди перекладач перегинає: у прямому стилі з'являються зневажливі чи різкі звороти («votre histoire», «C'est clair ?»). У м'якому стилі тверде рішення один раз перетворилося на прохання дозволу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5625,
+  "output_tokens": 2301,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

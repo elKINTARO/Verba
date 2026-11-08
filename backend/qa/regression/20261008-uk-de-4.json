@@ -1,0 +1,268 @@
+{
+ "key": "20261008-uk-de-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hallo! 👋😊 Schön, dass du dich bei uns beworben hast! 🎉 Ich bin die Personalleiterin und würde dich gern kurz kennenlernen. 📞✨ Kannst du mir vorab ein bisschen von deiner Berufserfahrung erzählen? 💼🤓",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Добрий день! Дякую, що Ви подали заявку на вакансію в нашій компанії. Я — керівниця відділу кадрів і хотіла б коротко з Вами познайомитися. Чи не могли б Ви заздалегідь розповісти трохи про свій професійний досвід?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 838,
+    "output_tokens": 101,
+    "elapsed_ms": 1765.688166997279,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Добрий день! Дякую, що відписали :) Якщо коротко, то я вже років п'ять у маркетингу, останні два з половиною в діджитал-агенції, там веду кілька проєктів, налаштовую рекламу й чат-ботів, ну і з контентом теж кручуся. А можна одразу уточнити, щоб не гаяти ваш час: яка в вас вилка по зарплаті на цю позицію і чи є можливість працювати віддалено?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Hallo! Danke, dass du dich gemeldet hast :) Kurz gesagt: Ich bin jetzt schon etwa fünf Jahre im Marketing, die letzten zweieinhalb in einer Digitalagentur. Da betreue ich mehrere Projekte, richte Werbung und Chatbots ein und kümmere mich nebenbei auch noch um Content. Darf ich gleich noch was fragen, damit wir deine Zeit nicht verschwenden: Wie sieht die Gehaltsspanne für die Stelle aus, und kann man auch remote arbeiten?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1031,
+    "output_tokens": 206,
+    "elapsed_ms": 2043.562999999267,
+    "bot_input_tokens": 438,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Super, das klingt richtig spannend! 🙌😍 Fünf Jahre Marketing und Chatbots, das passt gut! 💪🤖\n\nZu deinen Fragen: Remote ist bei uns teilweise möglich, meist 2–3 Tage pro Woche im Homeoffice. 🏠💻 Zur Gehaltsspanne möchte ich im Interview gern genauer sprechen, das hängt auch von deiner Erfahrung ab. 💶😊\n\nWann hättest du denn Zeit für ein Gespräch? 📅✨ Passt dir zum Beispiel Dienstag oder Mittwoch? 🕐",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Дякую, це дійсно цікавий досвід. П'ять років у маркетингу та робота з чат-ботами добре відповідають нашим вимогам.\n\nЩодо Ваших запитань: віддалена робота в нас можлива частково, як правило, два-три дні на тиждень у форматі домашнього офісу. Щодо діапазону заробітної плати, я хотіла б обговорити його докладніше під час співбесіди, оскільки він залежить також від Вашого досвіду.\n\nКоли Вам було б зручно провести розмову? Чи підійшов би Вам, наприклад, вівторок або середа?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1286,
+    "output_tokens": 209,
+    "elapsed_ms": 2420.5059589985467,
+    "bot_input_tokens": 660,
+    "bot_output_tokens": 227
+   },
+   {
+    "side": "a",
+    "original": "Ок, гібрид — це норм, дякую, що уточнили :) А по грошах хоч приблизно можете натякнути? Просто не хочеться прийти на співбесіду, а там виявиться, що ми зовсім в різних лігах, щоб ні я, ні ви часу не тратили. Вівторок мені ок, десь по обіді або ближче до вечора, як вам зручно?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Okay, Hybrid ist für mich in Ordnung, danke fürs Klären :) Kannst du mir beim Gehalt vielleicht grob einen Hinweis geben? Ich möchte einfach nicht zum Gespräch kommen und dann merken, dass wir total in verschiedenen Ligen spielen, damit weder du noch ich unnötig Zeit verlieren. Dienstag passt mir, so um die Mittagszeit oder eher am späten Nachmittag, was ist dir lieber?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1388,
+    "output_tokens": 177,
+    "elapsed_ms": 2085.2798340019945,
+    "bot_input_tokens": 808,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Das verstehe ich total! 😊👍 Grob liegt die Spanne bei etwa 45.000 bis 55.000 € brutto im Jahr. 💶✨ Das Genauere klären wir dann im Gespräch, je nach Erfahrung. 😉\n\nDienstag passt super! 🎉 Mir ist der späte Nachmittag lieber, sagen wir 16:30 Uhr? 🕟😊 Passt das für dich? 📅",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Я розумію ваше запитання. Орієнтовний діапазон становить приблизно від 45 000 до 55 000 євро брутто на рік. Точніші умови ми обговоримо під час співбесіди з урахуванням вашого досвіду.\n\nВівторок нам підходить. Мені зручніше пізно по обіді, тож пропоную 16:30. Чи підходить вам цей час?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1580,
+    "output_tokens": 136,
+    "elapsed_ms": 1964.1203329993004,
+    "bot_input_tokens": 1064,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "a",
+    "original": "Супер, дякую за відвертість, це мені підходить :) Вівторок о 16:30 ок, зафіксовуємо. Скажіть тільки, це буде онлайн чи в офісі? І на яку адресу чи в чому буде дзвінок, скинете потім лінк?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Super, danke für die Offenheit, das passt für mich :) Dienstag um 16:30 Uhr ist okay, dann machen wir das fest. Sag mir nur noch kurz, ob das online oder im Büro stattfindet? Und falls es ein Videocall ist, schickst du mir dann den Link, oder wie läuft das? Falls es im Büro ist, wäre ich für die Adresse dankbar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1646,
+    "output_tokens": 144,
+    "elapsed_ms": 2043.9510410033108,
+    "bot_input_tokens": 1078,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Perfekt, dann ist es fix! 🎉✅ Das erste Gespräch machen wir online per Videocall. 💻📹 Den Link schicke ich dir vorab per E-Mail, spätestens am Montag. 📧😊\n\nFalls du vorher noch Fragen hast, schreib mir einfach! 💬✨ Ich freue mich auf Dienstag um 16:30 Uhr! 🕟🙌",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді домовленість остаточна. Перша розмова відбудеться онлайн у форматі відеодзвінка. Посилання я надішлю Вам заздалегідь електронною поштою, не пізніше понеділка.\n\nЯкщо до того часу виникнуть запитання, будь ласка, напишіть мені. З нетерпінням чекаю на нашу зустріч у вівторок о 16:30.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1719,
+    "output_tokens": 143,
+    "elapsed_ms": 2006.1170410008344,
+    "bot_input_tokens": 1368,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "a",
+    "original": "Супер, тоді чекаю лінк на пошту до понеділка, дякую за всю інфу :) До вівторка, на зв'язку!",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Super, dann warte ich auf den Link in meinem Postfach bis Montag, danke für alle Infos :) Bis Dienstag, bis dann!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1272,
+    "output_tokens": 43,
+    "elapsed_ms": 1043.9661670025089,
+    "bot_input_tokens": 1318,
+    "bot_output_tokens": 54
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "у форматі домашнього офісу",
+       "explanation": "Це дослівна калька з німецького «Homeoffice». Українською так зазвичай не кажуть.",
+       "better": "з дому"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "so um die Mittagszeit",
+       "explanation": "«По обіді» означає «після обіду», тобто в першій половині дня після полудня, а не «близько обідньої пори». Час зсунувся на полудень.",
+       "better": "so am frühen Nachmittag"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Мені зручніше пізно по обіді",
+       "explanation": "Вислів «пізно по обіді» звучить незграбно. Природніше сказати «ближче до вечора».",
+       "better": "Мені зручніше ближче до вечора"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Я розумію ваше запитання.",
+       "explanation": "У попередніх повідомленнях ввічливе «Ви» писали з великої літери, а тут — з малої. Для ділового листа це непослідовно.",
+       "better": "Я розумію Ваше запитання."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Und falls es ein Videocall ist, schickst du mir dann den Link, oder wie läuft das? Falls es im Büro ist, wäre ich für die Adresse dankbar.",
+       "explanation": "Переклад розписує питання ширше, ніж в оригіналі. Водночас губиться уточнення, на якій платформі буде дзвінок. Друге речення ще й звучить надто офіційно для невимушеного стилю.",
+       "better": "Und wohin soll ich kommen bzw. über welche Plattform läuft der Call – schickst du mir dann den Link?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bis Dienstag, bis dann!",
+       "explanation": "Два прощання поспіль звучать повторювано. «На зв'язку» краще передати іншим виразом.",
+       "better": "Bis Dienstag, wir bleiben in Kontakt!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре витримує обрані стилі: німецькі повідомлення стали стриманими діловими листами, а українські — невимушеними. Найпомітніша помилка — «по обіді» перекладено як «близько полудня». Решта зауважень дрібні: кальки, непослідовне написання «Ви» та зайве розширення питання в шостому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5808,
+  "output_tokens": 2066,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

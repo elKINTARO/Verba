@@ -1,0 +1,333 @@
+{
+ "key": "20261009-pl-ar-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Cześć, kochana! Mam dla Ciebie propozycję tak zuchwałą, że aż się boję ją wypowiedzieć: co powiesz na wyjazd nad morze w ten weekend? Prognoza obiecuje słońce, a ja obiecuję, że nie będę Cię namawiać do wchodzenia do wody, o ile sama nie zechcesz.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "مرحبًا عزيزتي، أودّ أن أعرض عليكِ اقتراحًا جريئًا إلى درجة أنني أتردّد في طرحه: ما رأيكِ في السفر إلى البحر في عطلة نهاية هذا الأسبوع؟ تشير التوقعات الجوية إلى طقس مشمس، وأعدكِ بألّا أحثّكِ على دخول الماء ما لم ترغبي في ذلك بنفسكِ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1334,
+    "output_tokens": 171,
+    "elapsed_ms": 2227.087166000274,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "هههه جريئ اوي كده 😂 مشمس وبحر وانت وعدتني ما تزقني في المية يعني اول حاجة هتعملها تزقني اعرفك\n\nبس قولي الاكل ايه الخطة سمك مشوي ولا هناكل سندويتشات ناشفة في العربية",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Hahaha, ale zuchwałe 😂 Słońce, morze, a Ty obiecałeś, że nie będziesz mnie wpychać do wody, czyli pierwsze, co zrobisz, to mnie wepchniesz — znam Cię.\n\nAle powiedz, co z jedzeniem? Jaki jest plan: ryba z grilla czy będziemy jeść suche kanapki w samochodzie?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1064,
+    "output_tokens": 146,
+    "elapsed_ms": 2146.110708003107,
+    "bot_input_tokens": 482,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Ależ ja jestem uosobieniem słowności! Co prawda, jedno małe zastrzeżenie: to, że „obiecałeś\" napisałaś w rodzaju męskim, a ja jestem przecież kobietą, więc wepchnęłabym Cię co najwyżej z wdziękiem. 😄\n\nCo do jedzenia, kanapki są wykluczone, kategorycznie. Wyobrażam sobie smażoną flądrę, frytki posypane solą morską i gofra z bitą śmietaną na deser. Czy taki plan zasługuje na Twoje poparcie?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أنا مثال يُحتذى به في الوفاء بالوعد! غير أن لديّ ملاحظة صغيرة: لقد كتبتِ كلمة «وعدتني» بصيغة المذكّر، مع أنني امرأة، ولذلك فإن أقصى ما قد أفعله هو أن أدفعكِ بلطف وأناقة. 😄\n\nأما بالنسبة إلى الطعام، فالسندويتشات مستبعدة تمامًا. أقترح سمكة الفلاونْدَر المقلية، وبطاطا مقلية مرشوشة بملح البحر، وكعكة الوافل مع الكريمة المخفوقة حلوى. هل تؤيدين هذه الخطة؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1713,
+    "output_tokens": 258,
+    "elapsed_ms": 3254.772166998009,
+    "bot_input_tokens": 617,
+    "bot_output_tokens": 207
+   },
+   {
+    "side": "b",
+    "original": "هههه سوري يا ست الكل مكنتش اعرف 😂 بس برضو \"ادفعك بلطف واناقة\" دي نفس الزقة بس لابسة فستان\n\nالفلاوندر المقلي والبطاطس بملح البحر تمام بس الوافل بالكريمة ده اللي كسبك عندي 🤤 اتفقنا بس بشرط السمك يتقلي قدامنا مش مجمد من اسبوع",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Hahaha, przepraszam, pani wszystkich pań, nie wiedziałem 😂 Ale i tak „wepchnę Cię z wdziękiem i elegancją\" to dokładnie to samo popchnięcie, tylko w sukience.\n\nSmażona flądra i frytki z solą morską w porządku, ale gofr z bitą śmietaną to właśnie ten, który Cię u mnie wygrał 🤤 Umowa stoi, pod jednym warunkiem: ryba ma być smażona przy nas, a nie mrożona od tygodnia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1422,
+    "output_tokens": 196,
+    "elapsed_ms": 2764.6834170009242,
+    "bot_input_tokens": 852,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Warunek przyjęty z całą powagą! Obiecuję, że flądra będzie tak świeża, iż niemal usłyszymy szum fal w jej łuskach. 😄 A skoro umowa stoi, to powiedz mi jeszcze, czy wolisz wyjechać w sobotę o świcie, żeby zdążyć na pierwszy gofr, czy raczej w niedzielę, w iście wakacyjnym, leniwym rytmie?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "تم قبول شرطكَ بكل جدية، وأتعهد بأن تكون سمكة الفلاوندر طازجة إلى حدٍّ نكاد معه نسمع هدير الأمواج في حراشفها. 😄 وبما أن الاتفاق قد تم، أخبرني أيضًا: هل تفضّل أن ننطلق صباح السبت عند الفجر لنلحق بأول وافل، أم صباح الأحد على إيقاع عطلة هادئ وكسول؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2036,
+    "output_tokens": 179,
+    "elapsed_ms": 2487.675875003333,
+    "bot_input_tokens": 1020,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "b",
+    "original": "هههه هدير الامواج في حراشفها 😂 شاعرة وانتي بتقلي سمك\n\nبصراحة الفجر لا انا مبعرفش اصحى ده انا بصحى بالعافية للشغل 😅 خلينا السبت بس نطلع الضحى كده نلحق الغدا والوافل وكمان ننام في العربية شوية\n\nوبالمناسبة لسه مصرة على \"كنت\" بصيغة المذكر ولا ايه 😂 انا بنت يعني ولا انتي اللي لسه بتجامليني",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Hahaha, szum fal w łuskach 😂 Poetka się znalazła, i to przy smażeniu ryby.\n\nSzczerze mówiąc, o świcie nie ma mowy, ja ledwo się zwlekam do pracy 😅 Niech będzie sobota, ale wyjedźmy koło południa, wtedy zdążymy na obiad i na gofra, a jeszcze trochę zdrzemniemy się w samochodzie.\n\nA przy okazji, nadal upierasz się przy tym „byłeś\" w rodzaju męskim czy jak? 😂 Przecież jestem dziewczyną, czy to ty dalej mi się podlizujesz?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1786,
+    "output_tokens": 232,
+    "elapsed_ms": 2955.8142500027316,
+    "bot_input_tokens": 1190,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "a",
+    "original": "Ależ ja żadnego „byłeś\" nie napisałam, to chyba jakieś Twoje przywidzenie! 😄 Natomiast sama w poprzedniej wiadomości przyznałaś się do słów „nie wiedziałem\", więc nie wiem już, kto tu komu się podlizuje. Zostawmy jednak te gramatyczne zawiłości, bo mamy poważniejsze sprawy na głowie.\n\nSobota około południa brzmi wspaniale i drzemka w samochodzie również zostaje zatwierdzona. Mam po Ciebie przyjechać, czy spotkamy się gdzieś w połowie drogi?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "لم أكتب أي كلمة «كنتَ» بصيغة المذكر، ويبدو أن ذلك مجرد وهم لديك. 😄 أما أنتِ فقد أقررتِ في رسالتك السابقة بعبارة «لم أكن أعرف»، ولذلك لم أعد أدري مَن يجامل مَن. لنترك هذه التعقيدات النحوية جانبًا، فأمامنا أمور أهم.\n\nيوم السبت قرابة الظهر يبدو ممتازًا، وقد تمت الموافقة كذلك على القيلولة في السيارة. هل تودّ أن آتي لأقلّك، أم نلتقي في منتصف الطريق؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2323,
+    "output_tokens": 249,
+    "elapsed_ms": 2991.4382499991916,
+    "bot_input_tokens": 1412,
+    "bot_output_tokens": 430
+   },
+   {
+    "side": "b",
+    "original": "هههه خلاص خلاص سيبك من النحو 😂 بس انا مكتوبلي اني دايما غلطانة\n\nتعالي خديني احسن بس بشرط تجيبي معاكي قهوة في الطريق وانا هجيب الشنطة والسناكس 😅 الساعة 11 تمام والا هتتأخري زي كل مرة\n\nوماتنسيش الوافل بالكريمة ده الاتفاق الاساسي ولو اتلغى انا ارجع البيت",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Hahaha, dobra, dobra, dajmy już spokój z gramatyką 😂 Ale widać mam to wypisane na czole, że zawsze jestem ta winna.\n\nPrzyjedź lepiej po mnie, ale pod warunkiem, że po drodze przywieziesz kawę, a ja wezmę torbę i przekąski 😅 Jedenasta pasuje czy znowu się spóźnisz jak zawsze?\n\nI nie zapomnij o goflu z bitą śmietaną, to podstawa umowy, a jeśli ją zerwiesz, wracam do domu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1945,
+    "output_tokens": 205,
+    "elapsed_ms": 2592.0759579967125,
+    "bot_input_tokens": 1635,
+    "bot_output_tokens": 179
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "a Ty obiecałeś",
+       "explanation": "Відомо, що A — жінка, але переклад звертається до неї в чоловічому роді. Через це A у наступному повідомленні мусила поправляти співрозмовницю.",
+       "better": "a Ty obiecałaś"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "a Ty obiecałeś",
+       "explanation": "Чоловічий рід у перекладі змусив A пояснювати, що вона жінка, і далі розмова заплуталася в граматичних родах.",
+       "better": "a Ty obiecałaś"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "أقترح سمكة الفلاونْدَر المقلية",
+       "explanation": "В оригіналі «уявляю собі», тобто мрійливий образ, а в перекладі сухе «пропоную». Відтінок трохи змінено.",
+       "better": "أتصوّر سمكة الفلاوندر المقلية"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "nie wiedziałem",
+       "explanation": "Стать B не вказана, а перекладач вибрав чоловічий рід. Насправді B — дівчина, і через це A вирішила, що B сама «зізналася» в чоловічому роді.",
+       "better": "nie wiedziałam"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "nie wiedziałem",
+       "explanation": "A пізніше дорікає B за слова «nie wiedziałem», яких B не писала. Плутанина виникла саме через переклад.",
+       "better": "nie wiedziałam"
+      },
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "pani wszystkich pań",
+       "explanation": "Єгипетське «ست الكل» перекладено дослівно, і польською це звучить штучно. Потрібен живий ласкавий жартівливий вислів.",
+       "better": "królowo"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "to właśnie ten, który Cię u mnie wygrał",
+       "explanation": "Це незграбна калька з арабської. Поляк сказав би, що вафля його «купила» чи переконала.",
+       "better": "to właśnie gofrem z bitą śmietaną mnie kupiłaś"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "تم قبول شرطكَ بكل جدية",
+       "explanation": "Раніше до B зверталися в жіночому роді, а тут раптом перейшли на чоловічий (شرطكَ، أخبرني، تفضّل). B — дівчина, і вона одразу на це поскаржилася.",
+       "better": "تم قبول شرطكِ بكل جدية"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "أخبرني أيضًا: هل تفضّل",
+       "explanation": "Саме через чоловічий рід у цьому перекладі B питає, чому до неї знову звертаються як до чоловіка.",
+       "better": "أخبريني أيضًا: هل تفضّلين"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "أم صباح الأحد على إيقاع عطلة هادئ وكسول",
+       "explanation": "В оригіналі просто «в неділю», без ранку. Додане «вранці» суперечить ідеї лінивого неспішного темпу.",
+       "better": "أم يوم الأحد على إيقاع عطلة هادئ وكسول"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "wyjedźmy koło południa",
+       "explanation": "«الضحى» означає пізній ранок, до полудня, а не «близько полудня». Пізніше B і справді пропонує 11-ту.",
+       "better": "wyjedźmy przed południem"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "a jeszcze trochę zdrzemniemy się w samochodzie",
+       "explanation": "Порядок слів незграбний: займенник «się» поставлено не там, де його поставив би поляк.",
+       "better": "a do tego trochę się zdrzemniemy w samochodzie"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "هل تودّ أن آتي لأقلّك",
+       "explanation": "B щойно прямо сказала, що вона дівчина, а переклад знову звертається до неї в чоловічому роді.",
+       "better": "هل تودّين أن آتي لأقلّكِ"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "mam to wypisane na czole",
+       "explanation": "«مكتوبلي» означає «така моя доля», а польський вислів означає «це видно з мого обличчя». Відтінок трохи зміщено.",
+       "better": "taki już mój los"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "a jeśli ją zerwiesz, wracam do domu",
+       "explanation": "В оригіналі безособове «якщо домовленість скасують», а переклад приписує розрив саме A.",
+       "better": "a jeśli odpadnie, wracam do domu"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точно передають зміст і жарти, а діловий стиль A арабською витримано добре. Головна проблема — граматичний рід: B помилково отримувала чоловічий рід у польській і арабській версіях, і це породило ланцюжок непорозумінь про «obiecałeś», «nie wiedziałem» і «كنتَ». Трапляються й дослівні кальки єгипетських висловів, які польською звучать штучно."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6552,
+  "output_tokens": 4451,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

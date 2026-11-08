@@ -1,0 +1,282 @@
+{
+ "key": "20261015-it-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao vicino! 👋😊 Scusa il disturbo a quest'ora, volevo solo parlarti di una cosa piccola piccola! 🙏 Ultimamente dopo le 22:00 sento parecchio rumore 🔊🎶 e io la mattina mi alzo presto ⏰😴 Ti andrebbe di abbassare un po' dopo quell'ora? 🤝✨ Grazie mille, sei un grande! 😄👍",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hoi buurman! 👋😊 Sorry dat ik je op dit uur stoor, ik wilde je even iets kleins vragen! 🙏 De laatste tijd hoor ik na tienen 's avonds behoorlijk wat lawaai 🔊🎶 en ik sta 's ochtends vroeg op ⏰😴 Zou je het na dat tijdstip iets zachter willen zetten? 🤝✨ Hartelijk bedankt, je bent een topper! 😄👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1305,
+    "output_tokens": 173,
+    "elapsed_ms": 2463.150083000073,
+    "bot_input_tokens": 337,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "b",
+    "original": "Goedenavond, buurman. Dank voor je vriendelijke bericht. Ik moet erkennen dat het afgelopen zaterdag wat luidruchtiger was dan gewoonlijk, maar dat kwam doordat ik mijn verjaardag vierde; zoiets gebeurt hooguit eens per jaar. Overigens moet ik eerlijk zeggen dat ook bij jou nogal eens muziek en gepraat door de muur heen te horen is, soms tot na middernacht. Laten we dus wederzijds een beetje rekening houden met elkaar, wat mij betreft.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buonasera, vicino. Grazie per il messaggio. Sabato scorso c'era più rumore del solito. Ho festeggiato il mio compleanno. Succede una volta all'anno, non di più. Anche da casa tua si sentono musica e voci attraverso il muro, a volte fino a dopo mezzanotte. Teniamo conto l'uno dell'altro, tutti e due. Per me va bene così.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1527,
+    "output_tokens": 144,
+    "elapsed_ms": 2094.0861660055816,
+    "bot_input_tokens": 473,
+    "bot_output_tokens": 208
+   },
+   {
+    "side": "a",
+    "original": "Ah, auguri in ritardo per il compleanno! 🎂🎉 Nessun problema per sabato, capita a tutti! 😄👍 Hai ragione anche sul fatto che da me si sente qualcosa, grazie per avermelo detto! 🙏 Farò più attenzione anch'io dopo le 22:00 🔇✨ Possiamo accordarci così: dopo le 22:00 volume basso da entrambe le parti? 🤝😊 Così dormiamo tutti sereni! 😴🌙",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Ah, nog gefeliciteerd met je verjaardag, al is het wat laat! 🎂🎉 Over zaterdag hoef je je geen zorgen te maken, het kan iedereen overkomen! 😄👍 Je hebt ook gelijk dat je bij mij wel eens iets hoort, dank je wel dat je het zegt! 🙏 Ik zal er na tien uur 's avonds zelf ook beter op letten 🔇✨ Zouden we het zo kunnen afspreken: na tien uur 's avonds aan beide kanten het geluid zacht? 🤝😊 Dan kunnen we allemaal rustig slapen! 😴🌙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1945,
+    "output_tokens": 233,
+    "elapsed_ms": 3129.7818750026636,
+    "bot_input_tokens": 641,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "b",
+    "original": "Hartelijk dank voor de felicitaties, die waardeer ik zeer. Je voorstel lijkt me volkomen redelijk: na tien uur 's avonds houden we het aan beide kanten zacht. Mocht er onverhoopt toch eens een feestje op de agenda staan, dan laat ik het je vooraf even weten, zodat je er niet door overvallen wordt. Dat mag je van mij ook verwachten.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Grazie per gli auguri. Il tuo accordo va bene: dopo le dieci di sera, volume basso da entrambe le parti. Se c'è una festa, ti avviso prima. Fai lo stesso con me.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2024,
+    "output_tokens": 77,
+    "elapsed_ms": 1648.5369159927359,
+    "bot_input_tokens": 914,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, affare fatto! 🤝🎉 Se organizzo qualcosa ti avviso prima, promesso! 📣😄 Grazie per la disponibilità, sei un vicino fantastico! 🙌✨ Buona serata e sogni d'oro! 🌙😴👋",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Mooi, dan is dat afgesproken! 🤝🎉 Als ik iets organiseer, laat ik het je van tevoren weten, beloofd! 📣😄 Hartelijk dank voor je medewerking, je bent een fijne buur! 🙌✨ Een fijne avond en slaap lekker! 🌙😴👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2447,
+    "output_tokens": 118,
+    "elapsed_ms": 1862.864124996122,
+    "bot_input_tokens": 899,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "b",
+    "original": "Hartelijk dank, het was een prettig gesprek, en je bent zelf een uitstekende buur. Ik wens je eveneens een heerlijke avond en een rustige nacht.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Grazie. Una bella chiacchierata. Anche tu sei un ottimo vicino. Buona serata e buona notte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2283,
+    "output_tokens": 45,
+    "elapsed_ms": 1418.8277920038672,
+    "bot_input_tokens": 1182,
+    "bot_output_tokens": 69
+   },
+   {
+    "side": "a",
+    "original": "Grazie a te, davvero! 😊🙏 Buona notte e a presto, vicino! 🌙✨👋",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Dank je wel, echt waar! 😊🙏 Welterusten en tot snel, buurman! 🌙✨👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2352,
+    "output_tokens": 44,
+    "elapsed_ms": 1240.5487499927403,
+    "bot_input_tokens": 1047,
+    "bot_output_tokens": 46
+   },
+   {
+    "side": "b",
+    "original": "Welterusten, buurman, en tot ziens. Slaap lekker!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buonanotte, vicino, e a presto. Dormi bene!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1873,
+    "output_tokens": 25,
+    "elapsed_ms": 1234.840124991024,
+    "bot_input_tokens": 1291,
+    "bot_output_tokens": 31
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ik wilde je even iets kleins vragen",
+       "explanation": "В оригіналі «хотів поговорити про дрібницю», а в перекладі «хотів дещо попросити». Зсув невеликий, бо далі все одно йде прохання.",
+       "better": "ik wilde het even met je hebben over iets kleins"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Hoi buurman!",
+       "explanation": "Стать сусіда (B) невідома, а «buurman» означає саме сусіда-чоловіка. Нейтральне «buur» було б безпечнішим.",
+       "better": "Hoi buur!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Teniamo conto l'uno dell'altro, tutti e due. Per me va bene così.",
+       "explanation": "«Wat mij betreft» означає «як на мене, давайте зважати одне на одного». Переклад зробив з цього окреме «мене все влаштовує», а «tutti e two» дублює «l'uno dell'altro».",
+       "better": "Per quanto mi riguarda, teniamo conto l'uno dell'altro."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Anche da casa tua si sentono musica e voci attraverso il muro",
+       "explanation": "Пропущено «nogal eens» («доволі часто»), тож докір звучить слабше.",
+       "better": "Anche da casa tua si sentono spesso musica e voci attraverso il muro"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Fai lo stesso con me.",
+       "explanation": "В оригіналі B обіцяє: «на це ти можеш від мене розраховувати». Переклад перетворив обіцянку на вимогу до сусіда «роби так само зі мною», і A у відповіді почав обіцяти сам.",
+       "better": "Puoi contarci."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Il tuo accordo va bene",
+       "explanation": "«Voorstel» означає «пропозиція», а не «угода». «Il tuo accordo» звучить дивно.",
+       "better": "La tua proposta va bene"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "je bent een fijne buur",
+       "explanation": "«Fantastico» («чудовий, фантастичний») послаблено до «приємний». Стиль «gentle» не вимагає применшувати похвалу з оригіналу.",
+       "better": "je bent een fantastische buur"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "tot snel, buurman!",
+       "explanation": "Стать співрозмовника невідома, а «buurman» означає сусіда-чоловіка. Нейтральне «buur» було б безпечнішим.",
+       "better": "tot snel, buur!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Теплий тон з емодзі в стилі «gentle» передано добре, а в стилі «blunt» репліки B коректно скорочено до коротких прямих речень. Головна помилка в рядку 4: обіцянку B («можеш на це розраховувати») перекладено як вимогу до сусіда. Також є дрібні втрати відтінків і непевне вживання «buurman» щодо співрозмовника невідомої статі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5351,
+  "output_tokens": 2641,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,298 @@
+{
+ "key": "20261008-uk-es-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "¡Hola! 👋😊 Bienvenido a la clínica, soy el recepcionista 🏥✨ ¿En qué te puedo ayudar hoy? 📅 Cuéntame qué molestia tienes 🤒 y desde cuándo la tienes ⏰, ¡y así te busco un hueco! 🙌",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Добрий день! 👋😊 Ласкаво просимо до клініки, я черговий адміністратор 🏥✨ Чим я можу Вам допомогти сьогодні? 📅 Прошу описати, що Вас турбує 🤒 і як давно ⏰, і я підберу для Вас зручний час для прийому. 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 839,
+    "output_tokens": 117,
+    "elapsed_ms": 2180.895082998177,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Добрий день! Мене турбує біль у попереку, він постійно повертаєтся вже десь місяців зо два. Хотіла б потрапити на прийом цього тиждня, чи є вільні місця?",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¡Buenos días! Me preocupa un dolor en la zona lumbar que lleva unos dos meses reapareciendo continuamente. Quisiera pedir una cita para esta semana, ¿tendrían algún hueco disponible, por favor?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1050,
+    "output_tokens": 86,
+    "elapsed_ms": 1763.6059169999498,
+    "bot_input_tokens": 499,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "b",
+    "original": "¡Buenos días! ☀️😊 Uf, dos meses con dolor lumbar 😣🔙 ¡qué molesto! Gracias por contarme 🙏 Esta semana tengo hueco el miércoles a las 10:00 ⏰ o el jueves a las 17:30 🕠 ¿Cuál te viene mejor? 📅✨",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Доброго ранку! Дякую, що розповіли про свою проблему. Біль у попереку, який триває вже два місяці, справді завдає чимало незручностей. Цього тижня є вільні місця у середу о 10:00 та в четвер о 17:30. Яка з цих дат вам підходить більше?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1108,
+    "output_tokens": 106,
+    "elapsed_ms": 1924.1372920005233,
+    "bot_input_tokens": 541,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "a",
+    "original": "Добре, четвер о 17:30 мені підходить найбыльше. Скажіть, до якого лікаря це буде запмс?",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Perfecto, el jueves a las 17:30 me viene genial. ¿Podrías decirme con qué médico será la cita?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 954,
+    "output_tokens": 42,
+    "elapsed_ms": 980.0879590002296,
+    "bot_input_tokens": 677,
+    "bot_output_tokens": 46
+   },
+   {
+    "side": "b",
+    "original": "¡Perfecto, jueves a las 17:30 anotado! ✅🕠 Será con el Dr. Ramírez 👨‍⚕️, nuestro especialista en espalda 🔙💪 ¿Me dices tu nombre completo para dejar la cita registrada? 📝😊",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Чудово, запис на четвер о 17:30 внесено. Ваш прийом відбудеться у лікаря Рамíреса, нашого спеціаліста із захворювань спини. Будь ласка, назвіть ваше повне ім'я, щоб я міг оформити запис.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1246,
+    "output_tokens": 97,
+    "elapsed_ms": 1968.1833340000594,
+    "bot_input_tokens": 711,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "a",
+    "original": "Дякую! Мене звати Олена Коваленко. Скажіть, будь ласка, а що треба взяти з собою, може якісь аналізи чи снимки, якщо вони є?",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¡Muchas gracias! Me llamo Olena Kovalenko. ¿Podría decirme, por favor, qué debo llevar conmigo? Quizá algún análisis o radiografía, si los hay.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1384,
+    "output_tokens": 73,
+    "elapsed_ms": 1505.6994580008904,
+    "bot_input_tokens": 820,
+    "bot_output_tokens": 65
+   },
+   {
+    "side": "b",
+    "original": "¡Encantado, Olena! 😊✨ Tu cita queda registrada: jueves a las 17:30 con el Dr. Ramírez ✅📅 Lleva tu documento de identidad 🪪, tu tarjeta del seguro si tienes 💳 y, si los tienes, radiografías 🩻, resonancias o análisis anteriores 📄 ¡También la lista de medicamentos que tomas 💊! 🙌 ¡Cualquier duda me escribes! 😄",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Дуже приємно, Олено. Ваш запис підтверджено: четвер, 17:30, прийом у доктора Рамíреса. Будь ласка, візьміть із собою документ, що посвідчує особу, страховий поліс (за його наявності), а також рентгенівські знімки, результати МРТ та попередні аналізи, якщо вони у Вас є. Також буде корисно мати список лікарських засобів, які Ви приймаєте. Якщо виникнуть будь-які запитання, будь ласка, звертайтеся.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1373,
+    "output_tokens": 184,
+    "elapsed_ms": 2715.02849999888,
+    "bot_input_tokens": 886,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам велике! Все зрозуміла, візьму і документи, і знімки, у мене є МРТ торішнє. До четверга тоді, гарного дня!",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¡Muchísimas gracias! Lo he entendido todo, llevaré tanto los documentos como los snímques, tengo una resonancia del año pasado. Entonces hasta el jueves, ¡que tengas un buen día!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1136,
+    "output_tokens": 61,
+    "elapsed_ms": 1230.348042001424,
+    "bot_input_tokens": 1069,
+    "bot_output_tokens": 63
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Добрий день! 👋😊 Ласкаво просимо до клініки, я черговий адміністратор 🏥✨",
+       "explanation": "Для ділового стилю в перекладі залишено всі емодзі, хоча в рядках 3, 5 і 7 їх прибрано. Через це тон листування непослідовний.",
+       "better": "Добрий день! Ласкаво просимо до клініки, я адміністратор."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "я черговий адміністратор",
+       "explanation": "Слова «черговий» в оригіналі немає, там просто «я адміністратор».",
+       "better": "я адміністратор"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Me preocupa un dolor en la zona lumbar",
+       "explanation": "Українське «мене турбує біль» означає «у мене болить». Іспанське «me preocupa» звучить як «мене непокоїть, я хвилююся».",
+       "better": "Tengo un dolor en la zona lumbar"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Яка з цих дат вам підходить більше?",
+       "explanation": "Пацієнтці запропоновано не дати, а конкретний час. Крім того, «вам» написано з малої літери, а в інших повідомленнях — з великої.",
+       "better": "Який із цих варіантів Вам зручніший?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "¿Podrías decirme con qué médico será la cita?",
+       "explanation": "Тут до адміністратора звертаються на «ти», а в рядках 2 і 6 — на «Ви». Для м'якого, ввічливого стилю краще шанобливе «Ви».",
+       "better": "¿Podría decirme con qué médico será la cita?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "me viene genial",
+       "explanation": "В оригіналі «підходить найбільше», тобто «найкраще з двох варіантів». «Genial» означає «чудово» і звучить надто захоплено.",
+       "better": "me viene mejor"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Рамíреса",
+       "explanation": "У кириличне прізвище вставлено латинську літеру з наголосом, тож слово виглядає зіпсованим.",
+       "better": "Раміреса"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "доктора Рамíреса",
+       "explanation": "Знову латинська «í» посеред українського слова, прізвище написано з помилкою.",
+       "better": "доктора Раміреса"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "los snímques",
+       "explanation": "Слово «знімки» не перекладено, а перетворено на вигадане «snímques», якого в іспанській немає. Адміністратор не зрозуміє, що йдеться про рентгенівські знімки.",
+       "better": "las radiografías"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "¡que tengas un buen día!",
+       "explanation": "В оригіналі звертання на «вам», а переклад перейшов на «ти». Для ввічливого стилю це менш доречно.",
+       "better": "¡que tenga un buen día!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст: час прийому, ім'я лікаря та перелік документів збережено, а діловий стиль у бік пацієнтки витримано добре. Водночас трапляються помітні вади: вигадане слово «snímques» замість «radiografías», латинська «í» в прізвищі Раміреса та непослідовне чергування «ти» і «Ви» в іспанських повідомленнях."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5103,
+  "output_tokens": 2413,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

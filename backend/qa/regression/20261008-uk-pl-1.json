@@ -1,0 +1,260 @@
+{
+ "key": "20261008-uk-pl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! 👋 Мені привезли куртку 🧥 не того розміру! 😬 Замовляв M, а в коробці L 📦❗ Можна оформити повернення 💸 або обмін 🔄 на правильний розмір? 🙏",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! 👋 Otrzymałem kurtkę 🧥 w niewłaściwym rozmiarze! 😬 Zamówiłem rozmiar M, a w paczce znajdował się rozmiar L 📦❗ Czy mogę prosić o zwrot 💸 lub wymianę 🔄 na prawidłowy rozmiar? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 799,
+    "output_tokens": 132,
+    "elapsed_ms": 1689.8269590019481,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Dzień dobry! Bardzo serdecznie przepraszam za to niedopatrzenie z naszej strony; z pewnością musiało być to dla Pana irytujące. Chętnie wymienimy kurtkę na właściwy rozmiar M, wysyłając ją na nasz koszt, a zwrotu pieniędzy dokonamy wyłącznie wtedy, gdy wymiana nie będzie dla Pana satysfakcjonująca. Czy takie rozwiązanie byłoby dla Pana do przyjęcia?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добрий день! Щиросердно перепрошуємо за цей наш недогляд; для Вас це, напевно, було прикро. Ми з радістю обміняємо куртку на правильний розмір M, відправивши її за наш рахунок, а кошти повернемо лише тоді, коли обмін Вас не влаштує. Чи був би для Вас прийнятним такий варіант?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 920,
+    "output_tokens": 131,
+    "elapsed_ms": 1903.3811670014984,
+    "bot_input_tokens": 434,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "a",
+    "original": "Так, обмін 🔄 мене повністю влаштує! 👍 Дякую, що так швидко відгукнулись! 🙏 Що мені тепер потрібно зробити? 📦❓ Надіслати фото 📸 чи номер замовлення? 😊",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Tak, wymiana w pełni mi odpowiada. Dziękuję za tak szybką odpowiedź. Co mam teraz zrobić? Czy powinienem przesłać zdjęcie, czy numer zamówienia?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1146,
+    "output_tokens": 81,
+    "elapsed_ms": 1793.7659999988682,
+    "bot_input_tokens": 567,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Serdecznie dziękuję za wyrozumiałość. Poproszę o numer zamówienia oraz, jeśli to możliwe, o jedno zdjęcie metki z rozmiarem na otrzymanej kurtce, abyśmy mogli sprawnie zamknąć formalności. Gdy tylko je otrzymam, prześlę Panu etykietę zwrotną oraz informację o wysyłce kurtki w rozmiarze M.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Щиро дякую за розуміння. Прошу надіслати номер замовлення та, якщо можливо, одне фото бирки з розміром на отриманій куртці, щоб ми могли швидко завершити всі формальності. Щойно я їх отримаю, надішлю Вам зворотну етикетку та інформацію про відправлення куртки розміру M.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1182,
+    "output_tokens": 122,
+    "elapsed_ms": 1904.1412080005102,
+    "bot_input_tokens": 703,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "Звісно! 👍 Фото бирки 📸 з розміром L зараз надішлю! ✅ А от номер замовлення 🔢 треба знайти в листі 📧 — хвилинку! ⏳ Якщо не знайду, можна за моїм номером телефону 📱 чи прізвищем? 🙏😊",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Oczywiście. Zdjęcie metki z rozmiarem L prześlę za chwilę. Numer zamówienia muszę natomiast odnaleźć w wiadomości e-mail, proszę o chwilę cierpliwości. Jeśli nie uda mi się go znaleźć, czy mogę podać swój numer telefonu lub nazwisko?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1416,
+    "output_tokens": 125,
+    "elapsed_ms": 1679.7751670019352,
+    "bot_input_tokens": 782,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Oczywiście, nie ma pośpiechu; proszę spokojnie poszukać numeru w wiadomości e-mail, być może znajdzie go Pan w wiadomości z potwierdzeniem zamówienia lub wysyłki. Jeśli jednak poszukiwania okażą się bezskuteczne, z przyjemnością odnajdę zamówienie na podstawie nazwiska oraz adresu e-mail użytego przy zakupie; numer telefonu również będzie pomocny jako dodatkowa weryfikacja.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Звісно, поспіху немає; будь ласка, спокійно пошукайте номер в електронному листі, можливо, ви знайдете його в повідомленні з підтвердженням замовлення або відправлення. Якщо ж пошуки виявляться безрезультатними, я із задоволенням знайду замовлення за вашим прізвищем та адресою електронної пошти, використаною під час покупки; номер телефону також стане в пригоді як додаткова верифікація.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1472,
+    "output_tokens": 159,
+    "elapsed_ms": 2172.6947919996746,
+    "bot_input_tokens": 985,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "a",
+    "original": "Чудово, дякую! 🙏😊 Знайшов лист із підтвердженням 📧✅ Номер замовлення: 48215 🔢 Фото бирки з розміром L 📸 теж прикріплюю! 👕👍 Чекаю на зворотну етикетку 🏷️📦 Дякую за допомогу! 🙌",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dziękuję. Odnalazłem wiadomość z potwierdzeniem zamówienia. Numer zamówienia: 48215. Zdjęcie metki z rozmiarem L załączam do wiadomości. Oczekuję na etykietę zwrotną. Dziękuję za pomoc.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1635,
+    "output_tokens": 105,
+    "elapsed_ms": 1638.6721659982868,
+    "bot_input_tokens": 1054,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Serdecznie dziękuję, numer zamówienia 48215 oraz zdjęcie metki dotarły do mnie bez zastrzeżeń. Etykietę zwrotną prześlę Panu na adres e-mail podany przy zakupie w ciągu najbliższych kilkunastu minut; wystarczy ją wydrukować i nakleić na paczkę, a kurtkę w rozmiarze M wyślemy niezwłocznie po zarejestrowaniu przesyłki zwrotnej. Jeszcze raz przepraszam za kłopot i życzę Panu miłego dnia.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Щиро дякую, номер замовлення 48215 і фото бирки дійшли до мене без жодних проблем. Зворотну етикетку надішлю Вам на електронну адресу, вказану під час покупки, протягом найближчих кількох хвилин; її достатньо роздрукувати й наклеїти на посилку, а куртку розміру M ми відправимо одразу після реєстрації зворотного відправлення. Ще раз перепрошую за незручності та бажаю Вам гарного дня.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1526,
+    "output_tokens": 171,
+    "elapsed_ms": 2254.27949999721,
+    "bot_input_tokens": 1277,
+    "bot_output_tokens": 213
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dzień dobry! 👋 Otrzymałem kurtkę 🧥 w niewłaściwym rozmiarze! 😬",
+       "explanation": "Обрано діловий стиль, але в перекладі лишилися всі емодзі та знаки оклику. Ділова записка так не виглядає, і в наступних репліках перекладач емодзі прибирав.",
+       "better": "Dzień dobry. Otrzymałem kurtkę w niewłaściwym rozmiarze."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "для Вас це, напевно, було прикро",
+       "explanation": "Конструкція «для Вас було прикро» звучить незграбно. До того ж «irytujące» означає «дратівливо», а не «прикро».",
+       "better": "це, напевно, Вас роздратувало"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Звісно, поспіху немає",
+       "explanation": "Це дослівна калька з польської; українською так зазвичай не кажуть. Крім того, звертання «ви» тут написане з малої літери, хоча раніше було «Вас».",
+       "better": "Звісно, не поспішайте"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "як додаткова верифікація",
+       "explanation": "Слово «верифікація» звучить канцелярськи, природніше сказати «перевірка».",
+       "better": "для додаткової перевірки"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "протягом найближчих кількох хвилин",
+       "explanation": "«Kilkunastu minut» означає приблизно 10–20 хвилин, а не «кілька хвилин». Клієнт може чекати етикетку раніше, ніж обіцяли.",
+       "better": "протягом найближчих десяти-двадцяти хвилин"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: цифри, розміри й номер замовлення передано правильно. Діловий стиль для клієнта здебільшого витримано, а літературний тон агента збережено. Головні вади такі: у першому повідомленні лишилися емодзі всупереч діловому стилю, а в останньому скорочено обіцяний строк надсилання етикетки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5744,
+  "output_tokens": 1774,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

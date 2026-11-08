@@ -1,0 +1,260 @@
+{
+ "key": "20261009-ru-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! Благодарю Вас за приглашение на собеседование. Не могли бы Вы подтвердить, в какое время и в каком формате оно состоится? Кроме того, прежде чем мы встретимся, мне хотелось бы уточнить предполагаемую вилку заработной платы по этой вакансии.",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Salut! Mulțumesc pentru invitația la interviu. Poți să-mi confirmi la ce oră și în ce format va avea loc? Și, înainte să ne întâlnim, aș vrea să știu cam care e intervalul de salariu pentru postul ăsta.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 972,
+    "output_tokens": 96,
+    "elapsed_ms": 1816.6490839939797,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Salut! Cu plăcere, mă bucur că ai ajuns la noi. Hai să le luăm pe rând, că nu mă pripesc. Întâi aș vrea să aflu două-trei lucruri despre tine: câți ani de experiență ai pe zona asta și pe unde ai lucrat până acum? Pe urmă stabilim și ora, că eu sunt liber joi după-masă sau vineri dimineața, cum ți-o fi mai la îndemână. Despre salariu discutăm când ne vedem, da' o să fii mulțumit, nu-ți fă griji.",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! Пожалуйста, рад, что Вы к нам пришли. Давайте разберём всё по порядку, я не хочу торопиться. Для начала мне хотелось бы узнать о Вас два-три момента: сколько лет опыта у Вас в этой сфере и где Вы работали до сих пор? После этого мы определимся и со временем: я свободен в четверг после обеда или в пятницу утром, как Вам будет удобнее. О зарплате поговорим при встрече, но, не беспокойтесь, Вы останетесь довольны.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1315,
+    "output_tokens": 193,
+    "elapsed_ms": 2052.739250000741,
+    "bot_input_tokens": 425,
+    "bot_output_tokens": 203
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас за ясный план. С удовольствием отвечу: в этой сфере я работаю около шести лет, последние три года — в крупной компании, где отвечала за сопровождение клиентов и руководила небольшой группой. Время в четверг после обеда мне подходит. Однако, признаюсь, обещание «остаться довольной» без единой цифры меня несколько смущает: не могли бы Вы хотя бы приблизительно назвать вилку? Это поможет нам обоим не тратить время впустую. И ещё один вопрос: допускается ли на этой позиции удалённая работа, хотя бы частично?",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Mulțumesc pentru planul clar. Îți răspund cu plăcere: lucrez în domeniul ăsta de vreo șase ani, iar ultimii trei i-am făcut într-o companie mare, unde m-am ocupat de relația cu clienții și am condus o echipă mică. Joi după-masă mi se potrivește. Dar, ca să fiu sinceră, chestia cu „o să fii mulțumită\", fără nicio cifră, mă cam încurcă: ai putea să-mi spui măcar aproximativ care e intervalul salarial? Ne-ar scuti pe amândoi să pierdem vremea degeaba. Și încă o întrebare: se poate lucra de la distanță pe postul ăsta, măcar parțial?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1448,
+    "output_tokens": 259,
+    "elapsed_ms": 3380.5791250051698,
+    "bot_input_tokens": 649,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "b",
+    "original": "Aha, deci joi după-masă ți se potrivește, foarte bine. Hai să zicem la 15:00, da? Ne vedem la birou, că așa facem noi interviurile, față în față.\n\nAi dreptate cu salariul, n-are rost să ne pierdem vremea. Pe postul ăsta ne învârtim pe la 6.000-7.500 de lei net, în funcție de cât de bine te pricepi și ce ai de oferit. Cât despre lucrat de acasă, se poate, două zile pe săptămână, după ce treci de perioada de probă.\n\nȘi încă ceva, mi-ai zis că ai condus o echipă mică: câți oameni aveai în subordine?",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Понятно, значит, четверг после обеда Вам подходит, это замечательно. Давайте назначим встречу на 15:00, хорошо? Увидимся в офисе, потому что собеседования мы проводим очно.\n\nВы правы насчёт зарплаты, нет смысла терять время. По этой вакансии мы ориентируемся примерно на 6 000–7 500 леев на руки, в зависимости от того, насколько Вы хорошо разбираетесь в деле и что можете предложить. Что касается удалённой работы, это возможно: два дня в неделю, после окончания испытательного срока.\n\nИ ещё один вопрос, если позволите: Вы упомянули, что руководили небольшой группой. Не могли бы Вы сказать, сколько человек было у Вас в подчинении?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1768,
+    "output_tokens": 269,
+    "elapsed_ms": 2797.830707997491,
+    "bot_input_tokens": 887,
+    "bot_output_tokens": 238
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас за откровенность: вилка и условия по удалённой работе меня вполне устраивают. В моём подчинении было пять человек. Встреча в четверг в 15:00 в офисе мне подходит; подскажите, пожалуйста, точный адрес и к кому мне обратиться на входе.",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Mulțumesc că ai fost sincer: intervalul salarial și condițiile pentru lucrul de acasă mi se potrivesc. Am avut cinci oameni în subordine. Joi la 15:00, la birou, mi se potrivește; spune-mi, te rog, adresa exactă și la cine să mă prezint la intrare.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1785,
+    "output_tokens": 117,
+    "elapsed_ms": 1956.4742080037831,
+    "bot_input_tokens": 1131,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Bun, cinci oameni, mi-ajunge atât. Deci rămâne joi la 15:00. Adresa e Strada Memorandumului nr. 12, la etajul doi. La intrare spui că ești așteptat la mine, la Andrei Pop, și te îndrumă ei de acolo. Dacă îți iese ceva pe drum, dă-mi un semn, să nu te aștept degeaba. Ne vedem joi, să fii sănătos!",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Хорошо, пять человек — мне этого достаточно. Итак, остаёмся на четверг, 15:00. Адрес: улица Мемореандумулуй, дом 12, второй этаж. Не могли бы Вы на входе сказать, что Вас ожидает Андрей Поп, — там Вам подскажут, куда пройти. Если по дороге что-то помешает, пожалуйста, дайте мне знать, чтобы я не ждал Вас напрасно. Увидимся в четверг, всего Вам доброго!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2024,
+    "output_tokens": 181,
+    "elapsed_ms": 2340.6470410045586,
+    "bot_input_tokens": 1242,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "a",
+    "original": "Благодарю Вас, Андрей, всё предельно ясно: в четверг в 15:00 буду по указанному адресу и обязательно назову Вашу фамилию на входе. Если что-то изменится, непременно предупрежу заранее. До встречи и всего доброго!",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Mulțumesc, Andrei, e totul clar: joi la 15:00 sunt la adresa pe care mi-ai dat-o și spun la intrare numele tău. Dacă se schimbă ceva, te anunț din timp. Ne vedem joi, toate cele bune!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1928,
+    "output_tokens": 97,
+    "elapsed_ms": 1903.6396660012542,
+    "bot_input_tokens": 1419,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "Perfect, atunci ne-am înțeles. Te aștept joi, la 15:00. Drum bun și o seară frumoasă să ai!",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Отлично, значит, договорились. Буду ждать Вас в четверг в 15:00. Счастливого пути и приятного вечера!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1861,
+    "output_tokens": 48,
+    "elapsed_ms": 1261.4914590012631,
+    "bot_input_tokens": 1498,
+    "bot_output_tokens": 55
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "но, не беспокойтесь, Вы останетесь довольны",
+       "explanation": "Кома після «но» та вставне «не беспокойтесь» роблять фразу трохи незграбною. Природніше поставити заспокоєння наприкінці.",
+       "better": "но Вы останетесь довольны, не беспокойтесь"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ne-ar scuti pe amândoi să pierdem vremea degeaba",
+       "explanation": "Дієслово «a scuti» не поєднується з «să» в такій конструкції, тому фраза звучить граматично незграбно.",
+       "better": "Așa nu ne pierdem vremea degeaba niciunul"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "mă cam încurcă",
+       "explanation": "«Смущает» тут означає «викликає сумнів», а «încurcă» — радше «плутає» або «заважає». Відтінок трохи зміщено.",
+       "better": "nu prea mă convinge"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "насколько Вы хорошо разбираетесь в деле",
+       "explanation": "Порядок слів неприродний: «хорошо» має стояти одразу після «насколько».",
+       "better": "насколько хорошо Вы разбираетесь в деле"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "улица Мемореандумулуй",
+       "explanation": "Назву вулиці транслітеровано з помилкою: зайва літера «е». В адресі це може заважати пошуку місця.",
+       "better": "улица Меморандумулуй"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, час, умови віддаленої роботи й рід співрозмовників передано правильно. Обрані стилі дотримано — розмовний румунський і м'який ввічливий російський. Недоліки дрібні: кілька незграбних конструкцій і помилка в транслітерації назви вулиці в адресі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5928,
+  "output_tokens": 2179,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

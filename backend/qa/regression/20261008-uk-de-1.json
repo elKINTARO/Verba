@@ -1,0 +1,259 @@
+{
+ "key": "20261008-uk-de-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! 👋 Мені доставили куртку 🧥 не того розміру! 😕 Замовляв M, а привезли XL! 📦❗ Можна оформити обмін 🔄 або повернення коштів 💸? Дуже прошу допомогти! 🙏😊",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Guten Tag! 👋 Mir wurde die falsche Jacke 🧥 geliefert! 😕 Ich habe M bestellt, geliefert wurde XL! 📦❗ Richten Sie den Umtausch 🔄 oder die Rückerstattung 💸 ein. Lösen Sie das! 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 814,
+    "output_tokens": 117,
+    "elapsed_ms": 1613.3617919986136,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "Guten Tag und danke für ihre Nachricht! Das tut mir leid mit der Jcke, da ist bei uns wohl was schiefgelaufen. Ich kann ihnen gerne enien Umtausch auf Größe M einrichten, dann schicken wir ihnen die richtige Jacke so schnell wie möglcih zu. Wäre das für Sie ok?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Добрий день і дякую за Ваше повідомлення! Мені дуже шкода, що так сталося з курткою, схоже, що в нас щось пішло не так. Я із задоволенням оформлю для Вас обмін на розмір M, після чого ми якнайшвидше надішлемо Вам правильну куртку. Чи підійшов би Вам такий варіант?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1113,
+    "output_tokens": 127,
+    "elapsed_ms": 1735.369667003397,
+    "bot_input_tokens": 469,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "Так, обмін на M мені підійде! 👍😊 Дякую, що так швидко відгукнулися! 🙏 А що мені потрібно зробити з XL курткою 🧥? Чи потрібно її повертати 📦 і хто оплачує доставку 🚚💰?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Ja, der Umtausch auf M passt. 👍 Danke für die schnelle Antwort. 🙏 Was mache ich mit der Jacke in XL? 🧥 Muss ich sie zurückschicken? 📦 Wer zahlt den Versand? 🚚💰",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1109,
+    "output_tokens": 99,
+    "elapsed_ms": 1527.772166999057,
+    "bot_input_tokens": 573,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "Ja, bitte schicken Sie die XL-Jacke zurük, die Versandkosten übernehmen natüürlich wir. Ich schike ihnen gleich ein kostenloses Retourenlabel per Mail, das könen Sie einfach ausdrucken und aufs Paket klben. Die Jacke in M geht raus, sobald wir sie bei uns kontrolliert haben, oder auf Wunsch auch schon vorher. Passt das so?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, будь ласка, надішліть куртку XL назад, а витрати на доставку, звісно, беремо на себе ми. Я зараз надішлю вам на пошту безкоштовну етикетку для повернення, її можна просто роздрукувати й наклеїти на посилку. Куртку розміру M ми відправимо, щойно перевіримо повернену на нашому складі, а якщо ви побажаєте, то можемо й раніше. Чи влаштовує вас такий варіант?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1366,
+    "output_tokens": 167,
+    "elapsed_ms": 2385.056249997433,
+    "bot_input_tokens": 699,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Так, чудово! 👍😊 Було б супер, якби ви відправили куртку M раніше, не чекаючи перевірки! 🙏🚀 Я одразу відправлю XL назад 📦✅ Лише підкажіть, будь ласка, на яку пошту прийде етикетка 📧? Чи на ту, що вказана в замовленні? 🤔",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Gut. 👍 Schicken Sie die Jacke in M sofort raus, ohne die Kontrolle abzuwarten. Ich schicke die XL direkt zurück. 📦 Sagen Sie mir, an welche E-Mail-Adresse das Label geht: an die Adresse aus der Bestellung?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1387,
+    "output_tokens": 111,
+    "elapsed_ms": 1831.0334580019116,
+    "bot_input_tokens": 838,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "b",
+    "original": "Ja, ich schicke die M sofort raus, ohne auf die Kontrolle zu warten. Das Label geht an die Adresse aus der Bestelung, es sei denn sie wolen eine andere nutzen. Sagen Sie mir kurz Bescheid, dann passe ich es an. Sie bekommen dann auch eine Versandbestätignug mit Trackinglink.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, куртку M я відправлю одразу, не чекаючи перевірки. Етикетка прийде на адресу з замовлення, якщо ви не захочете вказати іншу. Будь ласка, дайте мені знати, і я її змінюю. Після відправлення ви також отримаєте підтвердження з посиланням для відстеження.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1618,
+    "output_tokens": 116,
+    "elapsed_ms": 1817.3939999978757,
+    "bot_input_tokens": 969,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Чудово, дякую! 🙏😊 Пошта з замовлення мені підходить 📧👍 Тоді чекаю на етикетку й відправлю XL одразу, як тільки роздрукую! 📦🚀 Дуже вдячний за швидку допомогу! 🎉👏",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Gut. Die E-Mail-Adresse aus der Bestellung passt. Ich warte auf das Label. Sobald ich es ausgedruckt habe, schicke ich die XL-Jacke zurück. Danke für die schnelle Hilfe. 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1524,
+    "output_tokens": 93,
+    "elapsed_ms": 1632.7645000019402,
+    "bot_input_tokens": 1081,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "b",
+    "original": "Sehr gerne! Das Label ist unterwegs zu ihnen, die M-Jacke geht heute noch raus. Wenn beim Rückversnad oder bei der Lieferung etwas hakt, melden Sie sich einfach hier. Noch einen schönen Tag und viel Freude mit der neuen Jacke! 😊",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Дуже радий допомогти! Етикетка вже їде до вас, а куртку розміру M ми ще сьогодні відправимо. Якщо під час повернення чи доставки щось піде не так, будь ласка, напишіть нам сюди. Гарного вам дня й нехай нова куртка приносить багато радості! 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1615,
+    "output_tokens": 113,
+    "elapsed_ms": 1997.1884170008707,
+    "bot_input_tokens": 1195,
+    "bot_output_tokens": 121
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Mir wurde die falsche Jacke 🧥 geliefert!",
+       "explanation": "В оригіналі куртка правильна, але не того розміру. У перекладі сказано, що привезли зовсім іншу куртку, і це спотворює суть скарги.",
+       "better": "Mir wurde die Jacke 🧥 in der falschen Größe geliefert!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Lösen Sie das!",
+       "explanation": "Фраза звучить незграбно й різкіше, ніж потрібно. Прохання допомогти можна подати прямо, але природніше.",
+       "better": "Kümmern Sie sich darum!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "і я її змінюю",
+       "explanation": "Тут ужито теперішній час, хоча йдеться про майбутню дію. Через це речення звучить граматично неправильно.",
+       "better": "і я її зміню"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Дуже радий допомогти!",
+       "explanation": "Стать агента невідома, а переклад робить його чоловіком. Краще обрати нейтральну форму.",
+       "better": "Із задоволенням!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Етикетка вже їде до вас",
+       "explanation": "Етикетку надсилають електронною поштою, тому слово «їде» звучить дивно.",
+       "better": "Етикетку вже надіслано вам"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає стилі: прямий тон клієнта німецькою та ввічливий тон агента українською. Головна вада — у першому повідомленні «куртка не того розміру» перетворилася на «не ту куртку». Також трапляються дрібні граматичні огріхи та без потреби приписаний чоловічий рід агентові."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5584,
+  "output_tokens": 1824,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

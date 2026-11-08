@@ -1,0 +1,312 @@
+{
+ "key": "20261009-ru-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "ru",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здорово, подруга! Слышь, чё на выходных делаешь? Давай на море махнём, а? Я уж так умаялась, мочи нет, хочу на бережку поваляться, чебуреки трескать да семечки лузгать!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Hoi, lieve vriendin! Ik wilde je vragen wat je dit weekend gaat doen. Zou je zin hebben om samen naar zee te gaan? Ik ben zo vreselijk moe en uitgeput dat ik echt niet meer kan, en ik zou zo graag een tijdje op het strand willen liggen, heerlijke tsjebureki willen eten en zonnebloempitten willen knabbelen!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1072,
+    "output_tokens": 149,
+    "elapsed_ms": 2561.542625000584,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "b",
+    "original": "Ach, lieve schat, wat een hartverscheurend relaas! Je klinkt als een vermoeide zeemeermin die in een kantoorkruk is blijven steken. 😄 Maar goed, het woord \"tsjebureki\" heeft mijn aandacht onmiddellijk getrokken, en dat weet je donders goed. Zeg het eerlijk: staat er een warme, krokante, bijna overdadig gevulde tsjebureki op het programma, of moet ik me tevredenstellen met enkel zonnebloempitten en zeewind?",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Какой печальный рассказ, дорогая! Вы производите впечатление уставшей русалки, застрявшей в офисном кресле. 😄 Однако слово «чебуреки» сразу привлекло моё внимание, и Вы прекрасно об этом знаете. Скажите откровенно: в программе действительно значится горячий, хрустящий, почти чрезмерно щедро начинённый чебурек, или мне придётся довольствоваться одними семечками и морским ветром?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1258,
+    "output_tokens": 164,
+    "elapsed_ms": 2440.2551250022952,
+    "bot_input_tokens": 449,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "a",
+    "original": "Ха, русалка в кресле, ну ты даёшь! 😄 Да будут тебе чебуреки, и горячие, и хрусткие, и мясом набитые так, что аж по рукам течёт! Там на набережной тётка одна жарит, я ж говорю, пальчики оближешь. Так чё, едем? Билеты я хоть счас гляну, токо скажи \"да\"!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Haha, een zeemeermin in een bureaustoel, wat een geweldige vergelijking! 😄 Er komen tsjeboereks voor je, hoor: warm, krokant en zo vol vlees dat het over je handen druipt! Op de boulevard staat een vrouw die ze bakt, en ik zeg je, ze zijn om je vingers bij af te likken. Dus, gaan we? Als je het goedvindt, kijk ik straks even naar de tickets, zeg maar \"ja\"!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1459,
+    "output_tokens": 173,
+    "elapsed_ms": 2787.827208005183,
+    "bot_input_tokens": 587,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Nu heb je me waarlijk te grazen genomen, want een druipende tsjebureki van een vrouw met een kraampje aan de boulevard is een aanbod waaraan geen redelijk mens kan weerstaan. 😄 Dus ja: ik ga mee, op voorwaarde dat jij de servetten meeneemt en ik de eerste hap mag nemen! Kijk maar rustig naar de tickets, en laat me weten hoe laat de trein vertrekt.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Теперь вы меня окончательно убедили: от капающего соком чебурека у женщины с лотком на набережной не откажется ни один разумный человек. 😄 Поэтому да, я поеду с вами при условии, что салфетки возьмёте вы, а первый кусок достанется мне. Пожалуйста, спокойно посмотрите билеты и сообщите мне, в котором часу отправляется поезд.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1554,
+    "output_tokens": 141,
+    "elapsed_ms": 2390.901874998235,
+    "bot_input_tokens": 813,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "a",
+    "original": "Ай, договорились, подруга! 😄 Салфеток целую пачку затарю, а первый кусок твой, куды ж деваться. Щас гляну билеты, как найду поезд поутру, так сразу тебе отпишу. Вот радость-то, наконец на море вырвемся!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Goed, afgesproken, vriendin! 😄 Ik neem een heel pak servetten mee, en de eerste hap is voor jou, ik kan toch moeilijk anders. Ik kijk nu meteen naar de tickets, en zodra ik een trein in de ochtend heb gevonden, laat ik het je weten. Wat fijn, eindelijk komen we eens weg naar de zee!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1727,
+    "output_tokens": 138,
+    "elapsed_ms": 2049.308999994537,
+    "bot_input_tokens": 862,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "Wat heerlijk, ik verheug me nu al op die zilte lucht en op die eerste knapperige hap! 😄 Zoek maar een trein uit die niet al te onchristelijk vroeg vertrekt, want een zeemeermin heeft haar schoonheidsslaapje hard nodig. Laat me straks maar weten wat je gevonden hebt, en ik zorg voor de zonnebloempitten.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Как замечательно, я уже сейчас радуюсь морскому воздуху и первому хрустящему кусочку! 😄 Пожалуйста, подберите поезд, который отправляется не слишком рано, поскольку русалке очень необходим её красота-сон. Сообщите мне позже, что Вам удалось найти, а о семечках подсолнуха я позабочусь сама.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1789,
+    "output_tokens": 131,
+    "elapsed_ms": 2084.508874999301,
+    "bot_input_tokens": 1117,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "a",
+    "original": "Ой, красота-сон, ну как же без него! 😄 Не боись, пораньше десяти нипочём не выберу, чтоб ты выспалась, моя русалочка. Семечки с тебя, чебуреки с меня, всё по-честному. Щас пороюсь в расписании и отпишусь, как найду. Вот заживём-то на море!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ach, die schoonheidsslaap, die mag natuurlijk niet ontbreken! 😄 Maak je maar geen zorgen: ik kies echt niets dat vóór tienen vertrekt, zodat jij lekker kunt uitslapen, mijn zeemeerminnetje. Zonnebloempitten van jou, tsjeburekki van mij, zo is het eerlijk verdeeld. Ik duik zo even in de dienstregeling en laat het je weten zodra ik iets gevonden heb. Wat gaan we het heerlijk hebben aan zee!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1905,
+    "output_tokens": 200,
+    "elapsed_ms": 2969.219415994303,
+    "bot_input_tokens": 1093,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Dan is alles uitstekend geregeld, mijn lieve reisleidster! 😄 Een zeemeermin die tot tien uur mag uitslapen, krijgt zowaar nog vertrouwen in de mensheid. Ik wacht rustig op je bericht, en tot die tijd oefen ik alvast mijn elegantste manier van pitten spugen.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "В таком случае всё устроено наилучшим образом, моя дорогая путеводительница! 😄 Русалка, которой позволено спать до десяти, и вправду начинает верить в человечество. Спокойно жду от вас сообщения, а пока потренируюсь в самом изящном способе сплёвывать семечки.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1775,
+    "output_tokens": 109,
+    "elapsed_ms": 2048.1644999963464,
+    "bot_input_tokens": 1462,
+    "bot_output_tokens": 131
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Hoi, lieve vriendin!",
+       "explanation": "В оригіналі просто «Здорово, подруга!», а слово «lieve» (люба) додає ніжності, якої не було; стиль «gentle» не дозволяє додавати прихильність.",
+       "better": "Hoi, vriendin!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "een tijdje op het strand willen liggen, heerlijke tsjebureki willen eten en zonnebloempitten willen knabbelen!",
+       "explanation": "Тричі повторене «willen» звучить громіздко, а «heerlijke» (смачні) додано від себе.",
+       "better": "lekker op het strand liggen, tsjebureki eten en zonnebloempitten knabbelen!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "почти чрезмерно щедро начинённый чебурек",
+       "explanation": "Три прислівники поспіль звучать неприродно й важко для російського читача.",
+       "better": "почти до отказа начинённый чебурек"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "wat een geweldige vergelijking!",
+       "explanation": "«Ну ты даёшь» — це просто веселе «ну ти й скажеш», а переклад додає похвалу («чудове порівняння»), чого стиль «gentle» не дозволяє.",
+       "better": "die is goed!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "kijk ik straks even naar de tickets",
+       "explanation": "В оригіналі «хоть счас гляну» — тобто готова подивитися квитки просто зараз, а «straks» означає «пізніше».",
+       "better": "kijk ik meteen even naar de tickets"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tsjeboereks",
+       "explanation": "Назва страви написана інакше, ніж у попередньому повідомленні («tsjebureki»), що виглядає непослідовно.",
+       "better": "tsjebureki"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "eindelijk komen we eens weg naar de zee!",
+       "explanation": "Конструкція «weg naar de zee» звучить незграбно; нідерландською природніше сказати простіше.",
+       "better": "eindelijk gaan we er eens tussenuit naar zee!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "русалке очень необходим её красота-сон",
+       "explanation": "«Красота-сон» — дослівна калька з «schoonheidsslaapje», такого виразу в російській немає, і речення звучить ламано.",
+       "better": "русалке непременно нужно как следует выспаться"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "я позабочусь сама",
+       "explanation": "Стать B невідома, але переклад робить відправника жінкою через «сама»; в оригіналі цього немає.",
+       "better": "я позабочусь о семечках"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "о семечках подсолнуха",
+       "explanation": "«Семечки подсолнуха» — зайве уточнення, росіянин скаже просто «семечки».",
+       "better": "о семечках"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tsjeburekki",
+       "explanation": "Уже третій різний варіант написання назви страви в цій розмові — непослідовно.",
+       "better": "tsjebureki"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "моя дорогая путеводительница",
+       "explanation": "Слово «путеводительница» рідкісне й штучне; природніше сказати «организатор поездки» чи «гид».",
+       "better": "мой дорогой организатор поездки"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і гумор розмови, а діловий стиль у бік російської витримано послідовно. Водночас у бік нідерландської подекуди додано похвалу й ніжність, яких не було, а назва чебуреків щоразу пишеться по-різному. Найпомітніші вади — калька «красота-сон» і безпідставний жіночий рід («сама») для співрозмовника, стать якого невідома."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5846,
+  "output_tokens": 3168,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

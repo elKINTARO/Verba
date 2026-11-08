@@ -1,0 +1,275 @@
+{
+ "key": "20261019-tr-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Dobry wieczór, sōmsiod. Wiym, że żeście sie wczora wkurzyli ta muzyka, ale to były moje urodziny, roz w roku sie to zdarzo. Ino do jedynostej żech grała, a wy sami cołki tydzień hałasujecie, że aji ściany sie trzęsōm. Godōmy po ludzku, a nie od razu z pretensjōm.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "İyi akşamlar, komşu. Dün akşam müzik yüzünden sinirlendiğinizi biliyorum, ancak o gün benim doğum günümdü ve bu yılda yalnızca bir kez yaşanan bir durum. Müziği yalnızca saat on bire kadar açık tuttum; oysa siz bütün hafta o kadar gürültü yapıyorsunuz ki duvarlar bile titriyor. Lütfen birbirimizle ölçülü bir şekilde konuşalım ve en baştan şikâyetle yaklaşmayalım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1207,
+    "output_tokens": 201,
+    "elapsed_ms": 3066.012249997584,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 469
+   },
+   {
+    "side": "a",
+    "original": "iyi akşamlar tabi konuşalım ben de kavga istemem  doğum günün kutlu olsun geçmiş olsun  bir kere olunca sorun değil zaten anlarım  ama bu hafta boyunca benden gelen gürültüyü pek anlamadım açıkçası ne zaman oldu bi söylersen bakarım  benim derdim sadece 22 den sonra sesin az olması karşılıklı anlaşırsak sorun kalmaz",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dobry wieczór, jasne, pogadajmy, ja też nie chcę się kłócić. Wszystkiego najlepszego z okazji urodzin, spóźnione, ale szczere. Raz na jakiś czas to żaden problem, rozumiem. Ale tego hałasu ode mnie przez cały tydzień jakoś nie kumam, szczerze mówiąc. Powiedz tylko, kiedy to było, to sprawdzę. Mnie chodzi tylko o to, żeby po 22 było ciszej. Jak się dogadamy w obie strony, to nie będzie żadnego problemu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1444,
+    "output_tokens": 214,
+    "elapsed_ms": 2438.9906669966877,
+    "bot_input_tokens": 513,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "b",
+    "original": "Dziynki za życzynia, to miło z waszej strony. No, ale jo wom to godōm: we wtorek i w czwortek, jakoś po dziesiōntej, coś u was tak łomotało, jakby ktoś meble przestawiôł. Może żeście nie zauwożyli, ale u mie w kuchni aji szklanki dzwoniyły. Ja sie zgodzam, że po dwudziestej drugij cicho być trza, to i jo bydã pilnować, jak wy tyż.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Dilekleriniz için teşekkür ederim, bu nazik bir davranış. Ancak şunu belirtmem gerekiyor: Salı ve Perşembe günleri saat yirmi iki sularında sizin tarafınızdan sanki biri mobilya yerini değiştiriyormuş gibi bir gümbürtü geldi. Belki fark etmediniz, ancak benim mutfağımda bardaklar bile titreyip tıngırdadı. Saat yirmi ikiden sonra sessiz olunması gerektiği konusunda sizinle aynı fikirdeyim; ben de buna dikkat edeceğim, siz de dikkat edersiniz diye düşünüyorum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1827,
+    "output_tokens": 243,
+    "elapsed_ms": 3985.8050420007203,
+    "bot_input_tokens": 696,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "a",
+    "original": "tamam o zaman söylediğin için sağ ol salı perşembe 22 sularında olunca belki spor aletim olabilir koşu bandı falan kullanıyorum bazen geç saatte farkında değildim  artık 22 den sonra kullanmam söz  sen de müziği 22 den sonra kısarsan anlaşmış oluruz bence  başka bi şey olursa da kapıyı çal ya da mesaj at kırılmadan konuşuruz",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "No to jasne, dzięki, że powiedziałaś. We wtorki i czwartki koło 22 to pewnie mój sprzęt do ćwiczeń, czasem odpalam bieżnię i późno już o tym nie pomyślałem. Od teraz po 22 nie używam, obiecuję. Jak Ty też ściszysz muzykę po 22, to będziemy kwita, tak myślę. A jakby coś jeszcze było, to zapukaj albo napisz, pogadamy bez urazy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2014,
+    "output_tokens": 177,
+    "elapsed_ms": 2692.6486660086084,
+    "bot_input_tokens": 920,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Dobra, to my sie dogodali. Dziynki, że żeście to tak po ludzku wziyni, bo jo tyż nie chcã żodnych kłōtni. Bydã pilnować tej dwudziestej drugij, a jakby co, to przidã i zapukom, tak jak godocie. Pozdrōwiōm i dobranoc!",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Tamam, anlaşmış olduk. Bu konuyu bu kadar anlayışla karşıladığınız için teşekkür ederim; ben de hiçbir tartışma yaşamak istemiyorum. Saat yirmi ikiyi dikkate alacağım ve gerekirse söylediğiniz gibi gelip kapınızı çalarım. Saygılarımla, iyi geceler!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2361,
+    "output_tokens": 140,
+    "elapsed_ms": 1927.6334590103943,
+    "bot_input_tokens": 1048,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "tamam anlaştık o zaman ben de teşekkür ederim  iyi geceler sana kolay gelsin tekrar doğum günün kutlu olsun",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dobra, to się umówiliśmy. Dzięki i ja! Dobranoc, miłego wieczoru. Jeszcze raz wszystkiego najlepszego z okazji urodzin!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2388,
+    "output_tokens": 70,
+    "elapsed_ms": 1319.7265829949174,
+    "bot_input_tokens": 1221,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "b",
+    "original": "Dziynki piyknie, to bardzo miłe! Dobranoc, spokojnego wieczoru i do usłyszynia, ino po cichu, he he. 😊",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Çok teşekkür ederim, bu çok nazik! İyi geceler, huzurlu bir akşam dilerim; görüşmek üzere, tabii sessizce, he he. 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2285,
+    "output_tokens": 67,
+    "elapsed_ms": 1750.1944999967236,
+    "bot_input_tokens": 1240,
+    "bot_output_tokens": 64
+   },
+   {
+    "side": "a",
+    "original": "he he tabi sessizce görüşürüz  iyi geceler komşu 😊",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "he he, w takim razie do usłyszenia po cichu. Dobranoc, sąsiadko 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2025,
+    "output_tokens": 38,
+    "elapsed_ms": 996.797041996615,
+    "bot_input_tokens": 1345,
+    "bot_output_tokens": 34
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bu yılda yalnızca bir kez yaşanan bir durum",
+       "explanation": "«bu yılda» означає «цього року», а не «раз на рік»; фраза звучить незграбно і трохи змінює зміст.",
+       "better": "yılda yalnızca bir kez yaşanan bir durum"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "spóźnione, ale szczere",
+       "explanation": "Слово «щирі» додане перекладачем, в оригіналі є лише «із запізненням».",
+       "better": "choć spóźnione"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "saat yirmi iki sularında",
+       "explanation": "В оригіналі «десь після десятої», а в перекладі «близько двадцять другої»: відтінок «після» загубився.",
+       "better": "saat yirmi ikiden sonra"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "późno już o tym nie pomyślałem",
+       "explanation": "Фраза польською звучить незграбно. Оригінал означає «пізно ввечері я не усвідомлював, що шумлю».",
+       "better": "czasem późno wieczorem, nie zdając sobie sprawy, że to słychać"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "nie pomyślałem",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Цього можна було уникнути безособовою конструкцією.",
+       "better": "nie przyszło mi to do głowy"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "będziemy kwita",
+       "explanation": "«Kwita» означає «будемо квити», тобто натякає на зведення рахунків. В оригіналі сказано просто «домовимося».",
+       "better": "to się dogadamy"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Dzięki i ja!",
+       "explanation": "Так польською не кажуть, порядок слів калькований.",
+       "better": "Ja też dziękuję!"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст сілезького діалекту й турецьких скорочень, а діловий і розмовний регістри витримано. Слабкі місця: кілька незграбних польських фраз у репліках A («późno już o tym nie pomyślałem», «Dzięki i ja!»), припущена чоловіча стать відправника та дрібні зсуви змісту («kwita», «bu yılda»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5616,
+  "output_tokens": 2456,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

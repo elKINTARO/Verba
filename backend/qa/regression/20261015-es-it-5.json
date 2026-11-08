@@ -1,0 +1,276 @@
+{
+ "key": "20261015-es-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "es",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hola, buenas, perdona que te escriba así de golpe, pero quería hablar contigo de lo de la salida del piso, que ya llevo unos días dándole vueltas, porque entre el trabajo nuevo y que mi hermana me ofrece su casa mientras tanto, creo que lo mejor sería dejar el piso el 30 de este mes, y de paso quería preguntarte cuándo podríamos quedar para revisar todo y lo de la fianza, que me imagino que me la devolverás entera, ¿no?",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Lascio l'appartamento il 30 di questo mese. Ho il lavoro nuovo e mia sorella mi offre casa sua nel frattempo. Dimmi quando ci vediamo per controllare tutto e sistemare la cauzione. Mi aspetto che me la restituisci per intero.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1149,
+    "output_tokens": 104,
+    "elapsed_ms": 1705.7361250044778,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "b",
+    "original": "Ciao! 😊 Congratulazioni per il nuovo lavoro! 🎉 Per il 30 va benissimo! 👍 Ci vediamo quel giorno alle 10:00 per il controllo? 🏠🔑 Ti avviso però che ho visto la macchia sul tappeto del salotto 😕🧼 quindi purtroppo una parte della cauzione la dovrò trattenere per quello! 💶 Spero capirai! 🙏😊",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Hola! 😊 ¡Enhorabuena por el nuevo trabajo! 🎉 El 30 me viene perfecto 👍 ¿Te parece si nos vemos ese día a las 10:00 para la revisión? 🏠🔑 Eso sí, quería comentarte que he visto la mancha en la alfombra del salón 😕🧼 y, lamentablemente, tendré que retener una parte de la fianza por ese motivo 💶 Espero que lo entiendas 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1464,
+    "output_tokens": 175,
+    "elapsed_ms": 2073.810916990624,
+    "bot_input_tokens": 432,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Ay, gracias, qué amable, y el 30 a las 10:00 me va perfecto, lo apunto ahora mismo, aunque lo de la alfombra me ha pillado un poco de sorpresa, porque esa mancha, si es la que creo que es, la de cerca del sofá, ya estaba cuando entré hace dos años, y de hecho me suena que salía en las fotos del inventario que hicimos el primer día, así que no sé si sería justo descontarme algo, ¿tú qué opinas si lo miramos juntos el día 30 con esas fotos delante?",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Il 30 alle 10:00 va bene. Me lo segno. Il discorso del tappeto mi ha preso alla sprovvista. Se la macchia è quella vicino al divano, c'era già quando sono entrata due anni fa. Compare anche nelle foto dell'inventario che abbiamo fatto il primo giorno. Non è giusto trattenermi niente per quella. Il 30 la guardiamo insieme, con quelle foto davanti.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1699,
+    "output_tokens": 156,
+    "elapsed_ms": 2121.3879580027424,
+    "bot_input_tokens": 694,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "b",
+    "original": "Ciao! 😊 Va bene, il 30 alle 10:00 guardiamo tutto insieme! 👍🏠 Porta pure le foto dell'inventario, le ho anch'io da qualche parte! 📸🔍 Se la macchia è proprio quella vicino al divano e c'è nelle foto, ne parliamo con calma! 🙂 Però ti dico che mi sembra più grande di come la ricordo... 🤔🧼 Vediamo di persona e poi decidiamo per la cauzione! 💶🙏✨",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Hola! 😊 Muy bien, el 30 a las 10:00 lo revisamos todo juntas 👍🏠 Si te parece bien, trae las fotos del inventario; yo también las tengo por ahí, en algún sitio 📸🔍 Si la mancha es justo la que está junto al sofá y sale en las fotos, lo hablamos con calma 🙂 Eso sí, te comento que me parece más grande de como la recordaba... 🤔🧼 Cuando la veamos en persona, decidimos qué hacer con la fianza, si te parece bien 💶🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2049,
+    "output_tokens": 205,
+    "elapsed_ms": 2764.505167011521,
+    "bot_input_tokens": 750,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "a",
+    "original": "Vale, perfecto, así lo hacemos, aunque fíjate que lo del tamaño me deja un poco pensando, porque yo la verdad es que no la he visto crecer, ni la he tocado, bueno, una vez le pasé un paño húmedo cuando se me cayó un poco de agua al lado, pero nada más, y creo que puede ser también la luz de la mañana, que a veces engaña un montón, así que llevaré las fotos impresas y también las del móvil, y lo que sí te pido, para quedarme tranquila, es que si resulta que la mancha ya estaba en las fotos, me confirmes que me devuelves la fianza completa, ¿te parece?",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Va bene, facciamo così. La storia delle dimensioni però mi lascia perplessa. Io non l'ho vista crescere e non l'ho toccata. Una sola volta ci ho passato sopra uno straccio umido, perché era caduta un po' d'acqua lì accanto. Nient'altro. Può anche essere la luce del mattino, che spesso inganna parecchio. Porto le foto stampate e anche quelle sul cellulare. Se la macchia risulta già nelle foto, confermami che mi restituisci la cauzione per intero.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2290,
+    "output_tokens": 189,
+    "elapsed_ms": 2603.9205419947393,
+    "bot_input_tokens": 1095,
+    "bot_output_tokens": 230
+   },
+   {
+    "side": "b",
+    "original": "Ciao! 😊 Ottimo che porti le foto, così guardiamo bene! 📸👍 Se la macchia è identica e già presente nelle foto, ovviamente non trattengo nulla per quella! 🙌💶 Però se vedo che è più grande o diversa, una parte la dovrò trattenere! 🧼😕 Giusto così, no? 🤝✨ Ci vediamo il 30 alle 10:00! 🏠🔑😊",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Hola! 😊 Qué bien que traigas las fotos, así lo podemos mirar con detalle 📸👍 Si la mancha es idéntica y ya aparece en las fotos, por supuesto no retendré nada por ese motivo 🙌💶 Eso sí, si veo que es más grande o distinta, tendré que retener una parte 🧼😕 Me parece lo justo, ¿no te parece? 🤝✨ ¡Nos vemos el 30 a las 10:00! 🏠🔑😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2650,
+    "output_tokens": 180,
+    "elapsed_ms": 1992.3532079992583,
+    "bot_input_tokens": 1126,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Sí, me parece justo, de verdad, y te agradezco que lo veas así, aunque yo sigo pensando que va a ser la misma mancha de siempre, y si por casualidad se ve un poquito distinta por lo del paño, que no creo, pues lo vemos con calma y con las fotos al lado, y si no hay nada más que revisar, ¿me puedes confirmar por aquí que el día 30 a las 10:00 me devuelves la fianza entera en el momento, o por transferencia ese mismo día, para no andar esperando? Y nada, gracias otra vez, nos vemos entonces.",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Va bene, è giusto. Resto convinta che sia la solita macchia di sempre. Se per caso sembra un po' diversa per via dello straccio, cosa che non credo, la guardiamo con calma, foto alla mano. Se non c'è altro da controllare, confermami qui che il 30 alle 10:00 mi restituisci tutta la cauzione sul momento, o con bonifico lo stesso giorno. Non voglio aspettare. Ci vediamo allora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2560,
+    "output_tokens": 163,
+    "elapsed_ms": 2373.6523340048734,
+    "bot_input_tokens": 1505,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "Ciao! 😊 Va bene, il 30 alle 10:00 ci vediamo e guardiamo tutto con calma, foto alla mano! 📸🏠 Se la macchia è identica a quella delle foto, ti restituisco tutta la cauzione con bonifico lo stesso giorno! 💶✅ Se invece risulta diversa o più grande, ne trattengo solo una parte per il tappeto! 🧼🙏 Non preoccuparti, sarò giusta! 🤝😊 A presto e buona preparazione al trasloco! 📦🚚✨",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Hola! 😊 Muy bien, el 30 a las 10:00 nos vemos y lo revisamos todo con calma, con las fotos en la mano 📸🏠 Si la mancha es idéntica a la de las fotos, te devolveré toda la fianza por transferencia ese mismo día 💶✅ Si, en cambio, resulta distinta o más grande, retendré solo una parte por la alfombra, si te parece bien 🧼🙏 No te preocupes, voy a ser justa 🤝😊 ¡Hasta pronto y que tengas una buena preparación para la mudanza! 📦🚚✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2723,
+    "output_tokens": 215,
+    "elapsed_ms": 2044.9639579892391,
+    "bot_input_tokens": 1448,
+    "bot_output_tokens": 203
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mi aspetto che me la restituisci per intero.",
+       "explanation": "Після «mi aspetto che» в італійській звичайно вживають умовний спосіб, тож дієслівна форма тут звучить розмовно й трохи недбало.",
+       "better": "Mi aspetto che me la restituisca per intero."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Compare anche nelle foto dell'inventario che abbiamo fatto il primo giorno.",
+       "explanation": "В оригіналі орендарка лише пригадує, що пляма, здається, є на фото інвентаризації. У перекладі це подано як беззаперечний факт.",
+       "better": "Mi pare che compaia anche nelle foto dell'inventario del primo giorno."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "más grande de como la recordaba",
+       "explanation": "Іспанською тут правильно казати «de lo que». Конструкція «de como» звучить як помилка.",
+       "better": "más grande de lo que la recordaba"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "che spesso inganna parecchio",
+       "explanation": "В оригіналі сказано, що світло «іноді» вводить в оману, а в перекладі стоїть «часто».",
+       "better": "che a volte inganna parecchio"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Me parece lo justo, ¿no te parece?",
+       "explanation": "Дієслово «parecer» повторюється двічі поспіль, і фраза звучить незграбно.",
+       "better": "Es lo justo, ¿no crees?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "retendré solo una parte por la alfombra, si te parece bien",
+       "explanation": "Орендодавиця твердо заявляє, що утримає частину застави. Додане «якщо ти не проти» перетворює цю заяву на прохання про згоду, а стиль «gentle» такого не дозволяє.",
+       "better": "retendré solo una parte por la alfombra"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "que tengas una buena preparación para la mudanza",
+       "explanation": "Це дослівна калька з італійської, іспаномовна людина так не скаже.",
+       "better": "¡mucho ánimo con la mudanza!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: суми, дати й час передано правильно, граматичний рід обох жінок витримано. Стиль «blunt» вдало стискає довгі репліки орендарки, а «gentle» зберігає емодзі й теплий тон. Слабкі місця: подекуди зникає непевність оригіналу, трапляються кальки чи повтори, а в останньому повідомленні тверда заява орендодавиці перетворилася на прохання про згоду."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6331,
+  "output_tokens": 2002,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

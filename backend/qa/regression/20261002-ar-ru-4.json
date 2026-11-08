@@ -1,0 +1,259 @@
+{
+ "key": "20261002-ar-ru-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ar",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Привет! Ты вроде спрашивал про вид на жительство. Давай расскажу коротко: надо собрать паспорт с переводом, справку о доходах, договор аренды или выписку по жилью, страховку и фото. Подавать нужно минимум за 2 месяца до окончания текущего разрешения, лучше раньше. Люди чаще всего ошибаются с переводом, его надо заверять у нотариуса, а не просто распечатывать.",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "مرحباً، أعتقد أنك كنت تسأل عن تصريح الإقامة. دعني أشرح لك باختصار: يجب تجهيز جواز السفر مع الترجمة، وإفادة الدخل، وعقد الإيجار أو إثبات السكن، والتأمين، وصورة شخصية. يجب تقديم الطلب قبل انتهاء التصريح الحالي بشهرين على الأقل، ويفضل تقديمه مبكراً أكثر. الخطأ الأكثر شيوعاً يكون في الترجمة، إذ يجب تصديقها لدى كاتب العدل وليس مجرد طباعتها.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 803,
+    "output_tokens": 233,
+    "elapsed_ms": 3070.362708007451,
+    "bot_input_tokens": 395,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "a",
+    "original": "اه تمام شكرا كتير\nيعني جواز مترجم ومصدق عند كاتب العدل وإفادة دخل وعقد ايجار وتأمين وصورة صح\nوكم ياخد الطلب وقت لحد ما يطلع التصريح ولا يختلف حسب الحالة",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Ага, понял, спасибо большое.\nТо есть паспорт переведённый и заверенный у нотариуса, справка о доходах, договор аренды, страховка и фото, так?\nИ сколько времени занимает рассмотрение заявки до выдачи разрешения, или это зависит от ситуации?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 966,
+    "output_tokens": 102,
+    "elapsed_ms": 1899.3280829745345,
+    "bot_input_tokens": 544,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Да, всё верно, так и собирай. Сроки зависят от региона, обычно от 1 до 3 месяцев, иногда дольше. Поэтому и говорю подавать пораньше, чтобы текущее разрешение не кончилось раньше времени. И ещё проверь, чтобы справка о доходах была свежая, не старше месяца-двух, это тоже частая ошибка.",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "نعم، كل هذا صحيح، جهّزها على هذا الأساس. أما المدة فتعتمد على المنطقة، وتتراوح عادة بين شهر وثلاثة أشهر، وقد تطول أكثر في بعض الأحيان. لهذا السبب أنصحك بتقديم الطلب مبكرًا، حتى لا ينتهي التصريح الحالي قبل صدور الجديد. وتأكد أيضًا من أن إفادة الدخل حديثة، أي لا يتجاوز تاريخها شهرًا أو شهرين، فهذا أيضًا من الأخطاء الشائعة.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1108,
+    "output_tokens": 225,
+    "elapsed_ms": 3180.83420797484,
+    "bot_input_tokens": 652,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "a",
+    "original": "تمام كتير مفيد\nيعني اقدم قبل شهرين ع الاقل واحسن اكتر وافادة الدخل تكون حديثة مو اقدم من شهرين\nبس سؤال اخير اذا انتهى التصريح قبل ما يطلع الجديد شو بصير بوضعي بكون مخالف ولا في ورقة مؤقتة",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Ясно, очень полезно.\nЗначит, подавать минимум за 2 месяца, лучше раньше, и справка о доходах должна быть свежая, не старше 2 месяцев.\nПоследний вопрос: если разрешение закончится раньше, чем выйдет новое, что с моим статусом — я окажусь нарушителем или дают временную бумагу?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1237,
+    "output_tokens": 123,
+    "elapsed_ms": 2460.586999950465,
+    "bot_input_tokens": 877,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Если подал вовремя, обычно остаёшься в легальном статусе пока рассматривают, и тебе выдают квитанцию или подтвержедние подачи. Хранй её и носи с собой вместе с паспортом. Но точные правила зависят от страны, так что лучше уточни в миграционной службе, на сайте или по телефоне. А если просрочишь подачу, тогда уже реально можно стать нарушителем.",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "إذا قدمت الطلب في الوقت المحدد، فإنك عادة تبقى في وضع قانوني طوال فترة النظر في الطلب، ويتم تسليمك إيصالاً أو إفادة بتقديم الطلب. احتفظ بها واحملها معك مع جواز السفر. لكن القواعد الدقيقة تختلف حسب الدولة، لذلك من الأفضل أن تستفسر من دائرة الهجرة، سواء عبر موقعها الإلكتروني أو الهاتف. أما إذا تأخرت في تقديم الطلب، فعندها فعلاً قد تُعتبر مخالفاً.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1385,
+    "output_tokens": 232,
+    "elapsed_ms": 3066.45262503298,
+    "bot_input_tokens": 908,
+    "bot_output_tokens": 225
+   },
+   {
+    "side": "a",
+    "original": "تمام واضح شكرا كتير تعبتك معي\nيعني الاهم اقدم بالوقت واحتفظ بالايصال واسال دايرة الهجرة عن التفاصيل\nالله يعطيك العافية",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Понятно, спасибо, не трудился бы со мной.\nГлавное — подать вовремя, сохранить квитанцию и уточнить детали в миграционной службе.\nСпасибо за помощь.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1263,
+    "output_tokens": 70,
+    "elapsed_ms": 1219.3329999572597,
+    "bot_input_tokens": 1241,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Да не за что, обращайся! Если что, пиши, подскажу чем смогу. Удачи с документами, и главное не тяни с подачей!",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "لا شكر على واجب، لا تتردد بالتواصل. إذا احتجت أي شيء، اكتب لي وسأساعدك قدر المستطاع. بالتوفيق مع الأوراق، والأهم ألا تتأخر في تقديم الطلب.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1367,
+    "output_tokens": 97,
+    "elapsed_ms": 1901.410875027068,
+    "bot_input_tokens": 1122,
+    "bot_output_tokens": 55
+   },
+   {
+    "side": "a",
+    "original": "تسلم كتير الله يخليك\nاكيد رح قدم بكير وبكتبلك اذا احتجت شي\nيعطيك العافية",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Спасибо, держись. Подам рано, напишу тебе если что-то понадобится. Удачи.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1100,
+    "output_tokens": 38,
+    "elapsed_ms": 1440.109457995277,
+    "bot_input_tokens": 1419,
+    "bot_output_tokens": 57
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ага, понял, спасибо большое.",
+       "explanation": "Обрано прямий стиль, а переклад зберіг ввічливі люб'язності й розмовне «Ага». Через це текст звучить м'якше, ніж треба.",
+       "better": "Ясно, спасибо."
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "понял",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Можна було обійтися без родового закінчення.",
+       "better": "Ясно"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "не трудился бы со мной",
+       "explanation": "В оригіналі людина вибачається, що завдала клопоту. Переклад вийшов граматично зламаним і звучить як «не варто було зі мною возитися», що може прозвучати дивно або образливо.",
+       "better": "Понятно, спасибо, извини, что загрузил."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Спасибо, держись.",
+       "explanation": "«تسلم / الله يخليك» — це просто подяка й побажання добра. «Держись» по-російськи означає «тримайся», ніби у співрозмовника біда.",
+       "better": "Спасибо большое."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Подам рано",
+       "explanation": "У цьому контексті росіянин сказав би «пораньше», а не «рано».",
+       "better": "Подам пораньше"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з російської на арабську точні й витримані в діловому стилі: усі документи, строки та поради передано без втрат. Переклади з арабської слабші. Прямий стиль витримано непослідовно, а сирійські ввічливі формули передано невдало: «не трудился бы со мной» звучить ламано й двозначно, а «держись» спотворює звичайну подяку."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5385,
+  "output_tokens": 1842,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,266 @@
+{
+ "key": "20261015-de-es-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hallo! 👋😊 Du arbeitest doch im Amt, oder? 🏢 Ich hätte eine Frage zur Aufenthaltserlaubnis 🪪✨ Welche Unterlagen 📄 braucht man dafür, und wie lange ⏳ dauert das ungefähr? Danke dir! 🙏😃",
+    "source_lang": "de",
+    "target_lang": "es",
+    "translation": "Hola 👋 Trabajas en la oficina de extranjería, ¿no? 🏢 Tengo una pregunta sobre el permiso de residencia 🪪 ¿Qué documentos 📄 hacen falta y cuánto tarda ⏳ más o menos? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1102,
+    "output_tokens": 100,
+    "elapsed_ms": 1705.9502079937374,
+    "bot_input_tokens": 334,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "hola! si trabajo en una oficina de extranjería, pero ojo q depende del tipo de permiso q pidas (trabajo, familiar, estudios..) y de la provincia. en general piden pasaporte vigente, formulario de solicitud, tasa pagada (modelo 790), foto carnet, empadronamiento y lo q justifique el motivo, contrato o matrícula o lo q sea. resolver tarda unos 3 meses aprox pero a veces más. el fallo típico es pagar la tasa o presentar tarde, el plazo cuenta desde q caduca lo anterior y mucha gente se confía. dime q permiso es y te concreto",
+    "source_lang": "es",
+    "target_lang": "de",
+    "translation": "Hallo! Ja, ich arbeite in einer Ausländerbehörde, aber Obacht: Das hängt von der Art der Aufenthaltserlaubnis ab (Arbeit, Familie, Studium ...) und von der Provinz. Normalerweise brauchst du einen gültigen Reisepass, das Antragsformular, die bezahlte Gebühr (Modell 790), ein Passfoto, die Meldebescheinigung und einen Nachweis für den Grund, also Arbeitsvertrag, Immatrikulation oder was eben passt. Bis zur Entscheidung dauert es ungefähr 3 Monate, manchmal auch länger. Der typische Fehler: die Gebühr nicht zu zahlen oder den Antrag zu spät einzureichen. Die Frist läuft ab dem Tag, an dem die alte Erlaubnis abläuft, und viele wiegen sich da in Sicherheit. Sag mir einfach, um welche Erlaubnis es geht, dann sag ich dir genauer Bescheid.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1350,
+    "output_tokens": 364,
+    "elapsed_ms": 3455.787666985998,
+    "bot_input_tokens": 440,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "a",
+    "original": "Super, vielen Dank für die ausführliche Antwort! 🙏😍 Es geht um eine Aufenthaltserlaubnis zum Arbeiten 💼✨ Ich habe schon einen Arbeitsvertrag 📝👍 Brauche ich dann noch extra Unterlagen 📄🤔 vom Arbeitgeber? Und ab wann soll ich den Antrag stellen ⏰❓ Ich will ja keine Frist verpassen 😅🙈",
+    "source_lang": "de",
+    "target_lang": "es",
+    "translation": "Gracias por la respuesta detallada 🙏 Es un permiso de residencia para trabajar 💼 Ya tengo contrato de trabajo 📝 ¿Necesito más documentos 📄 del empleador? ¿Y cuándo presento la solicitud ⏰? No quiero perder ningún plazo 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1684,
+    "output_tokens": 113,
+    "elapsed_ms": 2232.619041998987,
+    "bot_input_tokens": 819,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "vale pues para trabajo por cuenta ajena el empleador es quien presenta normalmente, tiene q aportar su dni o cif, escritura de la empresa, alta en seguridad social y estar al corriente con hacienda y ss. tú pones pasaporte, antecedentes penales apostillados y certificado médico si te lo piden, y el contrato firmado. ojo con los antecedentes q tienen caducidad de 3 meses y mucha gente los trae viejos\n\nsobre plazos si es primera vez se presenta desde fuera en el consulado, y si es renovación puedes presentar 60 dias antes de q caduque y hasta 90 dias después, pero mejor no esperar al final. dime si es primera solicitud o renovación y te digo mas",
+    "source_lang": "es",
+    "target_lang": "de",
+    "translation": "Okay, für eine Arbeitsstelle als Angestellter stellt normalerweise der Arbeitgeber den Antrag. Er muss seinen Ausweis bzw. seine Steuernummer, den Gesellschaftsvertrag der Firma, die Anmeldung bei der Sozialversicherung und Nachweise bringen, dass er bei Finanzamt und Sozialversicherung nichts schuldet. Du bringst den Reisepass mit, ein apostilliertes Führungszeugnis, ein ärztliches Attest, falls das verlangt wird, und den unterschriebenen Arbeitsvertrag. Pass bei dem Führungszeugnis auf: Das ist nur 3 Monate gültig, und viele bringen ein altes mit.\n\nZu den Fristen: Wenn es der Erstantrag ist, stellst du ihn vom Ausland aus beim Konsulat. Bei einer Verlängerung kannst du ihn 60 Tage vor Ablauf und bis zu 90 Tage danach stellen, aber warte lieber nicht bis zum letzten Moment. Sag mir, ob es ein Erstantrag oder eine Verlängerung ist, dann kann ich dir mehr dazu sagen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2158,
+    "output_tokens": 430,
+    "elapsed_ms": 3594.9032089993125,
+    "bot_input_tokens": 776,
+    "bot_output_tokens": 255
+   },
+   {
+    "side": "a",
+    "original": "Mega, danke dir! 🙏😍 Das hilft schon richtig viel! 🎉 Es ist eine Verlängerung 🔄📅 Meine Erlaubnis läuft in ca. 2 Monaten ab ⏳😅 Dann stelle ich den Antrag am besten gleich jetzt, oder? 🏃‍♂️💨 Muss ich das Führungszeugnis 📄 und das Attest 🩺 auch bei der Verlängerung nochmal bringen, oder reicht der Rest? 🤔✨",
+    "source_lang": "de",
+    "target_lang": "es",
+    "translation": "Gracias 🙏 Me ayuda mucho 🎉 Es una renovación 🔄 Mi permiso caduca en unos 2 meses ⏳ Presento la solicitud ya, ¿no? 🏃‍♂️ ¿Tengo que volver a aportar los antecedentes penales 📄 y el certificado médico 🩺 en la renovación, o basta con el resto de documentos? 🤔",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2246,
+    "output_tokens": 144,
+    "elapsed_ms": 1751.0455419978825,
+    "bot_input_tokens": 1420,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "sí presenta ya, estás justo en la ventana de los 60 dias y cuanto antes mejor, así te sale el resguardo y sigues con tus derechos mientras resuelven. antecedentes y certificado médico normalmente en renovación no los piden de nuevo salvo q te los requieran, pero ojo q depende de cada caso\n\nlo q sí necesitas es pasaporte vigente, tasa pagada, formulario, contrato o lo q acredite q sigues trabajando y vida laboral. el fallo típico es pagar la tasa pero no guardar el justificante o presentar sin el pasaporte vigente, comprueba q no te caduque tb",
+    "source_lang": "es",
+    "target_lang": "de",
+    "translation": "Ja, stell ihn jetzt, du bist genau im 60-Tage-Fenster und je früher, desto besser. Dann kriegst du die Eingangsbestätigung und deine Rechte laufen weiter, bis sie entschieden haben. Führungszeugnis und ärztliches Attest wollen sie bei einer Verlängerung normalerweise nicht nochmal sehen, außer sie fordern es extra an, aber das hängt vom Einzelfall ab.\n\nWas du auf jeden Fall brauchst: gültigen Reisepass, bezahlte Gebühr, Formular, Arbeitsvertrag oder irgendwas, das zeigt, dass du weiter arbeitest, und den Auszug zur Arbeitshistorie. Der typische Fehler: Die Gebühr zahlen, aber den Beleg nicht aufheben, oder den Antrag ohne gültigen Reisepass abgeben. Check also auch, dass der nicht bald abläuft.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3019,
+    "output_tokens": 339,
+    "elapsed_ms": 3380.9284590097377,
+    "bot_input_tokens": 1175,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, tausend Dank! 🙏🎉 Dann stelle ich den Antrag gleich diese Woche! 🏃‍♂️💨 Den Reisepass 🛂 checke ich auch noch, und den Zahlungsbeleg 🧾 hebe ich gut auf! 👍😄 Du hast mir richtig geholfen! 🤩✨ Ich geb dir bald mal einen Kaffee aus! ☕😁",
+    "source_lang": "de",
+    "target_lang": "es",
+    "translation": "Perfecto, gracias. 🙏🎉 Presento la solicitud esta misma semana. 🏃‍♂️ Compruebo el pasaporte 🛂 y guardo el justificante de pago 🧾. 👍 Me has ayudado mucho. 🤩 Te invito a un café pronto. ☕",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2563,
+    "output_tokens": 111,
+    "elapsed_ms": 2057.394374991418,
+    "bot_input_tokens": 1949,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "de nada! me alegra q te sirva. un último consejo, guarda tb el resguardo de presentación q te den, es lo q te protege mientras resuelven. y el café acepto jaja suerte con el trámite!",
+    "source_lang": "es",
+    "target_lang": "de",
+    "translation": "Gern geschehen! Freut mich, dass es dir hilft. Noch ein letzter Tipp: Heb auch die Eingangsbestätigung auf, die sie dir geben, die schützt dich, solange sie noch entscheiden. Und den Kaffee nehm ich gern, haha. Viel Erfolg mit dem Antrag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2879,
+    "output_tokens": 120,
+    "elapsed_ms": 2094.9618750019,
+    "bot_input_tokens": 1509,
+    "bot_output_tokens": 77
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Trabajas en la oficina de extranjería, ¿no?",
+       "explanation": "В оригіналі просто «в установі» (Amt), без уточнення, що це саме міграційна служба. Переклад додав деталь, якої відправник не казав.",
+       "better": "Trabajas en la administración, ¿no?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "die Gebühr nicht zu zahlen oder den Antrag zu spät einzureichen",
+       "explanation": "В оригіналі типова помилка — запізно сплатити збір або запізно подати документи. У перекладі вийшло «не сплатити збір», а це вже інша порада.",
+       "better": "die Gebühr zu spät zu zahlen oder den Antrag zu spät einzureichen"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Modell 790",
+       "explanation": "Іспанське «modelo» тут означає номер бланка. Німецькою природніше сказати «Formular 790».",
+       "better": "Formular 790"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Obacht",
+       "explanation": "Це регіональне південнонімецьке слово і звучить дещо діалектно. Нейтральне розмовне «Pass auf» тут доречніше.",
+       "better": "aber pass auf"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "den Auszug zur Arbeitshistorie",
+       "explanation": "Це незграбна калька з іспанського «vida laboral». Німецькою так не кажуть, природніше «Nachweis über deine Beschäftigungszeiten» або «Versicherungsverlauf».",
+       "better": "einen Nachweis über deine Beschäftigungszeiten"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "deine Rechte laufen weiter",
+       "explanation": "Права не можуть «продовжувати бігти», тож вираз звучить неприродно. Краще сказати «ти зберігаєш свої права».",
+       "better": "du behältst deine Rechte"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає документи, терміни й поради, а стилі (різкий для A і розмовний для B) витримано добре. Головна вада — у рядку 2 типову помилку перекладено як «не сплатити збір» замість «сплатити запізно». Є також кілька незграбних кальок (Modell 790, Arbeitshistorie) і невелике додавання про «oficina de extranjería»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6643,
+  "output_tokens": 1993,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

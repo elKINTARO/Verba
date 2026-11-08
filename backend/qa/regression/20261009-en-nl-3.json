@@ -1,0 +1,259 @@
+{
+ "key": "20261009-en-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "en",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey! So I'm planning to move out on the 30th, that work for you? Also wanna sort out the deposit, I left the place pretty much spotless so hoping to get the full amount back, no drama 🙏",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Hallo! Ik ben van plan om op de 30e te verhuizen. Komt dat jou uit? Daarnaast zou ik graag de borg met je regelen. Ik heb het huis zo goed als smetteloos achtergelaten, dus ik hoop de volledige borg terug te krijgen, zonder gedoe 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1164,
+    "output_tokens": 116,
+    "elapsed_ms": 2281.2586250001914,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 69
+   },
+   {
+    "side": "b",
+    "original": "Hoi! 👋 De 30e komt prima uit, dat is genoeg tijd voor de overdracht! 🏠✅ Over de borg: ik ben gisteren langs geweest en er zit een vlek in het tapijt in de woonkamer 😬🧽 Die kan ik niet zomaar laten zitten, dus ik hou daar een deel van de borg voor in! 💶 Ik stuur je zo een foto, dan kun je het zelf zien! 📸👍",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Hi! 👋 The 30th works. That's enough time for the handover! 🏠✅ About the deposit: I came by yesterday and there's a stain in the living room carpet 😬🧽 I won't let that slide, so I'm keeping part of the deposit for it! 💶 I'm sending you a photo now. See it for yourself! 📸👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1323,
+    "output_tokens": 117,
+    "elapsed_ms": 1901.849999994738,
+    "bot_input_tokens": 421,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "a",
+    "original": "Ah ok, the 30th is locked then 👌 Haven't got the photo yet tho, send it over. Honestly that carpet was kinda worn already when I moved in, so I'm not sure a stain is on me. Lemme see the pic first, and I can try cleaning it before the 30th, gonna rent a carpet cleaner if needed. Would that sort it?",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Ah, oké, dan staat de 30e dus vast 👌 Ik heb de foto alleen nog niet ontvangen, zou je hem willen doorsturen? Eerlijk gezegd was dat tapijt al behoorlijk versleten toen ik hier kwam wonen, dus ik weet niet zeker of de vlek voor mijn rekening komt. Ik zou graag eerst de foto zien, en dan kan ik proberen het schoon te maken vóór de 30e, ik huur zo nodig een tapijtreiniger. Zou dat het oplossen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1648,
+    "output_tokens": 197,
+    "elapsed_ms": 2790.6744170031743,
+    "bot_input_tokens": 530,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Hoi! 📸 Sorry, hier komt de foto zo! 🙈 Ik zoek hem even op, hij zit nog in mijn galerij! 😅\n\nEen tapijtreiniger huren is een goed idee! 👍🧼 Als de vlek er na het schoonmaken helemaal uit is, dan hoef ik er natuurlijk niks voor in te houden! 🎉 Maar als hij blijft zitten, dan hou ik wel een deel van de borg in, want dan moet het tapijt echt vervangen of professioneel gereinigd worden! 💶😬 Zo eerlijk? 🤝",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Hi! 📸 The photo is coming. I'm looking for it. It's still in my gallery! 😅\n\nRenting a carpet cleaner is a good idea! 👍🧼 If the stain is completely gone after cleaning, I keep nothing back. 🎉 If it stays, I keep part of the deposit. Then the carpet has to be replaced or professionally cleaned. 💶😬 Fair? 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1788,
+    "output_tokens": 140,
+    "elapsed_ms": 1869.5114169968292,
+    "bot_input_tokens": 783,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "a",
+    "original": "Yeah that's fair, deal 🤝 I'll hit it with a carpet cleaner this week and send u a pic after so u can see it's gone. Can we also do a quick walkthrough on the 30th and write down in the chat that the full deposit comes back if the stain's gone? Just so we're both covered, no stress 🙏",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Ja, dat is eerlijk, afgesproken 🤝 Ik ga er deze week met een tapijtreiniger overheen en stuur je daarna een foto, zodat je kunt zien dat de vlek weg is. Zouden we op de 30e ook even samen een korte rondgang door het huis kunnen doen? En zou je in de chat willen vastleggen dat de volledige borg terugkomt als de vlek weg is? Dan zijn we allebei gedekt, zonder gedoe 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2189,
+    "output_tokens": 174,
+    "elapsed_ms": 2313.184666003508,
+    "bot_input_tokens": 791,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Ja hoor, dat is een goed plan! 🙌 Een rondgang op de 30e is prima, dan lopen we samen even door het huis! 🏠👀\n\nDan leg ik het hier vast: als de vlek er na het reinigen helemaal uit is, krijg je de volledige borg terug! ✅💶 Blijft hij zichtbaar zitten, dan hou ik een redelijk deel in voor het tapijt! 🧽😬 Stuur je me na het schoonmaken die foto? 📸 En de foto van mij komt er ook aan, echt waar! 😅🙏",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Yes. Good plan. 🙌 We do the walkthrough on the 30th and go through the house together. 🏠👀\n\nI'm putting this on record here: if the stain is completely gone after cleaning, you get the full deposit back. ✅💶 If it's still visible, I keep a reasonable part for the carpet. 🧽😬 Send me that photo after you clean. 📸 My photo is coming too. 😅🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2249,
+    "output_tokens": 141,
+    "elapsed_ms": 4738.179583000601,
+    "bot_input_tokens": 1172,
+    "bot_output_tokens": 204
+   },
+   {
+    "side": "a",
+    "original": "Perfect, that works for me 🙌 Gonna clean the carpet this week and send the pic right after. Still waiting on ur photo tho, wanna see what we're dealing with lol. See u on the 30th, thanks man! 🤝",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Prima, dat komt mij goed uit 🙌 Ik ga het tapijt deze week schoonmaken en stuur je direct daarna de foto. Ik wacht nog wel op jouw foto, want ik zou graag willen zien waar we mee te maken hebben. Tot de 30e, bedankt! 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2471,
+    "output_tokens": 111,
+    "elapsed_ms": 2095.738582997001,
+    "bot_input_tokens": 1041,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Top! 🙌 Ik stuur je de foto vanavond nog door, beloofd! 📸😅 Succes met het schoonmaken van het tapijt! 🧼✨ Als de vlek weg is, krijg je gewoon alles terug! 💶👍 Tot de 30e! 🏠👋",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Good. 🙌 I send you the photo tonight. 📸😅 Clean the carpet. 🧼✨ If the stain is gone, you get everything back. 💶👍 See you on the 30th. 🏠👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2228,
+    "output_tokens": 75,
+    "elapsed_ms": 2050.745666005241,
+    "bot_input_tokens": 1487,
+    "bot_output_tokens": 111
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "behoorlijk versleten",
+       "explanation": "В оригіналі «kinda worn» — «трохи зношений», а «behoorlijk» означає «досить сильно», тож твердження трохи посилене.",
+       "better": "al een beetje versleten"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "En zou je in de chat willen vastleggen",
+       "explanation": "Орендар пропонував записати домовленість у чаті разом, а в перекладі він просить, щоб це зробив орендодавець.",
+       "better": "En kunnen we hier in de chat vastleggen"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Dan zijn we allebei gedekt",
+       "explanation": "Це калька з англійського «covered». Нідерландською природніше сказати «dan zitten we allebei goed».",
+       "better": "Dan zitten we allebei goed"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Clean the carpet.",
+       "explanation": "Побажання «успіхів із чищенням» перетворилося на наказ почистити килим. Це новий зміст, а не просто прямота.",
+       "better": "Good luck with the carpet."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "I send you the photo tonight.",
+       "explanation": "Граматична помилка: для обіцянки на майбутнє англійською потрібен майбутній час.",
+       "better": "I'll send you the photo tonight."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, умови щодо застави та домовленості передано правильно, а м'який і прямий стилі в основному витримано. Слабші місця — останнє повідомлення, де побажання стало наказом і з'явилася граматична помилка, а також кілька дрібних зсувів сенсу й кальок у нідерландських репліках."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5718,
+  "output_tokens": 1818,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

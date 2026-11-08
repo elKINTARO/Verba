@@ -1,0 +1,370 @@
+{
+ "key": "20261008-uk-tr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "merhaba basvurunu gordum cv ilgimi cekti once biraz deneyimini konusalim mi hangi pozisyonlarda calistin simdiye kadar",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Привіт, я бачив твою заявку, резюме дійсно мене зацікавило. Може, спершу поговоримо про твій досвід? На яких посадах ти працював до цього?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 463,
+    "output_tokens": 65,
+    "elapsed_ms": 1490.092125000956,
+    "bot_input_tokens": 332,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "a",
+    "original": "Привіт! 👋😊 Дуже дякую, що звернулися! 🙏✨ Раніше я працював менеджером проєктів 📊 у IT-компанії 💻, а перед цим був координатором у маркетинговій команді 📣🔥 Із радістю розповім більше на співбесіді! 😉 А можна одразу уточнити: який діапазон зарплати 💰 передбачено на цій посаді? 🤔 І чи є можливість працювати віддалено 🏠💻❓",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Merhaba! 👋😊 Bana ulaştığınız için çok teşekkür ederim! 🙏✨ Daha önce bir IT şirketinde 💻 proje yöneticisi olarak 📊 çalıştım, ondan önce de bir pazarlama ekibinde koordinatördüm 📣🔥 Daha fazlasını görüşmede memnuniyetle anlatırım! 😉 Hemen bir şey de sorabilir miyim: Bu pozisyon için öngörülen maaş aralığı nedir? 💰🤔 Ayrıca uzaktan çalışma imkânı var mı? 🏠💻❓",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 732,
+    "output_tokens": 225,
+    "elapsed_ms": 2511.805166999693,
+    "bot_input_tokens": 372,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "b",
+    "original": "guzel proje yoneticiligi kac yil surdu orda hangi tur projeleri yonettin ekip kac kisiydi maaş araligini ve uzaktan calisma konusunu gorusmede detayli konusuruz once deneyimi netlestirelim",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Класно, а скільки років ти пропрацював проєктним менеджером? Які проєкти там вів і скільки людей було в команді? Про зарплатну вилку й віддалену роботу детально поговоримо на співбесіді, давай спершу з досвідом розберемося.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 966,
+    "output_tokens": 94,
+    "elapsed_ms": 2029.475999999704,
+    "bot_input_tokens": 617,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "a",
+    "original": "Звісно! 😊👍 Проєктним менеджером я пропрацював 3 роки 📅✨ Вів проєкти з розробки мобільних застосунків 📱🚀 та вебсервісів 🌐, у команді було приблизно 8–10 людей 👥💪 \nА можна хоча б коротко підказати, чи віддалений формат 🏠 взагалі можливий? 🙏🤔 Просто щоб я розумів(-ла), чи це мені підходить! 😅✨",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Tabii! 😊👍 Proje yöneticisi olarak 3 yıl çalıştım 📅✨ Mobil uygulama geliştirme 📱🚀 ve web servisleri 🌐 projelerini yönettim, ekipte yaklaşık 8-10 kişi vardı 👥💪\nPeki en azından kısaca, uzaktan çalışma modeli 🏠 mümkün mü, söyleyebilir misiniz? 🙏🤔 Sadece bana uygun olup olmadığını anlamak için! 😅✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 986,
+    "output_tokens": 192,
+    "elapsed_ms": 2302.8272919982555,
+    "bot_input_tokens": 638,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "tamam 3 yil 8-10 kisilik ekip iyi bence hibrit calisma var haftada 2 gun ofis 3 gun uzaktan maas detayini gorusmede konusuruz simdi sana ne zaman uygun olur bu hafta persembe ya da cuma gibi dusunuyorum",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Окей, 3 роки і команда на 8–10 людей — це добре, як на мене. У нас гібрид: 2 дні на тиждень в офісі, 3 — віддалено. А про зарплату поговоримо вже на співбесіді. То коли тобі зручно? Думаю, може, цього тижня, у четвер або в п'ятницю?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1253,
+    "output_tokens": 120,
+    "elapsed_ms": 2061.8420419996255,
+    "bot_input_tokens": 900,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Дякую, це дуже допомогло! 🙌😊 Гібрид 🏢🏠 мені підходить! 👍✨ Четвер 📅 чудово, мені зручно після 14:00 ⏰😉 \nА можна все ж таки хоча б приблизну зарплатну вилку 💰🙏 дізнатися наперед? 🤔 Так нам обом буде легше зрозуміти, чи збігаються очікування! 😅✨",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Teşekkürler, çok yardımcı oldu! 🙌😊 Hibrit çalışma bana uyar! 👍✨ Perşembe 📅 harika, saat 14:00'ten sonra müsaitim ⏰😉\nYine de en azından yaklaşık bir maaş aralığını önceden öğrenebilir miyim? 💰🙏🤔 Böylece ikimiz de beklentilerimizin örtüşüp örtüşmediğini daha kolay anlarız! 😅✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1262,
+    "output_tokens": 178,
+    "elapsed_ms": 2105.6571250010165,
+    "bot_input_tokens": 929,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "perşembe 14:00 sonrasi olur 15:00 yazalim mi maas icin kesin rakam veremem butce deneyime gore degisiyor ama sen beklentini soyle bakalim uyusuyor mu gorusmeden once bilelim istersen",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "У четвер після 14:00 мені підходить, давай запишемо на 15:00? Точну цифру по зарплаті я назвати не можу, бюджет залежить від досвіду, але ти скажи, на що розраховуєш, подивимось, чи збігається. Якщо хочеш, можемо з'ясувати це ще до співбесіди.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1432,
+    "output_tokens": 118,
+    "elapsed_ms": 2001.5896670010989,
+    "bot_input_tokens": 1188,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "Чудово, четвер о 15:00 ⏰✅ мені підходить! 😊🎉\nЯ розраховую на вилку 💰 приблизно 2000–2500 доларів 💵✨ на місяць, залежно від обов'язків 🤗 А який бюджет 📊 закладено у вас на цю позицію? 🙏😉",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Harika, perşembe saat 15:00 bana uyar! 😊🎉\nBeklentim, görevlere bağlı olarak aylık yaklaşık 2000–2500 dolar 💵✨ civarında 🤗 Sizde bu pozisyon için ne kadar bütçe ayrılmış durumda? 🙏😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1220,
+    "output_tokens": 117,
+    "elapsed_ms": 1595.123415998387,
+    "bot_input_tokens": 1203,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "b",
+    "original": "15:00 tamam perşembe yazdim 2000-2500 dolar biraz yuksek geldi bize aylik net mi brüt mü onu da soyle bir de bütçe araligimiz bundan asagida oldugu icin gorusmede deneyimine gore bakariz yine de gorusmek isterim",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Окей, четвер, 15:00, записав. 2000–2500 доларів нам трохи забагато. Це на місяць net чи brut, до речі? Скажи заодно. І наша вилка нижча за це, тому на співбесіді подивимося, як воно з твоїм досвідом. Але я все одно хочу з тобою поговорити.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1398,
+    "output_tokens": 117,
+    "elapsed_ms": 2225.3927499987185,
+    "bot_input_tokens": 1397,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Дякую за відвертість! 🙏😊 Це net 💵✅ тобто «на руки» 👍✨\nА можете хоча б натякнути, наскільки ваша вилка нижча? 🤔💰 Наприклад, це 1500 чи ближче до 2000? 😅🙏 Щоб ми не гаяли час ⏳ одне одного! 😉✨",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Açık sözlülüğün için teşekkürler! 🙏😊 Net, yani elime geçen tutar 💵✅👍✨\nAranızdaki aralığın bunun ne kadar altında olduğunu en azından ima edebilir misiniz? 🤔💰 Mesela 1500 civarı mı, yoksa 2000'e daha mı yakın? 😅🙏 Birbirimizin zamanını boşa harcamayalım diye! ⏳😉✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1211,
+    "output_tokens": 166,
+    "elapsed_ms": 2467.371375001676,
+    "bot_input_tokens": 1438,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "net 2000-2500 net bize epey yuksek o yuzden net rakam vermiyorum ama 1500 civari degil ondan da biraz ustu diyebilirim yine de kesin konusmadan once gorusmede bakariz perşembe 15:00 hala uygun mu",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Net 2000–2500 для нас досить багато, тому точну цифру не називаю. Але скажу так: десь біля 1500 не буде, трохи вище. Усе одно давай нормально обговоримо на зустрічі. Четвер о 15:00 ще актуальний?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1342,
+    "output_tokens": 95,
+    "elapsed_ms": 1676.290584000526,
+    "bot_input_tokens": 1670,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "Так, четвер о 15:00 актуальний! ✅😊🎉 Дякую, що підказали орієнтир, тепер мені все зрозуміліше! 🙏💰 Гібрид 🏢🏠 мені підходить, а щодо зарплати 🤝 вдосконалимо розмову на зустрічі! 😉✨ До четверга! 👋🔥",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Evet, perşembe saat 15:00 hâlâ uygun! ✅😊🎉 Bir referans verdiğiniz için teşekkürler, şimdi her şey benim için daha net! 🙏💰 Hibrit çalışma 🏢🏠 bana uyuyor, maaş konusunu da görüşmede netleştiririz! 🤝😉✨ Perşembe görüşmek üzere! 👋🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1158,
+    "output_tokens": 150,
+    "elapsed_ms": 1956.19733300191,
+    "bot_input_tokens": 1663,
+    "bot_output_tokens": 134
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "На яких посадах ти працював до цього?",
+       "explanation": "Стать кандидата на цей момент невідома, а переклад одразу звертається до нього в чоловічому роді. Можна було обійти це безособовим зворотом.",
+       "better": "На яких посадах тобі вже доводилося працювати?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "резюме дійсно мене зацікавило",
+       "explanation": "Слово «дійсно» додає підсилення, якого в оригіналі немає. Там сказано просто «резюме мене зацікавило».",
+       "better": "резюме мене зацікавило"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aylık yaklaşık 2000–2500 dolar 💵✨ civarında",
+       "explanation": "«yaklaşık» і «civarında» означають одне й те саме, тож разом звучать надлишково.",
+       "better": "aylık yaklaşık 2000–2500 dolar"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Це на місяць net чи brut, до речі?",
+       "explanation": "«brut» — це турецьке слово, перенесене без перекладу. Українською так не кажуть: говорять «на руки чи до вирахування податків» або «net чи gross».",
+       "better": "Це на місяць на руки чи до податків, до речі?"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "записав",
+       "explanation": "Стать менеджера невідома, а переклад вжив чоловічий рід. Цього можна було уникнути.",
+       "better": "записую"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Aranızdaki aralığın",
+       "explanation": "«Aranızdaki» означає «той, що між вами», тому фраза звучить дивно. Потрібно «ваша вилка».",
+       "better": "Sizin aralığınızın"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Açık sözlülüğün için teşekkürler!",
+       "explanation": "Тут до співрозмовника звертаються на «ти», хоча в оригіналі й в усьому іншому повідомленні — ввічливе «ви».",
+       "better": "Açık sözlülüğünüz için teşekkürler!"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "десь біля 1500 не буде, трохи вище",
+       "explanation": "Фраза звучить трохи незграбно. Природніше протиставити: не 1500, а трохи більше.",
+       "better": "не близько 1500, а трохи вище"
+      }
+     ]
+    },
+    {
+     "line": 12,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дні й години передано правильно, емодзі та тон кандидата збережено, а повідомлення менеджера звучать невимушено, як і вимагає стиль. Слабкі місця — калька «net чи brut», граматично хибне «Aranızdaki» та непослідовне «ти/ви» в одному повідомленні, а також кілька необов'язкових припущень щодо статі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7279,
+  "output_tokens": 2306,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

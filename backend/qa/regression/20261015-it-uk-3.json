@@ -1,0 +1,252 @@
+{
+ "key": "20261015-it-uk-3",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "ciao scusa il disturbo mi servono i tuoi numeri per il report oggi se riesci che è da consegnare domani alle 9 ce la fai a mandarmeli entro stasera",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Привіт. Мені потрібні твої цифри для звіту. Звіт здавати завтра о 9:00. Надішли їх сьогодні до вечора.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1175,
+    "output_tokens": 56,
+    "elapsed_ms": 1894.834249993437,
+    "bot_input_tokens": 327,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "b",
+    "original": "Привіт! Слухай, з цифрами халепа вийшла: бухгалтерія мені досі не скинула остаточні дані, я їх чекала ще з обіду. Без них боюся давати тобі сирі, бо потім усе переробляти. Може, дасть Бог, я тобі їх завтра зранку, десь до восьмої, скину? Один день мені дуже допоміг би, файно було б.",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Ciao. Con i numeri c'è un problema: la contabilità non mi ha ancora mandato i dati definitivi, li aspetto da dopo pranzo. Senza quelli non ti passo dati grezzi, poi bisogna rifare tutto. Te li mando domani mattina entro le otto, se arrivano. Mi serve un giorno in più, mi aiuterebbe parecchio.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1335,
+    "output_tokens": 137,
+    "elapsed_ms": 2075.2089169982355,
+    "bot_input_tokens": 378,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "ma domani alle 8 è troppo tardi il report va consegnato alle 9 e devo ancora montare tutto non un giorno in più purtroppo non si può nemmeno io ho la scadenza fissa\n\nposso intanto avere i provvisori che hai adesso li marco come provvisori e li aggiorno appena arrivano i definitivi così non rifacciamo tutto e intanto lavoro\n\ne puoi sollecitare la contabilità adesso magari li chiami che sono fermi da dopo pranzo",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "О восьмій завтра запізно. Звіт здавати о дев'ятій, а я ще маю все зібрати. Додаткового дня не буде. Мій термін теж жорсткий.\n\nНадішли зараз попередні дані, які в тебе є. Я позначу їх як попередні й оновлю, коли прийдуть остаточні. Нічого не переробляємо, а я тим часом працюю.\n\nІ натисни на бухгалтерію просто зараз. Подзвони їм. Вони сидять без руху з обіду.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1630,
+    "output_tokens": 177,
+    "elapsed_ms": 2672.8337079985067,
+    "bot_input_tokens": 530,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "Добре, ти правий, так буде розумніше. Зараз гляну, що в мене вже є, і скину тобі попередні, а ти познач їх як попередні. І одразу набираю бухгалтерію, най уже не відкручуються, хай дають остаточні. Як тільки прийдуть, перекину тобі нове, і ти оновиш. За пів години ці попередні будуть у тебе.",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Va bene, hai ragione, è la soluzione più sensata. Controllo cosa ho già e ti mando i dati provvisori. Marcali come provvisori. Chiamo subito la contabilità: basta scuse, devono darmi i definitivi. Appena arrivano, te li giro e tu aggiorni. I provvisori li hai entro mezz'ora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1806,
+    "output_tokens": 125,
+    "elapsed_ms": 2095.5952079966664,
+    "bot_input_tokens": 694,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "perfetto grazie mille mezz'ora va benissimo li segno provvisori e appena arrivano i definitivi aggiorno, se riesci a dirmi anche quali cifre sono più a rischio di cambiare così le evidenzio",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Добре. Пів години влаштовує. Позначу як попередні, а коли прийдуть остаточні, оновлю. Напиши, які цифри найімовірніше зміняться. Я їх виділю.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2043,
+    "output_tokens": 71,
+    "elapsed_ms": 1656.0572080052225,
+    "bot_input_tokens": 829,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "b",
+    "original": "Файно, так і зроблю. Найбільше можуть попливти суми по витратах за останній тиждень, бо там бухгалтерія ще не провела кілька рахунків. І ще підсумок по відшкодуваннях, там якась плутанина з накладними була. Решта, думаю, лишиться як є, але я вкажу в файлі жовтим, що саме під питанням, щоб ти не гадав.",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Bene, faccio così. Le cifre più a rischio sono le spese dell'ultima settimana: la contabilità non ha ancora registrato alcune fatture. Poi il totale dei rimborsi: c'è stata della confusione con le bolle. Il resto, penso, resta invariato. Nel file segno in giallo cosa è in dubbio, così non devi tirare a indovinare.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2150,
+    "output_tokens": 133,
+    "elapsed_ms": 1743.3727079915116,
+    "bot_input_tokens": 901,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "perfetto grazie mille così è chiarissimo, aspetto il file entro mezz'ora e quando arrivano i definitivi mi avvisi che aggiorno subito, buona chiamata alla contabilità e grazie davvero",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Ясно. Чекаю файл протягом півгодини. Коли прийдуть остаточні, повідом мене, я одразу оновлю. Дзвони в бухгалтерію.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2214,
+    "output_tokens": 64,
+    "elapsed_ms": 1551.9917500059819,
+    "bot_input_tokens": 1044,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Домовились! Вже беру телефон і дзвоню їм, а за пів години кидаю тобі файл із жовтим виділенням. Як тільки бухгалтерія дасть остаточні, одразу ж напишу, ти й оновиш. Дякую, що пішов назустріч, файно, що ми так вирішили.",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Fatto. Prendo il telefono e li chiamo ora. Tra mezz'ora ti mando il file con le evidenziazioni in giallo. Appena la contabilità dà i definitivi, ti scrivo e tu aggiorni. Grazie per essere venuto incontro. Bene che abbiamo deciso così.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2144,
+    "output_tokens": 112,
+    "elapsed_ms": 1888.3797500020592,
+    "bot_input_tokens": 1104,
+    "bot_output_tokens": 115
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Te li mando domani mattina entro le otto, se arrivano.",
+       "explanation": "В оригіналі це пропозиція-прохання з «дасть Бог». У перекладі вийшла умова «якщо дані надійдуть», якої авторка прямо не ставила.",
+       "better": "Te li mando domani mattina entro le otto."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Дзвони в бухгалтерію.",
+       "explanation": "В оригіналі це побажання вдалої розмови з бухгалтерією («buona chiamata»). Переклад перетворив його на наказ, хоча співрозмовниця вже пообіцяла подзвонити, тож звучить зайво командно.",
+       "better": "Вдалої розмови з бухгалтерією."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Fatto.",
+       "explanation": "«Fatto» означає «зроблено», а не «домовились». Природніше сказати «D'accordo» або «Ok».",
+       "better": "D'accordo."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bene che abbiamo deciso così.",
+       "explanation": "Фраза граматично неповна й звучить незграбно. Італієць сказав би інакше.",
+       "better": "Meglio così, bene che l'abbiamo risolta."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і послідовно витримує прямий, сухий стиль: пом'якшення й ввічливі формули прибрано, факти й цифри збережено. Регіональні слова на кшталт «файно» й «най не відкручуються» передано живими відповідниками. Слабкі місця — побажання в рядку 7, що стало наказом, і кілька дрібних неприродностей та доданих умов в італійських перекладах."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5449,
+  "output_tokens": 1847,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

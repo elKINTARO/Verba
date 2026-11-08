@@ -1,0 +1,281 @@
+{
+ "key": "20261008-uk-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привіт! Мені привезли куртку не того розміру, замовляв М, а прийшла S. Можна якось обміняти або повернути гроші? Бо я вже трохи в шоці, шо так кастомно вийшло 😅",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Buongiorno, mi è stata consegnata una giacca di taglia diversa da quella ordinata: avevo ordinato la taglia M, ma è arrivata la S. Sarebbe possibile effettuare un cambio oppure ottenere il rimborso? Le confesso di essere piuttosto sorpreso dall'accaduto. Resto in attesa di un vostro riscontro.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 661,
+    "output_tokens": 133,
+    "elapsed_ms": 1531.9746250024764,
+    "bot_input_tokens": 330,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "b",
+    "original": "Buongiorno e grazie per averci scritto, mi dispiace davvero per l'inconveniente, capisco la sorpresa, anche perché una S al posto di una M non è proprio una differenza da poco, e immagino che l'abbia scoperto solo aprendo il pacco, magari pure di fretta, quindi niente paura: la cosa più rapida sarebbe farle riavere la giacca nella taglia M con un cambio, che le spediamo noi senza costi aggiuntivi e le mandiamo anche l'etichetta per il reso, che ne dice di procedere così?",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Доброго дня, дякуємо, що написали нам! Нам дуже шкода за незручності, ми розуміємо ваше здивування, адже S замість M — це зовсім не дрібниця, і, мабуть, ви помітили це лише тоді, коли відкрили посилку, можливо, ще й нашвидкоруч. Тож не хвилюйтеся: найшвидше буде, якщо ми обміняємо куртку на розмір M. Ми відправимо її вам за свій рахунок, без додаткових витрат, а також надішлемо етикетку для повернення. Чи не проти ви, щоб ми діяли саме так?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1023,
+    "output_tokens": 217,
+    "elapsed_ms": 2777.2613749984885,
+    "bot_input_tokens": 431,
+    "bot_output_tokens": 198
+   },
+   {
+    "side": "a",
+    "original": "Ну так, обмін на М мене влаштує, го так 👍 Тільки скажіть, коли приблизно нова приїде, бо мені куртка вже тиждень як потрібна, а то вся ця тема з розміром трохи підбісила. І ту S куди нести, на пошту якусь?",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Sì, lo scambio con la taglia M mi va bene, procediamo pure in questo modo. Vorrei però sapere, indicativamente, quando arriverà la nuova giacca, perché ne ho bisogno già da una settimana e questo problema con la taglia mi ha causato un certo disagio. Inoltre, dove devo consegnare la S? Presso un ufficio postale?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1029,
+    "output_tokens": 132,
+    "elapsed_ms": 2049.659125001199,
+    "bot_input_tokens": 627,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Certo, e mi scuso ancora per il disagio, so bene che quando una giacca serve già da una settimana ogni giorno in più pesa, quindi le dico come faremo: appena mi conferma l'indirizzo di consegna le preparo la M e la spediamo subito, di solito con corriere express arriva in 2-3 giorni lavorativi (non posso garantirle il giorno esatto, però, perché dipende dal corriere e da dove si trova lei), mentre per la S le mando via email l'etichetta di reso prepagata, che può portare in qualsiasi ufficio postale oppure in un punto di ritiro del corriere, e a quel punto non deve nemmeno aspettare che la nuova arrivi per rispedire la prima, se preferisce fare tutto subito.",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Звісно, і ще раз перепрошую за незручності. Я розумію, що коли куртка потрібна вже тиждень, кожен додатковий день дається важко, тому ось як ми зробимо: щойно ви підтвердите адресу доставки, я підготую розмір М і ми одразу її відправимо. Зазвичай експрес-кур'єром вона приходить за 2–3 робочі дні (точну дату, на жаль, гарантувати не можу, бо це залежить від кур'єра і від того, де ви перебуваєте). А для розміру S я надішлю вам електронною поштою передплачену етикетку для повернення, з якою можна піти до будь-якого поштового відділення або до пункту видачі кур'єрської служби. До того ж вам не потрібно чекати, поки надійде нова куртка, щоб відправити першу, якщо вам зручніше зробити все одразу.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1387,
+    "output_tokens": 304,
+    "elapsed_ms": 3437.664875000337,
+    "bot_input_tokens": 761,
+    "bot_output_tokens": 266
+   },
+   {
+    "side": "a",
+    "original": "Окей, збс, дякую 👌 Адреса та сама, що й при замовленні, нічо не змінилось. Тільки скажи, на яку пошту скинете етикетку, бо я в замовленні, здається, вказував основну, а не робочу. І чи треба S якось запаковувати в оригінальну коробку, чи можна просто в пакет кинути?",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Bene, la ringrazio. L'indirizzo di consegna è lo stesso indicato al momento dell'ordine e non ha subito modifiche. Potrebbe cortesemente indicarmi a quale indirizzo email verrà inviata l'etichetta di reso? Credo di aver indicato nell'ordine la mia email personale e non quella aziendale. Inoltre, vorrei sapere se la giacca taglia S debba essere restituita nella confezione originale oppure se sia sufficiente inserirla in una busta.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1415,
+    "output_tokens": 180,
+    "elapsed_ms": 2138.0051669984823,
+    "bot_input_tokens": 1033,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, allora lascio l'indirizzo di consegna com'è e preparo la M subito, e per l'email le dico la verità: io da qui vedo l'indirizzo che risulta nell'ordine (se mi conferma qual è, magari solo le prime lettere e il dominio, così siamo sicuri che sia quello personale e non l'aziendale, che ogni tanto capita di confondersi), altrimenti me ne indica un altro e glielo cambio al volo; quanto alla confezione, meglio se rimette la S nella scatola o nella busta originale con le sue etichette ancora attaccate, ma se non l'ha più va bene anche un imballaggio qualsiasi, purché sia ben chiuso e la giacca arrivi in buono stato, che poi è l'unica cosa che conta davvero.",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді залишаю адресу доставки як є і одразу готую M. Щодо email скажу чесно: я бачу тільки ту адресу, що вказана в замовленні. Не могли б ви підтвердити, яка це адреса? Достатньо перших літер і домену, щоб ми були певні, що це особиста, а не робоча, бо інколи їх плутають. Якщо ж ви назвете іншу, я з радістю її змінюю одразу. Що стосується упаковки, було б краще, якби ви поклали S назад у коробку або в оригінальний пакет із ярликами, що лишаються на місці, але якщо їх уже немає, підійде й будь-яка інша упаковка, аби вона була добре закрита і куртка дійшла в хорошому стані, бо це справді єдине, що має значення.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1776,
+    "output_tokens": 280,
+    "elapsed_ms": 3271.186874997511,
+    "bot_input_tokens": 1207,
+    "bot_output_tokens": 277
+   },
+   {
+    "side": "a",
+    "original": "Ага, зрозумів 👍 Тоді ту, що в замовленні, залишайте, основна пошта норм, я її й так частіше чекаю. Тільки в спам гляну, якщо раптом не прийде. Ярлики на курточці всі на місці, не мнута, то запакую назад у ту ж коробку, го так. Коли відправите М, скиньте мені, будь ласка, трек-номер, щоб я не гадав, де вона там їде 🙏",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Perfetto, grazie. Allora vi chiedo di utilizzare l'indirizzo email indicato nell'ordine: si tratta di quello personale, che controllo con maggiore frequenza. Se non dovessi ricevere il messaggio, verificherò anche nella cartella dello spam. Le etichette sulla giacca sono tutte presenti e il capo non presenta pieghe, quindi lo reimballerò nella stessa scatola. Quando spedirete la taglia M, vi sarei grato se mi inviaste il numero di tracking, così potrò seguire la consegna.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1773,
+    "output_tokens": 200,
+    "elapsed_ms": 2587.431874999311,
+    "bot_input_tokens": 1437,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "b",
+    "original": "Va benissimo, allora uso l'indirizzo email che risulta nell'ordine, quello personale, e le mando l'etichetta di reso lì (se tra un'oretta non le arriva niente guardi pure nello spam, come dice lei, e se non c'è nemmeno lì mi riscriva pure qui e gliela rigenero subito), e per la M le arriverà il numero di tracking nella stessa email appena il corriere ritira il pacco, quindi più o meno entro oggi o domani, a seconda dell'orario di ritiro, e meno male che le etichette sono tutte attaccate, così il reso fila liscio senza intoppi!",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді я скористаюся адресою електронної пошти, яка вказана в замовленні, особистою, і надішлю етикетку для повернення туди (якщо за годину нічого не прийде, загляньте, будь ласка, у спам, як ви й казали, а якщо й там нічого не буде, напишіть мені сюди, і я одразу створю її заново). Трек-номер для М надійде вам на ту саму пошту, щойно кур'єр забере посилку, тобто приблизно сьогодні або завтра, залежно від часу, коли її заберуть. А те, що всі ярлики на місці, дуже втішає: так повернення пройде гладко, без жодних проблем!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1886,
+    "output_tokens": 235,
+    "elapsed_ms": 3019.577000002755,
+    "bot_input_tokens": 1684,
+    "bot_output_tokens": 220
+   },
+   {
+    "side": "a",
+    "original": "Супер, дякую за допомогу 🙌 Тоді чекаю лист з етикеткою і трек на пошті. Якщо щось не прийде, напишу сюди. Бувай, гарного дня!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "La ringrazio per l'assistenza. Resto quindi in attesa dell'email con l'etichetta di reso e del numero di tracking. Qualora non dovessi ricevere nulla, le scriverò nuovamente in questa chat. Cordiali saluti e buona giornata.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1767,
+    "output_tokens": 97,
+    "elapsed_ms": 1737.5531249999767,
+    "bot_input_tokens": 1832,
+    "bot_output_tokens": 76
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Resto in attesa di un vostro riscontro.",
+       "explanation": "Цього речення в оригіналі немає. Перекладач додав власну ділову формулу завершення листа.",
+       "better": ""
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Чи не проти ви, щоб ми діяли саме так?",
+       "explanation": "Порядок слів незграбний, українською так зазвичай не питають.",
+       "better": "Ви не проти, якщо ми зробимо саме так?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "але якщо їх уже немає",
+       "explanation": "В оригіналі йдеться про те, що в клієнта могло не залишитися оригінальної упаковки. Слово «їх» стоїть одразу після ярликів, тож читач може подумати, що мова про відірвані ярлики.",
+       "better": "але якщо оригінальної упаковки вже немає"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "в оригінальний пакет із ярликами, що лишаються на місці",
+       "explanation": "Фраза звучить незграбно і нечітко. Насправді мова про те, що ярлики мають бути ще пришиті до куртки.",
+       "better": "в оригінальну коробку чи пакет, не знімаючи з куртки ярликів"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "я з радістю її змінюю одразу",
+       "explanation": "Тут потрібен майбутній час, а не теперішній. Крім того, «з радістю» додано від себе.",
+       "better": "я одразу її зміню"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний. Сленг клієнта послідовно і вдало переведено в діловий італійський регістр, а довгі репліки агента переказано українською ввічливо й зрозуміло. Головна слабина — шоста репліка: там неоднозначно сказано про упаковку та ярлики і є граматичні огріхи. Решта зауважень дрібні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6940,
+  "output_tokens": 1691,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

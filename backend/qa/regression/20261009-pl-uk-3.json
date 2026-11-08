@@ -1,0 +1,297 @@
+{
+ "key": "20261009-pl-uk-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry! Piszę w sprawie wynajmowanego przeze mnie mieszkania: chciałabym uprzejmie ustalić z Panem (Panią) termin wyprowadzki oraz sposób zwrotu kaucji. Czy mogłabym opuścić lokal w ostatnim dniu przyszłego miesiąca, a następnie umówić się na wspólne spisanie protokołu zdawczo-odbiorczego?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Доброго дня! Пишу з приводу квартири, яку я винаймаю: хотіла б ввічливо домовитися з Вами про термін виїзду та спосіб повернення застави. Чи могла б я залишити помешкання в останній день наступного місяця, а потім домовитися про спільне складання акта приймання-передачі?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 925,
+    "output_tokens": 114,
+    "elapsed_ms": 2119.2067919982946,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "Доброго дня! Та добре, виїжджайте в останній день наступного місяця, я не проти. Акт складемо разом, прийду подивлюся, що й як. Тільки зразу кажу: на килимі в кімнаті є пляма, я її бачила, коли була в Вас торік. То з застави я трохи втримаю на чистку чи заміну, ґаздую вже не перший рік, то знаю, як воно буває. Як Ви на те дивитеся?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! Wyrażam zgodę na wyprowadzkę w ostatnim dniu przyszłego miesiąca. Protokół zdawczo-odbiorczy sporządzimy wspólnie, przyjdę na miejsce, aby ocenić stan lokalu. Chciałabym jednak już teraz poinformować Panią, że na dywanie w pokoju znajduje się plama, którą zauważyłam podczas mojej ubiegłorocznej wizyty. Z tego względu zamierzam potrącić z kaucji część kwoty na jego czyszczenie lub wymianę. Wynajmuję mieszkania od wielu lat i wiem, jak takie sprawy zwykle wyglądają. Jakie jest Pani stanowisko w tej kwestii?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1299,
+    "output_tokens": 273,
+    "elapsed_ms": 2459.0333749947604,
+    "bot_input_tokens": 422,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję za zgodę na termin, to dla mnie bardzo ważne. Co do dywanu, muszę jednak uprzejmie zaprotestować: plama, o której Pani wspomina, nie została dotąd przeze mnie ani udokumentowana, ani zgłoszona, a z tego, co pamiętam, nie powstała z mojej winy. Czy mogłaby Pani wskazać, kiedy dokładnie ją zauważyła? Chętnie przejrzę też zdjęcia z dnia podpisania umowy oraz wcześniejszy protokół zdawczo-odbiorczy, gdyż to one powinny rozstrzygnąć, w jakim stanie dywan był na początku najmu. Pragnę przypomnieć, że zwykłe zużycie lokalu nie uprawnia do potrącenia z kaucji, a zamierzam odzyskać ją w pełnej wysokości.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Дякую за згоду щодо терміну, для мене це дуже важливо. Щодо килима, я змушена ґречно заперечити: пляму, про яку Ви згадуєте, я досі не документувала й не повідомляла про неї, а з того, що пам'ятаю, вона з'явилася не з моєї вини. Чи не могли б Ви вказати, коли саме Ви її помітили? Із задоволенням перегляну також фотографії з дня підписання договору та попередній акт приймання-передачі, адже саме вони мають вирішити, в якому стані килим був на початку оренди. Хочу нагадати, що звичайний знос приміщення не дає права на утримання із застави, а я маю намір повернути її в повному обсязі.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1478,
+    "output_tokens": 252,
+    "elapsed_ms": 3440.599832996668,
+    "bot_input_tokens": 772,
+    "bot_output_tokens": 318
+   },
+   {
+    "side": "b",
+    "original": "Ну, коли саме, то я Вам скажу: торік восени, як приходила дивитися лічильники. Тоді вона й впала мені в око, пляма така темна, біля дивана. А фотографій із дня підписання в мене нема, акт тоді не складали, то й порівнювати нема з чим. Тому й кажу: подивимося разом, як будете виїжджати. Якщо пляма стара й її видно, що не від Вас, то най буде, а як свіжа, то чистку вже треба буде з застави взяти. Чи не так воно по-людськи?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Skoro Pani pyta, kiedy dokładnie, to odpowiem: zauważyłam ją jesienią zeszłego roku, kiedy przyszłam sprawdzić liczniki. Wtedy zwróciła moją uwagę ciemna plama przy kanapie. Nie dysponuję natomiast zdjęciami z dnia podpisania umowy, a protokołu zdawczo-odbiorczego wówczas nie sporządzono, więc nie mam z czym tego porównać. Dlatego proponuję, abyśmy obejrzały dywan wspólnie w dniu Pani wyprowadzki. Jeżeli plama okaże się stara i będzie widoczne, że nie powstała z Pani winy, to sprawa zostanie zamknięta. Jeżeli natomiast będzie świeża, koszt czyszczenia będzie musiał zostać pokryty z kaucji. Czy nie wydaje się Pani, że takie rozwiązanie jest uczciwe?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1802,
+    "output_tokens": 344,
+    "elapsed_ms": 3481.012666001334,
+    "bot_input_tokens": 833,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję za rzeczową odpowiedź, rozwiązanie wydaje mi się w zasadzie rozsądne, pozwolę sobie jednak na dwie uwagi. Skoro w ubiegłej jesieni, a więc w trakcie trwania najmu, zauważyła Pani plamę i nie zgłosiła jej wówczas, trudno będzie teraz rozstrzygnąć, kiedy dokładnie powstała, a brak protokołu początkowego nie powinien działać na moją niekorzyść. Zgadzam się więc na wspólne oględziny, ale proponuję, abyśmy spisały w protokole, że plama była widoczna już jesienią zeszłego roku, a w razie wątpliwości przed ewentualnym potrąceniem skorzystamy z opinii pralni dywanów. Czy takie ustalenie Pani odpowiada?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Дякую за предметну відповідь, рішення здається мені загалом розумним, однак дозволю собі дві зауваги. Якщо торік восени, тобто під час оренди, Ви помітили пляму й тоді про неї не повідомили, тепер буде важко визначити, коли саме вона з'явилася, а відсутність початкового акта не повинна обертатися проти мене. Тому я погоджуюся на спільний огляд, але пропоную, щоб ми записали в акті, що пляма була помітна вже восени минулого року, а в разі сумнівів перед можливим утриманням коштів скористаємося висновком хімчистки килимів. Чи влаштовує Вас така домовленість?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1961,
+    "output_tokens": 237,
+    "elapsed_ms": 2798.8047920007375,
+    "bot_input_tokens": 1434,
+    "bot_output_tokens": 306
+   },
+   {
+    "side": "b",
+    "original": "Ну, записати в акті, що я її бачила восени, то можна, я не заперечую, чого б ні. А от хімчистка... Це ж ще кошти й час, а мені воно по що? Давайте так: як пляма буде така, що чистка її візьме, то Ви самі віддасте килим на чистку, а чек мені покажете, і я з застави нічого не втримаю. А як не відчистять, то тоді вже порахуємо, скільки з того мені належить. Така згода буде?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Wpisanie do protokołu, że widziałam plamę jesienią, nie stanowi dla mnie problemu i nie zgłaszam sprzeciwu. Natomiast wizyta w pralni dywanów oznacza dodatkowe koszty i czas, a nie widzę w tym dla siebie żadnego pożytku. Proponuję następujące rozwiązanie: jeżeli plama będzie taka, że da się ją usunąć w czyszczeniu, odda Pani dywan do pralni na własny koszt i okaże mi rachunek, a ja nie potrącę z kaucji żadnej kwoty. Jeżeli natomiast plamy nie uda się usunąć, wówczas wspólnie obliczymy, jaka część kwoty mi się należy. Czy taka propozycja jest dla Pani do przyjęcia?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2286,
+    "output_tokens": 290,
+    "elapsed_ms": 4451.853875005327,
+    "bot_input_tokens": 1261,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję za wyjście naprzeciw, ale w tej formie nie mogę przyjąć tej propozycji. Skoro plama była widoczna już jesienią, a nie ma dowodu, że powstała z mojej winy, nie powinnam ponosić kosztów jej usuwania, ani teraz, ani w ramach potrącenia z kaucji. Mogę natomiast zaproponować kompromis: jeżeli wspólne oględziny wykażą, że plama jest stara i wyraźnie nie świeża, zapiszemy to w protokole, a kaucja zostanie zwrócona w całości w ustawowym terminie. Czy mogłaby Pani na to przystać?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Дякую, що йдете назустріч, але в такому вигляді цю пропозицію прийняти не можу. Якщо пляма була помітна вже восени, а доказів, що вона з'явилася з моєї вини, немає, то я не повинна нести витрати на її виведення, ні зараз, ні в рахунок утримання із застави. Натомість можу запропонувати компроміс: якщо спільний огляд покаже, що пляма стара і явно не свіжа, ми запишемо це в акті, а заставу буде повернуто повністю у встановлений законом строк. Чи могли б Ви на це погодитися?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2210,
+    "output_tokens": 209,
+    "elapsed_ms": 2297.6859159971355,
+    "bot_input_tokens": 2030,
+    "bot_output_tokens": 238
+   },
+   {
+    "side": "b",
+    "original": "Ну, як видно буде, що пляма стара, то най буде по-Вашому, я Вас не тримаю. Але ж «стара» то ще треба вміти розпізнати, бо я теж не вчора народилася. Якщо там свіжий слід, то вже не сердьтеся, чистку візьму з застави. Давайте так: подивимося разом, при акті, і як щось, то фото зробимо обидві. Добре?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Jeżeli podczas oględzin okaże się, że plama jest stara, przystaję na Pani propozycję i nie będę jej niczego zarzucać. Należy jednak zaznaczyć, że ocena, czy plama jest rzeczywiście stara, wymaga pewnego doświadczenia, a ja również nie jestem w tej kwestii początkująca. Jeżeli zaś zostanie stwierdzony świeży ślad, proszę nie mieć mi tego za złe: koszt czyszczenia potrącę z kaucji. Proponuję zatem, abyśmy przeprowadziły oględziny wspólnie, sporządziły przy tym protokół, a w razie wątpliwości każda z nas wykonała zdjęcia. Czy takie rozwiązanie jest dla Pani odpowiednie?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2346,
+    "output_tokens": 284,
+    "elapsed_ms": 3261.5539580001496,
+    "bot_input_tokens": 1636,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Tak, takie rozwiązanie jest dla mnie odpowiednie, dziękuję za zgodę i za wzajemną życzliwość. Podsumowując: wyprowadzam się w ostatnim dniu przyszłego miesiąca, wspólnie obejrzymy mieszkanie, sporządzimy protokół z adnotacją, że plama była widoczna już jesienią zeszłego roku, a obie wykonamy zdjęcia. Jeżeli plama okaże się stara, kaucja zostanie mi zwrócona w całości w ustawowym terminie. Czy mogłaby Pani jeszcze potwierdzić godzinę spotkania oraz numer konta, na który ma zostać przelana kaucja, abym mogła to już teraz uporządkować?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Так, таке рішення мені підходить, дякую за згоду і за взаємну доброзичливість. Підсумовуючи: я виїжджаю в останній день наступного місяця, ми разом оглянемо квартиру, складемо акт із приміткою, що пляма була помітна вже восени минулого року, а фото зробимо обидві. Якщо пляма виявиться старою, заставу мені повернуть повністю у встановлений законом строк. Чи не могли б Ви ще підтвердити годину зустрічі та номер рахунку, на який має бути переказана застава, щоб я вже зараз могла все впорядкувати?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2149,
+    "output_tokens": 214,
+    "elapsed_ms": 2339.302291999047,
+    "bot_input_tokens": 2552,
+    "bot_output_tokens": 269
+   },
+   {
+    "side": "b",
+    "original": "Та добре, все так, як Ви кажете. Годину давайте на десяту ранку, як Вам зручно, то най буде. А рахунок то Ви мені на місці напишіть, коли акт будемо підписувати, я зразу й переказ зроблю, як усе гаразд буде. Тільки пам'ятайте: як пляма свіжа, то чистку я таки візьму з застави, як ми й домовилися. Бувайте здорові!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dobrze, wszystko jest tak, jak Pani mówi. Proponuję godzinę dziesiątą rano; jeżeli Pani to odpowiada, niech tak będzie. Numer konta prosiłbym natomiast podać na miejscu, podczas podpisywania protokołu, a przelewu dokonam od razu, o ile wszystko będzie w porządku. Proszę jednak pamiętać, że jeżeli plama okaże się świeża, koszt czyszczenia potrącę z kaucji, zgodnie z naszymi ustaleniami. Do zobaczenia!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2260,
+    "output_tokens": 205,
+    "elapsed_ms": 2474.7426670001005,
+    "bot_input_tokens": 1995,
+    "bot_output_tokens": 156
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "хотіла б ввічливо домовитися з Вами",
+       "explanation": "Польська ввічлива формула «uprzejmie ustalić» перекладена дослівно. Українською «ввічливо домовитися» звучить незграбно.",
+       "better": "хотіла б домовитися з Вами"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Дякую за предметну відповідь",
+       "explanation": "«Rzeczowa odpowiedź» означає конкретну, по суті відповідь. «Предметна відповідь» — калька, яка звучить неприродно.",
+       "better": "Дякую за відповідь по суті"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "nie będę jej niczego zarzucać",
+       "explanation": "Займенник «jej» тут незрозуміло до чого відноситься: до плями чи до пропозиції. Мало бути звернення до співрозмовниці — «Pani».",
+       "better": "nie będę Pani niczego zarzucać"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "prosiłbym",
+       "explanation": "Орендодавиця — жінка (у попередніх повідомленнях «zauważyłam», «przyszłam»), а тут ужито чоловічу форму дієслова.",
+       "better": "prosiłabym"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: зміст, дати й умови домовленості передано без втрат, а діловий стиль для орендодавиці витримано послідовно. Трапляються дрібні кальки («ввічливо домовитися», «предметну відповідь») і невдалий займенник «jej». Найпомітніша вада — чоловіча форма «prosiłbym» в останньому повідомленні, хоча відправниця — жінка."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8304,
+  "output_tokens": 2045,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

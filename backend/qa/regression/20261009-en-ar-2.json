@@ -1,0 +1,268 @@
+{
+ "key": "20261009-en-ar-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "أهلاً يا جارتي! 👋😊 أنا أعرف إنك مستاءة من الصوت أمس 🎶🙈 بس والله كان عيد ميلاد 🎂🎉 مرة وحدة في السنة!! 😅 وبصراحة أنتم كمان صوتكم عالي أحياناً 📢😬 بس أنا ما أشتكي! 🙏✨ خلينا نتفاهم بالحسنى 🤝💕",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Hey neighbor! 👋😊 I know you're upset about the noise last night 🎶🙈 but honestly, it was a birthday party 🎂🎉 just once a year!! 😅 And to be fair, you guys get pretty loud sometimes too 📢😬 but I don't complain! 🙏✨ Let's just sort this out nicely 🤝💕",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1099,
+    "output_tokens": 123,
+    "elapsed_ms": 1743.063500005519,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "Hey, oh thanks for writing, and honestly happy belated birthday to whoever it was for, I did hear the \"happy birthday\" chorus at one point, which was sort of sweet, though it was also about 1:30 by then and I had work at seven, but anyway I'm not trying to make this a big thing, I just wondered if we could maybe agree that after 10 the music and the loud voices come down, and if I'm ever loud myself (I honestly didn't realise, so please just knock or text me and I'll sort it right away) then that goes both ways, okay?",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "شكراً على رسالتك. عيد ميلاد سعيد لمن كان صاحب المناسبة. سمعت أغنية التهنئة في وقت ما. وقت الغناء كان حوالي الواحدة والنصف فجراً، وعملي يبدأ في السابعة صباحاً. لا أريد تضخيم الأمر. أطلب أن تُخفَّض الموسيقى والأصوات العالية بعد العاشرة ليلاً. وإن علا صوتي أنا يوماً، فأنا لم أنتبه إلى ذلك. اطرقي بابي أو أرسلي لي رسالة، وسأعالج الأمر فوراً. الاتفاق يسري على الطرفين. هل هذا مقبول؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1704,
+    "output_tokens": 263,
+    "elapsed_ms": 3168.6470409986214,
+    "bot_input_tokens": 441,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "والله كلامك منطقي ومحترم 🙏😊 وأنا آسفة إن الوقت تأخر لين الواحدة والنصف 🕐😅 ما انتبهت للساعة من الفرحة 🎂🎉 بس أوعدك المرة الجاية نخفض الصوت بعد العاشرة 🔉✅ ولو صار شي أنتِ كمان نبهيني برسالة 📩💕 الاتفاق مقبول على الطرفين 🤝✨ وعيد ميلاد سعيد وصلك الشكر 🎁😘",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Honestly, what you said is fair and respectful 🙏😊 and I'm sorry it went on till 1:30 🕐😅 I didn't even notice the time, I was so caught up in the fun 🎂🎉 But I promise next time we'll keep it down after 10 🔉✅ And if anything comes up, just text me and let me know too 📩💕 Deal, works for both of us 🤝✨ And the birthday wishes will get passed along, thank you 🎁😘",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1690,
+    "output_tokens": 158,
+    "elapsed_ms": 2374.060250003822,
+    "bot_input_tokens": 766,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "a",
+    "original": "Oh, that's so kind of you, thank you, and honestly I really appreciate you hearing me out, because I was a little nervous about writing at all (I kept rewriting my first message about three times, which is silly), but yes, deal, 10 o'clock it is, and if you ever do plan another party just give me a heads-up beforehand and I'll gladly put in earplugs or even pop by for a slice of cake, ha, no pressure though!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "شكراً على لطفك. أقدّر أنك أصغيتِ إليّ. كنت متوترة من كتابة الرسالة، وأعدت صياغة الرسالة الأولى ثلاث مرات. الاتفاق قائم، والعاشرة هي الموعد. إن نظّمتِ حفلاً آخر، أخبريني قبله. سأضع سدادات الأذن، أو أمرّ لأتناول قطعة من الكعكة. لا التزام عليكِ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2317,
+    "output_tokens": 174,
+    "elapsed_ms": 2647.8692090022378,
+    "bot_input_tokens": 779,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "😂🎂 يا سلام على ذوقك! 🥰 أكيد بخبرك قبل أي حفلة 📩🎉 وتعالي خذي قطعة كعك، بالعافية! 🍰💕 وأنا كمان توترت من رسالتك بس طلعتِ لطيفة كتير 🙈🌷 الاتفاق قائم والعاشرة هي الموعد ✅🕙 تصبحين على خير يا جارتي الحلوة 🌙😘🤝",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "😂🎂 Aww, that's so sweet of you! 🥰 Of course I'll tell you before any party 📩🎉 And come grab a slice of cake, enjoy! 🍰💕 I was nervous about your message too, but you turned out to be really nice 🙈🌷 We've got a deal, and 10 o'clock it is ✅🕙 Goodnight, my lovely neighbor 🌙😘🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2175,
+    "output_tokens": 143,
+    "elapsed_ms": 1928.1821670010686,
+    "bot_input_tokens": 1142,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "Aw, goodnight to you too, and honestly thank you for being so lovely about all this, I think we both worried more than we needed to, ha, and I'll definitely take you up on that cake at some point, maybe I'll even bring something over from my side of the hallway, like cookies or whatever I manage not to burn, so sleep well and see you around!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "تصبحين على خير. شكراً على لطفك. قلقنا كلتانا أكثر مما ينبغي. سآخذ قطعة الكعكة منك يوماً ما. سأحضر لك شيئاً من عندي: بسكويتاً، أو أي شيء لا يحترق. نامي جيداً. أراكِ قريباً.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2798,
+    "output_tokens": 123,
+    "elapsed_ms": 2050.401790998876,
+    "bot_input_tokens": 1064,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "😂🍪 يا حلوة، بسكويت؟ أنا بحبه كتير! 🥰✨ وأكيد \"اللي ما يحترق\" أحسن شي 😅🔥🙈 شكراً على تفهمك وطيبتك 🙏💕 نامي زي القمر 🌙😴 وأشوفك قريب إن شاء الله! 👋🌷🤝",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "😂🍪 Aww, cookies? I love them! 🥰✨ And \"whatever doesn't burn\" is honestly the best kind 😅🔥🙈 Thanks for being so understanding and kind 🙏💕 Sleep tight 🌙😴 See you soon, hopefully! 👋🌷🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2296,
+    "output_tokens": 109,
+    "elapsed_ms": 1741.438333003316,
+    "bot_input_tokens": 1440,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "a",
+    "original": "Ha, deal then, burnt edges and all, and honestly I'm just glad we sorted it out like grown-ups instead of banging on walls at midnight (not that I would have, I'm far too conflict-averse, I'd probably have just stared at the ceiling), so sleep tight, see you soon, and thanks again for being so easygoing!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "اتفقنا، حتى لو احترقت الحواف. سعيدة لأننا حللنا الأمر بنضج، لا بالطرق على الجدران في منتصف الليل. لم أكن لأفعل ذلك أصلاً، فأنا أتجنب المواجهات، وكنت سأكتفي بالتحديق في السقف. نامي جيداً. أراكِ قريباً. شكراً على سهولة التعامل معكِ.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2574,
+    "output_tokens": 158,
+    "elapsed_ms": 2099.1063749970635,
+    "bot_input_tokens": 1284,
+    "bot_output_tokens": 116
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "وإن علا صوتي أنا يوماً، فأنا لم أنتبه إلى ذلك.",
+       "explanation": "В оригіналі сказано, що вона досі не помічала, що сама шумить. У перекладі ж виходить дивна логіка: «якщо я колись шумітиму, то я цього не помітила».",
+       "better": "وإن كنت أنا أيضاً مزعجة أحياناً، فلم أنتبه لذلك."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "سمعت أغنية التهنئة في وقت ما.",
+       "explanation": "Пропущено зауваження, що спів був «навіть милий». Воно трохи пом'якшувало докір.",
+       "better": "سمعت أغنية التهنئة، وكانت لطيفة."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "And the birthday wishes will get passed along, thank you",
+       "explanation": "В оригіналі просто подяка за привітання. Обіцянки «передати» привітання там немає.",
+       "better": "And thanks for the birthday wishes"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "كنت متوترة من كتابة الرسالة، وأعدت صياغة الرسالة الأولى ثلاث مرات.",
+       "explanation": "Слово «повідомлення» повторюється двічі поспіль, звучить незграбно. Також загубилося «приблизно» перед «три рази».",
+       "better": "كنت متوترة من الكتابة، وأعدت صياغة رسالتي الأولى نحو ثلاث مرات."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "أو أي شيء لا يحترق",
+       "explanation": "Жарт про те, що вона погано пече («що вдасться не спалити»), перетворився на «будь-що, що не горить». Звучить як вогнетривкий предмет.",
+       "better": "أو أي شيء أنجح في ألا أحرقه"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Aww, cookies?",
+       "explanation": "Пропущено ласкаве звертання «يا حلوة» («люба»).",
+       "better": "Aww sweetie, cookies?"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з арабської на англійську живі й невимушені, емодзі та теплий тон збережено. Переклади англійською на арабську послідовно дотримуються стилю «blunt»: короткі прямі речення без пом'якшень. Місцями губляться смислові відтінки, найпомітніше — жарт про спалене печиво в рядку 6, а ще нечітка логіка фрази «я не помітила» в рядку 2."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6035,
+  "output_tokens": 2476,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

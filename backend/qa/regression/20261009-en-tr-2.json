@@ -1,0 +1,245 @@
+{
+ "key": "20261009-en-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "en",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba komşu, dün geceki gürültü meselesini konuşmak istediğini duydum ama önce şunu söyleyeyim, yani kötü niyetle yapmadık, çünkü arkadaşımın doğum günüydü ve pasta falan derken saat nasıl o kadar ilerledi anlamadık bile, hem bu arada sizin tarafta da bazı akşamlar bayağı ses geliyor, ben şikâyet etmiyorum tabii ama yani, bir düşün istersen.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Hey neighbor, I heard you wanted to talk about the noise last night, but let me say first, we didn't mean any harm. It was my friend's birthday, and between the cake and everything, we didn't even notice how late it got. Also, some evenings we hear quite a bit of noise from your side too. I'm not complaining or anything, but, you know, maybe think about it.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1158,
+    "output_tokens": 120,
+    "elapsed_ms": 2033.5475000028964,
+    "bot_input_tokens": 333,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "Hey! 👋😊 Thanks so much for coming to talk, I really appreciate it! 🙏 A birthday party sounds lovely 🎂🎉 and honestly no hard feelings at all! ❤️\n\nTotally fair about our noise too, I'll check on that 🙈👂 and if we're ever loud, please just knock or message me! 😄\n\nCould we agree on keeping things quiet after 22:00 on both sides? 🌙🤫 Then we all sleep well 😴✨",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Merhaba! 👋😊 Konuşmaya geldiğin için çok teşekkür ederim, gerçekten çok kıymetli! 🙏 Bir doğum günü partisi çok güzel olmuş 🎂🎉 ve açıkçası hiç kırgınlığım yok! ❤️\n\nBizim gürültümüz konusunda söylediklerin de çok yerinde, ben de bir göz atarım 🙈👂 ve eğer bir gün gürültü yaparsak, lütfen kapıyı çalmaktan ya da bana mesaj atmaktan çekinme! 😄\n\nAcaba iki tarafta da saat 22:00'den sonra sessiz olmak konusunda anlaşabilir miyiz? 🌙🤫 Böylece hepimiz rahat uyuruz 😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1520,
+    "output_tokens": 286,
+    "elapsed_ms": 3159.760833004839,
+    "bot_input_tokens": 418,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "Valla çok güzel söyledin, yani saat 22:00 konusunda ben de bir şekilde anlaşırız diye düşünüyorum, ama şunu da baştan söyleyeyim ki hafta sonları işin rengi biraz değişiyor, çünkü misafir geliyor, müzik açılıyor derken insan saati kaçırabiliyor, nitekim dün de öyle oldu, neyse, siz de aynı şekilde olabildiğince dikkat ederseniz ben de ederim, bu konuda anlaştık sayılır.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Honestly, that's really well put. I think we can sort out the 10 PM thing somehow. But I should say upfront that weekends are a bit different, because we have people over, the music goes on, and you can lose track of the time, which is exactly what happened last night. Anyway, if you try to keep it down as much as you can too, I will too. I'd say we've got a deal.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1731,
+    "output_tokens": 117,
+    "elapsed_ms": 2098.36337500019,
+    "bot_input_tokens": 798,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "a",
+    "original": "Deal! 🤝😄 Thanks so much, that means a lot! 🙏❤️\n\nAnd for weekends, how about this: if you have people over 🎉🎶, just give me a heads-up beforehand 📱😊 and we keep the music low after 22:00 🔉🌙, maybe a bit of flexibility till 23:00 on Saturdays? 🕚✨ I'm happy to be flexible, I just don't want surprises at 2 AM 😅💤\n\nDoes that work for you? 🙌",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Anlaştık! 🤝😄 Çok teşekkür ederim, gerçekten çok kıymetli! 🙏❤️\n\nHafta sonları için şöyle bir öneride bulunsam nasıl olur: misafirin gelecekse 🎉🎶, önceden bana kısaca haber verir misin? 📱😊 Saat 22:00'den sonra müziği kısık tutalım 🔉🌙, belki cumartesileri 23:00'e kadar biraz esneklik tanıyabiliriz? 🕚✨ Esnek olmaktan memnuniyet duyarım, sadece gece 2'de sürprizle karşılaşmak istemiyorum 😅💤\n\nSence de bu uygun olur mu? 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2182,
+    "output_tokens": 259,
+    "elapsed_ms": 3228.1354579972685,
+    "bot_input_tokens": 700,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "b",
+    "original": "Bak bu fikir hiç fena değil aslında, önceden haber vermek meselesi, yani tamam, mesaj atarım ben sana, ha bir de gece 2 dedin ya, dün o kadar sürmedi bence, 1 gibi bitmişti herhalde, neyse o ayrı konu, cumartesileri 23:00'e kadar olursa ben razıyım, yalnız sen de bazı akşamlar o televizyonu ya da her ne sesse biraz kısarsan çok iyi olur.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Hey, that idea's actually not bad at all, the heads-up thing. Okay, I'll text you. Oh, and about the 2 AM thing, I don't think it went that late last night, it was probably over around 1. Anyway, that's a separate matter. If Saturdays can run till 11 PM, I'm good with that. It'd be great if you could turn down that TV, or whatever the noise is, a bit on some evenings too.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2204,
+    "output_tokens": 140,
+    "elapsed_ms": 2339.0259170046193,
+    "bot_input_tokens": 1249,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "a",
+    "original": "Haha, fair enough, 1 AM it was, point taken! 😅🙈 Still a bit late for a school night 😴 but let's leave that behind us! 🙌\n\nSure, I'll turn the TV down in the evenings 📺🔉😊 and if it's ever too loud, just text me and I'll fix it right away! 📱👍\n\nSo: quiet after 22:00 🌙🤫, Saturdays till 23:00 🎶🕚, heads-up text beforehand 📩✨ Deal! 🤝❤️ Thanks for being so chill about it! 😄🙏",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Haha, haklısın, saat 1'miş, not aldım! 😅🙈 Yine de okul gecesi için biraz geçti 😴 ama bunu artık geride bırakalım! 🙌\n\nTabii, akşamları televizyonun sesini kısarım 📺🔉😊 ve eğer bir gün fazla yüksek gelirse, lütfen bana bir mesaj atar mısın, hemen hallederim! 📱👍\n\nYani özetle: saat 22:00'den sonra sessizlik 🌙🤫, cumartesileri 23:00'e kadar müzik 🎶🕚, öncesinde kısa bir haber mesajı 📩✨ Anlaştık! 🤝❤️ Bu konuda bu kadar rahat davrandığın için çok teşekkür ederim! 😄🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2843,
+    "output_tokens": 286,
+    "elapsed_ms": 3051.5118329931283,
+    "bot_input_tokens": 1008,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "b",
+    "original": "Tamamdır, özet tam öyle, yani 22:00'den sonra sessizlik, cumartesi 23:00'e kadar müzik, bir de önceden mesaj, ben de bunu unutmam inşallah, çünkü bazen telefona bakmayı unutuyorum ama bu sefer not alırım, neyse, televizyon meselesinde de anlayış gösterdiğin için sağ ol, bence bu iş böylece çözüldü, iyi akşamlar komşu.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Alright, that's exactly the summary: quiet after 10 PM, music till 11 on Saturdays, and a text beforehand. I hope I don't forget, 'cause sometimes I forget to check my phone, but this time I'll make a note. Anyway, thanks for being understanding about the TV thing too. I think that settles it. Have a good evening, neighbor!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2416,
+    "output_tokens": 121,
+    "elapsed_ms": 1823.6987499985844,
+    "bot_input_tokens": 1715,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "a",
+    "original": "You too, neighbor! 🌙😊 Thanks for the friendly chat, it really means a lot! 🙏❤️ Good luck with the note 📝😄 and if you forget once, no stress, just keep it down a bit 🔉🤝 Sleep well! 😴✨",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Sana da komşum! 🌙😊 Güzel sohbet için çok teşekkür ederim, gerçekten çok kıymetli! 🙏❤️ Not konusunda kolay gelsin 📝😄 bir keresinde unutursan da dert etme, yalnızca sesi biraz kısar mısın 🔉🤝 İyi uykular! 😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2756,
+    "output_tokens": 130,
+    "elapsed_ms": 2266.0048340039793,
+    "bot_input_tokens": 1325,
+    "bot_output_tokens": 99
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Esnek olmaktan memnuniyet duyarım",
+       "explanation": "Фраза звучить офіційно й трохи сухо, як у діловому листі, а не в теплій сусідській розмові.",
+       "better": "Ben de esnek olmaya hazırım"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Yine de okul gecesi için biraz geçti",
+       "explanation": "Англійський вислів «school night» (вечір перед робочим днем) перекладено дослівно. Турецькою «okul gecesi» не має такого значення і звучить дивно, бо йдеться про дорослих сусідів.",
+       "better": "Yine de ertesi gün iş varken biraz geç sayılır"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bir keresinde unutursan da dert etme",
+       "explanation": "«bir keresinde» турецькою означає «одного разу в минулому». Для умовного речення природніше «bir kere».",
+       "better": "bir kere unutursan da dert etme"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Турецькі репліки B передано невимушеною англійською зі збереженням змісту й чисел, а «м'який» стиль A турецькою витримано добре: прохання ввічливі, емодзі збережено. Головна вада — дослівний переклад ідіоми «school night»; є й кілька дрібних незграбностей у турецьких фразах."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6365,
+  "output_tokens": 1540,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

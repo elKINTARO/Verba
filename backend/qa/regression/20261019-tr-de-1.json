@@ -1,0 +1,371 @@
+{
+ "key": "20261019-tr-de-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba, geçen hafta sipriş verdiğim ceket yanlış bedn geldi. M istemiştim ama L gönderilmiş. İade ya da değişim yapabilirmiyiz?",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Hallo, die Jacke, die ich letzte Woche bestellt habe, kam in der falschen Größe an. Ich hatte M bestellt, aber es wurde L geschickt. Können wir sie zurückgeben oder umtauschen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1010,
+    "output_tokens": 85,
+    "elapsed_ms": 1542.141082987655,
+    "bot_input_tokens": 399,
+    "bot_output_tokens": 73
+   },
+   {
+    "side": "b",
+    "original": "Hallo und danke, dass Sie sich melden, das ist wirklich ärgerlich, wenn man eine Jacke bestellt, sich darauf freut und dann steckt statt M plötzlich L im Paket, das passiert leider manchmal im Lager, obwohl es natürlich nicht passieren sollte. Ich würde Ihnen als Erstes anbieten, dass wir Ihnen die Jacke in M umtauschen, also wir schicken die richtige Größe raus (sofern sie bei uns noch da ist, das schaue ich gleich nach), und die falsche können Sie dann einfach zurücksenden, natürlich auf unsere Kosten. Wäre das für Sie in Ordnung?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Merhaba, bize ulaştığınız için teşekkür ederim. Bir ceket sipariş edip heyecanla beklerken paketten M yerine L çıkması gerçekten can sıkıcı bir durum. Maalesef depoda arada böyle şeyler olabiliyor, tabii ki olmaması gerekirdi. Öncelikle size şunu önermek isterim: ceketi M bedenle değiştirelim, yani doğru bedeni size gönderelim (bedenin stokta olup olmadığına hemen bakacağım), yanlış gelen ceketi de masrafı bize ait olmak üzere bize geri gönderebilirsiniz. Bu çözüm sizin için uygun olur mu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1442,
+    "output_tokens": 249,
+    "elapsed_ms": 3380.8052919921465,
+    "bot_input_tokens": 405,
+    "bot_output_tokens": 246
+   },
+   {
+    "side": "a",
+    "original": "Evet olur, değişim bana uyar. Yalnız M bedn stokta varmı önce onu kontrol edebilirmisiniz? Yoksa iade istiyorum.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Ja, Umtausch passt mir gut. Kannst du bitte zuerst checken, ob M da ist? Sonst will ich lieber zurückschicken.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1494,
+    "output_tokens": 57,
+    "elapsed_ms": 1467.3239999974612,
+    "bot_input_tokens": 721,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Ja, klar, ich schaue sofort nach, einen Moment bitte, ich öffne nur kurz das Lagersystem (das braucht manchmal ein bisschen, weil es sich gern aufhängt, wenn man zu viele Tabs offen hat, was bei mir natürlich der Fall ist). Können Sie mir vielleicht noch Ihre Bestellnummer schicken, damit ich sehe, um welche Jacke es genau geht und ob die Farbe auch in M noch verfügbar ist?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Tabii, hemen bakıyorum, bir dakika rica ederim, depo sistemini kısaca açıyorum (çok sekme açıkken bazen takılıp kaldığı için biraz zaman alabiliyor, bende de tabii ki durum böyle). Hangi ceketle ilgili olduğunu ve rengin M bedende de hâlâ mevcut olup olmadığını görebilmem için sipariş numaranızı da bana gönderebilir misiniz?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1963,
+    "output_tokens": 165,
+    "elapsed_ms": 2206.2620000215247,
+    "bot_input_tokens": 708,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "Tabii, sipariş numaram 48213907. Ceket siyah renkti, bir de kargo koduda paketin üstünde yazıyor ama şu an yanımda değil.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Klar, meine Bestellnummer ist 48213907. Die Jacke war schwarz. Der Versandcode steht auch auf dem Paket, aber das hab ich gerade nicht bei mir.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1801,
+    "output_tokens": 71,
+    "elapsed_ms": 1281.8110000225715,
+    "bot_input_tokens": 949,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Danke, die Nummer 48213907 reicht mir völlig, der Versandcode vom Paket ist gar nicht nötig, den bräuchte ich höchstens später für die Rücksendung, aber auch da schicken wir Ihnen ein Etikett per Mail, also keine Sorge. Ich bin gerade im System, und ja, die schwarze Jacke in M ist tatsächlich noch da (das Lager zeigt mir sogar noch ein paar Stück an, wobei ich nie ganz sicher bin, ob die Anzeige auf den Stück genau stimmt), also kann ich den Umtausch direkt für Sie anstoßen. Soll ich das so machen?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Teşekkür ederim, 48213907 numaralı sipariş bana tamamen yeterli, paketin kargo koduna hiç gerek yok. En fazla daha sonra iade gönderimi için lazım olabilir, ama orada da size e-postayla bir etiket göndereceğiz, o yüzden hiç endişelenmeyin. Şu anda sistemdeyim ve evet, siyah ceket M bedende gerçekten hâlâ mevcut (depo bana birkaç adet daha gösteriyor, yine de ekrandaki adet bilgisinin tam olarak doğru olup olmadığından hiçbir zaman emin olamıyorum), yani değişimi sizin adınıza hemen başlatabilirim. Böyle yapmamı ister misiniz?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2431,
+    "output_tokens": 270,
+    "elapsed_ms": 3530.6905409961473,
+    "bot_input_tokens": 958,
+    "bot_output_tokens": 236
+   },
+   {
+    "side": "a",
+    "original": "Evet lütfen başlatın. Yalnız kargo ne kadar sürede gelir, bide yanlış gelen ceketi ne zaman göndermem gerekiyo?",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Ja, bitte starten Sie das. Wie lange dauert die Lieferung denn, und wann muss ich die falsche Jacke zurückschicken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2010,
+    "output_tokens": 55,
+    "elapsed_ms": 874.7994169825688,
+    "bot_input_tokens": 1282,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Gerne, ich stoße den Umtausch gleich an, und mit der Lieferung rechnen wir normalerweise mit zwei bis drei Werktagen (manchmal geht es auch schneller, je nachdem, wie voll das Lager gerade ist und ob der Paketdienst einen guten Tag hat). Die falsche Jacke können Sie in aller Ruhe zurückschicken, ich würde sagen innerhalb von 14 Tagen, aber ehrlich gesagt macht es nichts, wenn es ein, zwei Tage länger dauert, und das Etikett kommt gleich per Mail zu Ihnen. Passt das so für Sie?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Memnuniyetle, değişimi hemen başlatıyorum. Teslimat için normalde iki ila üç iş günü öngörüyoruz (bazen depodaki yoğunluğa ve kargo firmasının o gün ne kadar şanslı olduğuna bağlı olarak daha da erken ulaşabiliyor). Yanlış gelen ceketi hiç acele etmeden geri gönderebilirsiniz, 14 gün içinde diyebilirim, ama açıkçası bir iki gün daha uzun sürmesi de sorun olmaz, etiket de birazdan e-postayla size ulaşacak. Böyle size uygun mu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2420,
+    "output_tokens": 229,
+    "elapsed_ms": 2484.9514590168837,
+    "bot_input_tokens": 1249,
+    "bot_output_tokens": 230
+   },
+   {
+    "side": "a",
+    "original": "Tamam, uygun. Yalnız etiket mailine ulaşmazsa ne yapcam, bide yeni ceketi aldıktan sonra mı yoksa hemen mi göndereyim eskisini?",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Okay, passt. Aber was mach ich, wenn das Etikett nicht per Mail ankommt? Und soll ich die alte Jacke erst schicken, wenn die neue da ist, oder gleich?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2016,
+    "output_tokens": 73,
+    "elapsed_ms": 1479.6880829962902,
+    "bot_input_tokens": 1574,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Wenn das Etikett nicht ankommt, schauen Sie bitte zuerst im Spam-Ordner nach (da landet sowas erstaunlich oft, gerade bei Mailadressen, die ich nicht kenne), und falls es dort auch nicht ist, schreiben Sie mir einfach hier nochmal, dann schicke ich es Ihnen neu oder wir finden einen anderen Weg. Mit der alten Jacke können Sie sich eigentlich Zeit lassen, bis die neue da ist, das ist sogar ganz praktisch, weil Sie dann gleich sehen, ob M wirklich passt, aber wenn Sie sie lieber gleich losschicken wollen, ist das für uns genauso in Ordnung. Ist das so verständlich, oder soll ich noch etwas genauer erklären?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Etiket size ulaşmazsa, rica ederim önce spam klasörüne bir göz atın (bu tür e-postalar şaşırtıcı sıklıkla oraya düşüyor, özellikle de tanımadığım e-posta adreslerinde), orada da yoksa lütfen buradan bana tekrar yazın, etiketi size yeniden göndereyim ya da başka bir yol bulalım. Eski ceketle ilgili aslında yenisi gelene kadar rahatça beklemenizde bir sakınca yok, hatta bu oldukça pratik, çünkü böylece M bedeninin gerçekten olup olmadığını hemen görebilirsiniz, ama onu hemen göndermeyi tercih ederseniz bu da bizim için aynı şekilde uygun. Anlaşılır oldu mu, yoksa biraz daha ayrıntılı açıklamamı ister misiniz?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2607,
+    "output_tokens": 317,
+    "elapsed_ms": 3806.498707999708,
+    "bot_input_tokens": 1552,
+    "bot_output_tokens": 288
+   },
+   {
+    "side": "a",
+    "original": "Anlaştım, çok teşekkürler. O zaman yenisi gelince eskisini gönderirim. Değişim başladığında bana sipariş onayı mailide gelecekmi?",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Alles klar, vielen Dank! Dann schicke ich die alte Jacke zurück, sobald die neue da ist. Kriege ich eigentlich auch eine Bestellbestätigung per Mail, wenn der Umtausch angestoßen ist?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2116,
+    "output_tokens": 90,
+    "elapsed_ms": 1633.665250003105,
+    "bot_input_tokens": 1966,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "b",
+    "original": "Ja, die bekommen Sie, also eigentlich sogar zwei Mails, erst eine Bestätigung, dass der Umtausch angelegt ist, und später dann die Versandbenachrichtigung mit der Sendungsnummer, sobald das Paket das Lager verlassen hat (die kommt manchmal erst am nächsten Tag, weil das Lager nicht immer sofort bucht). Falls die erste Mail in ein paar Minuten nicht da ist, schauen Sie am besten auch wieder im Spam nach, und sonst melden Sie sich einfach hier bei mir, dann schaue ich nach, ob irgendwo etwas hängen geblieben ist.",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Evet, gelecek; hatta aslında iki e-posta alacaksınız: önce değişimin oluşturulduğuna dair bir onay, daha sonra da paket depodan çıkar çıkmaz takip numarasının yer aldığı kargo bildirimi (depo her zaman hemen kayıt yapmadığı için bu bazen ancak ertesi gün geliyor). İlk e-posta birkaç dakika içinde size ulaşmazsa, lütfen yine spam klasörüne bir göz atın, olmazsa da rica ederim buradan bana yazın, bir yerde takılan bir şey var mı diye hemen bakayım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2670,
+    "output_tokens": 225,
+    "elapsed_ms": 2621.7798330180813,
+    "bot_input_tokens": 1930,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Tamam, çok teşekkür ederim ilginiz için. Maili bekliyorum, gelmezse yine yazarım size. İyi çalışmalar!",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Super, danke dir für deine Hilfe! Ich warte auf die Mail, und falls sie nicht kommt, melde ich mich einfach wieder. Schönen Tag noch!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2164,
+    "output_tokens": 65,
+    "elapsed_ms": 1255.0816670118365,
+    "bot_input_tokens": 2257,
+    "bot_output_tokens": 61
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Sonst will ich lieber zurückschicken.",
+       "explanation": "В оригіналі «iade istiyorum» тут означає «хочу повернення грошей». «Lieber zurückschicken» каже лише «краще відправлю назад» і робить вимогу м'якшою, ніж вона є.",
+       "better": "Sonst will ich mein Geld zurück."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bir dakika rica ederim",
+       "explanation": "Це дослівна калька з «einen Moment bitte». Турецькою так не кажуть, природніше «bir dakika lütfen».",
+       "better": "bir dakika lütfen"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ja, bitte starten Sie das.",
+       "explanation": "Обрано невимушений стиль, і в інших репліках клієнтка звертається на «du». Тут раптом з'являється офіційне «Sie» і незграбне «starten Sie das».",
+       "better": "Ja, mach das bitte."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "kargo firmasının o gün ne kadar şanslı olduğuna",
+       "explanation": "Німецький вираз «einen guten Tag haben» перекладено буквально через «щастя». Турецькою це звучить дивно, краще сказати про вдалий день служби доставки.",
+       "better": "kargo firmasının o gün ne kadar iyi çalıştığına"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "M bedeninin gerçekten olup olmadığını hemen görebilirsiniz",
+       "explanation": "В оригіналі сказано «побачите, чи M справді підходить вам за розміром». Переклад каже «чи розмір M справді існує», тож пояснення втратило сенс.",
+       "better": "M bedenin üzerinize gerçekten uyup uymadığını hemen görebilirsiniz"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 12,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 13,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: номери, строки й деталі збережено, а м'який стиль агентки добре передано турецькою. Головна вада — у рядку 10 «чи підходить розмір M» перетворилося на «чи існує розмір M». У німецьких репліках клієнтки звертання стрибає між «du» і «Sie», а подекуди трапляються кальки на кшталт «rica ederim» у значенні «будь ласка»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8043,
+  "output_tokens": 2653,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

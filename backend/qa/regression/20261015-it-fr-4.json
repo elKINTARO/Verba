@@ -1,0 +1,275 @@
+{
+ "key": "20261015-it-fr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut ! 👋 Alors, je voulais te prévenir pour le rapport 📊 : les chiffres ne sont pas encore tous là 😅 Je suis toujours en attente des données de l'équipe ventes 📩⏳ et sans elles, impossible de finaliser ! 🙈 Est-ce que tu pourrais m'accorder un jour de plus, jusqu'à demain ? 🙏✨ Je te promets de te l'envoyer dès la première heure ! 💪😊",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Buongiorno, desidero informarLa che per il rapporto non sono ancora disponibili tutti i dati. Sono ancora in attesa delle informazioni del team vendite e, senza di esse, non è possibile finalizzare il documento. Potrebbe concedermi un giorno in più, fino a domani? Le assicuro che glielo invierò a prima ora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1245,
+    "output_tokens": 125,
+    "elapsed_ms": 2129.8930830089375,
+    "bot_input_tokens": 307,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno! Guarda, il problema è che il rapporto lo devo consegnare domani alle 9, quindi un giorno in più non me lo posso permettere, eh. Mi servirebbero i tuoi numeri oggi, anche parziali, così intanto ci lavoro io. Quelli del team vendite te li hanno già promessi per quando? Dai, mandami quello che hai e poi ci aggiustiamo, che sennò ci ritroviamo nei guai tutti e due, ostia.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Bonjour ! Écoute, le problème, c'est que je dois rendre le rapport demain à 9 h, donc je ne peux pas me permettre un jour de plus, hein. J'aurais besoin de tes chiffres aujourd'hui, même partiels, comme ça je commence à travailler dessus de mon côté. Ceux de l'équipe ventes, ils te les ont promis pour quand ? Allez, envoie-moi ce que tu as et on ajustera ensuite, sinon on va se retrouver dans le pétrin tous les deux, putain.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1294,
+    "output_tokens": 192,
+    "elapsed_ms": 2365.7256250007777,
+    "bot_input_tokens": 449,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "b",
+    "original": "Ah d'accord, je comprends mieux la contrainte ! 😅 Bon, je peux t'envoyer les chiffres partiels dès cet après-midi 📊📩 comme ça tu avances de ton côté 💪 L'équipe ventes m'a promis leurs données pour ce soir 🕕🤞 donc je pourrais te livrer la version complète demain à 8 h ⏰✨ avant ton rendu de 9 h ! 🙏 Ça te va comme ça ? 😊 Et merci de ta patience, vraiment ! 🙌❤️",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Ho compreso meglio il vincolo. Posso inviarLe i dati parziali già nel pomeriggio, in modo che possa iniziare ad avanzare con il lavoro. Il team vendite mi ha promesso le proprie informazioni per questa sera, quindi potrei consegnarLe la versione completa domani alle 8, prima della Sua consegna delle 9. Le andrebbe bene questa soluzione? La ringrazio sinceramente per la pazienza.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1823,
+    "output_tokens": 163,
+    "elapsed_ms": 2055.5949159897864,
+    "bot_input_tokens": 670,
+    "bot_output_tokens": 197
+   },
+   {
+    "side": "a",
+    "original": "Ostia, alle 8 è proprio tirata, eh, però i parziali nel pomeriggio mi vanno benissimo, così intanto parto. Facciamo che me li mandi entro le 16, così ho il tempo di sistemarli? E se i numeri del team vendite arrivano stasera, mandameli subito appena li hai, anche a ora tarda, che io me li guardo stanotte o domattina presto. Così alle 8 non ci arrivo col fiatone.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Putain, 8 h, c'est vraiment juste, hein, mais les chiffres partiels dans l'après-midi, ça me va très bien, comme ça je commence déjà. On dit que tu me les envoies avant 16 h, que j'aie le temps de les mettre en forme ? Et si les chiffres de l'équipe ventes arrivent ce soir, envoie-les-moi tout de suite dès que tu les as, même tard, je les regarderai cette nuit ou demain tôt le matin. Comme ça, à 8 h, je n'arrive pas essoufflé.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1857,
+    "output_tokens": 197,
+    "elapsed_ms": 2216.922790990793,
+    "bot_input_tokens": 784,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "Ok, parfait, marché conclu ! 🙌 Je t'envoie les chiffres partiels avant 16 h 📊📩✅ Et dès que l'équipe ventes me répond ce soir, je te transmets tout direct, même tard 🌙⚡ Comme ça tu ne stresses pas demain matin 😊 Et la version finale sera là à 8 h maximum ⏰💪 Merci beaucoup pour ta souplesse, vraiment ! 🙏❤️",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Va bene, perfetto, siamo d'accordo. Le invierò i dati parziali entro le 16. Non appena il team vendite mi risponderà questa sera, Le trasmetterò immediatamente tutto, anche a tarda ora, in modo che domani mattina Lei possa lavorare con tranquillità. La versione definitiva sarà disponibile entro le 8 al più tardi. La ringrazio sinceramente per la flessibilità.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2327,
+    "output_tokens": 154,
+    "elapsed_ms": 1983.1030829955125,
+    "bot_input_tokens": 1064,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, allora siamo a posto! Grazie a te, eh. Mandami i parziali entro le 16 e poi stasera, appena ti arrivano i numeri delle vendite, buttameli lì senza pensarci. A domani, ostia, che ce la facciamo.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Parfait, alors on est bons ! C'est moi qui te remercie, hein. Envoie-moi les chiffres partiels avant 16 h, et ce soir, dès que tu reçois les chiffres des ventes, balance-les-moi sans te poser de questions. À demain, putain, on va y arriver !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2345,
+    "output_tokens": 106,
+    "elapsed_ms": 1661.7159580055159,
+    "bot_input_tokens": 1100,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Haha oui, on va y arriver ! 💪🔥 Chiffres partiels avant 16 h, et ceux des ventes dès que je les reçois, promis ! 📊📩🌙 Merci encore pour ta compréhension, c'est top ! 🙏😊 À demain ! 👋✨",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Certamente, ce la faremo. Le invierò i dati parziali entro le 16 e quelli del team vendite non appena li riceverò, glielo assicuro. La ringrazio ancora per la comprensione, è molto apprezzata. A domani.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2393,
+    "output_tokens": 86,
+    "elapsed_ms": 2032.0511659956537,
+    "bot_input_tokens": 1339,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Ottimo, allora ci siamo capiti! A dopo con i parziali, e grazie ancora, ostia, mi togli un bel peso.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Parfait, alors on s'est bien compris ! À tout à l'heure pour les chiffres partiels, et merci encore, putain, tu me enlèves un sacré poids.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2060,
+    "output_tokens": 61,
+    "elapsed_ms": 1135.9105830051703,
+    "bot_input_tokens": 1282,
+    "bot_output_tokens": 55
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "putain",
+       "explanation": "«Ostia» — це досить м'який регіональний вигук на кшталт «чорт забирай». Французьке «putain» значно грубіше, тож лайка в перекладі сильніша, ніж в оригіналі.",
+       "better": "bon sang"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "in modo che possa iniziare ad avanzare con il lavoro",
+       "explanation": "Вислів «iniziare ad avanzare con il lavoro» звучить незграбно. Італієць сказав би це простіше.",
+       "better": "in modo che possa portarsi avanti con il lavoro"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Putain",
+       "explanation": "М'який регіональний вигук «ostia» передано грубою французькою лайкою, що посилює тон відправника.",
+       "better": "Bon sang"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "que j'aie le temps de les mettre en forme",
+       "explanation": "«Sistemarli» означає «впорядкувати, довести до ладу», а не лише «оформити». Зміст трохи звужено.",
+       "better": "que j'aie le temps de les arranger"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "putain",
+       "explanation": "Знову м'який вигук «ostia» перетворено на грубе «putain», тож тон став різкішим, ніж в оригіналі.",
+       "better": "bon sang"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "tu me enlèves",
+       "explanation": "Граматична помилка: перед голосною французькою обов'язково пишеться скорочено «m'».",
+       "better": "tu m'enlèves"
+      },
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "putain",
+       "explanation": "М'який регіональний вигук передано грубою лайкою, особливо недоречною посеред подяки.",
+       "better": "bon sang"
+      }
+     ]
+    }
+   ],
+   "summary": "Повідомлення B добре переписано в діловому стилі італійською: зміст, години та домовленості передано точно, звертання на «Lei» витримано. Головна вада перекладів A — щоразу м'який регіональний вигук «ostia» перетворюється на грубе «putain». В останньому рядку до того ж є граматична помилка «tu me enlèves»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5654,
+  "output_tokens": 1756,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

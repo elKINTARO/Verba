@@ -1,0 +1,260 @@
+{
+ "key": "20261015-es-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "es",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "ey buen día, necesito tus números pa el reporte hoy si puedes, hay que entregarlo mañana a las 9 y aún me faltan tus datos",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Günaydın, rica etsem bugün rakamlarını gönderebilir misin? Raporun yarın saat 9'da teslim edilmesi gerekiyor ve sende olan veriler hâlâ bende eksik. Şimdiden teşekkür ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1112,
+    "output_tokens": 93,
+    "elapsed_ms": 1842.3653750069207,
+    "bot_input_tokens": 350,
+    "bot_output_tokens": 55
+   },
+   {
+    "side": "b",
+    "original": "Günaydın, aslında tam da bu konuyu yazacaktım sana, yani sabah kahvemi bile bitiremeden aklıma geldi ama önce bir toparlayayım dedim, şimdi şöyle: rakamların bir kısmı hazır, ama satış tarafından gelen o son tablo, hani geçen hafta bana \"tamamdır\" dedikleri ama açınca yarısı boş çıkan, işte o yüzden takıldım, onları tekrar istemek zorunda kaldım. Bugün sana tam ve doğru bir şey veremeyeceğim, o yüzden bir gün daha süre verebilir misin, yani yarın öğlene kadar desek, raporu 9'da teslim etmen gerekiyorsa da bir şekilde çözeriz belki?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Buenos días. Justo iba a escribirte sobre esto. Me acordé antes de terminar el café de la mañana. Parte de las cifras está lista. La última tabla de ventas, la que me dieron la semana pasada como \"lista\" y que al abrirla venía vacía a medias, me trabó. Tuve que volver a pedirla. Hoy no te puedo dar nada completo ni correcto. Dame un día más: tendrás mis datos mañana al mediodía. El reporte lo entregas a las 9. Resuélvelo como puedas.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1381,
+    "output_tokens": 187,
+    "elapsed_ms": 2372.9027079971274,
+    "bot_input_tokens": 406,
+    "bot_output_tokens": 275
+   },
+   {
+    "side": "a",
+    "original": "uf mañana al mediodia ya no me sirve, el reporte sale a las 9 y yo tengo que armarlo antes. pasame lo que ya tengas listo hoy aunque sea incompleto, yo lo voy metiendo, y lo de la tabla de ventas dime cuando llegue y lo completo al toque",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Yarın öğlen maalesef bana yetmiyor, rapor saat 9'da çıkıyor ve benim onu daha önce hazırlamam gerekiyor. Elinde şu an hazır olan kısmı, eksik de olsa bugün bana gönderebilir misin? Ben onları yerleştirmeye başlarım. Satış tablosu da ulaştığında haber verirsen hemen tamamlarım. Şimdiden teşekkür ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1676,
+    "output_tokens": 162,
+    "elapsed_ms": 2688.7534160050564,
+    "bot_input_tokens": 592,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Tamam, o zaman şöyle yapalım, hazır olan kısmı bugün öğleden sonra gönderirim sana, yani şu an elimde olanları bir kontrol edeyim önce, çünkü bir iki rakamdan ben de emin değilim, hani geçen ay da aynı şeyi yapıp sonra düzeltme göndermiştim, çok ayıp olmuştu, neyse. Satış tablosu için de bugün akşama kadar tekrar yazacağım onlara, gelirse bu gece ya da yarın sabah erkenden, mesela 7 gibi, sana atarım, o saate kadar yetişir mi sence, yetişmezse de en azından hangi satırların eksik olduğunu işaretlerim ki sen boşluk bırakıp ilerleyebil?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Vale. Te mando esta tarde la parte que ya está lista. Primero reviso lo que tengo, porque de un par de cifras tampoco estoy seguro. El mes pasado hice lo mismo y después tuve que mandar una corrección. Fue una vergüenza. Da igual. La tabla de ventas se la vuelvo a pedir hoy antes de que acabe el día. Si llega, te la mando esta noche o mañana temprano, hacia las 7. Dime si llegas a esa hora. Si no llegas, marco las filas que faltan y avanzas dejando los huecos.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1974,
+    "output_tokens": 202,
+    "elapsed_ms": 2508.647208000184,
+    "bot_input_tokens": 843,
+    "bot_output_tokens": 278
+   },
+   {
+    "side": "a",
+    "original": "dale perfecto, a las 7 llego sin problema. mándame lo que tengas esta tarde y marca bien las filas dudosas o que faltan, así sé cuáles dejo en hueco. si me avisas cuando le pidas la tabla a ventas mejor",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Harika, çok iyi olur, saat 7'ye rahatlıkla yetişirim. Bu öğleden sonra elindekileri gönderebilir misin? Şüpheli ya da eksik satırları da net bir şekilde işaretlersen hangilerini boş bırakacağımı bilirim. Satış ekibinden tabloyu istediğinde bana haber verirsen çok iyi olur.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2223,
+    "output_tokens": 140,
+    "elapsed_ms": 1932.696167001268,
+    "bot_input_tokens": 904,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "Tamam, o zaman anlaştık, öğleden sonra elimdekileri atarım sana, şüpheli satırları da sarıyla işaretlerim, eksik olanları da kırmızıyla, yani ben öyle yapıyorum genelde ama bazen unutup hepsini aynı renge boyuyorum, sonra kendim de karıştırıyorum, bu sefer dikkat ederim. Satış ekibine yazar yazmaz da sana haber veririm, hatta yazdığım mesajı sana da iletirim ki ne istediğimi görürsün, çok teşekkür ederim anlayışın için, bir gün daha istemek zor oldu ama sağ ol gerçekten.",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Hecho. Esta tarde te mando lo que tengo. Marco en amarillo las filas dudosas y en rojo las que faltan. Suelo hacerlo así, pero a veces me olvido y las pinto todas del mismo color, y luego yo mismo me confundo. Esta vez presto atención. Te aviso en cuanto le escriba al equipo de ventas. Te reenvío también el mensaje que les mande, para que veas lo que pido. Gracias por la comprensión. Pedir un día más me costó. Gracias de verdad.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2535,
+    "output_tokens": 186,
+    "elapsed_ms": 2010.4422500007786,
+    "bot_input_tokens": 1261,
+    "bot_output_tokens": 246
+   },
+   {
+    "side": "a",
+    "original": "gracias a ti, tranqui que así lo armamos sin problema. con amarillo y rojo me sirve perfecto, y si el mensaje a ventas me lo reenvías mejor. cualquier cosa me escribes esta tarde y yo estoy pendiente",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Ben teşekkür ederim, hiç endişelenme, böyle sorunsuzca hazırlarız. Sarı ve kırmızı bana çok uygun, satış ekibine yazdığın mesajı da bana iletirsen çok iyi olur. Bir şey olursa bu öğleden sonra bana yazabilirsin, ben buradayım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2545,
+    "output_tokens": 124,
+    "elapsed_ms": 1954.1012919944478,
+    "bot_input_tokens": 1181,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Sağ ol, gerçekten içim rahatladı, sabahtan beri \"ne diyeceğim şimdi\" diye kafamda dönüp duruyordum, neyse. Öğleden sonra dosyayı renkli işaretlerle atarım, satış ekibine yazdığım mesajı da hemen ileteyim, bir şey takılırsa da çekinmeden yazarım sana, iyi çalışmalar şimdilik.",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Gracias. Me quité un peso de encima. Desde la mañana le daba vueltas a qué iba a decirte. Da igual. Esta tarde te mando el archivo con las marcas de color. El mensaje que les escribí a los de ventas te lo reenvío ya. Si algo se me atasca, te escribo sin dudar. Hasta luego.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2437,
+    "output_tokens": 121,
+    "elapsed_ms": 2210.53229199606,
+    "bot_input_tokens": 1627,
+    "bot_output_tokens": 156
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sende olan veriler hâlâ bende eksik",
+       "explanation": "Фраза звучить трохи незграбно: «дані, що є в тебе, у мене досі відсутні». Носій мови сказав би простіше.",
+       "better": "senin verilerin hâlâ eksik"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "El reporte lo entregas a las 9. Resuélvelo como puedas.",
+       "explanation": "В оригіналі B пропонує разом якось розв'язати проблему («якось вирішимо, мабуть»). У перекладі вийшло «розбирайся сам, як знаєш», а це перекладає відповідальність на A і звучить грубо.",
+       "better": "Si tienes que entregar el reporte a las 9, ya lo resolvemos de alguna forma."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "venía vacía a medias, me trabó",
+       "explanation": "Іспанською так не кажуть: природніше «наполовину порожня» і «через це я застряг».",
+       "better": "venía medio vacía, y ahí me atasqué"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bu öğleden sonra",
+       "explanation": "Турецькою про сьогоднішній день природніше сказати «сьогодні після обіду». До того ж «çok iyi olur» повторюється двічі.",
+       "better": "Bugün öğleden sonra"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Esta vez presto atención.",
+       "explanation": "Звучить як калька. Природніше сказати «цього разу буду уважним».",
+       "better": "Esta vez tendré cuidado."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади загалом точні, стилі витримано добре: м'який тон для іспанця і прямий, короткий для турка. Головна вада — у рядку 2: пропозицію «разом якось вирішимо» перекладено як грубе «розбирайся сам». Решта зауважень дрібні й стосуються природності окремих фраз."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6139,
+  "output_tokens": 2097,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

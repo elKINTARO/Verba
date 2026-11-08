@@ -1,0 +1,260 @@
+{
+ "key": "20261008-uk-ar-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "يا رجل، وين اختفيت؟ 😂 وش خطتك للويكند؟ إلا لا تقول لي بتنام طول اليوم مثل كل مرة، وإذا فيه طلعة أبغى أكل محترم مو ساندويتش وخلاص 😂",
+    "source_lang": "ar",
+    "target_lang": "uk",
+    "translation": "Чувак, де ти пропав? 😂 Що в тебе на вихідні? Тільки не кажи, що проспиш цілий день, як щоразу. Якщо кудись підемо, хочу нормальної їжі, а не якийсь бутерброд 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 837,
+    "output_tokens": 91,
+    "elapsed_ms": 1740.2564579970203,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "a",
+    "original": "Ха, я нікуди не пропав, просто робота зжерла мене цілком 😂 А на вихідні в мене є ідея краща за сон: давай махнемо на море! Там і риба свіжа, і шашлик, не якийсь твій бутреброд 😄",
+    "source_lang": "uk",
+    "target_lang": "ar",
+    "translation": "ها، لم أختفِ إلى أي مكان، فقط العمل ابتلعني بالكامل 😂 أما في عطلة نهاية الأسبوع فعندي فكرة أفضل من النوم: هيا نذهب إلى البحر! هناك سمك طازج وشواء، لا مثل ساندويتشك ذاك 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1071,
+    "output_tokens": 123,
+    "elapsed_ms": 1995.204917002411,
+    "bot_input_tokens": 446,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "b",
+    "original": "أوووه بحر وسمك طازج وشواء؟ 😂 الحين تكلمت يا شيخ! بس لا تضحك علي وتجيبني على سمك ناشف وتقول طازج، أبغى هامور ومشاوي تفتح النفس 🔥 متى بنطلع وبأي وقت؟",
+    "source_lang": "ar",
+    "target_lang": "uk",
+    "translation": "О, море, свіжа риба й шашлик? 😂 Нарешті діло кажеш! Тільки не бреши мені: не підсовуй сухе м'ясо й не називай його свіжим. Мені потрібен груперів і шашлик, від якого апетит прокидається 🔥 Коли виїжджаємо і о котрій?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1112,
+    "output_tokens": 116,
+    "elapsed_ms": 2347.305499999493,
+    "bot_input_tokens": 566,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Та ніхто нічого сухого не підсуне, клянусь 😂 Виїжджаємо в суботу рано, десь о 7, шоб не стояти в пробках і встигнути на нормальну рибку. Я вже маю на приміті одне місце, там і мангал є!",
+    "source_lang": "uk",
+    "target_lang": "ar",
+    "translation": "لا تقلق، لن يضع أحد أمامك سمكًا جافًا، أقسم لك 😂 سننطلق صباح السبت باكرًا، في السابعة تقريبًا، كي لا نعلق في الازدحام ونلحق بالسمك الجيد. وقد وضعت عيني على مكان معين، وفيه موقد للشواء أيضًا!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1278,
+    "output_tokens": 133,
+    "elapsed_ms": 2153.747917000146,
+    "bot_input_tokens": 654,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "b",
+    "original": "السابعة الصبح في السبت؟! 😂 يا رجل أنت تبغى تقتلني! بس خلاص، عشان الهامور والمشاوي أضحي وأقوم، بس بشرط ما تتأخر عليّ وتخليني أنتظرك مثل كل مرة 😂 وش اسم المكان؟ وتكفى لا تقول لي نجيب الفحم والسمك من عندنا وأنا اللي أشوي 😂",
+    "source_lang": "ar",
+    "target_lang": "uk",
+    "translation": "О сьомій ранку в суботу?! 😂 Ти хочеш мене вбити! Ну все, заради хамура й шашликів встану. Умова одна: не запізнюйся і не змушуй мене чекати, як щоразу 😂 Як називається те місце? І не кажи, що вугілля та рибу веземо самі, а шашлик смажу я 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1367,
+    "output_tokens": 126,
+    "elapsed_ms": 2234.6525409993774,
+    "bot_input_tokens": 814,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "a",
+    "original": "Ахах, та не запізнюсь, чесне слово 😂 Місце зветься \"Бірюзова затока\", там мангал вже є, а вугілля і м'ясо закупимо по дорозі. Шашлик смажимо по черзі, а не тільки я чи ти, домовились? 😄",
+    "source_lang": "uk",
+    "target_lang": "ar",
+    "translation": "هاها، لن أتأخر، أعدك بذلك 😂 اسم المكان «الخليج الفيروزي»، وفيه منقل شواء جاهز، أما الفحم واللحم فسنشتريهما في الطريق. ونتناوب على الشواء، فلا يكون عليّ وحدي ولا عليك وحدك، اتفقنا؟ 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1543,
+    "output_tokens": 133,
+    "elapsed_ms": 2035.531000001356,
+    "bot_input_tokens": 876,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "اتفقنا يا شيخ 😂 بس أنا أشوي الهامور وأنت الفحم والدخان، أنا أبغى أتعلم على الأكل مو على النفخ في النار 🔥 خلاص السبت السابعة، وإذا تأخرت دقيقة بسرق نص الهامور حقك 😂",
+    "source_lang": "ar",
+    "target_lang": "uk",
+    "translation": "Домовились 😂 Але гамура смажу я, а ти займаєшся вугіллям і димом. Я хочу вчитися на їжі, а не на роздуванні вогню 🔥 Все, субота, сьома. Запізнишся на хвилину — вкраду половину твого гамура 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1489,
+    "output_tokens": 103,
+    "elapsed_ms": 2027.661915999488,
+    "bot_input_tokens": 1110,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Ахах, та по рукам 😂 Вугілля і дим беру на себе, тільки не псуй мені гамура, бо тоді я тебе в море закину 😄 В суботу о сьомій буду під твоїм підїздом, тільки будь готовий!",
+    "source_lang": "uk",
+    "target_lang": "ar",
+    "translation": "ههه، اتفقنا! 😂 الفحم والدخان عليّ، لكن إياك أن تفسد عليّ سمكة الهامور، وإلا رميتك في البحر 😄 سأكون يوم السبت عند السابعة أمام باب بيتك، فكن مستعدًا!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1552,
+    "output_tokens": 107,
+    "elapsed_ms": 2011.9203329995798,
+    "bot_input_tokens": 1081,
+    "bot_output_tokens": 94
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "хочу нормальної їжі, а не якийсь бутерброд",
+       "explanation": "Відмінки не узгоджені: «нормальної їжі» стоїть у родовому відмінку, а «якийсь бутерброд» — у знахідному. Звучить трохи криво.",
+       "better": "хочу нормальної їжі, а не якогось бутерброда"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "لا مثل ساندويتشك ذاك",
+       "explanation": "Конструкція «لا مثل» тут незграбна, арабською так зазвичай не кажуть.",
+       "better": "وليس ساندويتشك المعتاد"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "не підсовуй сухе м'ясо й не називай його свіжим",
+       "explanation": "В оригіналі йдеться про суху рибу, а не про м'ясо. Зміст спотворено.",
+       "better": "не підсовуй суху рибу й не називай її свіжою"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Мені потрібен груперів",
+       "explanation": "«Груперів» — неіснуюча форма, речення граматично зламане. До того ж у наступних репліках та сама риба зветься «хамур» і «гамур».",
+       "better": "Мені потрібен хамур"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Я хочу вчитися на їжі, а не на роздуванні вогню",
+       "explanation": "Дослівна калька з арабської, українською так не кажуть. Мається на увазі «вчитися готувати».",
+       "better": "Я хочу вчитися готувати, а не роздмухувати вогонь"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом передає жартівливий тон і всі домовленості: час, місце, хто що робить. Арабські переклади природні, а різкий стиль у репліках B витримано. Найсерйозніша вада — у третій репліці «суха риба» перетворилася на «сухе м'ясо», а назва риби подана зламаною формою «груперів» і далі по-різному. Трапляються й дрібні кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5438,
+  "output_tokens": 1874,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

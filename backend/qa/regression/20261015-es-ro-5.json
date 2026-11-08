@@ -1,0 +1,291 @@
+{
+ "key": "20261015-es-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "es",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Buenas! Soy el que quedó para la entrevista del jueves, quería confirmar la hora y de paso preguntarte un par de cosillas, ¿tienes un momento? 😅",
+    "source_lang": "es",
+    "target_lang": "ro",
+    "translation": "Salut! Sunt cel care a rămas să vină la interviul de joi, voiam să confirm ora și, în același timp, să te întreb și câteva chestii, ai un moment? 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1143,
+    "output_tokens": 66,
+    "elapsed_ms": 1507.4429999949643,
+    "bot_input_tokens": 326,
+    "bot_output_tokens": 65
+   },
+   {
+    "side": "b",
+    "original": "Salut, salut, da, am un moment, hai că tocmai terminasem o ședință care a durat mai mult decât trebuia, ca de obicei, dar nu contează! Joi, da, cred că ne gândeam la 11, deși, stai, trebuie să mă uit în calendar să nu fie suprapus cu ceva, că am uneori surprize din astea cu echipa de la producție, dar tu spune-mi între timp, ce ai lucrat până acum și cam cât timp, ca să am o idee înainte să ne vedem?",
+    "source_lang": "ro",
+    "target_lang": "es",
+    "translation": "Hola, buenas. Sí, tengo un momento; acabo de terminar una reunión que se ha prolongado más de lo previsto, como de costumbre, pero no tiene importancia. Respecto al jueves, creo que habíamos pensado en las 11:00, aunque debo comprobarlo en mi calendario para asegurarme de que no coincida con otro compromiso, ya que a veces surgen imprevistos con el equipo de producción. Mientras tanto, ¿podrías indicarme en qué has trabajado hasta ahora y durante cuánto tiempo, para hacerme una idea antes de que nos reunamos?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1391,
+    "output_tokens": 214,
+    "elapsed_ms": 2464.594124990981,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "Jaja tranqui, a todos nos pasa lo de las reuniones eternas. Vale, las 11 me van bien, tú me dices cuando lo veas en el calendario.\n\nPues llevo como 4 años en el rollo de marketing digital, los dos últimos de responsable de campañas en una agencia pequeña. Y oye, ya que estamos, ¿me puedes decir más o menos qué rango salarial manejáis para el puesto? Y otra cosa, ¿se puede currar en remoto o es todo presencial?",
+    "source_lang": "es",
+    "target_lang": "ro",
+    "translation": "Haha, stai liniștit, ședințele astea interminabile ni se întâmplă tuturor. Bine, la 11 e perfect, tu zi-mi când te uiți în calendar.\n\nDeci, lucrez de vreo 4 ani în marketing digital, ultimii doi ca responsabil de campanii la o agenție mică. Și, apropo, mi-ai putea spune cam ce interval salarial aveți pentru postul ăsta? Și încă ceva: se poate lucra de la distanță sau e totul la birou?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1648,
+    "output_tokens": 181,
+    "elapsed_ms": 2613.358458998846,
+    "bot_input_tokens": 605,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "Super, 4 ani în marketing digital, din care doi cu campaniile pe cap, e fix genul de parcurs la care mă uitam, deși mă întreb, și asta o să te rog să-mi povestești mai pe larg joi, ce bugete ai gestionat și pe ce canale ai lucrat cel mai mult, că la agenții mici se face de toate, de la Facebook Ads până la rapoarte pentru clienți care nu știu ce vor. Cât despre salariu, cred că ar fi mai corect să intrăm în detalii la interviu, dar ca să nu rămâi în ceață, hibrid avem, adică vreo două-trei zile pe săptămână la birou, restul de acasă, iar eu mă uit acum în calendar și îți confirm 11 imediat.",
+    "source_lang": "ro",
+    "target_lang": "es",
+    "translation": "Perfecto: cuatro años en marketing digital, dos de ellos al frente de las campañas, es exactamente el tipo de trayectoria que buscaba. Le pediré que me cuente con más detalle el jueves qué presupuestos ha gestionado y en qué canales ha trabajado más, ya que en las agencias pequeñas se abarca todo, desde Facebook Ads hasta informes para clientes que no tienen claro lo que quieren. En cuanto al salario, considero más adecuado tratarlo con detalle durante la entrevista, pero, para que no se quede sin información, le indico que trabajamos en modalidad híbrida, es decir, dos o tres días a la semana en la oficina y el resto desde casa. Estoy revisando ahora mi calendario y le confirmo las 11:00 en breve.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2059,
+    "output_tokens": 278,
+    "elapsed_ms": 2706.1892499914393,
+    "bot_input_tokens": 754,
+    "bot_output_tokens": 270
+   },
+   {
+    "side": "a",
+    "original": "Genial, híbrido me mola, gracias por la info 👌 Y lo del sueldo, entiendo que lo veamos el jueves, pero ¿me puedes adelantar aunque sea una horquilla aproximada? Así no vamos a ciegas ninguno de los dos, que si no cuadra mejor saberlo ya y no perdemos el tiempo, ¿te parece?",
+    "source_lang": "es",
+    "target_lang": "ro",
+    "translation": "Super, hibrid îmi place, mersi pentru info 👌 Și cu salariul, înțeleg că discutăm joi, dar poți să-mi dai măcar un interval aproximativ? Așa nu mergem pe orbite niciunul dintre noi, că dacă nu se potrivește, mai bine aflăm acum și nu ne pierdem vremea, ce zici?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2253,
+    "output_tokens": 131,
+    "elapsed_ms": 2061.4360830077203,
+    "bot_input_tokens": 1063,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "Ai dreptate, ai dreptate, nu are rost să ne învârtim degeaba, și apropo, mă bucur că întrebi direct, că unii așteaptă până la sfârșitul interviului și atunci e mai stânjenitor pentru toți. Intervalul pe care îl avem în minte e cam între 6.000 și 8.000 de lei net, depinde de ce aduci tu concret, adică și de bugetele alea de care ziceam, deși, ca să fiu sincer, nu sunt sigur că tot intervalul e bătut în cuie, trebuie să mai verific cu HR-ul. Iar calendarul, uite, mi-a arătat joi la 11 liber, deci te trec acolo, e ok și pentru tine?",
+    "source_lang": "ro",
+    "target_lang": "es",
+    "translation": "Tiene usted razón, no tiene sentido darle vueltas innecesariamente. Además, me alegra que pregunte directamente, ya que algunos candidatos esperan hasta el final de la entrevista y resulta más incómodo para todos. El intervalo que tenemos previsto se sitúa aproximadamente entre 6.000 y 8.000 lei netos, en función de lo que aporte usted concretamente, es decir, también de los presupuestos que mencionábamos; no obstante, para ser sincero, no estoy seguro de que todo el intervalo esté cerrado definitivamente y debo consultarlo todavía con el departamento de Recursos Humanos. En cuanto al calendario, me muestra que el jueves a las 11:00 estoy libre, por lo que lo dejo anotado a esa hora. ¿Le parece bien?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2739,
+    "output_tokens": 287,
+    "elapsed_ms": 2901.668458012864,
+    "bot_input_tokens": 1155,
+    "bot_output_tokens": 256
+   },
+   {
+    "side": "a",
+    "original": "Perfecto, gracias por ser tan claro 🙌 Entonces 6.000-8.000 lei netos más o menos y híbrido, me cuadra. Oye, una cosilla: me tratas de usted y yo con el tú, ¿tutéame tío, que me siento como en el notario jaja! El jueves a las 11 queda guay, ahí estaré. ¡Un abrazo!",
+    "source_lang": "es",
+    "target_lang": "ro",
+    "translation": "Perfect, mersi că ai fost atât de direct 🙌 Deci 6.000-8.000 de lei net, cam așa, și hibrid, mi se potrivește. Apropo, o chestie: tu mă tratezi cu dumneavoastră, iar eu cu tu, hai, spune-mi și tu pe tu, frate, că mă simt ca la notar haha! Joi la 11 e ok, mă găsești acolo. O îmbrățișare!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2641,
+    "output_tokens": 159,
+    "elapsed_ms": 2586.532083005295,
+    "bot_input_tokens": 1482,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "Haha, păi stai așa, că eu credeam că te tratez cu tu, dar poate mi-a scăpat vreo formulare mai oficială pe undeva, că uneori mă ia valul și vorbesc ca în e-mailurile alea către clienți, deci hai, pe tu, sigur, și scuze de notar! Atunci te las pe joi la 11, te trec în calendar acum, și dacă îmi apare vreo surpriză de la producție (sper că nu, dar știi cum e), îți scriu din timp să mutăm cu o oră, două, în rest ne vedem acolo, și adu un exemplu de campanie de-a ta de care ești mândru, că mă interesează cum gândești, nu doar cifrele.",
+    "source_lang": "ro",
+    "target_lang": "es",
+    "translation": "Jaja, un momento, yo creía que te estaba tuteando, pero quizá se me haya escapado alguna fórmula más formal en algún punto, porque a veces me dejo llevar y escribo como en esos correos dirigidos a clientes. Así que, de acuerdo, nos tuteamos, y disculpa lo de la notaría. Entonces te dejo apuntado para el jueves a las 11:00 y te anoto en el calendario ahora mismo. Si surge alguna sorpresa en producción (espero que no, pero ya sabes cómo es), te escribiré con antelación para mover la reunión una o dos horas; de lo contrario, nos vemos allí. Por favor, trae un ejemplo de alguna campaña tuya de la que te sientas orgulloso, pues me interesa conocer cómo piensas, no solo las cifras.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2957,
+    "output_tokens": 289,
+    "elapsed_ms": 2683.344874996692,
+    "bot_input_tokens": 1570,
+    "bot_output_tokens": 254
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Sunt cel care a rămas să vină la interviul de joi",
+       "explanation": "«A rămas să vină» — дослівна калька з іспанського «quedó para»; румун так не скаже, звучить незграбно.",
+       "better": "Sunt cel cu interviul de joi"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ca responsabil de campanii",
+       "explanation": "Калька з іспанської; румунською природніше назвати посаду менеджером кампаній.",
+       "better": "ca manager de campanii"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Le pediré que me cuente con más detalle el jueves qué presupuestos ha gestionado",
+       "explanation": "Попередні повідомлення перекладалися на «ти», а тут раптом на «Ви», хоча автор писав на «ти». Через це кандидат вирішив, що менеджер свідомо тримає дистанцію, а той потім дивувався.",
+       "better": "Te pediré que me cuentes con más detalle el jueves qué presupuestos has gestionado"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Așa nu mergem pe orbite niciunul dintre noi",
+       "explanation": "«Pe orbite» означає «по орбітах»; правильний вислів — «pe orbește» (наосліп). Читач спіткнеться.",
+       "better": "Așa nu mergem pe orbește niciunul dintre noi"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Tiene usted razón, no tiene sentido darle vueltas innecesariamente.",
+       "explanation": "Автор звертався на «ти», а переклад продовжує вживати «Ви». Саме це кандидат прямо закинув у наступному повідомленні.",
+       "better": "Tienes razón, no tiene sentido darle vueltas innecesariamente."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "En cuanto al calendario, me muestra que el jueves a las 11:00 estoy libre",
+       "explanation": "Конструкція «calendario me muestra» звучить незграбно.",
+       "better": "Según el calendario, el jueves a las 11:00 estoy libre"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "O îmbrățișare!",
+       "explanation": "Дослівна калька іспанського «un abrazo». Румунською так у розмові з менеджером не прощаються, тому звучить дивно.",
+       "better": "Numai bine!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tu mă tratezi cu dumneavoastră, iar eu cu tu",
+       "explanation": "Калька з іспанської; румун сказав би «îmi spui dumneavoastră».",
+       "better": "tu îmi spui dumneavoastră, iar eu îți spun tu"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "disculpa lo de la notaría",
+       "explanation": "Кандидат порівнював себе з візитом до нотаріуса, тож природніше «lo del notario».",
+       "better": "perdona lo del notario"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст: цифри, час і формат роботи збережено, а діловий і розмовний стилі витримано. Головна вада — непослідовний перехід з «ти» на «Ви» в іспанських перекладах, який спричинив непорозуміння між співрозмовниками. У румунських перекладах трапляються кальки та помилка в ідіомі («pe orbite»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6598,
+  "output_tokens": 2759,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,283 @@
+{
+ "key": "20261015-de-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Heyy, was machst du am Wochenende? Ich hab grad Bock aufs Meer zu fahrn, das Wetetr soll mega wrden 🌊",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Heyy, hafta sonu ne yapıyorsun? Denize gitmeye canım çok istiyor, hava da süper olacakmış 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1105,
+    "output_tokens": 54,
+    "elapsed_ms": 1791.6569169901777,
+    "bot_input_tokens": 387,
+    "bot_output_tokens": 58
+   },
+   {
+    "side": "b",
+    "original": "Ula deniz mi dedin, hemen da kafayı bozdun yine 😄 Ben de seni sandım ki evde yatacan. Hele bi dur, orda yemek işi nası olacak? Yoksa yine çıplak güneşin altında kuru simitle mi geçineceyük? 🥯",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Alter, Meer hast du gesagt? Sofort drehst du wieder durch 😄 Ich dachte, du bleibst zu Hause im Bett. Warte mal, wie läuft das da mit dem Essen? Oder schlagen wir uns wieder in der prallen Sonne mit trockenen Simit durch? 🥯",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1304,
+    "output_tokens": 116,
+    "elapsed_ms": 2040.5407910002396,
+    "bot_input_tokens": 355,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Haha nein diesmal kein trockenes Simit, versprochen! Wir holen uns da frischen Fisch am Hafen un dann liegen wir einfach nur rum 😄 Komm schon, du bist doch auch scho ganz heiß aufs Wasser!",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Haha yok yaa, bu sefer kuru simit yok, söz! Orada limandan taze balık alırız, sonra da öylece yatarız 😄 Hadi ama, senin de içinin suya gitmek için içi içine sığmıyor zaten!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1456,
+    "output_tokens": 90,
+    "elapsed_ms": 3992.6282499945955,
+    "bot_input_tokens": 561,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "b",
+    "original": "Ula taze balık dedin ha, o zaman kulağım sende 😄 Ama hele bi söyle, ızgara mı olacak, yoksa yine \"balık aldık\" deyip cips mi yiyeceyük? Hamsi varsa tamam, ben de gelirim valla, ekmeğ arasına da bi limon sıkarız 🐟",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Frischer Fisch, hast du gesagt. Dann hör ich zu 😄 Sag an: Gibt's Gegrilltes, oder heißt es wieder \"wir haben Fisch gekauft\" und wir essen Chips? Wenn es Sardellen gibt, passt es, dann komm ich mit. Zwischen das Brot kommt Zitrone drauf 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 133,
+    "elapsed_ms": 1923.4256670024479,
+    "bot_input_tokens": 552,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "Sardellen gibts bestimt, das is doch Hafenstadt, da brtzeln die dir direkt aufm Grill 😄 Und Zitrone drauf, ich schwör. Dann ist es also abgemacht, du kommst mit? 🐟",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Hamsi kesin vardır, ne de olsa liman şehri, direkt ızgarada cızır cızır pişiriyorlar 😄 Üstüne de limon, yemin ederim. Yani anlaştık, geliyorsun değil mi? 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1763,
+    "output_tokens": 92,
+    "elapsed_ms": 1898.7654999946244,
+    "bot_input_tokens": 788,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "b",
+    "original": "Ula tamam be, ikna ettin beni, hamsi ızgara deyince daha n'apayım 😄 Geliyom valla! Ama bak, balık yerine \"bitmiş abi\" falan dersen küserim haa, ona göre 🐟🌊",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Alter, na gut, du hast mich überzeugt. Bei gegrillten Sardellen gibt's nichts mehr zu überlegen 😄 Ich komme! Aber hör zu: Kommst du mir statt mit Fisch mit \"ist aus, Bruder\" an, bin ich sauer. Merk dir das 🐟🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1971,
+    "output_tokens": 119,
+    "elapsed_ms": 1793.0339589947835,
+    "bot_input_tokens": 767,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "a",
+    "original": "Haha deal, wenn die aus sind, dann zahl ich dir persönlich ne Portion extra, großes Ehrenwort 😄 Dann fahrn wir Samstag früh los, ok? So gegen acht, damit wir nicht im Stau hägen 🌊",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Haha tamam, anlaştık, bittiyse sana şahsen bir porsiyon fazladan ısmarlarım, büyük söz 😄 O zaman cumartesi sabah erkenden çıkalım, tamam mı? Sekiz gibi, trafiğe takılmayalım diye 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1937,
+    "output_tokens": 108,
+    "elapsed_ms": 1962.7367920038523,
+    "bot_input_tokens": 997,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Tamam da sekiz biraz erkenmiş be, ben hafta sonu uykuyla evlenmişem 😄 Ama hamsi için kalkarım valla, yeter ki yolda bi simitçi görürsem çay simit çalarız, balığa da yer bırakırız. Cumartesi sekizde kapıdayım, geç kalırsan hamsiyi senden çıkarırım ha 🐟",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Acht ist zu früh. Am Wochenende bin ich mit dem Schlaf verheiratet 😄 Für Sardellen stehe ich trotzdem auf. Sehe ich unterwegs einen Simit-Verkäufer, holen wir Tee und Simit. Für den Fisch bleibt Platz. Samstag um acht stehe ich vor der Tür. Kommst du zu spät, ziehe ich dir die Sardellen vom Teller ab 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2063,
+    "output_tokens": 166,
+    "elapsed_ms": 2796.5405410068342,
+    "bot_input_tokens": 966,
+    "bot_output_tokens": 148
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Denize gitmeye canım çok istiyor",
+       "explanation": "Турецькою кажуть «canım denize gitmek istiyor»; форма з «gitmeye» звучить трохи незграбно.",
+       "better": "Canım denize gitmek istiyor"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Denize gitmeye canım çok istiyor",
+       "explanation": "Пропущено «grad» («саме зараз»), тобто відтінок раптового бажання.",
+       "better": "Şu an canım denize gitmek istiyor"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mit trockenen Simit",
+       "explanation": "Граматична помилка у відмінку: після «mit» тут потрібно «trockenem Simit».",
+       "better": "mit trockenem Simit"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "senin de içinin suya gitmek için içi içine sığmıyor zaten",
+       "explanation": "Речення зламане: слово «iç» повторено двічі, тож граматично воно не тримається купи.",
+       "better": "senin de suya girmek için için içine sığmıyor zaten"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Zwischen das Brot kommt Zitrone drauf",
+       "explanation": "Фраза суперечлива («між хлібом» і водночас «зверху») і звучить безглуздо; в оригіналі йдеться про те, щоб вичавити лимон у хліб із рибою.",
+       "better": "Ins Fischbrot drücken wir noch Zitrone"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "büyük söz",
+       "explanation": "Це дослівна калька з «großes Ehrenwort»; природніше було б «söz veriyorum» або «namusum üstüne».",
+       "better": "söz veriyorum"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bittiyse",
+       "explanation": "Мова про майбутню ситуацію, тож доречніше «biterse».",
+       "better": "biterse"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "ziehe ich dir die Sardellen vom Teller ab",
+       "explanation": "В оригіналі сенс «за хамсу заплатиш ти» («hamsiyi senden çıkarırım»), а переклад каже, що в нього заберуть рибу з тарілки, до того ж зворот звучить незграбно.",
+       "better": "zahlst du die Sardellen"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом добре передає жартівливий тон і зміст: хамсу коректно перекладено як Sardellen, а стилі «casual» і «blunt» витримано. Проте трапляються незграбні або зламані фрази («içinin… içi içine», «Zwischen das Brot… drauf») та зсув змісту в останній погрозі про хамсу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5357,
+  "output_tokens": 2319,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

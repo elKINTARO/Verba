@@ -1,0 +1,297 @@
+{
+ "key": "20261015-it-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao! Senti, mi servono i tuoi numeri per il report, che lo devo consegnare domani alle 9 e sono già nella merda 😅 Riesci a mandarmeli oggi? Anche grezzi vanno bene, poi ci penso io a sistemarli.",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hoi! Luister, ik heb je cijfers nodig voor het rapport, want ik moet het morgen om 9 uur inleveren en ik zit al flink in de problemen 😅 Kun je ze me vandaag nog sturen? Ruwe cijfers zijn ook prima, dan zorg ik zelf wel voor de opmaak.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 998,
+    "output_tokens": 120,
+    "elapsed_ms": 1764.5255829993403,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "b",
+    "original": "hoi sorry ik weet dat het laat is maar ik ben er nog niet mee klaar, de export uit het systeem liep gisteren vast en ik moest alles opnieuw draaien dus ik loop echt een dag achter\n\nkan ik ze morgen voor 9 uur sturen ipv vandaag? dan zijn ze ook gecheckt en niet half af, ruwe cijfers van nu zitten nog vol gaten denk ik",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buongiorno, mi scuso: so che è tardi, ma non ho ancora terminato. L'esportazione dal sistema si è bloccata ieri e ho dovuto rieseguire tutto, quindi ho accumulato un giorno di ritardo.\n\nPosso inviarti i dati domani entro le 9 anziché oggi? In questo modo saranno anche verificati e non incompleti: i dati grezzi di adesso, a mio avviso, presentano ancora molte lacune.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1389,
+    "output_tokens": 166,
+    "elapsed_ms": 2076.6504169878317,
+    "bot_input_tokens": 426,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "a",
+    "original": "Eh no domani alle 9 è troppo tardi bro, il report lo devo consegnare proprio a quell'ora 😅 Mi servono per forza oggi, anche con le lacune, tanto segno io cosa manca e lo sistemo. Dai, riesci a mandarmi quello che hai entro stasera? Pure un excel buttato lì, non mi importa 🙏",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Eh nee, morgen om 9 uur is te laat, bro, het rapport moet precies dan af 😅 Ik heb ze echt vandaag nodig, ook met gaten, ik markeer zelf wel wat er ontbreekt en werk dat bij. Kom op, kun je me sturen wat je hebt voor vanavond? Zelfs een of ander slordig Excelletje is prima, maakt me niet uit 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1482,
+    "output_tokens": 149,
+    "elapsed_ms": 2822.084665996954,
+    "bot_input_tokens": 606,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "ok dat snap ik, als je ze om 9 uur moet inleveren dan schuift het niet \n\nik stuur je vanavond wat ik heb, met gaten en al, en ik zet erbij welke stukken nog niet kloppen zodat je weet wat je kunt gebruiken\n\nkan ik de rest dan morgenochtend vroeg nasturen, zeg voor 8 uur? dan kun je het nog bijwerken voor je inlevert",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Capisco la situazione: se la consegna è prevista per le 9, non è possibile spostarla.\n\nQuesta sera ti invierò i dati di cui dispongo, comprese le lacune, e indicherò quali parti non sono ancora corrette, così saprai quali puoi utilizzare.\n\nPotrei poi inviarti il resto domani mattina presto, diciamo entro le 8? In questo modo avresti ancora il tempo di aggiornare il report prima della consegna.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1854,
+    "output_tokens": 161,
+    "elapsed_ms": 2575.50849999825,
+    "bot_input_tokens": 727,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie mille, mi salvi la vita 🙏 Stasera mandami pure quello che hai con le parti sballate segnate, poi domani entro le 8 il resto va benissimo, ce la faccio ad aggiornare. Dimmi solo più o meno che ora stasera così mi organizzo, che non voglio stare lì a fissare il telefono 😂",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Perfect, hartstikke bedankt, je redt mijn leven 🙏 Stuur me vanavond maar gewoon wat je hebt, met de onjuiste stukken gemarkeerd, en morgen voor 8 uur de rest is helemaal prima, dan lukt het me wel om het bij te werken. Zeg me alleen ongeveer hoe laat het vanavond wordt, dan kan ik me organiseren, want ik wil niet de hele tijd naar mijn telefoon zitten staren 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1948,
+    "output_tokens": 178,
+    "elapsed_ms": 2430.4344589909306,
+    "bot_input_tokens": 897,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "zeg rond 8 uur vanavond, uiterlijk half 9\n\nals het eerder lukt app ik je meteen en morgen dus voor 8 uur de rest, dan heb je nog een uur om het erin te zetten",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Direi intorno alle 20 questa sera, al più tardi alle 20:30.\n\nSe riuscirò a farlo prima, ti scriverò subito su WhatsApp. Domani invierò quindi il resto entro le 8, così avrai ancora un'ora per inserirlo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2244,
+    "output_tokens": 97,
+    "elapsed_ms": 2049.0780840045772,
+    "bot_input_tokens": 1060,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "a",
+    "original": "Top, allora ti aspetto per le 20, 20:30 al massimo. Grazie davvero, sei un grande 🙏 A domani per il resto entro le 8, ci sentiamo!",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Top, dan wacht ik op je tot 8 uur, half 9 op z'n laatst. Echt bedankt, je bent een topper 🙏 Tot morgen voor de rest, voor 8 uur, we spreken elkaar!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2034,
+    "output_tokens": 82,
+    "elapsed_ms": 1432.2534159873612,
+    "bot_input_tokens": 1124,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "top, dan doen we dat, sorry nog voor de rommel en bedankt voor het meedenken\n\ntot vanavond dan",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Perfetto, allora procediamo così. Mi scuso ancora per il disordine e ti ringrazio per la collaborazione.\n\nA questa sera.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2043,
+    "output_tokens": 53,
+    "elapsed_ms": 1351.3154160027625,
+    "bot_input_tokens": 1219,
+    "bot_output_tokens": 48
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "ik zit al flink in de problemen",
+       "explanation": "В оригіналі грубий сленг («nella merda»), а переклад його пом'якшив до нейтрального «у проблемах». Для стилю «auto» це втрата тону.",
+       "better": "ik zit al flink in de shit"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "dan zorg ik zelf wel voor de opmaak",
+       "explanation": "«Sistemarli» означає «приведу їх до ладу» загалом, а не лише оформлення.",
+       "better": "dan fix ik ze zelf wel"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "het rapport moet precies dan af",
+       "explanation": "«Af» означає «готовий», а в оригіналі йдеться саме про здачу звіту о цій годині.",
+       "better": "ik moet het rapport precies dan inleveren"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "kun je me sturen wat je hebt voor vanavond?",
+       "explanation": "«Voor vanavond» можна зрозуміти як «на вечір», а не «до вечора».",
+       "better": "kun je me vanavond sturen wat je hebt?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "comprese le lacune",
+       "explanation": "«Включно з прогалинами» звучить дещо неприродно. Краще сказати, що дані будуть неповні.",
+       "better": "anche se ancora incompleti"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "en morgen voor 8 uur de rest is helemaal prima",
+       "explanation": "Незграбний порядок слів у нідерландській, речення звучить ламано.",
+       "better": "en de rest morgen voor 8 uur is helemaal prima"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "met de onjuiste stukken gemarkeerd",
+       "explanation": "Розмовне «sballate» передано книжним «onjuiste», через що сленговий тон загубився.",
+       "better": "met de stukken die niet kloppen gemarkeerd"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "dan wacht ik op je tot 8 uur",
+       "explanation": "«Tot 8 uur» означає «чекатиму до восьмої», а в оригіналі сказано «чекаю близько восьмої». Сенс домовленості спотворено.",
+       "better": "dan verwacht ik ze rond 8 uur"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "we spreken elkaar!",
+       "explanation": "Дослівна калька. Нідерландці в розмовному прощанні частіше кажуть коротко.",
+       "better": "spreek je!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mi scuso ancora per il disordine",
+       "explanation": "«Il disordine» звучить як фізичний безлад. Тут ідеться про неохайні, неповні дані.",
+       "better": "Mi scuso ancora per il materiale non ancora in ordine"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, години й домовленості передано правильно, а діловий стиль для B витримано добре. Слабкі місця — пом'якшення сленгу A нідерландською та кілька незграбних конструкцій. Найсерйозніша помилка — «tot 8 uur» у рядку 7, що змінює зміст домовленості."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5379,
+  "output_tokens": 2275,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

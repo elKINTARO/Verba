@@ -1,0 +1,304 @@
+{
+ "key": "20261015-de-uk-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey! 🌊☀️ Was machst du am Wochenende? Ich hab da eine geniale Idee: Lass uns ans Meer fahren! 🏖️😎 Sonne, Strand, Eis 🍦 und du als mein Beifahrer 🚗💨 Na, bist du dabei?! 🙌",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Привіт! 🌊☀️ Які в тебе плани на вихідні? Є ідея: їдемо на море! 🏖️😎 Сонце, пляж, морозиво 🍦, а ти — мій штурман на пасажирському сидінні 🚗💨 Їдеш зі мною! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1113,
+    "output_tokens": 108,
+    "elapsed_ms": 2309.671042006812,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Ой, привіт! 😄 Штурман на пасажирському, кажеш? То я ще й дорогу мушу показувати, а ти будеш тільки кермом крутити? Файно придумала! 😅 Але морозиво — то не їжа, то так, закуска. А що ще в програмі? Коли я їду, мені треба конкретно: шо будемо їсти на обід? 🍤",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Oh, hallo! Beifahrer, sagst du? Dann muss ich also auch noch den Weg weisen, und du drehst nur am Lenkrad? Das hast du dir ja fein ausgedacht! Aber Eis ist kein Essen, sondern nur eine Kleinigkeit zwischendurch. Was steht denn sonst noch auf dem Programm? Wenn ich unterwegs bin, brauche ich es konkret: Was essen wir zu Mittag?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1264,
+    "output_tokens": 167,
+    "elapsed_ms": 2106.9294580083806,
+    "bot_input_tokens": 435,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Haha, ich als Fahrer und du als Navi, das nenne ich Teamwork! 😂🚗 Und du darfst dafür die Musik aussuchen! 🎶😜\n\nZum Mittag: frischer Fisch direkt am Hafen! 🐟🍤 Fischbrötchen, Pommes 🍟 und danach erst das Eis, versprochen! 🍦😋 Na, überzeugt? 🌊🙌",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Ха-ха, я за кермом, ти штурманом — це командна робота! 😂🚗 Музику добираєш ти. 🎶😜\n\nНа обід: свіжа риба прямо в порту! 🐟🍤 Булка з рибою, картопля фрі 🍟, а морозиво потім. Обіцяю. 🍦😋 Переконала? 🌊🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1595,
+    "output_tokens": 130,
+    "elapsed_ms": 2345.0688750017434,
+    "bot_input_tokens": 615,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "b",
+    "original": "Ну, риба в порту — то вже розмова! 😄 Але булка з рибою і фрі — то ще не обід, то перекус, ґаздине моя! 😅 Я хочу, щоби риба була свіжа, з грилю, а не з фритюра. Як знайдеш таке місце, то я з тобою, ще й музику файну доберу! 🎶🐟",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Nun, frischer Fisch im Hafen, darüber lässt sich reden. Allerdings ist ein Fischbrötchen mit Pommes noch kein Mittagessen, sondern lediglich ein Imbiss, meine Liebe. Ich möchte, dass der Fisch frisch vom Grill kommt und nicht aus der Fritteuse. Wenn du ein solches Lokal findest, bin ich dabei und suche auch gerne die passende Musik aus.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1732,
+    "output_tokens": 165,
+    "elapsed_ms": 2307.8886669973144,
+    "bot_input_tokens": 699,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "a",
+    "original": "Ha, \"meine Liebe\"? 😂 Ich bin ein Mann, mein Lieber, aber ich verzeihe dir! 😜\n\nDeal! 🤝🔥 Ich such uns ein Lokal mit Fisch frisch vom Grill 🐟🔥🍋, direkt mit Meerblick! 🌊😍 Dann bist du also dabei?! 🙌🚗💨 Samstag früh los? ☀️🏖️",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Ха, «ґаздине моя»? 😂 Я чоловік, а не ґаздиня. Але вибачаю! 😜\n\nДомовились! 🤝🔥 Я знайду нам заклад із рибою просто з грилю 🐟🔥🍋 і з видом на море! 🌊😍 Значить, ти їдеш! 🙌🚗💨 Виїжджаємо в суботу зранку. ☀️🏖️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2030,
+    "output_tokens": 151,
+    "elapsed_ms": 2373.6626250029076,
+    "bot_input_tokens": 934,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "b",
+    "original": "Ой, перепрошую! 😅 Я думала, ти ґаздиня, а ти ґазда! Файно, що вибачаєш 😜\n\nНу то домовились: риба з грилю, вид на море, а я музику добираю! 🎶🐟 Тільки щоб лимон був свіжий, не з пакетика, я перевірю! 😄 В суботу зранку я готова, лиш скажи, о котрій заїдеш. 🚗☀️",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Oh, ich bitte um Entschuldigung! 😅 Ich dachte, du seist die Gastgeberin, dabei bist du der Gastgeber! Schön, dass du mir verzeihst. 😜\n\nDann sind wir uns also einig: Fisch frisch vom Grill, Meerblick, und ich übernehme die Musik! 🎶🐟 Allerdings sollte die Zitrone frisch sein und nicht aus dem Tütchen. Ich werde das überprüfen! 😄 Am Samstagmorgen bin ich bereit. Teile mir bitte nur mit, um wie viel Uhr du mich abholst. 🚗☀️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2224,
+    "output_tokens": 231,
+    "elapsed_ms": 2416.2910000013653,
+    "bot_input_tokens": 977,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, abgemacht! 🎉🙌 Frische Zitrone, versprochen, ich kontrolliere sie persönlich! 🍋😂 \n\nIch hol dich Samstag um 8 Uhr ab! ⏰🚗 Dann sind wir mittags am Meer 🌊😎 Und nicht vergessen: Playlist fertig machen, Chef-DJ! 🎶😜 Freu mich riesig! 🏖️🔥",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Домовились! 🎉🙌 Лимон буде свіжий, сам перевірю! 🍋😂\n\nЗаберу тебе в суботу о 8:00! ⏰🚗 До обіду будемо на морі 🌊😎 Плейліст зроби заздалегідь, головна діджейко! 🎶😜 Дуже чекаю! 🏖️🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2270,
+    "output_tokens": 128,
+    "elapsed_ms": 9113.39795900858,
+    "bot_input_tokens": 1323,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "Ґаздо, о восьмій так о восьмій! 😄 Буду готова, тільки не спізнюйся, бо я голодна прокидаюся! 🐟 Плейліст зроблю такий, що навіть чайки танцюватимуть 🎶😜 До суботи!",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Lieber Gastgeber, um acht Uhr, so soll es sein! 😄 Ich werde bereit sein. Bitte komm nur pünktlich, denn ich wache hungrig auf! 🐟 Die Playlist wird so gut, dass sogar die Möwen tanzen werden. 🎶😜 Bis Samstag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2307,
+    "output_tokens": 119,
+    "elapsed_ms": 2275.362749991473,
+    "bot_input_tokens": 1262,
+    "bot_output_tokens": 102
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "а ти — мій штурман на пасажирському сидінні",
+       "explanation": "В оригіналі «Beifahrer» означає просто пасажира поруч із водієм, а «штурман» перекладач додав від себе. Через це співрозмовниця вирішила, що їй доведеться показувати дорогу.",
+       "better": "а ти — мій пасажир поруч"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "штурман",
+       "explanation": "Співрозмовниця відповідає жартом саме про обов'язок прокладати маршрут. Цього обов'язку в оригіналі не було.",
+       "better": "пасажир"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Їдеш зі мною!",
+       "explanation": "Оригінал ставить запитання («Ну що, ти зі мною?!»), а переклад робить із нього твердження.",
+       "better": "Ну що, їдеш зі мною?! 🙌"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Oh, hallo! Beifahrer, sagst du?",
+       "explanation": "Вигуки й розмовні звороти звучать радше невимушено, ніж у діловому стилі.",
+       "better": "Hallo! Ich soll also Beifahrerin und Navigatorin sein?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "brauche ich es konkret",
+       "explanation": "Так німці не кажуть, конструкція незграбна.",
+       "better": "möchte ich es genau wissen"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Переконала?",
+       "explanation": "Відправник — чоловік, а форма жіночого роду звучить так, ніби пише жінка. Співрозмовниця й надалі звертається до нього як до жінки («ґаздине моя»).",
+       "better": "Ну що, переконана?"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Переконала?",
+       "explanation": "Жіноча форма підтвердила хибне уявлення співрозмовниці про стать відправника. Через це вона назвала його «ґаздиня», і він мусив її виправляти.",
+       "better": "Переконав?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Я чоловік, а не ґаздиня. Але вибачаю!",
+       "explanation": "Загублено жартівливе звертання «mein Lieber» («мій любий»), яким відправник відповідає на «meine Liebe».",
+       "better": "Я чоловік, мій любий, але вибачаю!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Виїжджаємо в суботу зранку.",
+       "explanation": "В оригіналі це питання-пропозиція («У суботу зранку виїжджаємо?»), а переклад подає його як вирішений факт.",
+       "better": "У суботу зранку виїжджаємо?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "du seist die Gastgeberin, dabei bist du der Gastgeber",
+       "explanation": "Регіональні «ґаздиня/ґазда» означають господиню й господаря, а «Gastgeber» — це той, хто приймає гостей. Жарт про стать через це стає незрозумілим.",
+       "better": "du seist die Hausherrin, dabei bist du der Hausherr"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Lieber Gastgeber",
+       "explanation": "«Ґаздо» — жартівливе діалектне «господарю», а «Lieber Gastgeber» звучить як офіційне звертання до організатора прийому.",
+       "better": "Lieber Hausherr"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом передає зміст, емодзі й жарти, а діловий стиль у німецьких повідомленнях витримано досить вдало. Найсерйозніші помилки: доданий «штурман», жіноча форма «Переконала?» щодо чоловіка, яка підживила плутанину зі статтю, та переклад діалектних «ґазда/ґаздиня» як «Gastgeber». Через це частина гумору губиться або спотворюється."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5842,
+  "output_tokens": 3906,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

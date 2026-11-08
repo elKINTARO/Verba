@@ -1,0 +1,276 @@
+{
+ "key": "20261002-ar-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ar",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Siema sąsiad, widzę że napisałeś do administracji, że hałasowałem w sobotę 😅 ogarnij się trochę, były urodziny, raz na rok się zdarza. A sam to ostatnio w tygodniu o 23 wiercisz w ścianie i jakoś nikt nie robi z tego afery, no weź.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أهلاً يا جار، شفت إنك كتبت للإدارة إني كنت مسوي ضجة يوم السبت 😅 هدّي شوي، كانت عيد ميلاد، بتصير مرة في السنة بس. وإنت بنفسك قبل كم يوم في نص الأسبوع كنت تحفر بالحيط الساعة ١١ بالليل، وما حد سوّاها قضية، يا رجل خليك معقول شوي.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 593,
+    "output_tokens": 163,
+    "elapsed_ms": 3153.460542031098,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "a",
+    "original": "أهلا يا جار، والله ما كان قصدي أزعلك ولا أسوي مشكله بينا 🙏 بس السبت الصوت كان واصل لغرفة النوم عندي وماقدرت انام، عشان كذا كتبت للادارة. وبالنسبه للحفر، معك حق وانا اعتذر منك، كان لازم اسال قبل، وما راح يتكرر. بس ممكن نتفق ان بعد العاشره يكون الهدوء من الطرفين؟",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Cześć sąsiedzie, naprawdę nie chciałem Cię zdenerwować ani robić problemów między nami 🙏 Ale w sobotę dźwięk dochodził aż do mojej sypialni i nie mogłem zasnąć, dlatego napisałem do administracji. A co do wiercenia – masz rację, przepraszam, powinienem był wcześniej zapytać, więcej się to nie powtórzy. Może umówimy się, że po dwudziestej drugiej zachowujemy ciszę z obu stron?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1088,
+    "output_tokens": 186,
+    "elapsed_ms": 3155.219624983147,
+    "bot_input_tokens": 538,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "b",
+    "original": "No spoko, doceniam że przyznałeś się z tym wierceniem, to szanuję 👍 Ale ten bit z 22 to ok, tylko wiesz, jak raz na jakiś czas wpadnie impreza to dasz luz, nie? Ja Cię uprzedzę wcześniej, żebyś nie był zaskoczony, git?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "طيب تمام، أقدّرلك إنك اعترفت بموضوع الحفر، هذا يدل على احترام 👍 بس اتفاقية العاشرة ماشية، بس تعرف، إذا صار في مرة كل فترة سهرة أو حفلة، تعطيني شوي مرونة صح؟ أنا بخبرك قبلها عشان ما تنصدم، تمام؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 954,
+    "output_tokens": 143,
+    "elapsed_ms": 2673.049125005491,
+    "bot_input_tokens": 624,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "تمام يا جار، اتفقنا 👍 اذا خبرتني قبلها بيوم او يومين مافي اي مشكله، وانا بعد بتحمل شوي. بس نخليها مره كل فتره مو كل اسبوع، وحتى وقت السهره يخف الصوت بعد الساعه ١٢ عشان اقدر انام. وانا بسحب شكوى الاداره، ابي بينا الاحترام 🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Spoko sąsiedzie, zgoda 👍 Jak dasz mi znać dzień lub dwa wcześniej, to nie ma żadnego problemu, ja też trochę odpuszczę. Tylko żeby to było raz na jakiś czas, a nie co tydzień, i nawet jak jest impreza, to po dwunastej trochę ściszcie, żebym mógł się wyspać. A skargę do administracji wycofuję, zależy mi na tym, żebyśmy się szanowali 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1373,
+    "output_tokens": 178,
+    "elapsed_ms": 3319.5574160199612,
+    "bot_input_tokens": 859,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "b",
+    "original": "Elegancko, dzięki że wycofujesz tę skargę, doceniam 🤝 Jasne, po 24 ściszymy i dam Ci cynk wcześniej, bez spiny. A jakbyś kiedyś potrzebował coś wywiercić, to daj znać, pożyczę Ci nawet wiertarkę, żeby nie było 😄",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "ممتاز، شكرًا إنك سحبت الشكوى، يعطيك العافية 🤝 أكيد، بعد الساعة ١٢ بنخفف الصوت وبخبرك قبلها، بدون أي توتر. وإذا احتجت يومًا تحفر شي، قول لي، حتى بسلفك الدريل عشان ما تصير مشكلة 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1238,
+    "output_tokens": 137,
+    "elapsed_ms": 2529.546167002991,
+    "bot_input_tokens": 925,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "تسلم يا جار، والله انك ذوق 😄 اتفقنا اذن، بعد العاشره هدوء، واذا فيه سهره تخبرني قبلها وبعد ١٢ يخف الصوت. وبقولك اذا احتجت شي انا بعد حاضر 🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dzięki, sąsiedzie, naprawdę fajny jesteś 😄 To ustalone: po dwudziestej ciszej, a jak będzie jakaś impreza, dasz mi znać wcześniej, a po dwunastej przyciszamy. I powiem Ci, że gdybyś czegoś potrzebował, to ja też jestem do dyspozycji 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1592,
+    "output_tokens": 133,
+    "elapsed_ms": 2460.0030420115218,
+    "bot_input_tokens": 1154,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Git, to mamy deal 🤝 Jak coś, to pisz śmiało, w drugą stronę tak samo. Miłego wieczoru i do usłyszenia, ale na spokojnie 😄",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "تمام، صار عندنا اتفاق 🤝 أي شي لا تتردد تكتب لي، ونفس الشي من طرفي. مساك الله بالخير ونتسامع، بس بهدوء 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1301,
+    "output_tokens": 78,
+    "elapsed_ms": 1843.8359159626998,
+    "bot_input_tokens": 1184,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "a",
+    "original": "مساك الله بالخير يا جار، تسلم والله 😄 وانا بعد اذا صار شي بكتبلك على طول، وبهدوء 🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Miłego wieczoru, sąsiedzie, naprawdę dziękuję 😄 I ja, jeśli coś będzie, od razu Ci napiszę, bez problemów 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1147,
+    "output_tokens": 56,
+    "elapsed_ms": 1303.4327910281718,
+    "bot_input_tokens": 1339,
+    "bot_output_tokens": 63
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "كانت عيد ميلاد",
+       "explanation": "Слово «عيد» чоловічого роду, тому дієслово має бути в чоловічому роді. Арабський читач помітить граматичну помилку.",
+       "better": "كان عيد ميلاد"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dźwięk dochodził aż do mojej sypialni",
+       "explanation": "«Dźwięk» звучить технічно. Поляк про шум від сусідів сказав би інакше.",
+       "better": "było słychać wszystko aż w mojej sypialni"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "هذا يدل على احترام",
+       "explanation": "В оригіналі «to szanuję» означає «я це поважаю». У перекладі вийшло «це свідчить про повагу», тобто зник особистий відтінок.",
+       "better": "وهذا أحترمه فيك"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "to po dwunastej trochę ściszcie",
+       "explanation": "Для м'якого стилю наказовий спосіб звучить різкувато. Краще подати це як прохання.",
+       "better": "to po dwunastej moglibyście trochę ściszyć"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "po dwudziestej ciszej",
+       "explanation": "Відправник мав на увазі тишу після 22:00, а в перекладі вийшло після 20:00. Це спотворює саму суть домовленості.",
+       "better": "po dwudziestej drugiej cisza"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "a po dwunastej przyciszamy",
+       "explanation": "В оригіналі йдеться про те, що гучність має знизити сусід після своєї вечірки. Форма «przyciszamy» («ми притишуємо») це затуманює.",
+       "better": "a po dwunastej przyciszycie"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "bez problemów",
+       "explanation": "В оригіналі «وبهدوء» означає «спокійно». Це жартівливий відгук на «na spokojnie» співрозмовника, і в перекладі він загубився.",
+       "better": "na spokojnie"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом природні: польський сленг влучно переданий розмовним арабським діалектом, а м'який тон відправника A здебільшого збережений. Найсерйозніша помилка в рядку 6: час тиші змінено з 22:00 на 20:00, що спотворює домовленість. Решта зауважень дрібні: окремі граматичні та стилістичні неточності."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5374,
+  "output_tokens": 2283,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

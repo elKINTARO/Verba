@@ -1,0 +1,305 @@
+{
+ "key": "20261009-en-uk-2",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "привіт по виїзду то коли плануєш звільнити квартиру і давай одразу по депозиту домовимось я в картині бачу пляму на килимі тому частину втримаю на чистку",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Hi, regarding your move-out, when are you planning to vacate the apartment? Could we also agree on the deposit right away? I can see a stain on the carpet in the photo, so I'll need to keep part of it back for cleaning.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1139,
+    "output_tokens": 76,
+    "elapsed_ms": 1527.597833002801,
+    "bot_input_tokens": 355,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "a",
+    "original": "Hi! So I was thinking of moving out on the 30th of this month, which works out nicely because my lease runs through then anyway and my brother has offered to bring his van that weekend, but about the carpet, I honestly think that stain was already there when I moved in, or at least a faint version of it was, near the window I think, and I'd really like to get the full deposit back, so could you maybe send me the photo you're looking at, and I can dig up my move-in pictures too?",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Привіт! Я думав виїхати 30-го цього місяця, воно й зручно, бо оренда в мене якраз до того числа, та й брат пропонував привезти свій фургон на тих вихідних. А щодо килима: чесно кажучи, мені здається, що ця пляма там уже була, коли я заселявся, ну або принаймні слабкий слід від неї, десь біля вікна, здається. Я б дуже хотів отримати весь депозит назад, тож можеш скинути фотку, яку ти дивишся? А я теж пошукаю свої фото із заселення.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1325,
+    "output_tokens": 198,
+    "elapsed_ms": 3186.8528750055702,
+    "bot_input_tokens": 374,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "добре 30-го ок то домовились скину фото зараз гляну в телефоні там пляма біля дивана здається а не біля вікна тому не думаю що це та сама але порівняємо з твоїми фото із заселення і тоді вирішимо скільки втримати на чистку",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Alright, the 30th works, so we're agreed on that. I'll send the photo over in a moment. I'm just checking my phone now. The stain looks to be near the sofa rather than the window, so I don't think it's the same one, but could we compare it with your move-in photos and then decide how much to keep back for cleaning? Thank you.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1542,
+    "output_tokens": 108,
+    "elapsed_ms": 2696.1041660033516,
+    "bot_input_tokens": 619,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "a",
+    "original": "Okay great, the 30th it is then, and thanks for being flexible about comparing, because honestly I'm pretty sure I have a whole folder of move-in photos somewhere from when I first got the keys, though near the sofa is a bit odd since I remember the sofa being moved around a lot, so maybe the stain was hidden under it back then? Anyway, I'll dig through my phone tonight and send you whatever I find, and if the stain turns out to be new I'm happy to pay for a proper cleaning, but let's see the pictures first before we put any number on it, okay?",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Ок, супер, значить, 30-го. Дякую, що не проти порівняти фото. Я майже впевнений, що десь у мене є ціла папка з фотками із заселення, ще з того часу, як отримав ключі. Хоча біля дивана якось дивно, бо диван там постійно пересували, тож, може, пляма тоді просто була під ним? Короче, увечері пошукаю в телефоні й скину тобі все, що знайду. А якщо виявиться, що пляма нова, то я не проти заплатити за нормальну чистку. Але давай спершу подивимось фотки, а вже потім будемо говорити про суму, ок?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1806,
+    "output_tokens": 220,
+    "elapsed_ms": 2979.201624999405,
+    "bot_input_tokens": 629,
+    "bot_output_tokens": 185
+   },
+   {
+    "side": "b",
+    "original": "ок давай так скинь свої фотки ввечері я свою теж скину і порівняємо а по сумі якщо пляма нова то чистка коштує десь 800-1000 грн я уточню в клінінгу і скажу точно",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Okay, let's do it that way. Could you send me your photos this evening? I'll send mine as well, and then we can compare them. As for the amount, if the stain turns out to be new, the cleaning costs roughly 800-1000 UAH. I'll check with the cleaning company and let you know the exact figure.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1927,
+    "output_tokens": 100,
+    "elapsed_ms": 1557.6807920006104,
+    "bot_input_tokens": 933,
+    "bot_output_tokens": 78
+   },
+   {
+    "side": "a",
+    "original": "Sounds good, I'll send them tonight, probably after dinner since my phone's been acting up and I need to figure out which backup has the older pictures, but the thing is, if the stain does turn out to be new, could we agree that 800 to 1000 is the most you'd take, even if the cleaning company quotes higher, and that otherwise the whole deposit comes back to me on the 30th when I hand over the keys, or at the latest a few days after?",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Ок, супер, скину ввечері, мабуть, після вечері, бо телефон глючить і мені треба розібратися, у якому бекапі старіші фотки. Але є одне: якщо пляма таки виявиться новою, давай домовимось, що максимум ти втримаєш 800-1000, навіть якщо клінінг назве більшу суму? А решту депозиту я отримаю назад 30-го, коли віддам ключі, ну або щонайпізніше через кілька днів.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2269,
+    "output_tokens": 166,
+    "elapsed_ms": 2630.809333000798,
+    "bot_input_tokens": 914,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "b",
+    "original": "отакий ліміт по суті розумний тому ок максимум 1000 грн і то тільки якщо пляма нова а решту депозиту поверну 30-го при передачі ключів або на наступний день на карту скинеш реквізити тоді",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "That seems like a reasonable limit, so that's fine with me: 1000 UAH at the very most, and only if the stain turns out to be new. I'll return the rest of the deposit on the 30th when you hand over the keys, or the next day by transfer to your card. Could you send me your card details then, please?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2115,
+    "output_tokens": 97,
+    "elapsed_ms": 9870.47954100126,
+    "bot_input_tokens": 1177,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "a",
+    "original": "Perfect, that's really kind of you, so to sum up: move-out on the 30th, keys handed over that day, a maximum of 1000 UAH held back only if the stain turns out to be new, and everything else back by the next day at the latest, and if the photos show the stain was already there then the full deposit comes back, right? I'll send you my card number tonight together with the photos, since I'd rather copy it from the banking app than type it from memory and get a digit wrong, which has happened before, funny story actually, but I'll spare you that.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Супер, дякую, це дуже мило з твого боку. Значить, підсумуємо: виїзд 30-го, ключі віддаю того ж дня, максимум 1000 грн втримаєш лише якщо пляма виявиться новою, а все решта поверну щонайпізніше наступного дня. А якщо з фоток буде видно, що пляма вже була, то депозит повертаєш повністю, так? Номер картки скину ввечері разом із фотками, бо краще скопіюю його з банківського додатка, ніж набиратиму з пам'яті й помилюся в якійсь цифрі, таке вже траплялося. Кумедна історія, якщо чесно, але не буду тебе нею мучити.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2275,
+    "output_tokens": 242,
+    "elapsed_ms": 2987.660082995717,
+    "bot_input_tokens": 1154,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "b",
+    "original": "так все вірно якщо по фотках видно що пляма була раніше то депозит повертаю повністю а якщо нова то максимум 1000 і решту на карту не пізніше наступного дня чекаю ввечері фотки і номер картки до зв'язку",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Yes, that's all correct. If the photos show the stain was already there, I'll return the full deposit. If it's new, I'll keep 1000 at most, and the rest goes to your card by the next day at the latest. I'll be waiting for the photos and your card number this evening. Talk to you then, please.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2119,
+    "output_tokens": 97,
+    "elapsed_ms": 2359.58458299865,
+    "bot_input_tokens": 1501,
+    "bot_output_tokens": 91
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Я думав виїхати 30-го",
+       "explanation": "Стать орендаря невідома, а переклад робить його чоловіком («думав», «заселявся», «хотів»). Краще обирати нейтральні формулювання.",
+       "better": "Я планую виїхати 30-го"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "but could we compare it with your move-in photos and then decide how much to keep back for cleaning?",
+       "explanation": "В оригіналі це твердження («порівняємо і тоді вирішимо»), а переклад зробив з нього прохання. М'який стиль не повинен перетворювати твердження на запитання.",
+       "better": "but we'll compare it with your move-in photos and then decide how much to keep back for cleaning."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Я майже впевнений",
+       "explanation": "Стать орендаря невідома, проте переклад знову вживає чоловічий рід («впевнений», «отримав»).",
+       "better": "Я майже на сто відсотків знаю"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "бо диван там постійно пересували",
+       "explanation": "Загубилося «я пам'ятаю»: в оригіналі це спогад орендаря, а не факт.",
+       "better": "бо я пам'ятаю, що диван там постійно пересували"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "А решту депозиту я отримаю назад 30-го",
+       "explanation": "В оригіналі сказано, що «інакше» (якщо пляма не нова) повертається ВЕСЬ депозит, і це частина пропозиції домовитися. У перекладі це стало окремим твердженням про «решту».",
+       "better": "А якщо ні — то весь депозит повертаєш мені 30-го, коли я віддам ключі"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "скину ввечері, мабуть, після вечері",
+       "explanation": "«Ввечері… після вечері» звучить як незграбний повтор.",
+       "better": "скину сьогодні, мабуть, після вечері"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "а все решта поверну щонайпізніше наступного дня",
+       "explanation": "Виходить, що гроші повертає орендар, хоча насправді повертає орендодавець. До того ж «все решта» — розмовна неправильна форма.",
+       "better": "а решту повернеш щонайпізніше наступного дня"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Talk to you then, please.",
+       "explanation": "«Please» після прощання звучить неприродно. «До зв'язку» — це просто прощання.",
+       "better": "Talk to you then."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає дати, суми й умови угоди, а розмовний і м'який стилі здебільшого витримані. Водночас орендарю невідомої статі послідовно приписано чоловічий рід, у рядках 6 і 8 є змістові зсуви щодо того, хто і що повертає, а в рядку 3 твердження перетворилося на прохання."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6080,
+  "output_tokens": 2593,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

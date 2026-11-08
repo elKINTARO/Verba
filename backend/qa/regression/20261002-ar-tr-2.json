@@ -1,0 +1,356 @@
+{
+ "key": "20261002-ar-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "merhaba basvurunu gordum tesekkurler once deneyimini kisaca anlatir misin hangi sirketlerde ne kadar calistin sonra da mulakat icin bir zaman ayarlayalim",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "مرحبًا، شفت طلبك، شكرًا لك. بداية ممكن تحكيلي بشكل مختصر عن خبرتك، بأي شركات اشتغلت وكم مدة اشتغلت فيها؟ وبعدين نحدد موعد للمقابلة.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 554,
+    "output_tokens": 103,
+    "elapsed_ms": 2034.6063750330359,
+    "bot_input_tokens": 332,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "a",
+    "original": "أهلاً وسهلاً! 🌟 شكرًا لك على ردك السريع! 🙏\n\nاشتغلت حوالي ٥ سنوات في المجال: ٣ سنوات في شركة تقنية متوسطة 💻 وسنتين في شركة ناشئة 🚀 وكانت تجربة رائعة! 😍\n\nوبالنسبة للمقابلة، أنا جاهز بأي وقت يناسبك! 📅✨ بس قبل ما نحدد الموعد، ممكن أعرف نطاق الراتب للوظيفة؟ 💰 وهل في إمكانية للعمل عن بُعد؟ 🏠🌍",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Merhaba! 🌟 Hızlı cevabınız için teşekkür ederim! 🙏\n\nBu alanda yaklaşık 5 yıl çalıştım: 3 yıl orta ölçekli bir teknoloji şirketinde 💻, 2 yıl da bir girişimde 🚀 ve gerçekten harika bir deneyimdi! 😍\n\nMülakat konusuna gelince, size uygun olan herhangi bir zamanda hazırım! 📅✨ Ama vakti belirlemeden önce, pozisyonun maaş aralığını öğrenebilir miyim acaba? 💰 Ayrıca uzaktan çalışma imkânı var mı? 🏠🌍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1099,
+    "output_tokens": 247,
+    "elapsed_ms": 3180.415290989913,
+    "bot_input_tokens": 431,
+    "bot_output_tokens": 236
+   },
+   {
+    "side": "b",
+    "original": "güzel 5 yil iyi bir sure ama hangi pozisyonda calistin tam olarak orta olcekli sirkette ne yapiyordun girisimde rolun neydi bunu da yazarsan sevinirim maas araligini mulakatta konusuruz uzaktan calisma haftada 2 gun ofis 3 gun uzak seklinde bu arada persembe ogleden sonra ya da cuma sabahi uygun mu",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "ممتاز، ٥ سنوات مدة جيدة، بس حاب أعرف بالضبط في أي منصب اشتغلت، وش كنت تسوي بالضبط في الشركة المتوسطة، وإيش كان دورك في الشركة الناشئة؟ لو تكتب لي هالتفاصيل أكون شاكر. بخصوص الراتب، بنتكلم عنه في المقابلة. أما العمل عن بُعد فهو يومين بالأسبوع من المكتب و٣ أيام عن بُعد. بالمناسبة، هل يناسبك الخميس بعد الظهر أو الجمعة الصبح؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1009,
+    "output_tokens": 231,
+    "elapsed_ms": 2888.9252499793656,
+    "bot_input_tokens": 654,
+    "bot_output_tokens": 153
+   },
+   {
+    "side": "a",
+    "original": "تمام، شكرًا على التوضيح! 🙏😍 العمل عن بُعد ٣ أيام نظام ممتاز بالنسبة لي! 🏠✨\n\nفي الشركة المتوسطة كنت مطوّر برمجيات 💻 وكنت أشتغل على بناء وتطوير الأنظمة الداخلية وصيانتها 🛠️ وفي الشركة الناشئة كنت مطوّر رئيسي في الفريق 🚀 وأشتغل على المنتج من الفكرة للإطلاق! 🎯🔥\n\nالخميس بعد الظهر يناسبني تمامًا! 📅👍 بس ممكن أسأل، هل ممكن تعطيني فكرة تقريبية عن نطاق الراتب قبل المقابلة؟ 💰🙏 يساعدني أعرف إذا الوظيفة مناسبة لي! 😊",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam, açıkladığınız için teşekkür ederim 🙏😍 Haftada 3 gün uzaktan çalışma benim için gayet uygun bir düzen! 🏠✨\n\nOrta ölçekli şirkette yazılım geliştirici olarak çalıştım 💻, iç sistemlerin kurulumu, geliştirilmesi ve bakımıyla ilgileniyordum 🛠️. Girişimde ise ekipte baş geliştiriciydim 🚀 ve ürün üzerinde fikir aşamasından lansmana kadar çalıştım 🎯🔥\n\nPerşembe öğleden sonra bana tamamen uygun 📅👍 Yalnız bir şey sormak istiyorum, mülakattan önce maaş aralığı hakkında yaklaşık bir fikir verebilir misiniz? 💰🙏 Bu, işin bana uygun olup olmadığını anlamama yardımcı olur 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1569,
+    "output_tokens": 333,
+    "elapsed_ms": 3746.853167016525,
+    "bot_input_tokens": 898,
+    "bot_output_tokens": 317
+   },
+   {
+    "side": "b",
+    "original": "tamam persembe ogleden sonra olsun saat 15:00 uygun mu sana maas icin net rakam veremem su an cunku pozisyonun seviyesine gore degisiyor ama piyasa ortalamasinin altinda degil mulakatta detayli konusuruz bu arada girisimde baş gelistirici dedin hangi teknolojilerle calistin ve ekipte kac kisiydiniz",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "تمام، يكون الخميس بعد الظهر الساعة ٣:٠٠ هل يناسبك؟ بالنسبة للراتب ما أقدر أعطيك رقم محدد حاليًا لأنه يتغير حسب مستوى الوظيفة، بس أكيد مش أقل من متوسط السوق، راح نتكلم بالتفصيل في المقابلة. بالمناسبة قلت إنك كنت مطوّر رئيسي في الشركة الناشئة، مع أي تقنيات كنت تشتغل وكم كان عدد أفراد الفريق؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1471,
+    "output_tokens": 210,
+    "elapsed_ms": 2664.3468330148607,
+    "bot_input_tokens": 1140,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "a",
+    "original": "الساعة ٣:٠٠ الخميس مناسبة جدًا! 📅✅🙏\n\nفي الشركة الناشئة كنت أشتغل بـ React وNode.js وPostgreSQL ⚛️💻 وعلى AWS للنشر ☁️ وكان الفريق حوالي ٦ أفراد 👥🔥\n\nوبالنسبة للراتب، أفهم إنه يتغير حسب المستوى 👍😊 بس ممكن أعرف على الأقل أي مستوى تفكرون فيه لهالوظيفة، سينيور أو ميد؟ 🤔💰 يساعدني أجهّز نفسي للمقابلة! 🙏✨",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Perşembe saat 3:00 bana çok uygun! 📅✅🙏\n\nGirişimde React, Node.js ve PostgreSQL ile çalışıyordum ⚛️💻, dağıtım için de AWS kullanıyorduk ☁️. Ekip yaklaşık 6 kişiydi 👥🔥\n\nMaaş konusunda, seviyeye göre değiştiğini anlıyorum 👍😊 ama bu pozisyon için aşağı yukarı hangi seviyeyi düşündüğünüzü öğrenebilir miyim, senior mu mid mi? 🤔💰 Mülakata hazırlanmam için yardımcı olur 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1947,
+    "output_tokens": 239,
+    "elapsed_ms": 3105.272957996931,
+    "bot_input_tokens": 1425,
+    "bot_output_tokens": 243
+   },
+   {
+    "side": "b",
+    "original": "saat 15:00 dedim yani ogleden sonra 3 tamam mi karismasin \nseviye olarak mid-senior arasi dusunuyoruz mulakatta netlesir \nbu arada baş gelistirici olarak mimari kararlari sen mi aliyordun aws tarafinda neler kurdun biraz anlatir misin",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "قلت الساعة ١٥:٠٠ يعني الساعة ٣ بعد الظهر، تمام؟ عشان ما يصير لبس 📅✅\n\nبالنسبة للمستوى، نفكر بين ميد وسينيور، بنحددها بالتفصيل في المقابلة 😊\n\nبالمناسبة، بصفتك المطوّر الرئيسي، هل كنت أنت اللي تاخذ القرارات المعمارية؟ وشو اللي جهّزته على AWS بالتحديد؟ ممكن تشرحلي شوي 🤔💻",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1746,
+    "output_tokens": 206,
+    "elapsed_ms": 3035.58449994307,
+    "bot_input_tokens": 1522,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "تمام، الخميس الساعة ٣ بعد الظهر (١٥:٠٠) واضحة تمامًا! 📅✅👍\n\nأيوه، كنت أنا اللي آخذ أغلب القرارات المعمارية بالتشاور مع الفريق 🏗️🤝 وعلى AWS جهّزت السيرفرات على EC2 🖥️ وقاعدة البيانات على RDS 🗄️ وملفات المنتج على S3 📦 وكمان ضبطت النشر التلقائي CI/CD 🚀🔥\n\nحلو إنكم تفكرون بين ميد وسينيور! 😍 وأنا واضح إن الراتب بنتكلم عنه في المقابلة 💰🙏 بس ممكن أعرف على الأقل إذا في نطاق تقريبي للمستويين، أو إذا الراتب ثابت أو فيه مكافآت؟ 🤔✨",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam, Perşembe saat 15:00 gayet net, teşekkür ederim! 📅✅👍\n\nEvet, mimari kararların çoğunu ben alıyordum, tabii ekiple istişare ederek 🏗️🤝 AWS tarafında sunucuları EC2 üzerine kurdum 🖥️, veritabanını RDS'te tuttum 🗄️, ürün dosyalarını da S3'te barındırdım 📦 Ayrıca otomatik dağıtım için CI/CD ayarlarını da ben yaptım 🚀🔥\n\nMid ve senior arasında düşünmeniz güzel! 😍 Maaş konusunu mülakatta konuşacağımızı da anlıyorum 💰🙏 Ama mümkünse, bu iki seviye için yaklaşık bir aralık olup olmadığını, ya da maaşın sabit mi yoksa prim/ikramiye içerip içermediğini öğrenebilir miyim? 🤔✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 2088,
+    "output_tokens": 346,
+    "elapsed_ms": 4908.086250012275,
+    "bot_input_tokens": 1874,
+    "bot_output_tokens": 326
+   },
+   {
+    "side": "b",
+    "original": "maas konusunu mulakatta konusacagiz dedim ya rakam vermeyecegim simdilik prim yapisi da orada netlesir \nci/cd icin hangi araci kullandin github actions mi jenkins mi bir de aws maliyetlerini ya da guvenlik tarafini yonettin mi\nperşembe 15:00 kesin olsun mu onaylarsan link atarim",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "قلتلك راح نتكلم عن موضوع الراتب في المقابلة 🙏 ما رح أعطيك رقم حاليًا، وهيكلية المكافآت كمان راح تتضح هناك.\n\nبالنسبة لـ CI/CD، شو الأداة اللي استخدمتها؟ GitHub Actions ولا Jenkins؟ وكمان هل كنت تدير تكاليف AWS أو جانب الأمان؟ 🤔\n\nالخميس الساعة ١٥:٠٠، نثبتها نهائي؟ إذا توافق، بعتلك الرابط. ✅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1831,
+    "output_tokens": 216,
+    "elapsed_ms": 3179.3695840169676,
+    "bot_input_tokens": 1988,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "تمام، أقدّر وضوحك! 🙏😊 نثبتها نهائي: الخميس الساعة ١٥:٠٠ ✅📅 ابعت الرابط وقت ما تحب! 🔗👍\n\nبالنسبة لـ CI/CD استخدمت GitHub Actions ⚙️🚀 وكنت أتابع تكاليف AWS بشكل أساسي 💰📊 وأضبط الأمان الأساسي مثل صلاحيات IAM وSecurity Groups 🔐🛡️\n\nوأكيد نكمل موضوع الراتب في المقابلة 😄💪 شكرًا لك على وقتك! 🌟🙏",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam, açıklığınız için teşekkür ederim! 🙏😊 Kesinleştiriyoruz: Perşembe saat 15:00 ✅📅 Rabbi uygun olduğunuzda gönderebilirsiniz! 🔗👍\n\nCI/CD için GitHub Actions kullandım ⚙️🚀 ve AWS maliyetlerini genel olarak takip ediyordum 💰📊 ayrıca IAM yetkileri ve Security Groups gibi temel güvenlik ayarlarını da yapıyordum 🔐🛡️\n\nMaaş konusunu da elbette mülakatta devam ettiririz 😄💪 Vaktiniz için teşekkür ederim! 🌟🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 2003,
+    "output_tokens": 256,
+    "elapsed_ms": 3166.3699169876054,
+    "bot_input_tokens": 2416,
+    "bot_output_tokens": 243
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "حاب أعرف",
+       "explanation": "Стать менеджера невідома, але переклад робить його чоловіком («حاب», «شاكر»). Можна було обрати нейтральне формулювання.",
+       "better": "ودي أعرف"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "وش كنت تسوي بالضبط في الشركة المتوسطة، وإيش كان دورك",
+       "explanation": "В одному реченні змішано різні діалекти («وش» і «إيش»), а «بالضبط» повторюється двічі, що звучить незграбно.",
+       "better": "وإيش كنت تسوي في الشركة المتوسطة، وإيش كان دورك"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "benim için gayet uygun bir düzen!",
+       "explanation": "В оригіналі «чудова система», а в перекладі лише «цілком підходить». Ентузіазм кандидата помітно ослаблено.",
+       "better": "benim için harika bir düzen!"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "الساعة ٣:٠٠",
+       "explanation": "Менеджер написав 15:00, а переклад перетворив це на «3:00». Кандидат повторив «3:00», і менеджерові довелося окремо уточнювати, чи не плутанина це.",
+       "better": "الساعة ١٥:٠٠ (٣ العصر)"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "بس أكيد مش أقل من متوسط السوق",
+       "explanation": "Додано «напевно/звісно», хоча в оригіналі звичайне твердження без такого підсилення.",
+       "better": "بس مش أقل من متوسط السوق"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "عشان ما يصير لبس 📅✅",
+       "explanation": "Менеджер не вживає емодзі, а переклад додав їх у кількох місцях. Це змінює його стриману манеру.",
+       "better": "عشان ما يصير لبس"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "veritabanını RDS'te tuttum",
+       "explanation": "В оригіналі кандидат «налаштував» базу даних на RDS, а «tuttum» означає лише «тримав».",
+       "better": "veritabanını RDS'te kurdum"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "maaşın sabit mi yoksa prim/ikramiye içerip içermediğini",
+       "explanation": "Конструкція граматично незграбна, бо змішано дві форми непрямого питання.",
+       "better": "maaşın sabit mi olduğunu, yoksa prim/ikramiye de içerip içermediğini"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "إذا توافق، بعتلك الرابط.",
+       "explanation": "«بعتلك» читається як минулий час («я надіслав»), а мається на увазі майбутнє.",
+       "better": "إذا توافق، ببعتلك الرابط."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "قلتلك راح نتكلم عن موضوع الراتب في المقابلة 🙏",
+       "explanation": "Додано емодзі, якого немає в оригіналі менеджера.",
+       "better": "قلتلك راح نتكلم عن موضوع الراتب في المقابلة"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Rabbi uygun olduğunuzda gönderebilirsiniz!",
+       "explanation": "Замість слова «посилання» (Linki) з'явилося «Rabbi», тобто «його Господа». Речення стало безглуздим і може бути сприйняте як релігійна фраза.",
+       "better": "Linki uygun olduğunuzda gönderebilirsiniz!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mülakatta devam ettiririz",
+       "explanation": "Про розмову про зарплату по-турецьки природніше сказати «обговоримо», ніж «продовжимо».",
+       "better": "mülakatta konuşuruz"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, технології й домовленості передано правильно, а м'який стиль кандидата турецькою звучить природно. Головна вада — у рядку 10 «посилання» перетворилося на безглузде «Rabbi». Крім того, у реплік менеджера з'являються зайві емодзі, діалекти арабською змішуються, а заміна 15:00 на «3:00» спричинила зайве уточнення."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8012,
+  "output_tokens": 3761,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

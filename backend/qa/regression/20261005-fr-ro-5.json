@@ -1,0 +1,312 @@
+{
+ "key": "20261005-fr-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Wesh frérot, t'as prévu quoi ce week-end ? Parce que j'ai une idée de ouf : on se casse à la mer, grave besoin de vitamine D, j'ai la tête qui explose avec le taf 🌊☀️",
+    "source_lang": "fr",
+    "target_lang": "ro",
+    "translation": "Ce faci în weekend? Am o idee: mergem la mare. Am nevoie de soare, mă omoară munca. 🌊☀️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 786,
+    "output_tokens": 50,
+    "elapsed_ms": 1318.5195000260137,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "b",
+    "original": "Hahaha, la mare?! 😂🌊 Zici de parcă tu ești singurul care muncește, eu stau toată ziua cu 🍹 în mână! 😎 Dar ia zi, ce plan ai acolo? Plajă, și apoi? 🤔 Că dacă mă convingi cu o 🍤 și niște 🍺 rece, poate mă gândesc! 😋 Cum stăm la capitolul mâncare? 🍽️❗",
+    "source_lang": "ro",
+    "target_lang": "fr",
+    "translation": "Hahaha, la mer ?! 😂🌊 On dirait que t'es le seul à bosser, moi je passe ma journée avec un 🍹 à la main ! 😎 Mais dis-moi, c'est quoi ton plan ? La plage, et après ? 🤔 Si tu me convaincs avec des 🍤 et une bonne 🍺 bien fraîche, je veux bien y réfléchir ! 😋 On en est où côté bouffe ? 🍽️❗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 834,
+    "output_tokens": 167,
+    "elapsed_ms": 2349.5094170211814,
+    "bot_input_tokens": 372,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Hahaha ouais ça se voit que t'es en PLS de vacances toi 😂 Bon écoute, le plan est carré : on part samedi tôt, on branche la plage, on se pose, baignade, un peu de ballon si t'as la forme. Et pour la bouffe t'inquiète, y a un petit snack que je connais, les crevettes sont ouf et la bière bien fraîche, c'est moi qui régale la première tournée 🍤🍺 Ça te tente ou t'as encore besoin d'une pub ?",
+    "source_lang": "fr",
+    "target_lang": "ro",
+    "translation": "Hahaha, se vede că ai nevoie urgentă de vacanță 😂 Planul e clar: plecăm sâmbătă dimineață devreme, mergem pe plajă, ne instalăm, ne scăldăm, dăm și la minge dacă ai chef. Mâncarea e rezolvată. Știu un snack mic, scrumbiile... pardon, crevecii sunt senzaționali, berea e rece ca gheața, prima rundă o plătesc eu 🍤🍺 Vii sau mai trebuie să-ți fac reclamă?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1198,
+    "output_tokens": 194,
+    "elapsed_ms": 3156.74616699107,
+    "bot_input_tokens": 593,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "b",
+    "original": "Hahaha, \"scrumbiile... pardon, crevecii\" 😂😂 te-ai dat de gol, frate! 🐟🍤 Dar ok, crevecii senzaționali + bere rece pe banii tăi? 🍺💸 Asta deja sună a plan serios! 😍 Hai că vin! 🙌🌊☀️ Numai să nu uiți: prima rundă o plătești TU, am martori! 👀😂 Sâmbătă dimineață, la ce oră plecăm? ⏰🚗",
+    "source_lang": "ro",
+    "target_lang": "fr",
+    "translation": "Hahaha, \"scrumbiile... pardon, les crevettes\" 😂😂 tu t'es grillé, frérot ! 🐟🍤 Mais bon, des crevettes de ouf + une bière bien fraîche aux frais de la princesse ? 🍺💸 Là, ça commence à ressembler à un vrai plan ! 😍 Allez, je viens ! 🙌🌊☀️ Mais n'oublie pas : la première tournée, c'est TOI qui la paies, j'ai des témoins ! 👀😂 Samedi matin, on part à quelle heure ? ⏰🚗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1204,
+    "output_tokens": 211,
+    "elapsed_ms": 2572.1962499665096,
+    "bot_input_tokens": 727,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "a",
+    "original": "Yesss, j'savais que j'allais te convaincre 😂 Et ouais t'inquiète, la première tournée c'est pour ma pomme, promis juré, j'ai même le témoin qui valide 👀 On part à 8h pétantes devant chez toi, ça évite les bouchons de ouf. Tu ramènes la serviette et la crème solaire, moi je gère la caisse et la musique 🚗🎶 Et essaie d'être à l'heure pour une fois, sinon je te laisse sur le trottoir 😭",
+    "source_lang": "fr",
+    "target_lang": "ro",
+    "translation": "Da, știam că te conving 😂 Prima rundă o plătesc eu, jur, ai și martorul care confirmă 👀 Plecăm la 8 fix de la tine de la poartă, așa evităm aglomerația. Tu aduci prosopul și crema de protecție solară, eu mă ocup de mașină și de muzică 🚗🎶 Și fii la timp pentru o dată, că te las pe trotuar 😭",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1560,
+    "output_tokens": 149,
+    "elapsed_ms": 2971.170542004984,
+    "bot_input_tokens": 985,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "b",
+    "original": "Hahaha, \"pentru o dată\" 😂 ce obraz ai! Eu sunt mereu la timp, tu ești ăla care întârzie! 😤⏰ Ok, la 8 fix la poartă, cu prosop, cremă și burta goală pentru creveți! 🍤😋🏖️ Dar muzica o alegem împreună, nu vreau iar manele pe tot drumul! 🎶🙅‍♂️😂 Deal? 🤝☀️",
+    "source_lang": "ro",
+    "target_lang": "fr",
+    "translation": "Hahaha, \"pour une fois\" 😂 quel culot ! Moi je suis toujours à l'heure, c'est toi qui es en retard ! 😤⏰ Ok, 8h pile devant chez moi, avec serviette, crème solaire et le ventre vide pour les crevettes ! 🍤😋🏖️ Mais la musique, on la choisit ensemble, je veux pas encore des manele pendant tout le trajet ! 🎶🙅‍♂️😂 Deal ? 🤝☀️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1544,
+    "output_tokens": 179,
+    "elapsed_ms": 2248.1138330185786,
+    "bot_input_tokens": 1059,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "a",
+    "original": "Haha mais t'es relou, mes sons sont des classiques 😭 Bon ok deal, on fait chacun son tour, un son pour toi, un son pour moi, et celui qui chante faux paye le café 🤝🎶 Donc c'est validé : samedi 8h, mer, crevettes, bière, soleil ☀️🍤🍺 Soit pas en retard sinon je klaxonne sous ta fenêtre, tout le quartier va kiffer 😂",
+    "source_lang": "fr",
+    "target_lang": "ro",
+    "translation": "Haha, ești enervant, piesele mele sunt clasice 😭 Bine, ok, înțeleși: pe rând, o piesă de-a ta, una de-a mea, iar cine cântă fals plătește cafeaua 🤝🎶 Deci e bătut în cuie: sâmbătă la 8, mare, creveți, bere, soare ☀️🍤🍺 Nu întârzia, că sun la claxon sub geamul tău și tot cartierul se distrează 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1804,
+    "output_tokens": 168,
+    "elapsed_ms": 3064.832291973289,
+    "bot_input_tokens": 1347,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "Hahaha, clasice, zici tu! 😂🎶 Bine, deal, pe rând, și cine cântă fals plătește cafeaua! ☕🤝 Atunci pregătește-ți portofelul, că eu cânt ca un privighetor! 🐦🎤😎 Bătut în cuie: sâmbătă la 8, mare, creveți, bere, soare! 🌊🍤🍺☀️ Și lasă claxonul, că mă trezesc singur, promit! 😂🙏 Ne vedem sâmbătă, șoferule! 🚗💨",
+    "source_lang": "ro",
+    "target_lang": "fr",
+    "translation": "Hahaha, des classiques, qu'il dit ! 😂🎶 Bon, deal, chacun son tour, et celui qui chante faux paye le café ! ☕🤝 Alors prépare ton portefeuille, parce que moi je chante comme un rossignol ! 🐦🎤😎 C'est du béton : samedi 8h, mer, crevettes, bière, soleil ! 🌊🍤🍺☀️ Et laisse tomber le klaxon, je me réveille tout seul, promis ! 😂🙏 On se voit samedi, chauffeur ! 🚗💨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1663,
+    "output_tokens": 205,
+    "elapsed_ms": 3062.1765409596264,
+    "bot_input_tokens": 1392,
+    "bot_output_tokens": 204
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Am o idee: mergem la mare.",
+       "explanation": "Зникло підсилення «idée de ouf» (шалена, класна ідея), тож пропозиція звучить менш захоплено. Для прямого стилю це прийнятно, але відтінок втрачено.",
+       "better": "Am o idee beton: mergem la mare."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "je veux bien y réfléchir",
+       "explanation": "В оригіналі «poate mă gândesc» означає «може, подумаю», а переклад звучить як «охоче подумаю», тобто вагання стало слабшим.",
+       "better": "je vais peut-être y réfléchir"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "scrumbiile... pardon, crevecii sunt senzaționali",
+       "explanation": "Перекладач вигадав обмовку «скумбрія... пардон», якої в оригіналі немає. Автор просто сказав, що креветки шалені.",
+       "better": "creveții sunt senzaționali"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "crevecii",
+       "explanation": "Такого румунського слова немає, правильно «creveții».",
+       "better": "creveții"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "scrumbiile... pardon, crevecii",
+       "explanation": "Співрозмовник вирішив, що друг «спалився» з обмовкою, і почав із цього кепкувати, хоча обмовку додав переклад.",
+       "better": "creveții sunt senzaționali"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "un snack mic",
+       "explanation": "«Snack» у значенні закладу румунською звучить незвично, природніше «bistro» або «chioșc».",
+       "better": "un bistro mic"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "aux frais de la princesse",
+       "explanation": "Цей вираз означає «за рахунок держави чи фірми», а не «за твій рахунок», тож сенс «ти платиш» спотворено.",
+       "better": "à tes frais"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "\"scrumbiile... pardon, les crevettes\"",
+       "explanation": "Румунське слово «scrumbiile» залишено без перекладу, і французький читач не зрозуміє жарту.",
+       "better": "\"les maquereaux... pardon, les crevettes\""
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ai și martorul care confirmă",
+       "explanation": "В оригіналі «j'ai même le témoin» — «у мене навіть є свідок», а переклад приписує свідка співрозмовникові.",
+       "better": "am și martorul care confirmă"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "fii la timp pentru o dată",
+       "explanation": "Дослівна калька з французької, румунською природніше сказати «măcar o dată».",
+       "better": "fii la timp măcar o dată"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "c'est toi qui es en retard",
+       "explanation": "Загублено «завжди»: в оригіналі сказано «ти той, хто вічно спізнюється».",
+       "better": "c'est toi qui es toujours en retard"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sun la claxon",
+       "explanation": "Румуни так не кажуть, природно просто «claxonez».",
+       "better": "claxonez"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом живий: сленг і жарти переважно передано природно, а прямий стиль для A витримано. Головна помилка — у рядку 3 перекладач вигадав обмовку «scrumbiile... pardon» і неіснуюче слово «crevecii», через що співрозмовник почав кепкувати з того, чого автор не казав. Крім того, вираз «aux frais de la princesse» спотворив сенс «за твій рахунок»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6206,
+  "output_tokens": 3139,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

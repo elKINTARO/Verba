@@ -1,0 +1,275 @@
+{
+ "key": "20261019-nl-ru-5",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hoi, ben de kandidaat voor het gesprek van donderdag, kun je me alvast zeggen wat het salarisbereik is en of thuiswerken mogelijk is",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Привет, я кандидат на собеседование в четверг. Можешь заранее сказать, какая вилка по зарплате и можно ли работать из дома?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1129,
+    "output_tokens": 53,
+    "elapsed_ms": 1231.2502909917384,
+    "bot_input_tokens": 332,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Здравствуйте! Рад, что вы откликнулись. Что касается вилки и формата работы, я охотно обсужу эти вопросы, но сначала хотел бы немного узнать о вас: расскажите, пожалуйста, в чём заключается ваш основной опыт и с какими задачами вам приходилось работать на последнем месте?",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Goedendag! Fijn dat je gereageerd hebt. Over het salarisbereik en de werkvorm praat ik graag met je, maar eerst zou ik je graag wat beter leren kennen. Zou je me willen vertellen waar je belangrijkste ervaring ligt en met welke taken je bij je laatste werkgever te maken hebt gehad?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1387,
+    "output_tokens": 125,
+    "elapsed_ms": 2032.153832988115,
+    "bot_input_tokens": 380,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "a",
+    "original": "ja klopt kan ik zeker vertellen donderdag, ik heb vooral ervaring in klantcontact en planning, bij mn laatste werkgever deed ik orderverwerking en de agenda van het team. maar even praktisch, ik wil graag weten of het zin heeft voor me om te komen, kun je dan alvast ongeveer aangeven wat het salaris is en of je hybride of thuis kan werken",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Да, верно, в четверг всё расскажу. У меня в основном опыт в работе с клиентами и в планировании: на прошлой работе занимался обработкой заказов и вёл расписание команды. Но давай по-practical: я хочу понять, есть ли смысл мне вообще приходить, так что скажи хотя бы примерно, какая зарплата и можно ли работать гибридно или из дома?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1524,
+    "output_tokens": 137,
+    "elapsed_ms": 1805.0057499785908,
+    "bot_input_tokens": 519,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "b",
+    "original": "Понимаю ваше желание заранее определиться, и это совершенно разумно. Ориентировочная вилка для этой позиции составляет от 90 до 120 тысяч рублей до вычета налогов, точная сумма зависит от опыта. Гибридный формат у нас возможен: обычно три дня в офисе и два удалённо. Скажите, пожалуйста, какой объём заказов вы обрабатывали и сколько человек было в команде, расписание которой вы вели? И удобно ли вам в четверг время около 15:00?",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ik begrijp dat je graag vooraf duidelijkheid wilt, en dat is helemaal terecht. Het salarisbereik voor deze functie ligt grofweg tussen 90.000 en 120.000 roebel bruto, waarbij het exacte bedrag afhangt van je ervaring. Hybride werken is bij ons mogelijk: meestal drie dagen op kantoor en twee dagen thuis. Zou je me willen vertellen hoeveel bestellingen je verwerkte en uit hoeveel mensen het team bestond waarvan je de agenda beheerde? En komt donderdag rond 15:00 uur je goed uit?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1861,
+    "output_tokens": 225,
+    "elapsed_ms": 2161.6438750061207,
+    "bot_input_tokens": 634,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "a",
+    "original": "ok dank, duidelijk. roebel is wel apart, zit het bedrijf in rusland of is dat per maand en een typfout? 90 tot 120 duizend per maand bruto zou ik dan aannemen\n\nen donderdag 15:00 komt goed uit, qua orders was het zon 40 per dag en het team was 8 man",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ок, спасибо, понятно. Рубли как-то странно: компания в России или это опечатка? Я так понимаю, 90–120 тысяч в месяц до вычета налогов?\n\nИ в четверг в 15:00 мне удобно. Заказов было примерно 40 в день, в команде было 8 человек.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1979,
+    "output_tokens": 107,
+    "elapsed_ms": 1637.6024170021992,
+    "bot_input_tokens": 887,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Никакой опечатки нет: компания российская, поэтому и сумма указана в рублях. Да, вы поняли верно: речь идёт о 90–120 тысячах рублей в месяц до вычета налогов.\n\nБлагодарю за конкретные цифры, сорок заказов в день при команде из восьми человек — вполне содержательный опыт. Тогда договорились: ждём вас в четверг в 15:00, а подробности обсудим уже при встрече. До четверга!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Er is geen typfout: het bedrijf is Russisch, daarom staat het bedrag in roebel. U begrijpt het goed, het gaat om 90.000 tot 120.000 roebel per maand, bruto.\n\nHartelijk dank voor de concrete cijfers. Veertig bestellingen per dag bij een team van acht mensen is echt waardevolle ervaring. Dan spreken we af: we verwachten je donderdag om 15:00 uur, en de details bespreken we dan graag tijdens het gesprek zelf. Tot donderdag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2367,
+    "output_tokens": 192,
+    "elapsed_ms": 2055.001416010782,
+    "bot_input_tokens": 923,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "a",
+    "original": "aha, russisch bedrijf dus, dat had ik niet verwacht. kantoor is dan ook in rusland neem ik aan? dan is hybride 3 dagen kantoor voor mij lastig, lijkt me niet echt te combineren met wonen hier. ik ga er even over nadenken en laat het je weten voor donderdag",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ага, значит, российская компания, такого я не ожидал. Офис тогда тоже в России, я так понимаю? Тогда три дня в офисе мне вряд ли подойдут, с жизнью здесь это, по-моему, не совместить. Я подумаю и дам тебе знать до четверга.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2247,
+    "output_tokens": 104,
+    "elapsed_ms": 1575.8237080008257,
+    "bot_input_tokens": 1193,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Да, офис находится в России, и три присутствия в неделю предполагают именно очную работу. Жаль, если формат окажется для вас неприемлемым, но ваша осторожность мне понятна. Если вы всё же решите прийти, я буду рад встрече в четверг в 15:00; если нет, прошу лишь предупредить меня заранее, чтобы я мог освободить это время.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ja, het kantoor is in Rusland, en drie dagen per week aanwezig zijn betekent echt dat je ter plekke werkt. Het is jammer als het formaat voor je niet haalbaar blijkt, maar ik begrijp je voorzichtigheid goed. Als je toch besluit te komen, zie ik je graag donderdag om 15:00 uur; zo niet, zou je me dan alsjeblieft vooraf willen laten weten, zodat ik die tijd kan vrijmaken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2507,
+    "output_tokens": 176,
+    "elapsed_ms": 1972.866416996112,
+    "bot_input_tokens": 1188,
+    "bot_output_tokens": 136
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Но давай по-practical",
+       "explanation": "У російський текст потрапило англійське слово, і вийшла нерусська, зламана фраза.",
+       "better": "Но давай по делу"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "занимался обработкой заказов",
+       "explanation": "Стать кандидата невідома, а переклад робить його чоловіком. Краще вжити безособове формулювання.",
+       "better": "на прошлой работе в мои задачи входила обработка заказов и ведение расписания команды"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Рубли как-то странно",
+       "explanation": "Фраза звучить незграбно, носій мови так не скаже.",
+       "better": "Странно, что в рублях"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "U begrijpt het goed",
+       "explanation": "У всьому листуванні звертання на «je», а тут раптом з'являється «U», і далі знову «je». Тон стає непослідовним.",
+       "better": "Je begrijpt het goed"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "is echt waardevolle ervaring",
+       "explanation": "В оригіналі стримане «цілком змістовний досвід», а переклад посилює це до «справді цінний досвід» і додає похвали.",
+       "better": "is zeker inhoudelijke ervaring"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "такого я не ожидал",
+       "explanation": "Стать кандидата невідома, а переклад приписує йому чоловічий рід.",
+       "better": "такого я не ожидал(а)… лучше: вот это неожиданно"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Het is jammer als het formaat voor je niet haalbaar blijkt",
+       "explanation": "«Formaat» тут калька з російського «формат». Нідерландською природніше сказати «werkvorm» або «deze manier van werken».",
+       "better": "Het is jammer als deze werkvorm voor je niet haalbaar blijkt"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст: суми, дні й цифри збережено, а м'який стиль менеджера нідерландською передано добре. Головні вади такі: англійське слово посеред російської фрази («по-practical»), чоловічий рід для кандидата, чия стать невідома, і непослідовне звертання «U»/«je» в рядку 6."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5775,
+  "output_tokens": 1654,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

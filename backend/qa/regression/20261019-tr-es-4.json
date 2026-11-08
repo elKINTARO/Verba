@@ -1,0 +1,305 @@
+{
+ "key": "20261019-tr-es-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "¡Buenas, mi querido ocioso de los fines de semana! Dime, ¿qué disparate has urdido para estos días? Te advierto que mi disposición a secundarlo dependerá, en buena medida, de lo que haya en la mesa.",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Selam, hafta sonlarının sevgili aylağı! Hadi anlat bakalım, bu günler için ne çılgınlık kurguladın? Şunu da baştan söyleyeyim, ona ortak olmaya ne kadar hevesli olacağım büyük ölçüde sofrada ne olduğuna bağlı.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 901,
+    "output_tokens": 116,
+    "elapsed_ms": 2090.2026669937186,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "Aaa selam sen de, aylak dediğine bakma ama bu sefer gerçekten planım var, yani plan demeyelim de bir fikir, bir de bunu sabah duşta düşünürken aklıma gelmedi desem yalan olur, neyse, deniz kenarına gitsek diyorum bu hafta sonu, hem sofra meselesine de gelirsek orada taze balık, közlenmiş patlıcan, belki o bildiğin küçük yerlerden biri, plastik sandalyeli ama mis gibi kokan, ne dersin yani, ikna oldun mu yoksa biraz daha mı uğraşayım?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "¡Aaa, hola tú también! No me digas aylak, que esta vez sí tengo plan. Bueno, plan no, más bien una idea, y mentiría si dijera que no se me ocurrió pensando en la ducha esta mañana, en fin. Digo de ir a la costa este finde. Y ya que hablamos de la mesa, allí hay pescado fresco, berenjena asada, a lo mejor uno de esos sitios pequeños de toda la vida, con sillas de plástico pero que huele de maravilla. ¿Qué me dices? ¿Te convencí o le sigo dando?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1352,
+    "output_tokens": 205,
+    "elapsed_ms": 2505.2109580137767,
+    "bot_input_tokens": 437,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "b",
+    "original": "¡Vaya, vaya! Así que las ideas luminosas te asaltan bajo el agua de la ducha; de ahí, supongo, que lleguen siempre un tanto empapadas. Pero debo reconocer que el pescado fresco y la berenjena asada hacen una defensa elocuente de tu causa, y las sillas de plástico, lejos de ahuyentarme, son para mí garantía de autenticidad. Por cierto, ¿qué significa «aylak»? Suena a insulto, pero lo has dicho con tanto donaire que no sé si debo ofenderme. Dime, ¿cuándo salimos?",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Vay vay vay! Demek parlak fikirler sana duşun altında musallat oluyor; herhalde bu yüzden hep biraz sırılsıklam geliyorlar. Ama itiraf etmeliyim ki taze balık ile közlenmiş patlıcan davanı hayli ikna edici biçimde savunuyor, plastik sandalyeler de beni kaçırmak şöyle dursun, bana göre gerçekliğin güvencesi. Bu arada, \"aylak\" ne demek? Hakaret gibi geliyor kulağa, ama o kadar zarif söyledin ki alınmam gerekip gerekmediğini bilemiyorum. Hadi söyle, ne zaman çıkıyoruz?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1544,
+    "output_tokens": 253,
+    "elapsed_ms": 4459.006749995751,
+    "bot_input_tokens": 630,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "a",
+    "original": "Yok canım hakaret değil, aylak dediğin işte başında bir dert olmayan, öyle hafta sonu sabah çıkıp nereye gitsek diye dolaşan insan, yani aslında tam sensin ama bence bu bir iltifat, hem ben de kendimi o gruba kattım ya, neyse, cumartesi sabah erkenden çıkalım diyorum, tam sekizde falan, yolda trafiğe takılmayalım diye, ha bir de simit alırız, martılara atmayacağız tabii, hepsini biz yeriz, tamam mı yani, geliyor musun?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Que no, mujer, no es un insulto. Un «aylak» es alguien sin ninguna preocupación, de esos que un sábado por la mañana salen a dar vueltas pensando adónde ir. O sea, eres tú, vaya, pero yo creo que es un piropo, y además yo también me metí en el grupo, ¿no? En fin, digo que salgamos el sábado bien temprano, a las ocho o así, para no pillar atasco en la carretera. Ah, y compramos simit, que es como un rosco de pan con sésamo, y no se lo vamos a echar a las gaviotas, claro, nos lo comemos todo nosotras. ¿Vale? ¿Te vienes?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2006,
+    "output_tokens": 237,
+    "elapsed_ms": 3385.9494579955935,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 212
+   },
+   {
+    "side": "b",
+    "original": "¡Un piropo envuelto en papel de lija, como los mejores! Acepto el título de «aylak» con la cabeza muy alta, y más sabiendo que tú lo compartes conmigo. Y en cuanto al simit, un rosco con sésamo que se defiende de las gaviotas a fuerza de ser devorado por nosotras me parece un proyecto digno de admiración. Con el pescado fresco, la berenjena asada y ese pan en el horizonte, me has convencido del todo. Eso sí, las ocho de la mañana es una hora un poco bárbara, pero por una buena mesa haré el sacrificio. ¡Cuenta conmigo para el sábado!",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Zımpara kâğıdına sarılmış bir iltifat, tıpkı en iyileri gibi! \"Aylak\" unvanını başım dik kabul ediyorum, hele ki bunu benimle paylaştığını bilince. Simide gelince, martılardan bizim tarafımızdan yenip bitirilerek korunan susamlı bir halka bence hayranlık uyandıracak bir proje. Taze balık, közlenmiş patlıcan ve ufukta o simitle beni tamamen ikna ettin. Yalnız sabahın sekizi biraz barbarca bir saat, ama güzel bir sofra için bu fedakârlığı yaparım. Cumartesi için beni hesaba kat!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2259,
+    "output_tokens": 247,
+    "elapsed_ms": 3683.699083980173,
+    "bot_input_tokens": 1082,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Yaşasın, tamam o zaman, sekiz sana barbarca geldiyse sekizi çeyrek geçe yapalım, hani yolda bir şey olur da geç kalırsan da sorun olmasın, ben zaten seni kapıdan alırım, bir de yanına bir şey almana gerek yok, belki sadece güneş gözlüğü ve o meşhur kötü şakalarını getir, çünkü araba yolculuğu uzun sürer, anlaşıldı mı yani?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "¡Yupi, pues hecho! Si las ocho te parecen una barbaridad, lo dejamos en las ocho y cuarto, así si pasa algo por el camino y te retrasas, no pasa nada. Yo te recojo en tu puerta, así que no hace falta que traigas nada, solo las gafas de sol y esos chistes malos tuyos tan famosos, que el viaje en coche se hace largo. ¿Estamos?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2667,
+    "output_tokens": 151,
+    "elapsed_ms": 2255.5771250044927,
+    "bot_input_tokens": 1372,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "b",
+    "original": "¡Estamos, estamos! Las ocho y cuarto, con mis gafas de sol y mi repertorio completo de chistes malos, que, te lo advierto, he ido perfeccionando en la clandestinidad. Gracias por ofrecerte a recogerme; a cambio, prometo contribuir con unas buenas risas y con un apetito digno de la mejor tradición. ¡Hasta el sábado, pues!",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Tamamdır, tamamdır! Sekizi çeyrek geçe, güneş gözlüklerim ve kötü şakalardan oluşan eksiksiz repertuvarımla birlikte; uyarayım, onu gizliden gizliye mükemmelleştirip durdum. Beni almaya gelmeyi teklif ettiğin için teşekkürler; karşılığında bol kahkaha ve en iyi geleneğe yaraşır bir iştahla katkıda bulunacağıma söz veriyorum. O zaman cumartesi görüşürüz!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2630,
+    "output_tokens": 197,
+    "elapsed_ms": 3390.5854169861414,
+    "bot_input_tokens": 1466,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "a",
+    "original": "Süper, o zaman iş tamam, cumartesi sekizi çeyrek geçe kapıdasın, yani kapında olacağım, ha bir de o kötü şakaları şimdiden bana atma, yolda bırak, ben de bu arada bir şarkı listesi hazırlarım ama sen ona karışma, tamam mı, şimdiden iyi geceler diyeyim, görüşürüz!",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "¡Súper, pues hecho! El sábado a las ocho y cuarto estás en la puerta, bueno, quiero decir que yo estaré en la tuya. Ah, y esos chistes malos no me los sueltes ya, guárdatelos para el camino. Yo mientras preparo una lista de canciones, pero tú no te metas, ¿vale? Te digo buenas noches ya, ¡nos vemos!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2585,
+    "output_tokens": 143,
+    "elapsed_ms": 2786.931167007424,
+    "bot_input_tokens": 1743,
+    "bot_output_tokens": 146
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bu günler için ne çılgınlık kurguladın?",
+       "explanation": "«Bu günler için» і «kurguladın» звучать дослівно й книжно; турок сказав би інакше.",
+       "better": "bu hafta sonu için yine ne çılgınlık planladın?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "No me digas aylak, que esta vez sí tengo plan.",
+       "explanation": "Турецьке слово «aylak» лишили без перекладу. Співрозмовниця його не зрозуміла й у наступному повідомленні спитала, чи це образа. До того ж сенс змінився: в оригіналі «не зважай, що ти назвала мене ледаркою», а не «не називай мене так».",
+       "better": "Tú no te fíes de lo de ociosa, que esta vez sí tengo plan."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "¡Aaa, hola tú también!",
+       "explanation": "Дослівна калька з турецької; іспанською так не вітаються.",
+       "better": "¡Aaa, hola a ti también!"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "beni kaçırmak şöyle dursun",
+       "explanation": "«Beni kaçırmak» читається як «викрасти мене», а в оригіналі йдеться про «відлякати мене».",
+       "better": "beni ürkütmek şöyle dursun"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sana duşun altında musallat oluyor",
+       "explanation": "«Musallat olmak» означає «чіплятися, докучати». Для яскравих ідей, що «осявають», це звучить дивно.",
+       "better": "aklına duşun altında geliyor"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "gerçekliğin güvencesi",
+       "explanation": "Мова про автентичність закладу, а не про «реальність».",
+       "better": "otantikliğin garantisi"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "de esos que un sábado por la mañana salen a dar vueltas",
+       "explanation": "В оригіналі сказано про ранок вихідного загалом, а не саме про суботу.",
+       "better": "de esos que un fin de semana por la mañana salen a dar vueltas"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "martılardan bizim tarafımızdan yenip bitirilerek korunan susamlı bir halka",
+       "explanation": "Громіздкий пасив, що турецькою читається важко й незграбно.",
+       "better": "martılardan, biz onu yiyip bitirerek kendini koruyan susamlı bir halka"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "biraz barbarca bir saat",
+       "explanation": "Іспанське «bárbara» тут означає «жахливо рання». Турецьке «barbarca» — дослівна калька.",
+       "better": "biraz insanlık dışı bir saat"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Yo te recojo en tu puerta, así que no hace falta que traigas nada",
+       "explanation": "Додано причиновий зв'язок «тому», якого в оригіналі немає: це дві окремі думки.",
+       "better": "Yo te recojo en tu puerta, y no hace falta que traigas nada"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "en iyi geleneğe yaraşır bir iştahla",
+       "explanation": "Дослівна калька іспанського звороту; турецькою звучить штучно.",
+       "better": "en hakiki gurmelere yaraşır bir iştahla"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади загалом жваві й добре передають регістр: розмовну манеру турецької подруги та літературний стиль іспанської. Головний промах — у рядку 2 турецьке слово «aylak» лишили без перекладу, і співрозмовниця змушена була питати, чи це образа. Трапляються також буквалізми та смислові неточності в турецьких перекладах («kaçırmak», громіздкий пасив, «barbarca»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6556,
+  "output_tokens": 2880,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

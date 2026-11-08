@@ -1,0 +1,277 @@
+{
+ "key": "20261015-es-uk-1",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "es",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "buenas vecino soy el del 3b perdona que te escriba a estas horas pero se oye bastante musica desde tu piso y mañana madrugo mucho, podrias bajarla un poco? sin mal rollo eh",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Доброго вечора, сусіде, це я з 3б. Вибач, що пишу так пізно, але з твоєї квартири дуже чутно музику, а мені завтра рано вставати. Можеш трохи зменшити гучність? Без образ, добре?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 913,
+    "output_tokens": 89,
+    "elapsed_ms": 1786.0569170006784,
+    "bot_input_tokens": 349,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "b",
+    "original": "Привіт! Та без проблем, зараз притишу. Просто в мене сьогодні день народження, друзі прийшли, трохи розійшлися) Але до речі, у вас теж не завжди тихо, буває так гупає, що аж люстра трясеться, я ж нічого не пишу)) Ну ок, зроблю тихіше, не кипішуй.",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Buenas. No hay ningún problema, bajo el volumen ahora mismo. Hoy es mi cumpleaños y han venido unos amigos, nos hemos animado un poco más de la cuenta. Dicho sea de paso, en su piso tampoco siempre hay silencio: a veces los golpes son tales que la lámpara llega a temblar, y yo nunca he escrito por ello. En cualquier caso, bajaré el volumen; no hay motivo para alterarse.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1238,
+    "output_tokens": 164,
+    "elapsed_ms": 2874.457416997757,
+    "bot_input_tokens": 418,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "a",
+    "original": "ostras felicidades entonces y perdona el momento jaja gracias por bajarla. lo de los golpes no lo sabia la verdad, igual es mi hijo que salta o muevo algo sin darme cuenta, lo hablo en casa y tendremos mas cuidado. y si alguna vez te molesta me escribes sin problema eh",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Ох, то вітаю тоді! І вибач, що так невчасно, ха-ха. Дякую, що притишив. Про гупання я, чесно кажучи, не знав, може, це мій син стрибає або я щось пересуваю, сам не помічаючи. Обговорю вдома, будемо уважніші. А якщо тобі колись заважатиму, пиши без проблем, добре?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1324,
+    "output_tokens": 134,
+    "elapsed_ms": 2146.9775839941576,
+    "bot_input_tokens": 589,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Та дякую)) Нічо, буває, всі ж люди. Якщо шо, пишу, не стрьомно)) Ми зараз ще трохи посидимо, але вже тихенько, колонку вирубив, максимум гітара і базар. До одинадцятої максимум розійдемось, го? Гарної ночі, не злись)",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Gracias. No se preocupe, son cosas que pasan, a todos nos ocurre. Si surge algo, le escribiré; no me supone ningún inconveniente. Vamos a permanecer un rato más, pero con discreción: he apagado el altavoz y, como mucho, habrá una guitarra y conversación. A más tardar a las once nos habremos marchado, ¿le parece bien? Que tenga buenas noches, y le ruego que no se moleste.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1663,
+    "output_tokens": 158,
+    "elapsed_ms": 2202.68474999466,
+    "bot_input_tokens": 676,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "a",
+    "original": "me parece perfecto gracias de verdad, a las once genial. y no me molesto para nada eh, al reves, se agradece. pasalo bien en tu cumple y buenas noches",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Мене це цілком влаштовує, щиро дякую, до одинадцятої — чудово. І я зовсім не злюсь, навпаки, дуже дякую. Гарно відсвяткуй день народження, і на добраніч!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1657,
+    "output_tokens": 80,
+    "elapsed_ms": 1969.6052499930374,
+    "bot_input_tokens": 863,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "b",
+    "original": "Та без питань, дякую! Тоді домовились, до одинадцятої вкладемось) Добраніч, бажаю гарно виспатись, а мені тепер ще тост за мирних сусідів підняти))",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Perfecto, muchas gracias. Entonces quedamos así: a más tardar a las once habremos terminado. Que descanse bien y buenas noches; yo, por mi parte, aún debo brindar por los buenos vecinos.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1972,
+    "output_tokens": 80,
+    "elapsed_ms": 1658.1294579955284,
+    "bot_input_tokens": 871,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "a",
+    "original": "jaja brindo contigo desde aqui entonces, buenas noches y otra vez felicidades",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Ха-ха, тоді я піднімаю келих за тебе звідси. Добраніч, і ще раз вітаю з днем народження!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1674,
+    "output_tokens": 49,
+    "elapsed_ms": 1219.6927920012968,
+    "bot_input_tokens": 1005,
+    "bot_output_tokens": 38
+   },
+   {
+    "side": "b",
+    "original": "Ха, дякую, сусіде, це найкращий тост за сьогодні)) Все, відбій, гарних снів! Якщо що, стукай, не соромся)",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Gracias, vecino; es el mejor brindis del día. Doy por terminada la velada. Que descanse. Si necesita algo, no dude en llamar a la puerta.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1788,
+    "output_tokens": 60,
+    "elapsed_ms": 1880.736834005802,
+    "bot_input_tokens": 993,
+    "bot_output_tokens": 62
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "з твоєї квартири дуже чутно музику",
+       "explanation": "«bastante» означає «досить», а «дуже» звучить трохи різкіше, ніж задумав автор.",
+       "better": "з твоєї квартири досить гучно чутно музику"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Buenas.",
+       "explanation": "«Buenas» — розмовне привітання, для ділового стилю краще повна форма.",
+       "better": "Buenas noches."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "A más tardar a las once nos habremos marchado",
+       "explanation": "«Розійдемось» означає, що гості розійдуться і вечірка скінчиться, а «nos habremos marchado» звучить так, ніби господар сам кудись піде.",
+       "better": "A más tardar a las once habremos terminado"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Мене це цілком влаштовує",
+       "explanation": "Оригінал невимушений, а цей зворот звучить офіційно й дещо сухо.",
+       "better": "Супер, мені підходить"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "brindar por los buenos vecinos",
+       "explanation": "У тості йшлося саме про «мирних» сусідів, тобто про примирення; «buenos» цей відтінок губить.",
+       "better": "brindar por la paz entre vecinos"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "тоді я піднімаю келих за тебе звідси",
+       "explanation": "Автор писав «приєднуюсь до тосту звідси», а не «п'ю за тебе»; зміст трохи зміщено.",
+       "better": "тоді й я цокаюся з тобою звідси"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Doy por terminada la velada.",
+       "explanation": "«Все, відбій» тут означає прощання наприкінці розмови, а переклад повідомляє, що вечірка вже закінчилась. Це розходиться з обіцянкою посидіти до одинадцятої.",
+       "better": "Me despido ya."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: розмовний тон іспанських повідомлень добре передано українською, а сленг українця вдало переписано в діловий іспанський стиль. Слабкі місця — дрібні зсуви змісту («розійдемось», «за мирних сусідів», «брindo contigo»). Помітніша помилка — «відбій» перекладено як завершення вечірки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5022,
+  "output_tokens": 2453,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

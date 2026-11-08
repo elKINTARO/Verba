@@ -1,0 +1,244 @@
+{
+ "key": "20261015-it-en-5",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Buongiorno! Senti un po', ho ricevuto la giacca ma m'hanno mandato la taglia sbagliata: ho ordinato una L e m'è arrivata una XL. Che si fa, me la cambiate o mi rimborsate? Eh, mica posso tenermela così, mi sta come un sacco di patate!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Good morning! Listen, I got the jacket but they sent me the wrong size: I ordered an L and an XL showed up. So what do we do, will you swap it for me or refund me? I can't exactly keep it like this, it hangs on me like a potato sack!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 990,
+    "output_tokens": 85,
+    "elapsed_ms": 1532.6957500074059,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Morning! Ugh, my bad, that's super annoying, sorry about that 😅 Easiest fix is a swap, I can get the right L out to you asap, no extra cost. Wanna go with that? Just snap me a pic of the tag so I can sort it quick.",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Buongiorno. Errore nostro, un disguido. La soluzione più semplice è il cambio: ti spedisco subito la L giusta, senza costi aggiuntivi. Va bene? Mandami una foto dell'etichetta, così sistemo la pratica.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1347,
+    "output_tokens": 92,
+    "elapsed_ms": 2881.022417001077,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "a",
+    "original": "Va bene il cambio, figurati! Però t'avviso, l'etichetta la fotografo subito, ma la giacca l'ho già provata, eh, solo per vedere la misura, non l'ho mica sporcata. Ecco, te la mando adesso la foto. Poi il reso come lo faccio, devo andare io alla posta o venite a ritirarla voi?",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "The swap works, no worries! But a heads-up: I'll snap the tag right away, but I've already tried the jacket on, just to check the size, I didn't get it dirty or anything. Here, I'm sending you the photo now. So how do I do the return, do I have to go to the post office myself or will you come pick it up?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1368,
+    "output_tokens": 102,
+    "elapsed_ms": 6360.34316700534,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "Np, trying it on is totally fine, that's what it's for lol. Thanks for the pic! Tbh the easiest way is a drop-off at the post office, I'll email you a prepaid label in like 10 mins so u don't pay a thing. Just toss the XL in a bag or the original box, slap the label on and u good. Cool with that?",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Provarla va bene, è previsto. Grazie per la foto. Il modo più semplice è consegnare il pacco alla posta. Tra circa 10 minuti ti mando via email un'etichetta prepagata, così non paghi nulla. Metti la XL in un sacchetto o nella scatola originale, attacca l'etichetta e consegna. Ti va bene così?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1705,
+    "output_tokens": 127,
+    "elapsed_ms": 1941.103707998991,
+    "bot_input_tokens": 581,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Sì sì, va benissimo, nessun problema! La scatola ce l'ho ancora, la rimetto lì dentro e attacco l'etichetta. Però dimmi una cosa: la L me la spedite subito o aspettate che la XL sia tornata da voi? Ché mi serve abbastanza presto, eh!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Yes yes, that's perfectly fine, no problem! I still have the box, I'll put it back in there and stick the label on. But tell me something: will you send the L right away, or will you wait until the XL is back with you? Because I need it pretty soon, you know!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1713,
+    "output_tokens": 84,
+    "elapsed_ms": 1462.243791000219,
+    "bot_input_tokens": 804,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Gotcha, since u need it soon I'll ship the L right now, no need to wait for the XL to come back 👍 Just drop the XL off in the next few days so it doesn't get messy on my end. U should get the L in like 2-3 days, I'll send the tracking with the label. Sound good?",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Capito, ti serve presto: spedisco la L adesso, non aspetto il ritorno della XL. Porta la XL alla posta nei prossimi giorni, altrimenti da me si crea confusione. La L ti arriva in 2-3 giorni. Il tracking te lo mando insieme all'etichetta. Va bene?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2056,
+    "output_tokens": 113,
+    "elapsed_ms": 2003.1869579979684,
+    "bot_input_tokens": 777,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, mi sta benissimo così, grazie mille! Domani stesso porto la XL alla posta, così non vi faccio perdere tempo. Aspetto l'email con l'etichetta e il tracking, allora. Buona giornata e grazie della pazienza!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Perfect, that works great for me, thanks so much! I'll take the XL to the post office tomorrow, so I don't waste any of your time. I'll wait for the email with the label and the tracking, then. Have a good day, and thanks for your patience!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1790,
+    "output_tokens": 81,
+    "elapsed_ms": 1446.4136669994332,
+    "bot_input_tokens": 1028,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "Awesome, ty for being so chill about it! 🙌 Label and tracking are coming to ur inbox shortly. Have a good one, and enjoy the L when it lands!",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Grazie per la collaborazione. Etichetta e tracking arrivano a breve nella tua casella email. Buona giornata. Quando arriva la L, usala.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2019,
+    "output_tokens": 57,
+    "elapsed_ms": 1983.7704579986166,
+    "bot_input_tokens": 955,
+    "bot_output_tokens": 63
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "così sistemo la pratica",
+       "explanation": "Загубилося «швидко» (sort it quick): агент обіцяє розібратися швидко, а в перекладі просто «оформлю справу».",
+       "better": "così sistemo tutto in fretta"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Quando arriva la L, usala.",
+       "explanation": "«Enjoy the L» перекладено як наказ «користуйся нею». Звучить дивно й навіть трохи грубо, а побажання втратилося.",
+       "better": "Goditi la L quando arriva."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Grazie per la collaborazione.",
+       "explanation": "Подяку за те, що клієнт поставився спокійно (so chill), замінено на канцелярську «дякуємо за співпрацю». Зміст трохи змінився.",
+       "better": "Grazie per averla presa con calma."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з італійської точні й природні, розмовний тон клієнта збережено. Переклади англійською в стилі «blunt» загалом правильно прибирають вибачення й зайві слова, не втрачаючи фактів. Слабке місце — останнє повідомлення: побажання «enjoy» перетворилося на незграбний наказ «usala», а подяка стала канцелярською."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5044,
+  "output_tokens": 1361,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

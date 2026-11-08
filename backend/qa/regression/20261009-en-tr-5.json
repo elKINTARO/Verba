@@ -1,0 +1,267 @@
+{
+ "key": "20261009-en-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "en",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey! So I'm planning to move out end of the month, like the 31st, that work for u? Also wanna sort out the deposit, I left the place in pretty solid shape tbh, so lookin to get the full amount back 🙏",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Merhaba! Ay sonunda, yani 31'inde taşınmayı planlıyorum; sizin için uygun mudur? Ayrıca depozito konusunu da halledebilir miyiz? Evi açıkçası gayet iyi durumda bıraktım, o yüzden tutarın tamamını geri alabilmeyi umuyorum 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1121,
+    "output_tokens": 125,
+    "elapsed_ms": 2153.0259159990237,
+    "bot_input_tokens": 322,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Merhaba, 31'i bana uyar sorun yok. Ama deopzito konusunda tamamen iade edemem galiba, salondkai halıda leke var ve çıkmamış. Önce bi bakalım isterseniz.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Hello, the 31st works for me, so there is no problem there. However, regarding the deposit, I am afraid I will not be able to refund it in full, as there is a stain on the carpet in the living room that has not come out. Perhaps we could inspect it together first, if you wish.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1168,
+    "output_tokens": 89,
+    "elapsed_ms": 1708.127958998375,
+    "bot_input_tokens": 482,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "a",
+    "original": "Ok cool, 31st it is 👍 Ngl a carpet stain feels kinda harsh tho, that's just normal wear and tear imo, esp after living there for a while. But sure, let's check it out together. When u free to swing by? Also did that stain exist before I moved in? I think I got pics from move-in, gonna dig em up lol",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Tamamdır, o halde 31'inde 👍 Açıkçası halıdaki bir leke için depozitodan kesinti yapılması biraz fazla sert olmuş gibi geliyor bana; bence bu, özellikle bir süre orada yaşandıktan sonra normal bir kullanım izi sayılır. Yine de birlikte bakalım, olur. Ne zaman uygun olursunuz, size uğrayabilir miyim? Bir de bu leke ben taşınmadan önce de var mıydı, acaba hatırlıyor musunuz? Taşınırken çektiğim fotoğraflar olduğunu düşünüyorum, bir bakıp bulmaya çalışacağım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1522,
+    "output_tokens": 244,
+    "elapsed_ms": 3246.385583996016,
+    "bot_input_tokens": 486,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Fotoğraflara bakmanız iyi olur, ben de bakarım. Lekenin önceden olduğunu hatırlamıyorum açıkçası, temiz olduğunu düşünüyorum. 30'unda akşam 6 gibi uygun musunuz, halıya birlikte bakarız.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "It would be a good idea for you to review the photographs, and I will review them as well. To be honest, I do not recall the stain being there previously, and I believe the carpet was clean. Would you be available on the 30th at around 6 p.m., so that we can inspect the carpet together?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1495,
+    "output_tokens": 88,
+    "elapsed_ms": 1735.66841599677,
+    "bot_input_tokens": 807,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Yeah 30th at 6 works, bet 👌 I'll dig thru my move-in pics tn and send em over so we can compare. Tbh if the stain's small I'd say normal wear n tear, but if it's legit bad I could try a carpet cleaner before then, would that sort it out for u? Hoping we can keep the full deposit thing simple lol",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Evet, 30'unda saat 6 benim için uygundur, çok güzel 👌 Bu akşam taşınma fotoğraflarıma bakıp karşılaştırabilmemiz için size göndereceğim. Açıkçası leke küçükse bunun normal bir kullanım izi sayılabileceğini düşünüyorum, ama gerçekten kötüyse o zamana kadar bir halı temizleyicisi denemeyi düşünebilirim; sizce bu işi çözer mi? Depozitonun tamamının iadesi konusunu sorunsuz bir şekilde halledebilmeyi umuyorum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2009,
+    "output_tokens": 218,
+    "elapsed_ms": 2849.253000000317,
+    "bot_input_tokens": 687,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "b",
+    "original": "Fotoğrafları gönderin bakalım, memnun olurum. Halı temizleyici denemeniz fena fikir değil, ama leke çıkmazsa profesyonel temizlik gerekebilir, o zaman masrafı depozitodan keserim. Yine de 30'unda gorüp karar veririz.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Please send the photographs; I would appreciate that. Trying a carpet cleaner is not a bad idea. However, if the stain does not come out, professional cleaning may be necessary, in which case I would deduct the cost from the deposit. In any case, we can inspect it on the 30th and decide then.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1827,
+    "output_tokens": 97,
+    "elapsed_ms": 1522.5560830003815,
+    "bot_input_tokens": 1132,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Fair enough, I'll rent a proper carpet cleaner this week and hit it before the 30th, so hopefully it's a non-issue lol. If it's still there after, can u show me the quote for pro cleaning first? Just wanna make sure it's legit n not crazy pricey. And if it comes out clean tho, we're good on the full deposit right? 🤞",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Anlıyorum, bu hafta kullanışlı bir halı temizleme makinesi kiralayıp 30'undan önce lekeye bir de ben müdahale edeyim, umarım hiç sorun olmaz 🙂 Yine de leke geçmezse, profesyonel temizlik için teklifi önce bana gösterebilir misiniz? Sadece makul bir fiyat olduğundan emin olmak istiyorum. Leke tamamen çıkarsa depozitonun tamamını alabileceğimiz konusunda anlaşıyoruz, değil mi? 🤞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2254,
+    "output_tokens": 204,
+    "elapsed_ms": 2731.9869169950834,
+    "bot_input_tokens": 902,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Teklifi size göstermem sorun değil, fatura da paylaşırım. Leke tamamen çıkarsa kesinti yapmam, tamamını iade ederim. Ama çıkmazsa temzilik ücretini kesecem, 30'unda bakıp netleştirelim.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "I am happy to show you the quote, and I will share the invoice as well. If the stain comes out completely, I will make no deduction and will refund the full deposit. However, if it does not come out, I will deduct the cleaning fee. Let us inspect it on the 30th and settle the matter then.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1889,
+    "output_tokens": 93,
+    "elapsed_ms": 1526.2012090024655,
+    "bot_input_tokens": 1446,
+    "bot_output_tokens": 104
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Ayrıca depozito konusunu da halledebilir miyiz?",
+       "explanation": "Kiracı yalnızca depozito konusunu da halletmek istediğini söylüyor. Çeviri bu düz cümleyi soruya çevirmiş; nazik üslup bunu gerektirmiyor.",
+       "better": "Ayrıca depozito konusunu da halletmek istiyorum."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ne zaman uygun olursunuz, size uğrayabilir miyim?",
+       "explanation": "Kiracı ev sahibinin ne zaman gelip bakabileceğini soruyor. Çeviride ise kiracının ev sahibine uğramak istediği anlaşılıyor; kimin kime geleceği ters dönmüş.",
+       "better": "Ne zaman uygun olursunuz, gelip bir bakabilir misiniz?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "acaba hatırlıyor musunuz?",
+       "explanation": "Orijinalde 'hatırlıyor musunuz' diye bir soru yok. Çevirmen kendi sorusunu eklemiş.",
+       "better": "Bir de bu leke ben taşınmadan önce de var mıydı?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "taşınma fotoğraflarıma",
+       "explanation": "'Taşınma fotoğrafları' biraz yapay duruyor. Anlatılmak istenen, eve girerken çekilen fotoğraflar.",
+       "better": "eve taşındığımda çektiğim fotoğraflara"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "kullanışlı bir halı temizleme makinesi",
+       "explanation": "'Proper' burada 'iyi, düzgün, profesyonel' anlamında kullanılmış. 'Kullanışlı' ise 'pratik' demek, anlam biraz kaymış.",
+       "better": "düzgün bir halı temizleme makinesi"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "depozitonun tamamını alabileceğimiz",
+       "explanation": "Depozitoyu geri alacak olan kiracının kendisi. Çoğul 'alabileceğimiz' biraz garip duruyor.",
+       "better": "depozitonun tamamını geri alabileceğim"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Çeviriler genel olarak doğru ve akıcı. İngilizce mesajlarda iş üslubu, Türkçe mesajlarda nazik üslup tutarlı biçimde uygulanmış. En önemli hata 3. mesajda: 'swing by' ters çevrilmiş ve kimin kime uğrayacağı karışmış. Bunun dışında küçük ekleme ve kelime seçimi sorunları var."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5603,
+  "output_tokens": 1949,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

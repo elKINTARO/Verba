@@ -1,0 +1,260 @@
+{
+ "key": "20261019-tr-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selam, rapor yarın sabah 9da teslim ama senin rakamlar hala gelmedi. Bugun ikindiye kadar atabilirmisin? Yoksa yetiştiremem :(",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Cześć, raport mam oddać jutro rano o 9, a Twoich liczb nadal nie ma. Czy możesz mi je przesłać dziś do popołudnia? Inaczej nie zdążę :(",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 880,
+    "output_tokens": 75,
+    "elapsed_ms": 2189.021291997051,
+    "bot_input_tokens": 393,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "b",
+    "original": "Cześć, słuchaj, wiem że to wygląda słabo i naprawdę mi głupio, bo miałem to wysłać już wczoraj, ale wyszło tak, że dane z działu sprzedaży przyszły dopiero dziś rano, a do tego okazało się, że w jednym z plików są podwójne wpisy za marzec, więc siedzę nad tym i czyszczę, no i szczerze mówiąc do popołudnia to się nie wyrobię, a nie chcę Ci wysyłać czegoś na odwal, co potem trzeba będzie poprawiać. Dałoby radę, żebym wysłał jutro o 8 rano, albo nawet dziś późnym wieczorem, jeśli się uda, i wtedy jakoś ogarniesz resztę?",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Selam. Rakamları dün göndermem gerekiyordu, göndermedim. Satış bölümünün verileri bugün sabah geldi. Dosyalardan birinde mart ayına ait çift kayıtlar çıktı. Temizliyorum. İkindiye yetiştiremem. Baştan savma bir şey gönderip sonra düzeltme yapmanı istemem. Rakamları yarın sabah 8'de gönderirim. İşler yolunda giderse bu akşam geç saatte gönderirim. Gerisini sen toparlarsın.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1399,
+    "output_tokens": 195,
+    "elapsed_ms": 3137.8419999964535,
+    "bot_input_tokens": 387,
+    "bot_output_tokens": 272
+   },
+   {
+    "side": "a",
+    "original": "Anladım ama yarın 8de gelirse bana 1 saat kalıyor, o çok riskli. Temizlediğin kısmı şimdi atsan olmaz mı? Mart hariç ne varsa, ben onlarla tabloyu hazırlarım.",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Rozumiem, ale jeśli dostanę to jutro o 8, zostanie mi tylko godzina, a to bardzo ryzykowne. Nie mógłbyś przesłać mi teraz tego, co już wyczyściłeś? Wszystko oprócz marca, z tym przygotuję tabelę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1400,
+    "output_tokens": 110,
+    "elapsed_ms": 2290.7881250139326,
+    "bot_input_tokens": 660,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "No dobra, to ma sens, tylko że problem jest taki, że to, co już wyczyściłem, to jeszcze nie jest na sto procent sprawdzone, bo jak zacząłem grzebać w tym marcu, to zobaczyłem, że kwoty za luty też mi się jakoś nie zgadzają z tym, co było w poprzednim zestawieniu, więc wolałbym to jeszcze raz przejrzeć, zanim Ci cokolwiek wyślę. Ale wiesz co, mogę Ci przesłać za godzinkę, góra dwie, styczeń i luty w wersji roboczej, z zaznaczeniem co jest pewne, a marzec dosłać wieczorem, i wtedy spokojnie zdążysz złożyć całość przed dziewiątą, okej?",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Tamam, mantıklı. Ama temizlediğim kısım henüz yüzde yüz kontrol edilmedi. Mart'ı karıştırırken şubat tutarlarının da önceki tabloyla tutmadığını gördüm. Sana bir şey göndermeden önce bir kez daha bakacağım. Bir iki saat içinde ocak ve şubatı taslak olarak gönderirim. Neyin kesin olduğunu işaretlerim. Mart'ı akşam gönderirim. Dokuzdan önce tamamını rahatça birleştirirsin.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1985,
+    "output_tokens": 202,
+    "elapsed_ms": 2636.5627920022234,
+    "bot_input_tokens": 769,
+    "bot_output_tokens": 280
+   },
+   {
+    "side": "a",
+    "original": "Tamam, bu iyi olur, tesekkurler. Ocak-subat taslagi gelince hemen tabloya oturturum. Kesin olmayanlari renkle isaretlersen cok iyi olur, ben de onlari ayri tutarim. Mart icin en gec saat kaçta atarsin acaba, 22 gibi mi?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dobrze, to będzie w porządku, dzięki. Jak tylko dostanę roboczą wersję stycznia i lutego, od razu siądę do tabeli. Byłoby super, gdybyś zaznaczył kolorem to, co nie jest pewne, wtedy będę to trzymać osobno. A kiedy najpóźniej możesz przesłać marzec? Koło 22?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1926,
+    "output_tokens": 136,
+    "elapsed_ms": 2764.9134160019457,
+    "bot_input_tokens": 955,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Jasne, kolorem zaznaczę, żółtym na przykład to, co jeszcze jest do potwierdzenia, a czerwonym ewentualnie te kwoty z lutego, które mi się rozjeżdżają z poprzednim zestawieniem, żebyś od razu widziała, gdzie jest haczyk. A marzec, no, koło 22 powinno być realne, choć wolałbym powiedzieć, że najpóźniej do 22:30, bo jak się okaże, że te podwójne wpisy są głębiej niż myślę, to będę musiał jeszcze dopytać dziewczyn ze sprzedaży, a one o tej porze pewnie już nie odpiszą, więc jakby co, dam Ci znać wcześniej, koło 20, jak to wygląda.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Renkle işaretlerim. Sarı: henüz doğrulanması gerekenler. Kırmızı: önceki tabloyla tutmayan şubat tutarları. Sorunun nerede olduğunu hemen görürsün. Mart için saat 22 gerçekçi. En geç 22.30'a kadar gönderirim. Çift kayıtlar düşündüğümden derindeyse satıştaki kızlara sormam gerekir. Onlar o saatte büyük ihtimalle cevap vermez. Durumu saat 20 civarında sana bildiririm.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2596,
+    "output_tokens": 198,
+    "elapsed_ms": 3253.5473750031088,
+    "bot_input_tokens": 1185,
+    "bot_output_tokens": 273
+   },
+   {
+    "side": "a",
+    "original": "Tamam, anlastik o zaman. Saat 20de haber verirsen ona gore planlarim. Eger mart 22.30a yetismeyecek gibiyse sabah 8e kalmadan, mesela satisa ben de yazabilirim, sen sadece hangi kayitlar supheli onu söyle yeter.\nCok saol, kolay gelsin :)",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dobrze, w takim razie jesteśmy umówieni. Jeśli dasz znać o 20, dopasuję do tego swoje plany. Jeśli wyjdzie na to, że marzec nie zdąży na 22:30, to żeby nie zostawiać tego na ostatnią chwilę przed ósmą rano, mogę na przykład sama napisać do sprzedaży, a Ty powiedz mi tylko, które wpisy są wątpliwe, to wystarczy.\nBardzo dziękuję, powodzenia :)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2327,
+    "output_tokens": 187,
+    "elapsed_ms": 2429.679209017195,
+    "bot_input_tokens": 1273,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "Super, dzięki, że to tak ogarniasz, naprawdę mi ulżyło, bo już się martwiłem, że będziesz zła, a to że sama byś napisała do sprzedaży to w ogóle świetna opcja, więc jak coś będzie nie tak koło 20, to Ci wypiszę dokładnie te wiersze z marca, które mi śmierdzą, i tyle. W każdym razie za godzinkę, dwie dostaniesz styczeń i luty z kolorami, a potem się odezwę wieczorem, trzymaj się i dzięki jeszcze raz!",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Tamam, sağ ol. Ele aldığın için içim rahatladı. Kızarsın diye endişeleniyordum. Satışa kendin yazman da iyi seçenek. Saat 20 civarında bir terslik çıkarsa, mart'taki şüpheli satırları tek tek yazarım, o kadar. Bir iki saat içinde ocak ve şubatı renkli olarak alırsın. Akşam tekrar yazarım. Hoşça kal, tekrar sağ ol.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2585,
+    "output_tokens": 174,
+    "elapsed_ms": 2426.869707996957,
+    "bot_input_tokens": 1645,
+    "bot_output_tokens": 210
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Rakamları yarın sabah 8'de gönderirim. İşler yolunda giderse bu akşam geç saatte gönderirim. Gerisini sen toparlarsın.",
+       "explanation": "В оригіналі B питає, чи можна надіслати завтра о 8 або пізно ввечері і чи впорається вона з рештою. У перекладі це звучить як одностороннє рішення, а «решту збереш ти» — як перекладання роботи на неї.",
+       "better": "Yarın sabah 8'de, olursa bu akşam geç saatte göndersem olur mu? Gerisini toparlayabilir misin?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "z tym przygotuję tabelę",
+       "explanation": "«з тим» в однині звучить незграбно після переліку «все, крім березня». Природніше сказати «на цьому».",
+       "better": "na tej podstawie przygotuję tabelę"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "od razu siądę do tabeli",
+       "explanation": "В оригіналі A каже «одразу внесу в таблицю», а переклад означає «одразу сяду за таблицю». Зсув невеликий.",
+       "better": "od razu wrzucę to do tabeli"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "marzec nie zdąży na 22:30",
+       "explanation": "«Березень не встигне» звучить польською трохи дивно, ніби місяць щось робить сам.",
+       "better": "marzec nie będzie gotowy na 22:30"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "powodzenia",
+       "explanation": "Турецьке «kolay gelsin» — це побажання легкої роботи, а не «успіху». Польською краще передати саме це побажання.",
+       "better": "dobrej pracy"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: числа, години та кольорові позначки передано правильно, а граматичний рід скрізь узгоджено. Стиль «blunt» витримано добре, і пробачення та пом'якшення прибрано доречно. Головна вада в рядку 2: прохання B перетворилося на одностороннє рішення з відтінком перекладання роботи на колегу. Решта зауважень дрібні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6379,
+  "output_tokens": 2431,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

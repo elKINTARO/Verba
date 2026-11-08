@@ -1,0 +1,244 @@
+{
+ "key": "20261019-tr-ar-4",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "السلام عليكم، شلونك؟ بخصوص الشقة، حبيت نتفق على يوم الخروج وموضوع التأمين. بس خلني أقولك من الحين، السجادة فيها بقعة كبيرة وراح أخصم شي بسيط من التأمين، إن شاء الله تتفهم 😅",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Selamün aleyküm, nasılsın? Daire konusu: Çıkış gününü ve depozito meselesini netleştirelim. Şimdiden söyleyeyim, halıda büyük bir leke var. Depozitodan küçük bir kesinti yapacağım. Anlayacağını umuyorum 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1212,
+    "output_tokens": 111,
+    "elapsed_ms": 2130.9762909950223,
+    "bot_input_tokens": 325,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "a",
+    "original": "Aleykümselam, sağ ol iyiyim, umarım sen de iyisindir, ama şunu hemen söyleyeyim ki halı meselesine biraz şaşırdım, çünkü o leke ben taşınmadan önce de oradaydı, hatta ilk gün fotoğrafını çekmiştim, telefonda bir yerlerde duruyor, bakıp göndereceğim sana, o yüzden kesinti konusuna pek sıcak bakamıyorum açıkçası.\n\nÇıkış günü için ayın 28'i bana uygun görünüyor, o gün anahtarı elden teslim ederim, birlikte daireye de bakarız, sonra da depozitonun tamamını hesabıma yatırırsın diye düşünüyorum, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "وعليكم السلام ورحمة الله، شكرًا لك، أنا بخير، وأتمنى أن تكون أنت بخير أيضًا. لكن دعني أقل لك فورًا إنني تفاجأت قليلًا بموضوع السجادة، لأن تلك البقعة كانت موجودة قبل أن أنتقل إلى الشقة، بل إنني صوّرتها في اليوم الأول، والصورة موجودة في مكان ما على هاتفي، سأبحث عنها وأرسلها إليك. لذلك لا أستطيع أن أرحّب بفكرة الخصم، بصراحة.\n\nأما بالنسبة ليوم الخروج، فيبدو لي أن يوم 28 من الشهر مناسب لي، وسأسلّمك المفتاح يدًا بيد في ذلك اليوم، ونتفقد الشقة معًا، وبعد ذلك تودع مبلغ التأمين كاملًا في حسابي، هكذا أرى الأمر، فهل يناسبك ذلك؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1646,
+    "output_tokens": 369,
+    "elapsed_ms": 3674.9854579975363,
+    "bot_input_tokens": 434,
+    "bot_output_tokens": 269
+   },
+   {
+    "side": "b",
+    "original": "أهلين، يوم 28 عادي ما عندي مشكلة 👍 بس بخصوص البقعة، أنا ما أذكر إنها كانت موجودة قبل، فياليت ترسل الصورة وأشوفها. وإذا طلعت قديمة من جد ما عليك شي، بس لو لا، لازم نتفاهم على خصم بسيط وخلاص.",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "28'i olur. Sorun yok 👍 Leke eskiden vardı diye hatırlamıyorum. Fotoğrafı gönder, bakayım. Gerçekten eskiyse sana bir şey çıkmaz. Değilse küçük bir kesinti konusunda anlaşacağız, o kadar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1813,
+    "output_tokens": 111,
+    "elapsed_ms": 1670.68191699218,
+    "bot_input_tokens": 811,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Tamam, çok güzel, 28'i netleştirmiş olduk o zaman, fotoğrafı da şimdi galeriye bakıp bulayım, çünkü taşındığım gün çekmiştim, hatta sanırım mutfak dolaplarının da bir iki fotoğrafı aynı klasördedir, onları da atarım ki hepsi bir arada görünsün.\n\nYalnız şunu da söylemeden geçmeyeyim, fotoğraf eski lekeyi gösterirse konu kapanmış olsun, yani \"belki bir kesinti\" diye havada bırakmayalım, depozitonun tamamını 28'inde anahtarı teslim ettiğim gün ya da en geç ertesi gün yatırırsın, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "حسنًا، ممتاز، إذن اتفقنا على يوم 28، وسأبحث الآن في معرض الصور عن الصورة وأجدها، فقد التقطتها يوم انتقالي إلى الشقة، بل أظن أن في المجلد نفسه صورة أو صورتين لخزائن المطبخ أيضًا، وسأرسلها كذلك حتى يظهر كل شيء معًا.\n\nلكن لا أريد أن أترك هذه النقطة دون أن أذكرها، فإذا أظهرت الصورة أن البقعة قديمة فليُغلق الموضوع نهائيًا، أي لا نتركه معلقًا بعبارة «ربما يكون هناك خصم»، وتودع مبلغ التأمين كاملًا في يوم 28 الذي أسلّمك فيه المفتاح، أو في اليوم التالي على أبعد تقدير، فهل يناسبك ذلك؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2428,
+    "output_tokens": 332,
+    "elapsed_ms": 3335.7952079968527,
+    "bot_input_tokens": 814,
+    "bot_output_tokens": 264
+   },
+   {
+    "side": "b",
+    "original": "تمام، إذا الصورة تثبت إنها قديمة ما عندي كلام، بس خلنا نشوفها أول. وبخصوص الإيداع، أنا أرجّع لك التأمين خلال يومين أو ثلاثة بعد ما أفحص الشقة زين، مو نفس اليوم، هذا الشي عادي ومعروف 😅",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam. Fotoğraf lekenin eski olduğunu gösterirse diyecek bir şeyim yok, ama önce görelim. Depozitoyu daireyi iyice kontrol ettikten sonra iki üç gün içinde iade ederim. Aynı gün olmaz, bu normal ve herkesin bildiği bir şey 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2339,
+    "output_tokens": 123,
+    "elapsed_ms": 2249.785666994285,
+    "bot_input_tokens": 1280,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Tamam, iki üç gün makul, ona itiraz etmem, yalnız şunu da netleştirelim ki sonradan \"bir şey daha çıktı\" diye uzamasın, yani 28'inde birlikte daireye bakarken bir eksik görürsen orada söylersin, görmezsen de en geç 31'ine kadar depozitonun tamamı hesabıma geçmiş olur, böyle olursa ben de rahat ederim.\n\nFotoğrafı şimdi gönderiyorum, bir bak, halının köşesindeki o koyu leke zaten ilk gün de duruyordu, bunu görünce herhalde bu mesele de kapanır.",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "حسنًا، يومان أو ثلاثة مدة معقولة ولن أعترض عليها، لكن دعنا نوضح أمرًا حتى لا يطول الموضوع لاحقًا بحجة «ظهر شيء آخر»: إذا رأيت نقصًا ونحن نتفقد الشقة معًا يوم 28 فقل ذلك هناك، وإن لم ترَ شيئًا فسيكون مبلغ التأمين كاملًا قد وصل إلى حسابي في موعد أقصاه 31 من الشهر، وإذا سار الأمر هكذا فسأكون مرتاحًا.\n\nسأرسل لك الصورة الآن، فألقِ عليها نظرة، فتلك البقعة الداكنة في زاوية السجادة كانت موجودة منذ اليوم الأول، وأظن أنك حين ترى ذلك سينتهي هذا الموضوع أيضًا.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3149,
+    "output_tokens": 328,
+    "elapsed_ms": 3387.2344580013305,
+    "bot_input_tokens": 1201,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "b",
+    "original": "تمام، ما عندي مانع، نتفقد الشقة سوا يوم 28 وكل شي نقوله هناك. بس أرسل الصورة وأنا أشوفها، وإذا طلعت البقعة قديمة من جد، يصير خير وأرجّع لك التأمين كامل قبل 31 إن شاء الله 👍",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam, itirazım yok. 28'inde daireyi birlikte kontrol ederiz, ne varsa orada söyleriz. Fotoğrafı gönder, bakayım. Leke gerçekten eskiyse mesele yok, depozitoyu 31'inden önce tam olarak iade ederim, inşallah 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2586,
+    "output_tokens": 116,
+    "elapsed_ms": 2024.9288750055712,
+    "bot_input_tokens": 1738,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Çok güzel, o zaman her şey netleşti: 28'inde anahtarı elden teslim ediyorum, birlikte daireye bakıyoruz, ne varsa orada konuşuyoruz, depozitonun tamamı da 31'inden önce hesabıma geçiyor, ben de bu arada fotoğrafı yolladım, bir bak istersen, halının köşesindeki leke taşındığım gün de aynen öyleydi, tarih bilgisi de fotoğrafın detaylarında görünüyor olmalı.\n\nHesap numaramı da 28'inde yazılı olarak vereyim mi, yoksa şimdiden mi atayım, sen nasıl rahat edersen, çünkü sonradan \"numarayı bulamadım\" gibi bir karışıklık olmasın istiyorum, hadi hayırlısı, teşekkür ederim ilgin için.",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "ممتاز، إذن اتضح كل شيء: في يوم 28 أسلّمك المفتاح يدًا بيد، ونتفقد الشقة معًا، ونتحدث هناك عن كل ما يظهر، ويصل مبلغ التأمين كاملًا إلى حسابي قبل يوم 31. وقد أرسلت لك الصورة في الأثناء، فألقِ عليها نظرة إن شئت، فالبقعة في زاوية السجادة كانت على حالها تمامًا يوم انتقالي، ويُفترض أن تاريخ الصورة ظاهر في تفاصيلها.\n\nهل أعطيك رقم حسابي مكتوبًا يوم 28، أم أرسله لك من الآن؟ كما يريحك، فأنا لا أريد أن يحدث لاحقًا أي لبس من قبيل «لم أجد الرقم». نسأل الله أن يكون الأمر خيرًا، وشكرًا لك على اهتمامك.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3148,
+    "output_tokens": 350,
+    "elapsed_ms": 3398.3647499990184,
+    "bot_input_tokens": 1548,
+    "bot_output_tokens": 310
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Selamün aleyküm, nasılsın?",
+       "explanation": "«Прямий» стиль вимагає прибрати люб'язності, а переклад зберіг привітання й питання «як справи?».",
+       "better": "Selamün aleyküm."
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Anlayacağını umuyorum 😅",
+       "explanation": "Пом'якшувальна фраза «сподіваюся, ти зрозумієш» суперечить прямому стилю, де незгоду подають як факт.",
+       "better": "Depozitodan küçük bir kesinti yapacağım."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "وعليكم السلام ورحمة الله",
+       "explanation": "Додано «ورحمة الله», якого немає в оригіналі; це дрібне доповнення, що нічого не змінює.",
+       "better": "وعليكم السلام"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точний: дати, суми й умови (28-ме, 31-ше, два-три дні) передано без помилок, арабська — чиста стандартна, турецька звучить природно. Головна вада — у першому повідомленні прямий стиль не витримано: залишено привітання та пом'якшувальну фразу. Решта реплік перекладено на рівні доброго перекладача."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6979,
+  "output_tokens": 1235,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

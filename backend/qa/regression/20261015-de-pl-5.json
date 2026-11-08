@@ -1,0 +1,283 @@
+{
+ "key": "20261015-de-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey, sag mal, hast du deine Zahlen für den Report schon fertig? Der muss morgen um 9 raus und ich hänge grad voll in der Luft, kannst du mir die heute noch schicken? 🙏",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Czy przygotował Pan już swoje dane do raportu? Raport musi zostać wysłany jutro o 9:00, a ja nie mogę obecnie kontynuować pracy bez tych informacji. Czy mógłbym prosić o przesłanie ich jeszcze dzisiaj? Z góry dziękuję.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1127,
+    "output_tokens": 113,
+    "elapsed_ms": 1674.3459590070415,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "b",
+    "original": "Cześć, no właśnie, miałem do Pana napisać wcześniej, bo wiem, że to wszystko jest na styk, ale wyszło tak, że dane z działu sprzedaży przyszły dopiero dziś koło południa (a miały być w poniedziałek, co zresztą jest osobną historią), no i połowę z nich musiałem przeliczać od nowa, bo ktoś tam pomieszał kwartały. Czy dałoby radę, żebym wysłał to jutro rano, powiedzmy do 7:30, tak żeby Pan miał jeszcze półtorej godziny na złożenie całości przed 9:00? Wiem, że to nie jest idealne, ale wolę dać Panu dobre liczby jutro niż błędne dzisiaj.",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Hallo, ich hätte Ihnen ehrlich gesagt schon früher schreiben sollen, denn ich weiß, dass bei Ihnen alles auf Kante genäht ist. Die Daten aus dem Vertrieb sind aber leider erst heute gegen Mittag eingetroffen (eigentlich sollten sie schon am Montag da sein, was allerdings eine Geschichte für sich ist), und die Hälfte davon musste ich komplett neu berechnen, weil dort jemand die Quartale durcheinandergebracht hatte. Wäre es vielleicht möglich, dass ich Ihnen die Zahlen morgen früh schicke, sagen wir bis 7:30 Uhr, damit Sie noch anderthalb Stunden haben, um alles vor 9:00 Uhr zusammenzustellen? Ich weiß, dass das nicht ideal ist, aber ich möchte Ihnen lieber morgen korrekte Zahlen liefern als heute fehlerhafte. Vielen Dank für Ihr Verständnis.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1531,
+    "output_tokens": 368,
+    "elapsed_ms": 2979.4274579908233,
+    "bot_input_tokens": 403,
+    "bot_output_tokens": 267
+   },
+   {
+    "side": "a",
+    "original": "Ey, \"Sie\"? Wir duzen uns doch, alles gut bei dir? 😅 Okay, die Story mit dem Vertrieb ist echt nervig, aber 7:30 ist mir ehrlich gesagt zu knapp, wenn dann noch was nicht passt. Kannst du mir heute Abend wenigstens das schicken, was schon steht, auch wenn's nur der Rohstand ist? Dann kann ich schon mal bauen und morgen nur noch tauschen.",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Czy wszystko w porządku? Zwracamy się do siebie na „ty\", a Pan użył formy „Pan\" 😅 Sytuacja z działem sprzedaży jest rzeczywiście uciążliwa, jednak godzina 7:30 jest dla mnie zbyt późnym terminem, jeśli okaże się, że coś jeszcze się nie zgadza. Czy mógłby Pan jednak przesłać mi dziś wieczorem chociaż te dane, które są już gotowe, nawet jeśli to dopiero wersja robocza? Dzięki temu mógłbym już teraz przygotować raport i jutro jedynie podmienić dane.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1770,
+    "output_tokens": 231,
+    "elapsed_ms": 2567.513208006858,
+    "bot_input_tokens": 766,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "b",
+    "original": "Ojej, no tak, masz rację, przepraszam, to chyba przez to, że cały dzień siedzę w tych arkuszach i mi się w głowie wszystko pomieszało (a pierwsza wiadomość brzmiała tak oficjalnie, że chyba odruchowo odpisałem w tym samym tonie 😅). Co do wersji roboczej, to w sumie dobry pomysł, mogę wysłać Ci dziś wieczorem to, co już jest przeliczone, czyli głównie pierwsze dwa kwartały, choć zaznaczę, które liczby są jeszcze do potwierdzenia, żebyś nie wpisał czegoś na sztywno, a potem się zdziwił.\n\nA czy gdyby finalne dane doszły do Ciebie jutro o 6:30, a nie 7:30, to by Ci to jakoś pomogło, bo wtedy miałbyś już tylko podmienić liczby w gotowym raporcie i miałbyś dwie i pół godziny zapasu, więc w sumie ten dodatkowy dzień na dokończenie byłby mi bardzo potrzebny, ale rozumiem, że to nie jest dla Ciebie wygodne?",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Ach herrje, ja, du hast recht, tut mir leid. Das liegt wohl daran, dass ich den ganzen Tag in diesen Tabellen sitze und mir alles durcheinandergeraten ist (und die erste Nachricht klang so offiziell, dass ich wohl automatisch im selben Ton geantwortet habe 😅). Mit dem Rohstand ist das eigentlich eine gute Idee, ich kann dir heute Abend schicken, was schon durchgerechnet ist, also vor allem die ersten beiden Quartale. Ich markiere dabei, welche Zahlen noch bestätigt werden müssen, damit du nichts fest einträgst und dich später wunderst.\n\nUnd würde es dir irgendwie helfen, wenn die finalen Daten morgen schon um 6:30 Uhr statt um 7:30 Uhr bei dir ankämen? Dann müsstest du nur noch die Zahlen im fertigen Report austauschen und hättest zweieinhalb Stunden Puffer. Ich bräuchte diese zusätzliche Zeit zum Fertigstellen ehrlich gesagt sehr, aber ich verstehe, dass das für dich nicht bequem ist.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2509,
+    "output_tokens": 422,
+    "elapsed_ms": 3870.31354100327,
+    "bot_input_tokens": 901,
+    "bot_output_tokens": 417
+   },
+   {
+    "side": "a",
+    "original": "Mega, danke dir! 🙏 Rohstand heute Abend ist perfekt, und die Markierung für die unsicheren Zahlen ist top. Sag mal grob, wann ungefähr heute Abend? Dann plane ich mir das ein.\n\n6:30 ist für mich okay, das nehm ich gern, dann hab ich wenigstens Puffer. Aber bitte sag mir direkt Bescheid, wenn's hakt, nicht erst um 6:25. 😅",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Dziękuję, to bardzo pomocne. Wersja robocza jeszcze dziś wieczorem jest dla mnie w zupełności wystarczająca, a oznaczenie niepewnych liczb to doskonały pomysł. Czy mógłbyś podać orientacyjnie, o której godzinie dziś wieczorem mogę się jej spodziewać? Uwzględnię to w swoim planie pracy.\n\nTermin 6:30 jest dla mnie akceptowalny i chętnie go przyjmuję, ponieważ zyskam dzięki temu przynajmniej pewien zapas czasu. Proszę jednak, abyś poinformował mnie od razu, jeśli pojawią się jakiekolwiek trudności, a nie dopiero o 6:25.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2598,
+    "output_tokens": 268,
+    "elapsed_ms": 2655.4792920069303,
+    "bot_input_tokens": 1361,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "b",
+    "original": "Jasne, dam znać od razu, obiecuję, bo wiem, że gdybym milczał do 6:25, to byś mnie pewnie wyklął (słusznie zresztą). Wersję roboczą wyślę Ci około 19:00, może trochę przed, ale wolę podać bezpieczną godzinę, bo jeszcze muszę dopisać te oznaczenia przy niepewnych liczbach, no i przy okazji sprawdzić, czy mi się coś w drugim kwartale nie rozjechało, bo przy takim bałaganie wolę dwa razy zerknąć.\n\nDzięki wielkie za zrozumienie, naprawdę to doceniam, i jak coś będzie nie tak z tą wersją roboczą, to pisz śmiało, poprawię to jeszcze wieczorem.",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Klar, ich sage sofort Bescheid, versprochen, denn ich weiß, dass du mich vermutlich verflucht hättest, wenn ich bis 6:25 Uhr geschwiegen hätte (zu Recht übrigens). Den Rohstand schicke ich dir gegen 19:00 Uhr, vielleicht ein bisschen früher, aber ich nenne lieber eine sichere Uhrzeit, weil ich noch die Markierungen bei den unsicheren Zahlen ergänzen und dabei auch prüfen möchte, ob im zweiten Quartal etwas verrutscht ist, denn bei so einem Durcheinander schaue ich lieber zweimal hin.\n\nVielen Dank für dein Verständnis, das weiß ich wirklich sehr zu schätzen, und falls mit dem Rohstand etwas nicht stimmt, melde dich gern, dann korrigiere ich es noch heute Abend.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3394,
+    "output_tokens": 329,
+    "elapsed_ms": 3348.66666700691,
+    "bot_input_tokens": 1586,
+    "bot_output_tokens": 287
+   },
+   {
+    "side": "a",
+    "original": "Passt, 19:00 ist top, danke dir! 👍 Ich bau dann schon mal alles vor, und morgen um 6:30 tausch ich nur noch aus. Meld dich, wenn was hakt, ich bin heute Abend eh noch online. Bis später! 😊",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Godzina 19:00 jest dla mnie odpowiednia, dziękuję. Przygotuję już teraz całość raportu, a jutro o 6:30 jedynie podmienię dane. Proszę o kontakt, jeśli pojawią się jakiekolwiek trudności; będę dziś wieczorem dostępny online. Do usłyszenia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3067,
+    "output_tokens": 124,
+    "elapsed_ms": 2056.4311670023017,
+    "bot_input_tokens": 1858,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Super, dzięki jeszcze raz, to w takim razie do 19:00, a jakby coś mi wyskoczyło po drodze (bo wiadomo, jak to z tymi arkuszami bywa, człowiek myśli, że już kończy, a tu nagle jakaś kolumna się nie zgadza), to napiszę od razu, nie czekając do ostatniej chwili. Miłego popołudnia i do usłyszenia wieczorem!",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Super, nochmals vielen Dank, dann also bis 19:00 Uhr. Und falls mir unterwegs etwas dazwischenkommt (du weißt ja, wie das mit diesen Tabellen ist: Man denkt, man ist gleich fertig, und plötzlich stimmt irgendeine Spalte nicht), melde ich mich gleich bei dir und warte nicht bis zum letzten Moment. Ich wünsche dir einen schönen Nachmittag und bis heute Abend!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3274,
+    "output_tokens": 175,
+    "elapsed_ms": 2671.8130000081146,
+    "bot_input_tokens": 1993,
+    "bot_output_tokens": 160
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Czy przygotował Pan już swoje dane do raportu?",
+       "explanation": "Ci колеги на «ти» (у німецькому «du»), а переклад звертається на «Pan». Через це B відповів так само офіційно, і A в наступному повідомленні мусив перепитувати, що сталося.",
+       "better": "Czy masz już gotowe swoje dane do raportu?"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Czy mógłbym prosić o przesłanie ich jeszcze dzisiaj?",
+       "explanation": "Стать відправника A невідома, а «mógłbym» робить його чоловіком. Можна сказати нейтрально.",
+       "better": "Czy możesz przesłać je jeszcze dzisiaj?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "dass bei Ihnen alles auf Kante genäht ist",
+       "explanation": "В оригіналі сказано просто, що все впритул, без «у вас». Переклад ніби перекладає тиск дедлайну саме на співрозмовника.",
+       "better": "dass das alles sehr knapp ist"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Zwracamy się do siebie na „ty\", a Pan użył formy „Pan\"",
+       "explanation": "Відправник дорікає за надто офіційне звертання, але сам переклад звертається на «Pan». Виходить суперечливо і дивно, а легкий жартівливий тон оригіналу зникає.",
+       "better": "Przecież jesteśmy na „ty\", skąd ta forma „Pan\"?"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Czy mógłby Pan jednak przesłać mi dziś wieczorem",
+       "explanation": "Після прохання перейти на «ти» далі знову вжито «Pan». Діловий стиль цілком можливий і на «ти».",
+       "better": "Czy możesz jednak przesłać mi dziś wieczorem"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mit dem Rohstand ist das eigentlich eine gute Idee",
+       "explanation": "Конструкція трохи незграбна, носій сказав би інакше.",
+       "better": "Die Idee mit dem Rohstand ist eigentlich gut"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "jest dla mnie w zupełności wystarczająca",
+       "explanation": "«Perfekt» означає «чудово», а «цілком достатньо» звучить стриманіше й послаблює захват відправника.",
+       "better": "jest dla mnie idealnym rozwiązaniem"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "będę dziś wieczorem dostępny online",
+       "explanation": "Стать A невідома, а форма «dostępny» чоловіча.",
+       "better": "będę dziś wieczorem online"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з польської на німецьку точні, природні й добре передають м'який тон B, зокрема його довгі речення з відступами. Головна вада — звертання «Pan» у перших повідомленнях A, хоча колеги на «ти»: це спричинило непорозуміння, а в третьому повідомленні «Pan» з'являється навіть там, де A дорікає за офіційність. Також подекуди без підстав вжито чоловічий рід для відправника A."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7126,
+  "output_tokens": 2851,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

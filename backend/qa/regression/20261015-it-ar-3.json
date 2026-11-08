@@ -1,0 +1,281 @@
+{
+ "key": "20261015-it-ar-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao, scusa il disturbo, sono il vicino del piano di sotto. Ma senti, ieri sera fino a mezzanotte passata c'era un bel rumore, tipo musica o spostamento di mobili... Io la mattina mi alzo presto per il lavoro, e non riuscivo a pigliare sonno, mannaggia. Ti andrebbe di darci un taglio dopo le dieci? Così stiamo tutti tranquilli e restiamo amici, eh!",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "مرحبًا، آسف على الإزعاج، أنا جارك في الطابق السفلي. اسمع، ليلة أمس كان هناك ضجيج كبير حتى بعد منتصف الليل، يشبه صوت موسيقى أو جرّ أثاث... أنا أستيقظ باكرًا للذهاب إلى العمل، ولم أستطع النوم، يا للأسف. هل يمكنك أن تتوقفوا عن ذلك بعد العاشرة؟ هكذا نرتاح جميعًا ونبقى أصدقاء، اتفقنا؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1493,
+    "output_tokens": 209,
+    "elapsed_ms": 2470.479333991534,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "b",
+    "original": "مرحبًا بك يا جاري العزيز، ولا داعي للاعتذار. أُقدّر لطفك في الحديث، لكن اسمح لي أن أوضح الأمر: ليلة أمس كانت حفلة عيد ميلاد ابنتي، وهي مناسبة لا تتكرر إلا مرة في العام، ولذلك امتدّ السهر قليلًا. ثم إنني، لكي أكون منصفًا، أسمع أصواتًا من شقتكم أيضًا في أوقات متأخرة، كخطوات وأبواب تُغلق بقوة، ولم أشتكِ يومًا. فلنتفاهم إذن بروح طيبة، فكلانا يُحدث بعض الضجيج أحيانًا.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Ciao vicino, tranquillo, non c'è bisogno di scusarsi. Ti ringrazio per i modi gentili, però lasciami spiegare: ieri sera c'era la festa di compleanno di mia figlia, una cosa che capita solo una volta all'anno, quindi si è fatto un po' tardi. E poi, per essere onesto, anch'io sento rumori da casa tua a ore tarde, tipo passi e porte sbattute, e non mi sono mai lamentato. Quindi mettiamoci d'accordo con calma, no? Un po' di rumore ogni tanto lo facciamo tutti e due.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1557,
+    "output_tokens": 217,
+    "elapsed_ms": 3523.562583999592,
+    "bot_input_tokens": 509,
+    "bot_output_tokens": 270
+   },
+   {
+    "side": "a",
+    "original": "Eh, hai ragione, il compleanno della piccola è n'altra cosa, mica ti dico niente! E pure io, se ti disturbo con i passi e le porte, mi dispiace assai, non me n'ero accorto: starò più attento, te lo prometto. Però mettiamoci d'accordo così: le feste ogni tanto vanno bene, basta che mi avvisi prima, che almeno mi organizzo. Per il resto dei giorni, dopo le dieci ci facciamo un po' di silenzio, tutti e due. Che dici, ci stai?",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "معك حق، عيد ميلاد الصغيرة أمر مختلف تمامًا، ولن أقول لك شيئًا! وأنا أيضًا، إن كنت أزعجك بخطواتي وأبوابي فأنا آسف جدًا، لم أنتبه لذلك. سأحرص أكثر، أعدك. لكن لنتفق على هذا: الحفلات بين حين وآخر لا بأس بها، المهم أن تخبرني قبلها، فأرتّب أمري على الأقل. وفي بقية الأيام، بعد العاشرة نلتزم الهدوء قليلًا، كلانا. ما رأيك، موافق؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2248,
+    "output_tokens": 235,
+    "elapsed_ms": 3201.5783750102855,
+    "bot_input_tokens": 700,
+    "bot_output_tokens": 194
+   },
+   {
+    "side": "b",
+    "original": "اتفاقٌ عادل يا جاري الكريم، وأشكرك على سعة صدرك وطيب كلامك. أعدك أن أُخبرك مسبقًا قبل أي مناسبة، وسأحرص مع أهل البيت على الالتزام بالهدوء بعد العاشرة في الأيام العادية. وأعتذر مجددًا إن كان سهر الأمس قد أرهقك قبل عملك. دمتَ جارًا طيبًا، ونراك على خير.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Affare fatto, vicino! Grazie per la pazienza e per i modi gentili. Ti prometto che ti avviso prima di qualsiasi festa, e con la famiglia starò attento a fare silenzio dopo le dieci nei giorni normali. E scusami ancora se ieri sera la serata lunga ti ha tolto il sonno prima del lavoro. Sei proprio un bravo vicino, ci vediamo!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2165,
+    "output_tokens": 148,
+    "elapsed_ms": 2577.9941250075353,
+    "bot_input_tokens": 1014,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "Grazie a te, sei stato gentilissimo! Allora siamo d'accordo, e se mai ti do fastidio pure io, bussa pure senza problemi, eh. Salutami la piccola e auguri ancora per il compleanno! A presto, vicino!",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "شكرًا لك، كنتَ لطيفًا جدًا! إذن اتفقنا، وإن أزعجتُك أنا أيضًا في أي وقت، اطرق بابي دون أي حرج. سلّم لي على الصغيرة، وكل عام وهي بخير بمناسبة عيد ميلادها! أراك قريبًا يا جاري!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2769,
+    "output_tokens": 130,
+    "elapsed_ms": 2526.3483750022715,
+    "bot_input_tokens": 1042,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "شكرًا لك من القلب يا جاري الكريم، سأبلّغها تحيتك، وسيسعدها ذلك كثيرًا. وأنا كذلك، إن أزعجتك أي ضجة منا فلا تتردد في طرق بابنا. كل التوفيق في عملك، ونلتقي على خير.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Grazie di cuore, vicino! Le riferisco il tuo saluto, le farà un sacco piacere. E vale anche per me: se ti dà fastidio qualche rumore da casa nostra, bussa pure senza problemi. In bocca al lupo per il lavoro, a presto!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2541,
+    "output_tokens": 100,
+    "elapsed_ms": 1837.410499996622,
+    "bot_input_tokens": 1321,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Crepi il lupo! Buona serata, vicino, e dormi bene pure tu!",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "قال \"Crepi il lupo\" أي \"أتمنى لك حظًا سعيدًا\"، وتُقال هذه العبارة عادةً قبل الامتحانات أو الأحداث المهمة. أتمنى لك مساءً جميلًا يا جاري، ونوم هانئًا أنت أيضًا.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2681,
+    "output_tokens": 113,
+    "elapsed_ms": 1566.9358339946484,
+    "bot_input_tokens": 1233,
+    "bot_output_tokens": 36
+   },
+   {
+    "side": "b",
+    "original": "شكرًا لك يا جاري الكريم على تمنياتك الطيبة، وأتمنى لك مساءً هانئًا كذلك. لكنني لم أفهم قصدك تمامًا: من الذي «قال» هذه العبارة الإيطالية؟ يبدو أن الرسالة وصلتني مبتورة، أو لعلك قصدت بها شيئًا آخر. أخبرني إن شئت.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Grazie vicino, per gli auguri! Anche a te una buona serata. Però non ho capito bene cosa intendevi: chi è che avrebbe «detto» quella frase italiana? Mi sa che il messaggio mi è arrivato tagliato, oppure volevi dire altro. Dimmi pure se ti va.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2162,
+    "output_tokens": 112,
+    "elapsed_ms": 2343.312375000096,
+    "bot_input_tokens": 1551,
+    "bot_output_tokens": 352
+   },
+   {
+    "side": "a",
+    "original": "Ah, ma niente, nessuna frase tagliata! \"Crepi il lupo!\" è la risposta che si dà a \"In bocca al lupo\", si usa per scaramanzia, mica volevo dire altro. Tutto a posto, eh! Buona notte, vicino!",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "آه، لا شيء، لم تُقطع أي جملة! عبارة «Crepi il lupo!» هي الردّ المعتاد على «In bocca al lupo»، أي «بالتوفيق»، ونقولها تفاؤلًا ودفعًا للحسد، ولم أقصد شيئًا آخر. كل شيء على ما يرام! تصبح على خير يا جاري!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2335,
+    "output_tokens": 139,
+    "elapsed_ms": 2511.9091250089696,
+    "bot_input_tokens": 1377,
+    "bot_output_tokens": 173
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "هل يمكنك أن تتوقفوا عن ذلك بعد العاشرة؟",
+       "explanation": "تخلط الجملة بين المفرد «يمكنك» والجمع «تتوقفوا»، فيبدو التركيب غير متّسق.",
+       "better": "هل يمكنكم أن تتوقفوا عن ذلك بعد العاشرة؟"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "ولن أقول لك شيئًا!",
+       "explanation": "العبارة الإيطالية «mica ti dico niente» تعني «لا ألومك أبدًا». أما الترجمة الحرفية فقد تُفهم على أنها «لن أخبرك بشيء».",
+       "better": "ولا ألومك أبدًا!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "قال \"Crepi il lupo\" أي \"أتمنى لك حظًا سعيدًا\"، وتُقال هذه العبارة عادةً قبل الامتحانات أو الأحداث المهمة.",
+       "explanation": "بدل أن يترجم المترجم الردّ أضاف تعليقًا من عنده بصيغة الغائب «قال»، وشرحه خاطئ أيضًا. فهذه العبارة ليست تمنيًا بالحظ، بل هي الردّ المعتاد على تمني التوفيق، أي «شكرًا».",
+       "better": "شكرًا، إن شاء الله!"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "قال \"Crepi il lupo\"",
+       "explanation": "صيغة «قال» والعبارة الإيطالية غير المترجمة حيّرت القارئ، فسأل في رسالته التالية من الذي قالها، وظنّ أن الرسالة وصلته مبتورة.",
+       "better": "شكرًا، إن شاء الله!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ونوم هانئًا أنت أيضًا",
+       "explanation": "في العبارة خطأ نحوي، فالصواب «نومًا» بالنصب.",
+       "better": "ونومًا هانئًا لك أنت أيضًا"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "الترجمة في معظمها طبيعية وسلسة وتحافظ على الأسلوب الودّي والتعابير الاصطلاحية، ومن ذلك «In bocca al lupo» و«كل عام وهي بخير». لكن الخطأ الجسيم وقع في الرسالة السابعة، إذ أضاف المترجم تعليقًا خاطئًا بدل الترجمة، فارتبك القارئ واضطر الطرفان إلى رسائل توضيحية. وتوجد كذلك هنات صغيرة في التوافق النحوي وفي نقل بعض التعابير العامية."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6446,
+  "output_tokens": 2096,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

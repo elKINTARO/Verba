@@ -1,0 +1,326 @@
+{
+ "key": "20261008-uk-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "добрий день, пишу щодо квартири. хочу домовитись про дату виїзду, думаю 30 числа цього місяця підійде, і щоб ми разом глянули квартиру і ви повернули заставу повністю",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Goedendag, ik schrijf u over de woning. Ik wil graag een datum afspreken voor mijn vertrek; de 30e van deze maand lijkt mij een geschikte dag. Dan kunnen we samen de woning bekijken en zou ik graag de volledige borg terugkrijgen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 635,
+    "output_tokens": 105,
+    "elapsed_ms": 2921.2112080022052,
+    "bot_input_tokens": 355,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "b",
+    "original": "Goedendag, hartelijk dank voor uw bericht. De 30e van deze maand schikt mij uitstekend; zou ik u om tien uur 's ochtends mogen verwachten voor de gezamenlijke oplevering? Wat de borg betreft kan ik u helaas nog niets beloven: bij mijn laatste bezoek merkte ik een hardnekkige vlek op in het tapijt van de woonkamer, en een deel van het bedrag zal ik daarvoor waarschijnlijk moeten inhouden.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Добрий день. 30-те підходить. Приїжджайте о десятій ранку на спільну здачу квартири. Заставу повністю не обіцяю: під час останнього огляду я помітив на килимі у вітальні в'їдливу пляму. Частину суми за неї, швидше за все, доведеться утримати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1078,
+    "output_tokens": 109,
+    "elapsed_ms": 2247.6847090001684,
+    "bot_input_tokens": 410,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "нормально, 10 ранку 30го буде. а щодо плями то вона була ще до мене чи в договорі/акті прийому є щось про килим? я пару разів чистив і на фото при заселенні бачив що там вже щось було. гляну фото і скину вам",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Prima, dan zien we elkaar op de 30e om 10 uur 's ochtends. Wat die vlek betreft: zat die er al voor mijn tijd, en staat er iets over het tapijt in het huurcontract of in het inventarisrapport bij de oplevering? Ik heb het tapijt een paar keer laten reinigen, en op de foto's van bij mijn intrek zag ik dat er toen al iets zat. Ik kijk de foto's even na en stuur ze u door.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 978,
+    "output_tokens": 168,
+    "elapsed_ms": 2419.5621670005494,
+    "bot_input_tokens": 540,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "b",
+    "original": "Dank u voor uw bevestiging; de 30e om tien uur staat genoteerd. Uw vraag is volkomen terecht, en ik verneem graag welke foto's u hebt, want ik wil de zaak naar waarheid beoordelen. Ik zal zelf ook het inventarisrapport van uw intrek erop naslaan; mocht daaruit blijken dat de vlek er reeds was, dan zal ik dat uiteraard in mijn afweging betrekken. Voor zover ik me herinner, was het tapijt bij uw komst echter in goede staat.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Підтверджую: 30-го о десятій. Ваше питання слушне. Скидайте фото, я оцінюю все по фактах. Акт прийому від вашого заселення я теж перевірю. Якщо там буде видно, що пляма вже була, я це врахую. Але наскільки я пам'ятаю, килим при вашому заселенні був у гарному стані.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1363,
+    "output_tokens": 126,
+    "elapsed_ms": 1754.6447079985228,
+    "bot_input_tokens": 761,
+    "bot_output_tokens": 197
+   },
+   {
+    "side": "a",
+    "original": "добре, зараз знайду фото і акт і скину сьогодні. якщо там видно що пляма була то заставу повертаєте повністю, домовились? а якщо ні то давайте дивитись скільки реально чистка коштує, може просто хімчистку замовлю сам",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Prima, ik zoek de foto's en het opleveringsrapport op en stuur ze u vandaag nog door. Als daarop te zien is dat de vlek er al was, krijg ik de borg volledig terug, afgesproken? En zo niet, laten we dan kijken wat een reiniging in werkelijkheid kost; misschien bestel ik zelf wel gewoon een tapijtreiniging.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1262,
+    "output_tokens": 139,
+    "elapsed_ms": 2254.6902909998607,
+    "bot_input_tokens": 756,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Dat is een billijk voorstel, en ik stem er graag mee in: blijkt uit de foto's en het rapport dat de vlek reeds aanwezig was, dan ontvangt u de borg volledig terug. Mocht dat niet zo zijn, dan houd ik slechts in wat de reiniging werkelijk kost, op basis van een offerte of factuur. Laat u eerst echter niets op eigen houtje doen; ik wil graag zelf zien welke behandeling passend is.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Згода. Якщо фото і акт покажуть, що пляма була раніше, ви отримаєте заставу повністю. Якщо ні, я утримаю тільки реальну вартість чистки за кошторисом або рахунком. Нічого самі не замовляйте. Я сам огляну килим і вирішу, яка чистка потрібна.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1625,
+    "output_tokens": 117,
+    "elapsed_ms": 2003.4838339997805,
+    "bot_input_tokens": 1097,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "добре, нічого не замовляю, чекаю огляду 30го. тільки давайте так: якщо чистка потрібна то ви скидаєте мені рахунок чи кошторис з сумою до того як утримувати, і решту застави віддаєте того ж дня на огляді. ок?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Goed, ik bestel niets en wacht de inspectie van de 30e af. Maar laten we het zo afspreken: als er gereinigd moet worden, stuurt u mij eerst een factuur of offerte met het bedrag voordat u iets inhoudt, en het resterende deel van de borg geeft u mij diezelfde dag bij de inspectie terug. Akkoord?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1458,
+    "output_tokens": 131,
+    "elapsed_ms": 1836.5535410011944,
+    "bot_input_tokens": 966,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "Akkoord, dat is een redelijke regeling. Mocht reiniging nodig blijken, dan zal ik u vóór het inhouden van enig bedrag een offerte of factuur toesturen. Het resterende deel van de borg maak ik, als u het goedvindt, binnen enkele dagen na de oplevering aan u over, aangezien ik de reiniging eerst moet laten uitvoeren en het definitieve bedrag dan pas vaststaat.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Згоден. Умови нормальні. Якщо чистка потрібна, перед утриманням будь-якої суми я надішлю тобі кошторис або рахунок. Решту застави поверну протягом кількох днів після здачі. Те саме день у день не вийде: спершу чистку треба провести, і остаточна сума стане відома лише тоді.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1617,
+    "output_tokens": 119,
+    "elapsed_ms": 2190.106750000268,
+    "bot_input_tokens": 1397,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "ну якщо чистку ви замовляєте то давайте тоді так: на огляді ви віддаєте ту частину застави що точно моя, тобто все крім орієнтовної суми за чистку, а решту після рахунку. і щоб термін був конкретний, наприклад до 5 днів",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Nou, als u de reiniging laat uitvoeren, laten we het dan zo doen: bij de inspectie betaalt u het deel van de borg terug dat zeker van mij is, dus alles behalve het geschatte bedrag voor de reiniging, en de rest zodra de factuur er is. En laten we er een concrete termijn aan verbinden, bijvoorbeeld binnen 5 dagen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1437,
+    "output_tokens": 140,
+    "elapsed_ms": 1979.4855000000098,
+    "bot_input_tokens": 1183,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "Ook dat acht ik een redelijk voorstel. Bij de oplevering zal ik u dus het deel van de borg teruggeven dat buiten de geschatte reinigingskosten valt, en het eventuele restant maak ik binnen vijf dagen na ontvangst van de factuur aan u over. Laten we dit voor de zekerheid nog even schriftelijk bevestigen, zodat we beiden weten waar we aan toe zijn; tot de 30e dan.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Згоден. На огляді поверну ту частину застави, що виходить за орієнтовну вартість чистки. Решту, якщо вона буде, переведу протягом п'яти днів після отримання рахунку. Підтвердьмо це письмово. До 30-го.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1596,
+    "output_tokens": 91,
+    "elapsed_ms": 1905.8421670015377,
+    "bot_input_tokens": 1696,
+    "bot_output_tokens": 167
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "в'їдливу пляму",
+       "explanation": "«В'їдливий» українською зазвичай кажуть про людину чи запах. Про пляму природніше сказати «стійка».",
+       "better": "стійку пляму"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я помітив",
+       "explanation": "Стать орендодавця невідома, а переклад робить його чоловіком. Цього можна уникнути безособовою конструкцією.",
+       "better": "на килимі у вітальні видно стійку пляму"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ik heb het tapijt een paar keer laten reinigen",
+       "explanation": "Орендар писав, що чистив килим сам, а в перекладі виходить, що він замовляв чистку в когось.",
+       "better": "Ik heb het tapijt zelf een paar keer schoongemaakt"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "in het inventarisrapport bij de oplevering",
+       "explanation": "«Oplevering» нідерландською часто означає здачу житла при виїзді. Тут ідеться про акт прийому при заселенні, тож читач може заплутатися.",
+       "better": "in het inventarisrapport bij mijn intrek"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Я сам огляну килим",
+       "explanation": "Стать відправника невідома, а слово «сам» робить його чоловіком.",
+       "better": "Спершу я огляну килим і вирішу, яка чистка потрібна."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "я надішлю тобі кошторис або рахунок",
+       "explanation": "Усе листування ведеться на «ви», і раптовий перехід на «ти» звучить фамільярно й непослідовно. Різкий стиль не означає переходу на «ти».",
+       "better": "я надішлю вам кошторис або рахунок"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Те саме день у день не вийде",
+       "explanation": "Речення граматично зламане, українською так не кажуть.",
+       "better": "У той самий день не вийде"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ту частину застави, що виходить за орієнтовну вартість чистки",
+       "explanation": "Формулювання незграбне і читається важко. Простіше сказати «все, крім орієнтовної вартості чистки».",
+       "better": "всю заставу, крім орієнтовної вартості чистки"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точні: дати, суми, терміни й умови домовленості передано правильно, а різкий стиль для орендодавця витримано вдало. Слабкі місця: в одному повідомленні українською раптово з'явилося «ти» і зламане речення, а в нідерландському перекладі з'явилося, що орендар замовляв чистку, хоча він чистив сам. Дрібні огріхи стосуються вибору слів і роду невідомої за статтю особи."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6386,
+  "output_tokens": 2520,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

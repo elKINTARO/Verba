@@ -1,0 +1,260 @@
+{
+ "key": "20261009-ru-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "ru",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! Это по поводу собеседования на позицию, которую вы выкладывали на прошлой неделе — я, кстати, сначала думала, что опоздала с откликом, потому что объявление уже висело дня четыре, но вы ответили, и я очень рада, — так вот, хотела уточнить, когда нам удобно встретиться, а заодно, если можно, узнать вилку по зарплате и можно ли работать удалённо, хотя бы частично, а то я живу довольно далеко от центра.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Hoi! Ik bel/mail even over het gesprek voor de functie die je vorige week hebt geplaatst. Ik dacht eerst trouwens dat ik te laat was met reageren, want de vacature stond er al zo'n vier dagen, maar je hebt gereageerd en dat vind ik echt superleuk. Dus ik wilde even vragen wanneer het jou uitkomt om af te spreken. En als het kan, hoor ik ook graag wat het salaris ongeveer is en of je ook (een deel van de tijd) vanuit huis kunt werken, want ik woon best ver van het centrum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1034,
+    "output_tokens": 211,
+    "elapsed_ms": 2838.853916997323,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "b",
+    "original": "Hoi! Leuk dat je reageert, en nee joh, je bent echt niet te laat 😄 Voordat we een tijd prikken wil ik even checken wat je tot nu toe qua ervaring hebt gedaan. Wat voor werk deed je de laatste jaren, en hoe lang al ongeveer? Over salaris en thuiswerken praat ik je zo bij, hoor.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Привет! Классно, что ты откликнулась, и нет, ты вообще не опоздала 😄 Прежде чем назначать время, хочу быстро уточнить, какой у тебя опыт. Чем ты занималась последние годы и как давно примерно? Про зарплату и удалёнку расскажу чуть позже, не переживай.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1229,
+    "output_tokens": 116,
+    "elapsed_ms": 1790.0308340031188,
+    "bot_input_tokens": 546,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Ой, конечно, расскажу, хотя я, честно говоря, немного растерялась, потому что думала, что про опыт мы поговорим уже на самом собеседовании, ну да ладно, — последние пять лет я работала в маркетинге, сначала в небольшой студии, где делала всё подряд от рассылок до отчётов, а потом перешла в компанию побольше и вела там проекты, — а вы не могли бы всё-таки хотя бы примерно сказать вилку и по удалёнке, чтобы я понимала, имеет ли смысл вообще тратить ваше время?",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Oh, tuurlijk, ik vertel het je! Eerlijk gezegd ben ik wel een beetje overvallen, want ik dacht dat we het over mijn ervaring zouden hebben tijdens het gesprek zelf, maar goed. De afgelopen vijf jaar heb ik in marketing gewerkt, eerst bij een kleine studio, waar ik van alles deed, van nieuwsbrieven tot rapportages, en daarna ben ik overgestapt naar een groter bedrijf, waar ik projecten leidde. Kun je me trouwens toch alvast ongeveer zeggen wat de salarisrange is en hoe het zit met thuiswerken? Dan weet ik of het uberhaupt zin heeft om jouw tijd te gebruiken.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1433,
+    "output_tokens": 269,
+    "elapsed_ms": 3170.9224590013037,
+    "bot_input_tokens": 631,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "b",
+    "original": "Haha snap em, sorry als het wat overrompelend kwam, ik check gewoon graag even vooraf of we op één lijn zitten. Top dat je projecten hebt geleid trouwens! Qua salaris zit de range rond de 3500 tot 4200 bruto per maand, afhankelijk van ervaring. Thuiswerken kan twee dagen per week, dus dat moet wel te doen zijn vanuit jouw kant, toch?\n\nWanneer kun je een keer langskomen? Donderdag of vrijdag past mij prima.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, понимаю тебя, прости, если вышло неожиданно, просто я люблю заранее проверить, что мы на одной волне. Кстати, круто, что ты вела проекты! По зарплате вилка примерно от 3500 до 4200 брутто в месяц, зависит от опыта. Удалёнка — два дня в неделю, так что тебе это должно подойти, да?\n\nКогда сможешь заехать? Мне подходят четверг или пятница.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1614,
+    "output_tokens": 161,
+    "elapsed_ms": 2250.1947080018,
+    "bot_input_tokens": 952,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Ох, спасибо, что сказали, это правда очень помогает, — два дня удалённо мне вполне подойдут, хотя я бы, конечно, ещё уточнила, это дни фиксированные или можно самой выбирать, но это, наверное, уже на собеседовании обсудим, — а по зарплате вилка меня тоже устраивает, так что давайте в пятницу, если можно во второй половине дня, часов в три или около того, потому что утром у меня как раз одно дело, которое никак не сдвинуть.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Oh, fijn dat je het zegt, dat helpt echt, hoor. Twee dagen thuiswerken past me prima, al zou ik nog wel willen weten of dat vaste dagen zijn of dat ik ze zelf mag kiezen, maar dat bespreken we vast tijdens het gesprek. Het salaris vind ik ook prima, dus laten we vrijdag doen, als het kan in de middag, rond drie uur ongeveer, want 's ochtends heb ik iets wat ik echt niet kan verzetten.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1796,
+    "output_tokens": 185,
+    "elapsed_ms": 2463.1100410042563,
+    "bot_input_tokens": 992,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "b",
+    "original": "Top, vrijdag om 15:00 komt mij prima uit, dan zet ik het meteen in mn agenda! 👍 Qua thuiswerkdagen kunnen we het er in het gesprek over hebben, dan leg ik uit hoe het bij ons meestal gaat. Ik stuur je nog even het adres en wie je moet vragen bij de receptie, oké?",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Отлично, в пятницу в 15:00 мне подходит, сразу запишу в календарь! 👍 Про дни удалёнки поговорим на встрече, там расскажу, как у нас это обычно устроено. Сейчас пришлю тебе адрес и скажу, на кого спросить на ресепшене, ок?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1925,
+    "output_tokens": 111,
+    "elapsed_ms": 2451.6591659994447,
+    "bot_input_tokens": 1326,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Да, конечно, присылайте, буду очень благодарна, — только, если можно, напишите заодно, как лучше добираться, потому что я хоть и знаю примерно этот район, но там, кажется, сейчас что-то перекопали, и я не хочу в итоге опоздать и прийти запыхавшаяся, — а то в прошлый раз со мной именно так и вышло.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ja hoor, stuur maar door, dan ben ik je echt dankbaar! Zou je er ook bij kunnen zetten hoe ik er het beste kom? Ik ken die buurt wel een beetje, maar volgens mij is er nu ergens van alles opgebroken, en ik wil niet te laat komen en helemaal buiten adem binnenkomen. Dat is me vorige keer precies zo gebeurd.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1885,
+    "output_tokens": 147,
+    "elapsed_ms": 2289.3793749972247,
+    "bot_input_tokens": 1281,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Haha tuurlijk, komt eraan! Ik zet er ook bij wat de beste route is. Met die opgebroken straten kun je volgens mij het beste met het ov komen, dan heb je geen gedoe met parkeren of omleidingen. Kom gerust een kwartiertje eerder, dan kun je rustig even bijkomen met een bakkie 😄 Tot vrijdag om 15:00 dan!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, конечно, сейчас пришлю! Заодно напишу, как лучше добраться. Раз там всё перекопали, проще всего ехать на общественном транспорте — не придётся возиться с парковкой и объездами. Приходи спокойно минут на пятнадцать пораньше, спокойно отдышишься за чашечкой кофе 😄 Тогда до пятницы, до 15:00!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1888,
+    "output_tokens": 142,
+    "elapsed_ms": 2205.376666999655,
+    "bot_input_tokens": 1604,
+    "bot_output_tokens": 149
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Ik bel/mail even over het gesprek",
+       "explanation": "Варіант «bel/mail» через скісну риску схожий на шаблон чи технічну примітку, а не на живе повідомлення в чаті. До того ж кандидатка не дзвонить, а пише.",
+       "better": "Ik stuur je even een berichtje over het gesprek"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Dan weet ik of het uberhaupt zin heeft om jouw tijd te gebruiken.",
+       "explanation": "У російському оригіналі сказано «тратить ваше время», тобто «марнувати». Нідерландською природніше «verspillen». Крім того, слово «überhaupt» пишеться з умлаутом.",
+       "better": "Dan weet ik of het überhaupt zin heeft om je tijd in beslag te nemen."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Oh, fijn dat je het zegt, dat helpt echt, hoor.",
+       "explanation": "Пропало подяку «спасибо»: замість «дякую, що сказали» вийшло просто «добре, що ти це кажеш».",
+       "better": "Oh, dank je dat je het zegt, dat helpt echt."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Приходи спокойно минут на пятнадцать пораньше, спокойно отдышишься",
+       "explanation": "Слово «спокойно» повторюється двічі поспіль, тому фраза звучить незграбно.",
+       "better": "Приходи спокойно минут на пятнадцать пораньше, отдышишься за чашечкой кофе"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Тогда до пятницы, до 15:00!",
+       "explanation": "Вираз «до 15:00» можна прочитати як «до третьої години», хоча йдеться про зустріч рівно о 15:00.",
+       "better": "Тогда до пятницы, в 15:00!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає невимушений розмовний тон. Числа, дні, час і жіночий рід співрозмовниць передано правильно, а довгі заплутані речення розумно поділено на коротші. Є кілька дрібних огріхів: шаблонне «bel/mail», трохи неточне «jouw tijd te gebruiken», пропущене «дякую» та двозначне «до 15:00»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6209,
+  "output_tokens": 1748,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

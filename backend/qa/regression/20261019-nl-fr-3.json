@@ -1,0 +1,275 @@
+{
+ "key": "20261019-nl-fr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey buurman, sorry dat ik je zo laat nog app, maar ik hoor best veel bas bij mij door de muur nu 😅 kun je em na tienen iets zachter zetten? Zou echt chill zijn, bro.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Bonjour voisin, désolé de t'écrire si tard, mais j'entends pas mal de basses chez moi à travers le mur en ce moment 😅 Serait-ce possible de baisser un peu le volume après vingt-deux heures ? Ce serait vraiment très gentil de ta part, merci d'avance !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1205,
+    "output_tokens": 110,
+    "elapsed_ms": 1918.4422079997603,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "Salut voisin ! 👋😊 Oh désolé pour le dérangement !! 🙏 Mais là c'était un anniversaire 🎂🎉 ça n'arrive pas tous les jours ! 😅 Et franchement, toi aussi tu fais pas mal de bruit parfois 🔊👟😬 j'entends souvent des trucs le soir ! 🤷 Mais ok, je vais baisser un peu la musique 🎶👇 pas de souci ! ✌️",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Hé buurman! 👋😊 Oh sorry voor het gedoe!! 🙏 Maar het was een verjaardag 🎂🎉 dat gebeurt niet elke dag! 😅 En eerlijk gezegd maak jij ook best vaak herrie 🔊👟😬 ik hoor 's avonds regelmatig dingen! 🤷 Maar oké, ik zet de muziek wat zachter 🎶👇 geen probleem! ✌️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1391,
+    "output_tokens": 164,
+    "elapsed_ms": 1801.6605000011623,
+    "bot_input_tokens": 407,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Haha ah oké, een verjaardag, dan snap ik em, gefeliciteerd man! 🎂 En thanks dat je em zachter zet, echt top. Welke herrie van mij hoor je dan? Dan kijk ik of ik daar iets aan kan doen, wil geen gezeik tussen ons.",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Ah d'accord, un anniversaire, alors je comprends mieux, toutes mes félicitations ! 🎂 Et merci beaucoup de baisser un peu la musique, c'est vraiment aimable de ta part. Dis-moi, quels bruits de chez moi entends-tu ? Je regarderai si je peux y faire quelque chose, car je ne voudrais pas qu'il y ait de tensions entre nous.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1672,
+    "output_tokens": 147,
+    "elapsed_ms": 1801.1216669983696,
+    "bot_input_tokens": 589,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Merci beaucoup, c'est sympa de ta part ! 🎂🥳 Alors, c'est surtout des pas 👟👟 le soir tard, et parfois une porte qui claque 🚪💥 ou des meubles qu'on déplace 🪑😅 Rien de grave hein !! 😊 Mais bon, je voulais juste dire qu'on fait tous un peu de bruit ! 🤷‍♂️ Pas de tensions de mon côté, promis ! ✌️😄",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Thanks man, echt lief van je! 🎂🥳 Nou, het zijn vooral voetstappen 👟👟 laat in de avond, en soms een deur die dichtknalt 🚪💥 of meubels die verschoven worden 🪑😅 Niks ergs hoor!! 😊 Ik wilde gewoon zeggen dat we allemaal wel eens wat herrie maken! 🤷‍♂️ Van mijn kant geen gezeik, echt niet! ✌️😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1855,
+    "output_tokens": 173,
+    "elapsed_ms": 2612.8610000014305,
+    "bot_input_tokens": 723,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "a",
+    "original": "Haha ja klopt, daar heb je gelijk in, dat soort dingen hoor je in zo'n flat gewoon veel te goed 😅 Ik let voortaan op die deur en ga niet meer schuiven na tienen, deal? Als jij dan na tienen de bas laag houdt, zijn we helemaal good 🤝 Dikke thanks voor het chille gesprek, man!",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Haha oui, tu as tout à fait raison, dans un immeuble comme celui-ci, on entend vraiment beaucoup trop bien ce genre de choses 😅 Je ferai attention à cette porte à l'avenir et je ne déplacerai plus de meubles après vingt-deux heures, d'accord ? Si, de ton côté, tu pouvais garder les basses discrètes après vingt-deux heures, ce serait parfait pour nous deux 🤝 Un grand merci pour cette conversation si agréable !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2147,
+    "output_tokens": 180,
+    "elapsed_ms": 2302.2021249926183,
+    "bot_input_tokens": 872,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Avec plaisir, ça marche ! 🤝😄 Je garde les basses discrètes après 22h, promis ! 🎶🤫✅ Et je ferai gaffe aux pas aussi 👟😉 Merci pour ta gentillesse, c'est top d'avoir un voisin comme toi ! 🙌🥳 Bonne nuit et à bientôt ! 😴🌙✨",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Graag gedaan, deal! 🤝😄 Ik hou de bas zachter na tienen, beloofd! 🎶🤫✅ En ik let ook op mijn voetstappen 👟😉 Bedankt voor je begrip, het is top om zo'n buurman als jou te hebben! 🙌🥳 Slaap lekker en tot snel! 😴🌙✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2317,
+    "output_tokens": 132,
+    "elapsed_ms": 2163.475917011965,
+    "bot_input_tokens": 1075,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "a",
+    "original": "Top man, dikke deal! 🤝 Jij ook slaap lekker, en als er ooit iets is, app me gewoon, geen stress. Tot snel! 😄✌️",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Excellent, c'est entendu ! 🤝 Passez une bonne nuit vous aussi, et si jamais il y a quoi que ce soit, n'hésitez pas à m'écrire, pas de souci. À bientôt ! 😄✌️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2330,
+    "output_tokens": 87,
+    "elapsed_ms": 1181.3260409981012,
+    "bot_input_tokens": 1140,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Parfait, merci à toi ! 🙌😄 Pareil de mon côté, si ça te dérange un jour, écris-moi sans hésiter ! 📱✌️ Bonne nuit voisin ! 🌙😴✨",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Top, thanks man! 🙌😄 Geldt andersom ook hoor, als ik je ooit stoor, app me gewoon! 📱✌️ Slaap lekker buurman! 🌙😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2181,
+    "output_tokens": 74,
+    "elapsed_ms": 1341.257540974766,
+    "bot_input_tokens": 1301,
+    "bot_output_tokens": 86
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bonjour voisin",
+       "explanation": "Пізно ввечері в дружньому повідомленні сусідові «Bonjour» звучить трохи дивно, природніше «Salut» або «Bonsoir».",
+       "better": "Salut voisin"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Serait-ce possible de baisser un peu le volume",
+       "explanation": "Книжна інверсія «Serait-ce» погано поєднується зі звертанням на «ти» і звучить трохи штучно.",
+       "better": "Est-ce que tu pourrais baisser un peu le son"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "maak jij ook best vaak herrie",
+       "explanation": "В оригіналі «parfois» — «іноді», а в перекладі «best vaak» — «досить часто». Так докір звучить сильніше, ніж хотів відправник.",
+       "better": "maak jij soms ook best wat herrie"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sorry voor het gedoe",
+       "explanation": "«Gedoe» означає метушню чи клопіт. Для шуму від сусіда природніше «overlast».",
+       "better": "sorry voor de overlast"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ah d'accord, un anniversaire",
+       "explanation": "Пропущено «Haha» з початку повідомлення, через що тон став трохи серйознішим.",
+       "better": "Haha ah d'accord, un anniversaire"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Bedankt voor je begrip",
+       "explanation": "«Gentillesse» — це доброта, люб'язність, а не «розуміння». Зсув невеликий.",
+       "better": "Bedankt voor je vriendelijkheid"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Passez une bonne nuit vous aussi, et si jamais il y a quoi que ce soit, n'hésitez pas à m'écrire",
+       "explanation": "Усю розмову сусіди були на «ти», а тут переклад раптом переходить на «ви». Це звучить холодно й дивно.",
+       "better": "Bonne nuit à toi aussi, et si jamais il y a quoi que ce soit, n'hésite pas à m'écrire"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає дружній тон обох сусідів; стилі «gentle» та «casual» здебільшого витримані, емодзі збережено. Головні недоліки: у рядку 2 «іноді» перетворилося на «досить часто», що посилює докір, а в рядку 7 переклад раптово перейшов на «ви». Також трапляються дрібні неприродні формулювання."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5622,
+  "output_tokens": 2188,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

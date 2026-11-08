@@ -1,0 +1,268 @@
+{
+ "key": "20261009-en-de-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Na, du Schlafmütze, was machen wir eigentlich am Wochenende, ich meine, ich hab ja eigentlich nichts vor außer vielleicht dem Wäscheberg, der inzwischen so groß ist, dass er bald Miete zahlen müsste, aber falls du irgendeine Idee hast, die nicht \"Wandern bei Regen\" heißt, wäre ich ganz Ohr?",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "So, sleepyhead, what are we doing this weekend? I mean, I've got nothing planned except maybe the laundry pile, which is so huge by now it should be paying rent, but if you've got any ideas that aren't \"hiking in the rain,\" I'm all ears!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1075,
+    "output_tokens": 88,
+    "elapsed_ms": 1655.990874998679,
+    "bot_input_tokens": 308,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Haha, the laundry pile paying rent 😂👕💸 okay that's going on my wall of fame! I've GOT an idea: let's go to the 🌊 SEA this weekend!! ☀️🏖️ No rain, no hiking, just sand, snacks 🍦 and zero laundry! Say yes, pleeease! 🙏😎",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Ha, der Wäscheberg, der Miete zahlt 😂👕💸 – den nehme ich in meine Ruhmeshalle auf! Ich habe eine Idee: Lass uns dieses Wochenende ans 🌊 MEER fahren!! ☀️🏖️ Kein Regen, keine Wanderung, nur Sand, Snacks 🍦 und keine Wäsche! Bitte sag Ja! 🙏😎",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1272,
+    "output_tokens": 156,
+    "elapsed_ms": 2165.5046669984586,
+    "bot_input_tokens": 386,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "b",
+    "original": "Das Meer klingt ja erstmal super, wobei ich ehrlich gesagt kurz überlegen muss, ob du damit die Nordsee meinst, bei der man am Ende doch wieder im Regenmantel am Strand steht und Sand im Butterbrot hat, aber sag mal, wenn du von Snacks redest, heißt das nur Eis und Chips aus der Tüte oder gibt's da auch was Richtiges, so ein Fischbrötchen oder frisch gebratene Scholle, wegen der ich überhaupt erst bereit wäre, den Wäscheberg alleine zu lassen?",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "The sea does sound great at first, though honestly I need a sec to figure out if you mean the North Sea, where we'd end up standing on the beach in raincoats with sand in our sandwiches. But tell me, when you say snacks, is that just ice cream and bagged chips, or is there something real too, like a fish sandwich or freshly fried plaice? That's the only thing that'd get me to leave the laundry pile on its own!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1581,
+    "output_tokens": 138,
+    "elapsed_ms": 2184.463790996233,
+    "bot_input_tokens": 609,
+    "bot_output_tokens": 214
+   },
+   {
+    "side": "a",
+    "original": "Haha raincoats and sandy sandwiches, noooo! 😂🧥🥪 I checked the forecast and it's looking sunny ☀️😎 so no raincoats, promise!! 🤞\n\nAnd YES real food too!! 🐟🍞 Fresh fried plaice in a bun with remoulade at a little harbor stand, then ice cream for dessert 🍦😋 The laundry pile can guard the flat by itself! 👕👑 Are you in?! 🙌🌊",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Haha, Regenmäntel und Sand im Butterbrot, auf keinen Fall! 😂🧥🥪 Ich habe die Vorhersage geprüft, es soll sonnig werden ☀️😎, also keine Regenmäntel, versprochen!! 🤞\n\nUnd JA, es gibt auch etwas Richtiges zu essen!! 🐟🍞 Frisch gebratene Scholle im Brötchen mit Remoulade an einem kleinen Hafenstand, danach Eis als Nachtisch 🍦😋 Den Wäscheberg können wir ruhig allein die Wohnung bewachen lassen! 👕👑 Bist du dabei?! 🙌🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1831,
+    "output_tokens": 244,
+    "elapsed_ms": 2431.149791002099,
+    "bot_input_tokens": 642,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "Na gut, Scholle im Brötchen mit Remoulade am Hafenstand, das ist ein Argument, bei dem ich fast schwach werde, wobei ich mir jetzt schon vorstelle, wie der Wäscheberg beleidigt in der Ecke sitzt und uns nach der Rückkehr mit einem Socken als Mahnmal begrüßt, aber gut, ich bin dabei, solange wir das mit dem Fischbrötchen wirklich durchziehen und du mich nicht an irgendeinem Strandkiosk mit labbrigen Pommes abspeist, weil dann kündige ich dir die Freundschaft, also zumindest bis zum Abendessen!",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Okay fine, plaice in a bun with remoulade at a harbor stand is an argument I'm almost weak enough to fall for. I can already picture the laundry pile sulking in the corner and welcoming us back with a lone sock as a memorial, but whatever, I'm in, as long as we actually follow through on the fish sandwich and you don't fob me off with soggy fries from some beach kiosk, because then I'm ending our friendship, well, at least until dinner!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2133,
+    "output_tokens": 153,
+    "elapsed_ms": 2065.4207909974502,
+    "bot_input_tokens": 1067,
+    "bot_output_tokens": 245
+   },
+   {
+    "side": "a",
+    "original": "YESSS!! 🎉🙌 Deal, deal, DEAL!! 🤝🐟 Fish sandwich first, soggy fries never, I swear on the lone sock memorial! 🧦🕯️😂\n\nLet's leave early Saturday ⏰🚗 so we get the best harbor stand before the lunch crowd! 🌊☀️🍦 Friendship saved until at least dinner! 😎💖",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Wunderbar, dann ist es abgemacht. 🎉🤝 Zuerst das Fischbrötchen, niemals labbrige Pommes, das schwöre ich beim Mahnmal des einsamen Socken. 🐟🧦🕯️\n\nIch schlage vor, dass wir am Samstag früh losfahren ⏰🚗, damit wir den besten Hafenstand noch vor dem Mittagsandrang erreichen. 🌊☀️🍦 Die Freundschaft ist damit mindestens bis zum Abendessen gerettet. 😎💖",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2475,
+    "output_tokens": 201,
+    "elapsed_ms": 2327.2368749967427,
+    "bot_input_tokens": 960,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "Samstag früh klingt gut, auch wenn \"früh\" bei dir wahrscheinlich eher acht Uhr heißt und bei mir, na ja, sagen wir, ich stelle den Wecker und diskutiere dann trotzdem zehn Minuten mit ihm, aber für Scholle im Brötchen steh ich auch auf, und wenn die Pommes nachher knusprig sind, bekommst du von mir sogar die Freundschaft auf Lebenszeit zurück, plus einen Gruß vom Socken!",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Saturday early sounds good, even though \"early\" for you probably means eight o'clock and for me, well, let's just say I'll set the alarm and then argue with it for ten minutes anyway. But I'll get up for plaice in a bun, and if the fries turn out crispy later, I'll even give you my friendship back for life, plus a hello from the sock!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2389,
+    "output_tokens": 114,
+    "elapsed_ms": 1601.1373330038623,
+    "bot_input_tokens": 1509,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "a",
+    "original": "Haha arguing with the alarm for ten minutes, I know that fight by heart! 😂⏰🛌 Okay, I'll pick you up at 8:30 then, with coffee ☕🚗 so you only have to bring yourself and a smile! 😎\n\nCrispy fries, plaice in a bun, friendship for life and a hello from the sock?! 🧦💖 Best deal ever!! 🐟🍟🌊 See you Saturday, can't wait!! 🎉🙌",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Haha, zehn Minuten mit dem Wecker zu diskutieren, diesen Streit kenne ich in- und auswendig. 😂⏰🛌 Gut, dann hole ich dich um 8:30 Uhr ab und bringe Kaffee mit ☕🚗, sodass du nur dich selbst und ein Lächeln mitbringen musst. 😎\n\nKnusprige Pommes, Scholle im Brötchen, Freundschaft auf Lebenszeit und ein Gruß vom Socken? 🧦💖 Das ist das beste Angebot überhaupt. 🐟🍟🌊 Bis Samstag, ich freue mich sehr darauf. 🎉🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2601,
+    "output_tokens": 243,
+    "elapsed_ms": 3582.32570799737,
+    "bot_input_tokens": 1217,
+    "bot_output_tokens": 168
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ich habe eine Idee: Lass uns dieses Wochenende ans 🌊 MEER fahren!! ☀️🏖️ Kein Regen, keine Wanderung, nur Sand, Snacks 🍦 und keine Wäsche! Bitte sag Ja!",
+       "explanation": "Обрано діловий стиль, але переклад лишився розмовним: вигук «Ha», подвійні знаки оклику, слово великими літерами, уривчасті фрази. На ділове повідомлення це не схоже.",
+       "better": "Ich habe einen Vorschlag: Lass uns dieses Wochenende ans 🌊 Meer fahren. ☀️🏖️ Es wird keinen Regen und keine Wanderung geben, sondern Sand, Snacks 🍦 und keine Wäsche. Ich würde mich sehr über eine Zusage freuen. 🙏😎"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Haha, Regenmäntel und Sand im Butterbrot, auf keinen Fall! 😂🧥🥪",
+       "explanation": "Діловий стиль не витримано: залишено «Haha», вигуки, «!!» та «?!». Текст звучить як розмовний.",
+       "better": "Regenmäntel und Sand im Butterbrot wird es nicht geben. 😂🧥🥪"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Bist du dabei?! 🙌🌊",
+       "explanation": "Поєднання «?!» не відповідає стриманому діловому тону.",
+       "better": "Bist du dabei? 🙌🌊"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "beim Mahnmal des einsamen Socken",
+       "explanation": "Слово «der Socken» у родовому відмінку має закінчення -s, тому правильно «des einsamen Sockens».",
+       "better": "beim Mahnmal des einsamen Sockens"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Saturday early sounds good",
+       "explanation": "Англійською звичніше сказати «Early Saturday», порядок слів тут скалькований з німецької.",
+       "better": "Early Saturday sounds good"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Haha, zehn Minuten mit dem Wecker zu diskutieren",
+       "explanation": "Вигук «Haha» не пасує до ділового стилю, решта повідомлення витримана добре.",
+       "better": "Zehn Minuten mit dem Wecker zu diskutieren"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з німецької на англійську точні, живі й добре передають гумор і невимушений тон B. Головна вада стосується ділового стилю A: у повідомленнях 2 і 4 переклад лишився розмовним, з вигуками та подвійними знаками оклику, тоді як у 6 і 8 стиль витримано значно краще. Зміст і деталі (час, страви, жарти про шкарпетку) скрізь передано без втрат."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6199,
+  "output_tokens": 2098,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

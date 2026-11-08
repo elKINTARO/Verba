@@ -1,0 +1,261 @@
+{
+ "key": "20261009-en-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Evening! Sorry to bother ye, it's your downstairs neighbour here. I don't want to be making a fuss, but the music has been fairly pumping through my ceiling after ten the last few nights and I'm struggling to get the head down. Would ye be able to turn it down a bit after 10pm? I'd really appreciate it, so I would.",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Guten Abend! Entschuldigen Sie bitte die Störung, hier ist Ihr Nachbar von unten. Ich möchte keinen Aufstand machen, aber die Musik dröhnt in den letzten Nächten nach zehn Uhr ziemlich laut durch meine Decke, und ich finde kaum Schlaf. Könnten Sie die Musik nach 22 Uhr vielleicht etwas leiser stellen? Ich wäre Ihnen wirklich sehr dankbar dafür.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1201,
+    "output_tokens": 180,
+    "elapsed_ms": 2258.4857499969075,
+    "bot_input_tokens": 314,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Guten Abend, ja das war gestern ein Geburtstag, das kommt ja nicht jeden tag vor. Und ehrlich gesagt hört man bei ihnen auch öfters mal den Fernseher oder Schritte bis zu uns hcoh, da hab ich auch nie was gesagt.",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Good evening. Yes, yesterday was a birthday, and that doesn't happen every day. And to be honest, we often hear your TV or footsteps all the way up here as well, and I've never said anything about that.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1127,
+    "output_tokens": 68,
+    "elapsed_ms": 1768.0758749993402,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Ah, happy birthday to whoever it was, so! Fair enough, a birthday's a birthday and I'd not begrudge anyone a bit of craic for that. Sorry now if the telly or the footsteps have been bothering ye, I'd no idea, and I'll keep an ear out for it. Would ye mind just keeping the music down after ten on the ordinary nights, though? That's all I'm asking, and I'll do my bit too.",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Ach, dann herzlichen Glückwunsch an den Geburtstagsgeburtstagsgast, wer auch immer es war! Das kann ich gut verstehen, ein Geburtstag ist eben ein Geburtstag, und ich gönne jedem von Herzen einen netten, geselligen Abend. Es tut mir leid, falls Sie sich am Fernseher oder an den Schritten gestört haben, das war mir nicht bewusst, und ich werde in Zukunft darauf achten. Würden Sie aber vielleicht freundlicherweise an ganz normalen Abenden die Musik nach zehn Uhr leiser stellen? Mehr möchte ich gar nicht, und ich werde meinen Teil dazu beitragen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1711,
+    "output_tokens": 259,
+    "elapsed_ms": 7249.680000000808,
+    "bot_input_tokens": 495,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "b",
+    "original": "Ja ok, an normalen Abenden ist das kein problem, da dreh ich nach zehn leiser. Gestern wra halt eine ausnahme, das sollte nicht ständig vorkommen. Und ich sag auch nix mehr wegen dem Fernseher, wir kriegen das shcon hin.",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Yeah, okay, on normal evenings that's no problem, I'll turn it down after ten. Yesterday was just an exception, it shouldn't happen all the time. And I won't say anything more about the TV either, we'll sort it out.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1456,
+    "output_tokens": 78,
+    "elapsed_ms": 1715.197999998054,
+    "bot_input_tokens": 917,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Brilliant, thanks a million, that's very decent of ye. And fair play on the birthday, no bother at all on the odd occasion. If ye ever are having a few people over, just give me a knock beforehand and I'll know what to expect. And I'll mind the telly and the footsteps on my end too. Good luck now, and sleep well!",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Wunderbar, vielen herzlichen Dank, das ist wirklich sehr nett von Ihnen. Und was den Geburtstag angeht: Da ist das ab und zu wirklich überhaupt kein Problem. Falls Sie einmal ein paar Leute zu Besuch haben, würden Sie mir vielleicht vorher kurz Bescheid sagen? Dann weiß ich, was auf mich zukommt. Ich achte meinerseits auch auf den Fernseher und die Schritte. Alles Gute und schlafen Sie gut!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2212,
+    "output_tokens": 194,
+    "elapsed_ms": 2201.289958000416,
+    "bot_input_tokens": 718,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Ja klar, sag ich dir vorher bescheid wenn mal wieder was ansteht. Dnake für das Gespräch, dann schlaf auch du gut und bis bald im Treppenhaus!",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Sure, I'll let you know beforehand if something's coming up again. Thanks for the chat, and you sleep well too. See you in the stairwell soon!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1730,
+    "output_tokens": 52,
+    "elapsed_ms": 1387.753374998283,
+    "bot_input_tokens": 1219,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "a",
+    "original": "Grand so, see ye in the stairwell! Mind yourself and thanks again, ye're a gas man.",
+    "source_lang": "en",
+    "target_lang": "de",
+    "translation": "Alles klar, dann bis im Treppenhaus! Passen Sie gut auf sich auf, und vielen Dank nochmals, Sie sind wirklich ein netter Nachbar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2217,
+    "output_tokens": 67,
+    "elapsed_ms": 1363.1822079987614,
+    "bot_input_tokens": 880,
+    "bot_output_tokens": 41
+   },
+   {
+    "side": "b",
+    "original": "Danke, du auch, wirklich ein netter Nachbar! Dann gute Nacht und bis bald, shclaf gut.",
+    "source_lang": "de",
+    "target_lang": "en",
+    "translation": "Thanks, you too, really a nice neighbour! Good night then, and see you soon, sleep well.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1583,
+    "output_tokens": 35,
+    "elapsed_ms": 807.5396249987534,
+    "bot_input_tokens": 1358,
+    "bot_output_tokens": 50
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "hier ist Ihr Nachbar von unten",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Краще нейтральне формулювання.",
+       "better": "ich wohne direkt unter Ihnen"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Geburtstagsgeburtstagsgast",
+       "explanation": "Це вигадане слово з подвоєнням, яке звучить як збій. До того ж ідеться про іменинника, а не про гостя.",
+       "better": "das Geburtstagskind"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Da ist das ab und zu wirklich überhaupt kein Problem.",
+       "explanation": "Фраза трохи незграбна й перевантажена підсилювачами. Схвальне «fair play» майже загубилося.",
+       "better": "Das mit dem Geburtstag ist völlig in Ordnung, ab und zu ist das überhaupt kein Problem."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dann bis im Treppenhaus!",
+       "explanation": "Німецькою так не кажуть, бракує слова «bald».",
+       "better": "dann bis bald im Treppenhaus!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Thanks, you too, really a nice neighbour!",
+       "explanation": "Дослівна побудова звучить незграбно англійською.",
+       "better": "Thanks, you too, you're a really nice neighbour!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і добре тримає м'який та ввічливий тон, а також розмовний тон німецьких повідомлень. Помітний збій — вигадане слово «Geburtstagsgeburtstagsgast». Решта зауважень дрібні: є кілька незграбних фраз, а стать невідомого відправника визначено як чоловічу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5294,
+  "output_tokens": 1800,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

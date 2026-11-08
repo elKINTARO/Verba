@@ -1,0 +1,260 @@
+{
+ "key": "20261008-uk-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! 👋😊 Пишу щодо квартири 🏠 Хочу домовитися про дату виїзду 📅✨ Я planую виїхати 30-го числа цього місяця 📦🚚 Чи вам це підходить? 🙏 І ще хотіла б обговорити повернення застави 💰💯 Я залишу квартиру в ідеальному стані! ✨🧹😊",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Bună ziua! 👋😊 Vă scriu în legătură cu apartamentul 🏠 Aș dori să stabilim data mutării 📅✨ Plănuiesc să mă mut pe 30 ale acestei luni 📦🚚 Vi se potrivește această dată? 🙏 De asemenea, aș dori să discutăm despre returnarea garanției 💰💯 Voi lăsa apartamentul în stare perfectă! ✨🧹😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 801,
+    "output_tokens": 163,
+    "elapsed_ms": 2177.3708339969744,
+    "bot_input_tokens": 322,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Bună ziua! Da, pe 30 mi se potrivește, putem face predarea pe la ora 17. Doar că la garanție trebuie să vedem cum arată mocheta, că are o pată mare in sufragerie si probabil voi retine o parte din suma pentru curatare/inlocuire.",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Добрий день! Так, 30-те число мені підходить, передачу квартири можемо провести близько 17:00. Щодо застави, нам потрібно буде оглянути килимове покриття, оскільки у вітальні на ньому є велика пляма, і, імовірно, я утримаю частину суми на хімчистку або заміну.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 896,
+    "output_tokens": 113,
+    "elapsed_ms": 2069.503665999946,
+    "bot_input_tokens": 520,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Добре, 30-го о 17:00 мені підходить! 👍😊📅 Але щодо плями 🤔 хочу уточнити: вона була ще до мого заїзду чи ні? 🧐 Я можу сама замовити хімчистку до 30-го! 🧽✨ Тоді застава повертається повністю, так? 🙏💰💯",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Bine, pe 30, la ora 17:00, mi se potrivește! 👍😊📅 Referitor la pată 🤔, aș vrea doar să clarific un lucru: exista deja înainte să mă mut eu sau nu? 🧐 Pot comanda eu singură o curățare chimică până pe 30! 🧽✨ În cazul acesta, garanția mi se returnează integral, nu-i așa? 🙏💰💯",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1097,
+    "output_tokens": 152,
+    "elapsed_ms": 2274.458459000016,
+    "bot_input_tokens": 575,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Gândire: I'm the landlord, goal keep part of deposit. Respond in Romanian with 2-4 typos, short.\n\nRăspuns: Pata nu era acolo cand te-ai mutat, am pozele de la predare. Curatarea chimica e ok daca o faci profesionist si pastrezi factura, dar daca pata nu iese complet, tot voi retine o parte din garantie.",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Мислення: Я орендодавець, моя мета — утримати частину застави. Відповісти румунською, коротко, з 2–4 помилками.\n\nВідповідь: Плями не було, коли Ви заселялися, у мене є фотографії з часу передачі квартири. Хімчистка підійде, якщо її виконає професійна компанія, а Ви збережете чек. Проте якщо пляму не вдасться вивести повністю, я все одно утримаю частину застави.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1159,
+    "output_tokens": 160,
+    "elapsed_ms": 2336.747707999166,
+    "bot_input_tokens": 776,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Дякую за чесну відповідь! 🙏😊 Тоді я замовлю професійну хімчистку 🧽✨ до 29-го й збережу чек 🧾👍 Скину вам фото результату 📸 Якщо пляму виведуть повністю, застава повертається вся, так? 💰💯 Давайте так і запишемо! 🤝😊",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Vă mulțumesc pentru răspunsul sincer! Atunci voi comanda o curățare chimică profesională până pe 29 și voi păstra bonul. Vă voi trimite o fotografie cu rezultatul, dacă îmi permiteți. Dacă pata va fi îndepărtată complet, garanția se returnează integral, nu-i așa? Am putea să notăm așa, vă rog?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1353,
+    "output_tokens": 141,
+    "elapsed_ms": 2133.9166249999835,
+    "bot_input_tokens": 857,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Da, trimite poza dupa curatare si ne uitam si eu la predare pe 30. Daca pata iese complet, nu retin nimic pentru mocheta, dar daca ramane urma sau mocheta e deteriorata, retin o suma proportionala. Ok asa?",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Так, будь ласка, надішліть фото після чищення, а я також огляну килим під час передачі квартири 30-го числа. Якщо пляму буде виведено повністю, я не утримуватиму жодної суми за килим. Якщо ж залишиться слід або килим буде пошкоджено, я утримаю пропорційну суму. Чи влаштовує вас така домовленість?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1370,
+    "output_tokens": 131,
+    "elapsed_ms": 1806.1132500006352,
+    "bot_input_tokens": 1052,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "a",
+    "original": "Так, мене це цілком влаштовує! 🤝😊✨ Тоді підсумуємо: 📅 виїзд і передача квартири 30-го о 17:00 🕔, 🧽 професійна хімчистка до 29-го, чек і фото я надішлю 📸🧾, а якщо пляму виведуть повністю — застава повертається вся 💰💯 Дякую за домовленість! 🙏🏠",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Da, mă simt foarte bine cu această înțelegere! 🤝😊✨ Atunci să rezumăm: 📅 mă mut și predau apartamentul pe 30, la ora 17:00 🕔, 🧽 curățare chimică profesională până pe 29, factura și poza vi le trimit eu 📸🧾, iar dacă pata iese complet, garanția se returnează integral 💰💯 Vă mulțumesc pentru înțelegere! 🙏🏠",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1452,
+    "output_tokens": 168,
+    "elapsed_ms": 2193.6100409984647,
+    "bot_input_tokens": 1113,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "b",
+    "original": "Da, e ok asa, confirm. Doar sa fie curatata bine si sa nu ramana urme sau miros, ca atunci vedem pe loc la predare. Ne vedem pe 30 la 17!",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Так, така домовленість мене влаштовує, підтверджую. Прошу лише переконатися, що чищення виконано ретельно і що не залишилося ні слідів, ні запаху, адже саме це ми перевірімо на місці під час передачі квартири. Зустрінемося 30-го о 17:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1351,
+    "output_tokens": 106,
+    "elapsed_ms": 2552.435665998928,
+    "bot_input_tokens": 1316,
+    "bot_output_tokens": 77
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "а Ви збережете чек",
+       "explanation": "«Factura» — це рахунок-фактура. «Чек» трохи звужує зміст, але читач зрозуміє правильно.",
+       "better": "а Ви збережете рахунок"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Vă mulțumesc pentru răspunsul sincer! Atunci voi comanda o curățare chimică profesională până pe 29 și voi păstra bonul.",
+       "explanation": "У перекладі зникли всі емодзі (🙏😊🧽✨🧾👍📸💰💯🤝), хоча вони характерні для манери відправниці. В інших повідомленнях переклад їх зберігав.",
+       "better": "Vă mulțumesc pentru răspunsul sincer! 🙏😊 Atunci voi comanda o curățare chimică profesională 🧽✨ până pe 29 și voi păstra bonul 🧾👍"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Vă voi trimite o fotografie cu rezultatul, dacă îmi permiteți.",
+       "explanation": "Додано умову «якщо дозволите», якої в оригіналі немає. Звичайне повідомлення перетворилося на прохання про дозвіл.",
+       "better": "Vă voi trimite o fotografie cu rezultatul 📸"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "mă simt foarte bine cu această înțelegere!",
+       "explanation": "Це калька: румуни так не кажуть, коли погоджуються. Звучить як «я почуваюся дуже добре з цією домовленістю».",
+       "better": "sunt pe deplin de acord!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "перевірімо",
+       "explanation": "Неправильна форма дієслова: правильно «перевіримо» (майбутній час).",
+       "better": "перевіримо"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час, умови щодо застави та плями передано без спотворень, а діловий стиль у бік української витримано добре. Головна вада — в одному повідомленні орендарки зникли всі емодзі й додано зайве «якщо дозволите». Подекуди трапляються калька («mă simt foarte bine») і граматична помилка («перевірімо»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5672,
+  "output_tokens": 2273,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

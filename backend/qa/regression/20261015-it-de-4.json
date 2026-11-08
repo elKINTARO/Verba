@@ -1,0 +1,305 @@
+{
+ "key": "20261015-it-de-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Guten Tag! Man hat mir ausgerichtet, dass Sie sich Gedanken über einen Aufenthaltstitel machen und dazu ein paar Auskünfte wünschen. Ich helfe gern: Wenn Sie mir kurz schildern, aus welchem Grund Sie in Deutschland bleiben möchten (Arbeit, Studium, Familie), kann ich Ihnen die nötigen Unterlagen und Fristen gezielt erläutern.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Buongiorno! Mi è stato riferito che Lei sta valutando la richiesta di un permesso di soggiorno e che desidererebbe qualche informazione al riguardo. Sarò lieto di aiutarLa: se potesse gentilmente descrivermi in breve per quale motivo desidera rimanere in Germania (lavoro, studio, famiglia), potrò illustrarLe in modo mirato i documenti necessari e le relative scadenze.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1316,
+    "output_tokens": 157,
+    "elapsed_ms": 2025.5544159881538,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno e grazie mille per la disponibilita! Sì, sto pensando di chiedere il permesso di soggoirno, in realtà per lavoro: ho trovato un impiego a Monaco e vorrei capire quali docuemnti servono e piu o meno quanto tempo ci vuole.",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Guten Tag und vielen Dank für Ihre Hilfsbereitschaft! Ja, ich überlege, einen Aufenthaltstitel zu beantragen, und zwar tatsächlich aus beruflichen Gründen: Ich habe eine Stelle in München gefunden und würde gern wissen, welche Unterlagen erforderlich sind und wie lange das Verfahren ungefähr dauert.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1218,
+    "output_tokens": 144,
+    "elapsed_ms": 2215.417500003241,
+    "bot_input_tokens": 532,
+    "bot_output_tokens": 105
+   },
+   {
+    "side": "b",
+    "original": "Das freut mich für Sie, und herzlichen Glückwunsch zur Stelle! Zunächst eine Rückfrage, denn davon hängt vieles ab: Befinden Sie sich bereits in Deutschland, oder reisen Sie erst aus dem Ausland ein? Und besitzen Sie einen Hochschulabschluss? Im Regelfall benötigen Sie einen gültigen Reisepass, ein biometrisches Passfoto, den Arbeitsvertrag oder ein verbindliches Stellenangebot, einen Nachweis über Ihre Qualifikation, eine Krankenversicherung sowie den Mietvertrag oder eine Meldebescheinigung.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Mi fa molto piacere per Lei, e le mie più vive congratulazioni per il posto! Mi permetto innanzitutto una domanda, perché da questo dipendono molte cose: si trova già in Germania, oppure entrerà nel Paese solo dall'estero? E possiede un titolo di studio universitario? Di norma sono necessari un passaporto in corso di validità, una fototessera biometrica, il contratto di lavoro o un'offerta di impiego vincolante, un documento che attesti la Sua qualifica, un'assicurazione sanitaria e il contratto di locazione oppure un certificato di residenza.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1900,
+    "output_tokens": 214,
+    "elapsed_ms": 2613.2204579917016,
+    "bot_input_tokens": 630,
+    "bot_output_tokens": 242
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille! Al momento sono ancora in Italia, mi trasferirò a Monaco tra un mesetto circa. Sì, ho una laurea magistrale. Per i tempi invece, quanto ci vuole di solito? Devo fare prima il visto o posso chiedere diretamnte il permesso lì?",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Vielen herzlichen Dank! Im Moment bin ich noch in Italien, in etwa einem Monat ziehe ich nach München um. Ja, ich habe einen Masterabschluss. Wie lange dauert das Verfahren denn üblicherweise? Muss ich zuerst ein Visum beantragen, oder kann ich die Aufenthaltserlaubnis direkt vor Ort beantragen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1732,
+    "output_tokens": 144,
+    "elapsed_ms": 2024.2720829992322,
+    "bot_input_tokens": 851,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Das hängt entscheidend von Ihrer Staatsangehörigkeit ab, und genau das habe ich bislang noch nicht erfragt: Sind Sie EU-Bürger oder stammen Sie aus einem Drittstaat, der lediglich in Italien lebt? Als EU-Bürger benötigen Sie gar keinen Aufenthaltstitel, sondern nur eine Anmeldung beim Kreisverwaltungsreferat innerhalb von zwei Wochen nach Einzug. Als Drittstaatsangehöriger hingegen kommt meist die Blaue Karte EU in Betracht, und dafür wäre in der Regel zuvor ein Visum bei der deutschen Botschaft nötig, sofern Ihr Aufenthaltstitel in Italien nicht anderes erlaubt.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Dipende in modo determinante dalla Sua cittadinanza, ed è proprio ciò che finora non Le avevo ancora chiesto: è cittadina dell'UE oppure proviene da un Paese terzo e risiede soltanto in Italia? Se è cittadina dell'UE, non Le serve alcun permesso di soggiorno, ma soltanto una registrazione presso il Kreisverwaltungsreferat entro due settimane dal trasloco. Se invece è cittadina di un Paese terzo, di solito entra in considerazione la Carta blu UE, e per questa in genere sarebbe prima necessario un visto presso l'ambasciata tedesca, sempre che il Suo permesso di soggiorno in Italia non preveda diversamente. Se potesse gentilmente indicarmelo, potrò spiegarLe con precisione i passi successivi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2535,
+    "output_tokens": 297,
+    "elapsed_ms": 3263.921540987212,
+    "bot_input_tokens": 1016,
+    "bot_output_tokens": 287
+   },
+   {
+    "side": "a",
+    "original": "Ah giusto, scusi, non l'avevo specificato! Sono cittadina di un Paese terzo, vivo in Italia con un permesso di soggiorno regolare (non ricordo se è il lungosoggiorno o no). Quindi mi serve la Carta blu? E quanto tempo ci vuole più o meno, tra visto e tutto il resto?",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Ach richtig, entschuldigen Sie, das hatte ich nicht angegeben! Ich bin Staatsangehörige eines Drittstaats und lebe mit einem gültigen Aufenthaltstitel in Italien (ich weiß nicht mehr genau, ob es die Daueraufenthaltserlaubnis ist oder nicht). Brauche ich also die Blaue Karte? Und wie lange dauert das Ganze ungefähr, mit Visum und allem Drumherum?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2299,
+    "output_tokens": 172,
+    "elapsed_ms": 2033.5910840076394,
+    "bot_input_tokens": 1258,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "b",
+    "original": "Keine Sorge, das lässt sich klären. Zunächst ein Rat: Sehen Sie bitte auf Ihrer Karte nach, ob dort „Soggiornante UE per soggiornanti di lungo periodo\" steht, denn das ist der EU-Daueraufenthalt, und der verändert die Lage erheblich. Bei einem Masterabschluss und einem Gehalt oberhalb der Mindestgrenze (sie wird jährlich angepasst, bitte prüfen Sie den aktuellen Wert) kommt die Blaue Karte EU tatsächlich in Betracht. Das Visum beantragen Sie in der Regel vor der Einreise bei der deutschen Botschaft in Italien; die Bearbeitung dauert meist einige Wochen bis wenige Monate, bei einem Umzug in vier Wochen wird es also knapp.\n\nDer Fehler, den viele begehen: Sie reisen ein und wollen alles vor Ort regeln, obwohl das Visum bereits im Ausland hätte beantragt werden müssen.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Non si preoccupi, la cosa si può chiarire. Innanzitutto un consiglio: potrebbe gentilmente controllare sulla Sua carta se compare la dicitura «Soggiornante UE per soggiornanti di lungo periodo»? Si tratta del permesso UE di soggiorno di lungo periodo, e questo cambia notevolmente la situazione. Con una laurea magistrale e uno stipendio superiore alla soglia minima (che viene adeguata ogni anno, per cui La pregherei di verificare il valore aggiornato), la Carta blu UE entra effettivamente in considerazione. Il visto, di norma, si richiede prima dell'ingresso presso l'ambasciata tedesca in Italia; l'elaborazione richiede in genere da alcune settimane a pochi mesi, quindi con un trasloco fra quattro settimane i tempi rischiano di essere stretti.\n\nL'errore che molti commettono è questo: arrivano in Germania e vogliono sistemare tutto sul posto, benché il visto avrebbe dovuto essere richiesto già dall'estero.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3006,
+    "output_tokens": 380,
+    "elapsed_ms": 10467.928541998845,
+    "bot_input_tokens": 1475,
+    "bot_output_tokens": 369
+   },
+   {
+    "side": "a",
+    "original": "Ok, grazie, questo mi preoccupa un po'! Ora controllo la tessera e le faccio sapere se c'è la dicitura. Intanto una cosa: se ho il lungosoggiorno posso entrare senza visto e chiedere tutto a Monaco? E il datore di lavoro puo aiutare ad accelerare la prcedura?",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Okay, danke, das beunruhigt mich ein wenig! Ich prüfe jetzt die Karte und gebe Ihnen Bescheid, ob der Vermerk darauf steht. Vorab noch eine Frage: Wenn ich die Daueraufenthaltserlaubnis habe, kann ich dann ohne Visum einreisen und alles in München beantragen? Und kann mein Arbeitgeber dabei helfen, das Verfahren zu beschleunigen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2548,
+    "output_tokens": 167,
+    "elapsed_ms": 2313.9564169978257,
+    "bot_input_tokens": 1762,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Ihre Sorge ist verständlich, doch es gibt Grund zur Hoffnung. Mit dem EU-Daueraufenthalt aus Italien dürfen Sie ohne Visum einreisen, und den Aufenthaltstitel (die Blaue Karte EU) beantragen Sie dann binnen drei Monaten nach der Einreise bei der Ausländerbehörde in München. Ohne diesen Vermerk benötigen Sie hingegen das Visum vorab.\n\nIhr Arbeitgeber kann tatsächlich helfen: In München gibt es das beschleunigte Fachkräfteverfahren, das er bei der Ausländerbehörde für Sie einleiten kann. Fragen Sie ihn danach, bevor Sie etwas anderes unternehmen.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "La Sua preoccupazione è comprensibile, ma c'è motivo di sperare. Con il permesso UE di soggiorno di lungo periodo rilasciato dall'Italia potrebbe entrare senza visto e poi richiedere il titolo di soggiorno (la Carta blu UE) entro tre mesi dall'ingresso presso l'Ufficio stranieri di Monaco. Senza questa dicitura, invece, Le servirebbe il visto in anticipo.\n\nIl Suo datore di lavoro può effettivamente aiutarLa: a Monaco esiste la procedura accelerata per i lavoratori qualificati, che può avviare per Lei presso l'Ufficio stranieri. Potrebbe gentilmente chiederglielo prima di intraprendere qualsiasi altro passo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3217,
+    "output_tokens": 278,
+    "elapsed_ms": 2586.348625001847,
+    "bot_input_tokens": 2011,
+    "bot_output_tokens": 276
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie mille, mi è stato utilissimo! Ora controllo la tessera e ne parlo subito col datore di lavoro per la procedra accelerata. Se ho capito bene: con la dicitura entro tre mesi chiedo la Carta blu a Monaco, senza invece devo fare il visto prima. Buona giornata!",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Perfekt, vielen herzlichen Dank, das hat mir sehr geholfen! Ich prüfe jetzt die Karte und spreche gleich mit meinem Arbeitgeber über das beschleunigte Verfahren. Wenn ich es richtig verstanden habe: Mit dem Vermerk beantrage ich die Blaue Karte innerhalb von drei Monaten in München, ohne ihn muss ich dagegen zuerst das Visum beantragen. Einen schönen Tag noch!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2619,
+    "output_tokens": 177,
+    "elapsed_ms": 4494.810417003464,
+    "bot_input_tokens": 2162,
+    "bot_output_tokens": 124
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Sarò lieto di aiutarLa",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Цього можна уникнути нейтральним формулюванням.",
+       "better": "Sarò felice di aiutarLa"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "oppure entrerà nel Paese solo dall'estero?",
+       "explanation": "Фраза дослівно скалькована з німецької й звучить трохи незграбно. Італієць сказав би, що людина ще має приїхати з-за кордону.",
+       "better": "oppure deve ancora arrivare dall'estero?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Se potesse gentilmente indicarmelo, potrò spiegarLe con precisione i passi successivi.",
+       "explanation": "Цього речення в оригіналі немає: перекладач додав власне прохання й обіцянку. Стиль «gentle» прямо забороняє таке.",
+       "better": "(речення слід вилучити)"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "benché il visto avrebbe dovuto essere richiesto già dall'estero",
+       "explanation": "Після «benché» в італійській потрібен умовний спосіб (congiuntivo), тож конструкція граматично хибна. Простіше перебудувати речення.",
+       "better": "mentre il visto andava richiesto già dall'estero"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "potrebbe entrare senza visto",
+       "explanation": "В оригіналі сказано впевнено, що в'їзд без візи дозволено. Умовний спосіб робить факт менш певним, а стиль «gentle» має пом'якшувати слова, не факти.",
+       "better": "può entrare senza visto"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: терміни, строки й кількості передано правильно, а друкарські помилки італійських оригіналів розпізнано без проблем. Ввічливий стиль витримано добре, хоча в одному повідомленні перекладач додав власне речення. Є дрібні вади: граматична помилка після «benché», зайвий умовний спосіб і чоловічий рід для відправника, чия стать невідома."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7838,
+  "output_tokens": 1919,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

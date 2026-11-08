@@ -1,0 +1,251 @@
+{
+ "key": "20261015-it-en-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ehi, senti, ma tu questo weekend che fai? Perché io stavo pensando, tipo, che col caldo che c'è (e dopo questa settimana di ufficio che mi ha praticamente risucchiato l'anima) ci starebbe benissimo una scappata al mare, anche solo in giornata, che poi se ci pensi ci metti un'ora e mezza di macchina, due se c'è traffico, ma vabbè, pensa al gelato!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Hey, listen, what are you up to this weekend? Because I was thinking, like, with the heat we've been having (and after this week at the office that pretty much sucked the soul out of me), a quick escape to the beach would be perfect, even just for the day. And if you think about it, it's only an hour and a half by car, two if there's traffic, but oh well, think of the ice cream!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1042,
+    "output_tokens": 121,
+    "elapsed_ms": 2080.815084002097,
+    "bot_input_tokens": 311,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "b",
+    "original": "Ooh a beach day?! 🏖️😎 Okay okay, you had me at \"ice cream\" 🍦🤤!! But wait, \"two if there's traffic\" 🚗😂 we both know it's gonna be THREE hours and you'll be singing in the car 🎤🙈!\n\nSoooo what's the food plan?? 🍤🐟🍕 I'm talking fresh grilled fish by the sea, not a sad sandwich in the sand 🥪😭!! Sell it to me! 😏🔥",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Giornata al mare. Ok, mi hai convinto con il gelato 🍦. Due ore se c'è traffico? Sappiamo entrambi che saranno tre, e tu canterai in macchina 🎤.\n\nIl piano per il cibo qual è? 🍤🐟🍕 Voglio pesce fresco alla griglia davanti al mare, non un triste panino mangiato in spiaggia in mezzo alla sabbia 🥪. Convincimi 😏🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1464,
+    "output_tokens": 165,
+    "elapsed_ms": 2898.3155000023544,
+    "bot_input_tokens": 418,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "a",
+    "original": "Ahah ma io non canto, al massimo fischietto un po' (ok, canto, ma solo quando passa quella canzone, lo sai quale, e comunque tu fai finta di niente), comunque il pesce alla griglia è già deciso: conosco un posticino un po' fuori dal paese, tipo dopo la curva del distributore, che ci siamo stati con mio cugino l'anno scorso e il fritto era una roba da piangere, ma se preferisci la griglia ti prendo pure l'orata, basta che prenotiamo, che altrimenti ci tocca il panino triste e lì divento io quello da convincere!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Haha, but I don't sing, at most I whistle a bit (okay, I sing, but only when that song comes on, you know which one, and anyway you pretend not to notice). Anyway, the grilled fish is already settled: I know a little place just outside town, like, past the bend by the gas station. I went there with my cousin last year and the fried seafood was unreal, but if you'd rather have grilled, I'll get you the sea bream too, as long as we book, because otherwise we're stuck with the sad sandwich and then I'm the one who needs convincing!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1624,
+    "output_tokens": 179,
+    "elapsed_ms": 2086.3993329985533,
+    "bot_input_tokens": 634,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "b",
+    "original": "Hahaha \"that song\" 🎤😂 I KNOW which one, and I will absolutely pretend not to notice 🙈🤫 (while filming it 📹😏)!!\n\nOkay but fried seafood AND sea bream?! 🍤🐟😍 Now you're talking!! Little place past the gas station 🏖️⛽ sounds suspiciously like a hidden gem 💎🔥 Just PLEASE book it today 📞✅ because I refuse to be punished with a sad sandwich 🥪😤!!\n\nAlright, I'm in! 🙌🎉 Beach, ice cream 🍦 and sea bream 🐟, count me in!! 😎🌊",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Ah, \"quella canzone\" 🎤. So quale è, e farò finta di niente (mentre filmo 📹).\n\nFritto e orata insieme? 🍤🐟 Ci sto. Il posticino dopo il distributore ⛽ sembra una chicca nascosta 💎. Prenota oggi 📞✅. Non voglio il triste panino 🥪.\n\nCi sono 🙌. Mare, gelato 🍦 e orata 🐟: contate su di me 🌊.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2079,
+    "output_tokens": 169,
+    "elapsed_ms": 2495.4917919967556,
+    "bot_input_tokens": 769,
+    "bot_output_tokens": 233
+   },
+   {
+    "side": "a",
+    "original": "Allora affare fatto, chiamo oggi stesso (anzi, appena finisco di scriverti, che se aspetto stasera mi scordo e poi mi ritrovo a mendicare un tavolo come l'anno scorso con quella storia del compleanno di non so chi), e guarda, il video te lo lascio fare solo se poi lo cancelli, eh, o almeno non lo mandi a mio cugino!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "So it's a deal, I'll call today (actually, as soon as I'm done texting you, because if I wait until tonight I'll forget and then I'll end up begging for a table like last year with that whole birthday thing for I don't even know who), and look, I'll only let you film it if you delete it afterward, okay, or at least don't send it to my cousin!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2196,
+    "output_tokens": 112,
+    "elapsed_ms": 1683.6356249987148,
+    "bot_input_tokens": 1016,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "Deal!! 🤝😂 I'll delete it... maybe... after I watch it like 47 times 📹🙈🤣\n\nOkay okay, NOT sending it to your cousin!! 🤞😇 (no promises about the group chat though 😏📲)\n\nNow go call!! 📞🏃‍♂️ Table by the sea, sea bream, fried seafood 🐟🍤🌊 I'm already hungry!! 🤤🙌 See you Saturday, beach buddy! 😎🏖️🍦",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Affare fatto 🤝. Lo cancello... forse... dopo averlo guardato 47 volte 📹.\n\nNon lo mando a tuo cugino 🤞. Sulla chat di gruppo non prometto niente 📲.\n\nOra vai a chiamare 📞. Tavolo vicino al mare, orata, fritto 🐟🍤🌊. Ho già fame 🤤. Ci vediamo sabato 🏖️🍦.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2574,
+    "output_tokens": 155,
+    "elapsed_ms": 1883.6798330012243,
+    "bot_input_tokens": 1110,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "a",
+    "original": "Ma sulla chat di gruppo no eh, guarda che ti blocco, ti giuro, e poi come fai senza di me a trovare il distributore (che comunque non è nemmeno così difficile, però ecco, la curva è tricky), vabbè vado a chiamare, sabato ci vediamo, passo io a prenderti verso le otto così evitiamo la coda, e porta la crema che l'altra volta mi sono ustionato pure le orecchie!",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Not the group chat though, come on, I'm serious, I'll block you, I swear, and then how will you find the gas station without me (which isn't even that hard to find anyway, but still, the bend is tricky)? Anyway, I'm off to call. See you Saturday, I'll pick you up around eight so we beat the traffic, and bring the sunscreen, because last time I even burned my ears!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2357,
+    "output_tokens": 127,
+    "elapsed_ms": 1774.2556250013877,
+    "bot_input_tokens": 1313,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Hahaha blocking me?! 😂🚫 Okay okay, NO group chat, scout's honor!! 🤞😇 (fingers crossed behind my back 🙈😏)\n\nEight o'clock?! 😱⏰ On a Saturday?! Fine, for sea bream I'll wake up!! 🐟😤 Sunscreen is on me 🧴☀️ and I'll put some on your ears myself 👂😂🤣\n\nGo call!! 📞🏃‍♂️ See you Saturday, beach buddy! 🏖️🍦😎",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Bloccarmi? 🚫 Niente chat di gruppo, parola di scout 🤞 (con le dita incrociate dietro la schiena 🙈).\n\nAlle otto? 😱⏰ Di sabato? Va bene, per l'orata mi alzo 🐟. La crema la porto io 🧴☀️ e le orecchie te le spalmo io 👂.\n\nVai a chiamare 📞. Ci vediamo sabato 🏖️🍦.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2586,
+    "output_tokens": 161,
+    "elapsed_ms": 3556.248291002703,
+    "bot_input_tokens": 1411,
+    "bot_output_tokens": 195
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "contate su di me",
+       "explanation": "Тут ужито форму множини («розраховуйте»), хоча B звертається до одного друга. Це помітна граматична помилка.",
+       "better": "conta su di me"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Non voglio il triste panino",
+       "explanation": "Порядок слів «il triste panino» звучить незграбно. Італієць сказав би «il panino triste», тим паче що A сам ужив саме цей вислів.",
+       "better": "Non voglio il panino triste"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "So quale è",
+       "explanation": "Італійською природніше «qual è». Розділене «quale è» звучить штучно.",
+       "better": "So qual è"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "le orecchie te le spalmo io",
+       "explanation": "Дослівно виходить «я тобі намажу вуха», тобто намазують самі вуха, а не крем на них. Звучить трохи криво, хоча зрозуміло.",
+       "better": "te la spalmo io sulle orecchie"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з італійської англійською дуже вдалі: вони зберігають багатослівний, плутаний стиль A, жарти й розмовні вислови. Переклади B італійською правильно передають прямий («blunt») стиль: прибрано вигуки та пом'якшення, а суть і їжа збережені. Трапляються дрібні граматичні огріхи, найпомітніший з них — форма множини «contate su di me»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6109,
+  "output_tokens": 1802,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

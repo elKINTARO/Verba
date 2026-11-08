@@ -1,0 +1,253 @@
+{
+ "key": "20261009-ru-ar-1",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "здравствуйте хочу записаться на прием на этой неделе болит спина уже не первый раз возвращается</reasoning_effort>",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "مرحبًا. أريد حجز موعد لدى الطبيب هذا الأسبوع. يؤلمني ظهري، وهذه ليست المرة الأولى التي يعود فيها الألم.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1221,
+    "output_tokens": 73,
+    "elapsed_ms": 1431.0351250023814,
+    "bot_input_tokens": 351,
+    "bot_output_tokens": 50
+   },
+   {
+    "side": "b",
+    "original": "أهلين وسهلين! تمام، نرتبلك موعد إن شاء الله. من متى بدأ وجع ظهرك هالمرة؟ وأي يوم ووقت بيناسبك هالأسبوع؟",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Привет-привет! Окей, договоримся о времени, всё будет нормально. Когда у тебя началась боль в спине на этот раз? И в какой день и время тебе удобно на этой неделе?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1039,
+    "output_tokens": 69,
+    "elapsed_ms": 1428.722958000435,
+    "bot_input_tokens": 403,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "a",
+    "original": "началась дня 3 назад тянет в пояснице отдает в ногу иногда удобно в четверг или пятницу после 17 если есть</reasoning_effort>",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "بدأ الألم قبل ثلاثة أيام تقريبًا. أشعر بشدّ في أسفل الظهر، وأحيانًا يمتدّ إلى الساق. الأنسب لي يوم الخميس أو الجمعة بعد الخامسة مساءً. حدّدوا موعدًا إن وُجد.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1423,
+    "output_tokens": 119,
+    "elapsed_ms": 1779.8288330013747,
+    "bot_input_tokens": 467,
+    "bot_output_tokens": 57
+   },
+   {
+    "side": "b",
+    "original": "يا ساتر، الله يشفيك! امتداد الوجع للساق لازم الدكتور يشوفه بسرعة. الخميس الساعة خمسة ونص عندي فاضي، يناسبك؟ وبس عشان أسجلك، شو اسمك الكامل؟",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Ох, ну и ну, дай бог тебе поскорее поправиться! Раз боль в ногу отдает, врачу надо тебя глянуть побыстрее. В четверг в полшестого у меня есть свободное окошко, подойдет? И чтобы я тебя записал, скажи, как тебя полностью зовут?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1192,
+    "output_tokens": 112,
+    "elapsed_ms": 2078.2102910015965,
+    "bot_input_tokens": 603,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "a",
+    "original": "подходит четверг 17:30 записывайте фамилия иванов сергей петрович</reasoning_effort>",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "الخميس الساعة 17:30 مناسب. سجّلوني. اسم المريض: إيفانوف سيرغي بتروفيتش.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1566,
+    "output_tokens": 53,
+    "elapsed_ms": 1401.593791997584,
+    "bot_input_tokens": 636,
+    "bot_output_tokens": 39
+   },
+   {
+    "side": "b",
+    "original": "تمام يا سيرغي، سجلتلك الخميس الساعة خمسة ونص إن شاء الله. بس خليني أسألك سؤال أخير، الوجع اللي بالظهر مرّ عليك قبل هيك؟ وإذا في رقم تلفون أكيد خلّيه معي عشان أذكرك قبل الموعد.",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Отлично, Сергей, записал тебя на четверг на 17:30. Хочу спросить ещё одну вещь: такая боль в спине у тебя раньше бывала? И если есть номер телефона, обязательно оставь, напомню тебе перед приёмом.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1363,
+    "output_tokens": 92,
+    "elapsed_ms": 1846.8915830017067,
+    "bot_input_tokens": 758,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "да бывала раза 3 за последний год проходила сама через неделю другую номер 8 912 345 67 89 спасибо</reasoning_effort>",
+    "source_lang": "ru",
+    "target_lang": "ar",
+    "translation": "نعم، حدث ذلك ثلاث مرات تقريبًا خلال السنة الماضية، وكان يزول من تلقاء نفسه بعد أسبوع أو أسبوعين. الرقم: 8 912 345 67 89. شكرًا.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1696,
+    "output_tokens": 93,
+    "elapsed_ms": 1518.5344159981469,
+    "bot_input_tokens": 767,
+    "bot_output_tokens": 52
+   },
+   {
+    "side": "b",
+    "original": "تمام يا سيرغي، سجلت رقمك وكل شي جاهز. موعدك الخميس الساعة خمسة ونص مع الدكتور، ولو الوجع زاد أو حسيت بخدر بالساق قبل الموعد، كلمنا ع طول. الله يعطيك العافية وسلامات! 🌹",
+    "source_lang": "ar",
+    "target_lang": "ru",
+    "translation": "Хорошо, Сергей, номер записала, всё готово. Ждём тебя в четверг в 17:30 к врачу. Если боль усилится или нога начнёт неметь до приёма, сразу звони нам. Выздоравливай, всего доброго! 🌹",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1399,
+    "output_tokens": 93,
+    "elapsed_ms": 2011.2953329953598,
+    "bot_input_tokens": 977,
+    "bot_output_tokens": 124
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "договоримся о времени, всё будет нормально",
+       "explanation": "В оригинале «إن شاء الله» — звичайне «дасть Бог», а не обіцянка, що все буде добре. До того ж реєстратор каже, що сам підбере час.",
+       "better": "Окей, подберём тебе время"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "حدّدوا موعدًا إن وُجد.",
+       "explanation": "Пацієнт лише сказав «якщо є вільний час». Переклад додав окреме речення-наказ «призначте прийом».",
+       "better": "إن كان هناك موعد متاح."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Хочу спросить ещё одну вещь",
+       "explanation": "Загублено, що це останнє запитання.",
+       "better": "Последний вопрос"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "номер записала",
+       "explanation": "Реєстратор — чоловік, а дієслово стоїть у жіночому роді. У попередніх повідомленнях він говорив «записал».",
+       "better": "номер записал"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Числа, дати, час і телефон передано правильно, а невимушений стиль у російських репліках витримано добре. Є дрібні неточності: замість «дасть Бог» з'явилося «все буде нормально», загубилося слово «останнє» в запитанні. В останньому повідомленні реєстратор-чоловік раптом заговорив у жіночому роді."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4863,
+  "output_tokens": 1304,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,268 @@
+{
+ "key": "20261015-de-it-4",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "de",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao! 👋😊 Sono del supporto clienti, come posso aiutarti oggi? 📦✨ Mi hanno detto che c'è stato un problema con la consegna del tuo ordine! 😮 Dimmi pure cosa è successo, sistemiamo tutto! 💪🙏",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Kundensupport hier. Es gab ein Problem mit der Lieferung deiner Bestellung. Sag mir, was passiert ist. Ich kläre das.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1065,
+    "output_tokens": 58,
+    "elapsed_ms": 1496.2089159962488,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Guten Tag! Vielen Dank, dass Sie sich der Sache annehmen. Die Jacke, die ich bestellt habe, wurde mir leider in der falschen Größe geliefert: Ich hatte Größe L bestellt, geliefert wurde jedoch Größe S. Ich würde sie gern entweder umtauschen oder erstattet bekommen, wobei mir beides recht wäre.",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Buongiorno! La ringrazio per essersi occupato della questione. Purtroppo la giacca che ho ordinato mi è stata consegnata nella taglia sbagliata: avevo ordinato la taglia L, ma è stata consegnata la taglia S. Vorrei che fosse sostituita oppure rimborsata; per me una soluzione vale l'altra.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1283,
+    "output_tokens": 127,
+    "elapsed_ms": 2401.2652919918764,
+    "bot_input_tokens": 385,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Ciao! 😊 Mi dispiace tantissimo per l'errore con la taglia! 😓🙏 Nessun problema, sistemiamo subito! 💪 Ti propongo di sostituire la giacca: ti spediamo la taglia L 🧥✨ e ti mandiamo anche l'etichetta per il reso della S 📦🏷️ gratis! 😍 Ti va bene così? 👍",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Der Fehler bei der Größe ist unser Fehler. Wir tauschen die Jacke um: Wir schicken dir Größe L. Das Rücksendeetikett für Größe S bekommst du von uns, kostenlos. Einverstanden?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1487,
+    "output_tokens": 88,
+    "elapsed_ms": 2099.5827919978183,
+    "bot_input_tokens": 572,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "a",
+    "original": "Ja, damit bin ich vollkommen einverstanden, vielen Dank für die rasche und unkomplizierte Lösung. Könnten Sie mir bitte noch mitteilen, wann ich ungefähr mit der Lieferung der Jacke in Größe L rechnen darf und auf welchem Weg mir das Rücksendeetikett zugeht?",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Sì, sono pienamente d'accordo con questa soluzione e La ringrazio per la risposta rapida e semplice. Potrebbe cortesemente indicarmi quando posso indicativamente aspettarmi la consegna della giacca in taglia L e in quale modo mi verrà inviata l'etichetta per il reso?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1692,
+    "output_tokens": 113,
+    "elapsed_ms": 1824.1534589906223,
+    "bot_input_tokens": 615,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, grazie a te! 😊🎉 L'etichetta per il reso ti arriva via email entro oggi 📧✨ così puoi stampare e attaccarla al pacco con la S! 📦🏷️ La giacca in taglia L parte entro 24 ore ⏰ e la consegna di solito richiede 2-3 giorni lavorativi 🚚💨 Quindi dovresti riceverla entro la fine della settimana! 🙌😍 Ti serve altro? 🤗",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Das Rücksendeetikett kommt heute per E-Mail. Druck es aus und kleb es auf das Paket mit Größe S. Die Jacke in Größe L geht innerhalb von 24 Stunden raus. Die Lieferung dauert in der Regel 2-3 Werktage. Du hast sie bis Ende der Woche. Sonst noch etwas?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1890,
+    "output_tokens": 129,
+    "elapsed_ms": 1846.0367079969728,
+    "bot_input_tokens": 829,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "a",
+    "original": "Nein, damit ist alles geklärt, vielen herzlichen Dank für Ihre Hilfe. Ich werde das Etikett ausdrucken und die Jacke in Größe S umgehend zurücksenden. Einen schönen Tag noch!",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "No, è tutto chiarito, La ringrazio sentitamente per il Suo aiuto. Stamperò l'etichetta e rispedirò immediatamente la giacca in taglia S. Le auguro una buona giornata.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2083,
+    "output_tokens": 78,
+    "elapsed_ms": 1655.6171659904066,
+    "bot_input_tokens": 870,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Grazie a te per la pazienza! 😊🙏 Buona giornata anche a te e goditi la giacca nuova! 🧥✨🎉",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Danke für deine Geduld. Dir auch einen schönen Tag und viel Freude mit der neuen Jacke.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2006,
+    "output_tokens": 43,
+    "elapsed_ms": 1002.4119589943439,
+    "bot_input_tokens": 1080,
+    "bot_output_tokens": 57
+   },
+   {
+    "side": "a",
+    "original": "Ich danke Ihnen ebenfalls, es war mir ein Vergnügen, mit Ihnen zu sprechen. Auf Wiedersehen!",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "La ringrazio a mia volta, è stato un piacere parlare con Lei. Arrivederci!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1898,
+    "output_tokens": 36,
+    "elapsed_ms": 1434.3995000090217,
+    "bot_input_tokens": 1002,
+    "bot_output_tokens": 61
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Es gab ein Problem mit der Lieferung deiner Bestellung.",
+       "explanation": "В оригіналі агент каже, що йому повідомили про проблему («мені сказали»), а переклад подає це як встановлений факт.",
+       "better": "Mir wurde ein Problem mit der Lieferung deiner Bestellung gemeldet."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Vorrei che fosse sostituita oppure rimborsata",
+       "explanation": "Італійською відшкодовують гроші, а не саму куртку, тому «rimborsata» щодо куртки звучить трохи незграбно.",
+       "better": "Vorrei sostituirla oppure ottenere il rimborso"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Der Fehler bei der Größe ist unser Fehler.",
+       "explanation": "В оригіналі є вибачення за помилку, а не пряме визнання провини. Переклад додає твердження «це наша помилка», якого не було.",
+       "better": "Die falsche Größe tut uns leid."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Der Fehler bei der Größe ist unser Fehler.",
+       "explanation": "Слово «Fehler» повторюється двічі в одному короткому реченні, тож фраза звучить незграбно.",
+       "better": "Die falsche Größe war unser Fehler."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "La ringrazio per la risposta rapida e semplice",
+       "explanation": "В оригіналі дякують за швидке й нескладне рішення, а не за відповідь.",
+       "better": "La ringrazio per la soluzione rapida e semplice"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Du hast sie bis Ende der Woche.",
+       "explanation": "В оригіналі сказано «маєш отримати», тобто це очікування, а не гарантія. До того ж «Du hast sie» звучить неприродно.",
+       "better": "Du bekommst sie voraussichtlich bis Ende der Woche."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: розміри, терміни та спосіб надсилання етикетки передано правильно. Діловий стиль італійською витримано добре, у тому числі ввічливу форму «Lei» та чоловічий рід. Різкий стиль німецькою місцями відходить від змісту: подекуди з’являється незграбний повтор, вибачення перетворене на визнання провини, а ймовірний строк доставки подано як гарантію."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5082,
+  "output_tokens": 1951,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

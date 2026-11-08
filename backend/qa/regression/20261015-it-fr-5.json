@@ -1,0 +1,260 @@
+{
+ "key": "20261015-it-fr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Buongiorno, scusi il disturbo, spero di scrivere al posto giusto perché ho trovato questo numero sul sito ma non ero sicura fosse quello della segreteria o di un altro reparto, comunque volevo prenotare una visita per questa settimana se possibile, perché ho un dolore che va e viene da un po' (alla schiena, in basso, anche se a volte mi sembra scendere verso la gamba) e ormai non ce la faccio più a far finta di niente.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Bonjour. J'ai trouvé ce numéro sur le site. Je ne sais pas si c'est celui du secrétariat ou d'un autre service. Je veux réserver une consultation cette semaine. J'ai une douleur qui va et vient depuis un moment, dans le bas du dos, et parfois elle descend vers la jambe. Je ne peux plus faire comme si de rien n'était.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1125,
+    "output_tokens": 137,
+    "elapsed_ms": 2112.538665998727,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "Bonjour ! Oui oui, c'est bien le secrétariat, t'es au bon endroit 😊 Ah ouais, une douleur qui descend dans la jambe, ça se zappe pas, tu fais bien de venir. Ça fait combien de temps que ça dure exactement, \"depuis un moment\" ? Et t'as des dispos plutôt le matin ou l'aprèm cette semaine ?",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Ciao! Sì sì, è proprio la segreteria, sei nel posto giusto 😊 Ah sì, un dolore che scende lungo la gamba non è da sottovalutare, fai bene a venire. Da quanto tempo va avanti, esattamente? Quel \"da un po'\" quanto sarebbe? E per questa settimana hai più disponibilità la mattina o il pomeriggio?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1344,
+    "output_tokens": 138,
+    "elapsed_ms": 2003.936374996556,
+    "bot_input_tokens": 466,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "a",
+    "original": "Allora, \"da un po'\" saranno circa tre mesi, anche se all'inizio era solo un fastidio che pensavo fosse colpa del materasso (che infatti ho cambiato, senza risultati, e pure costoso), poi è peggiorato soprattutto a fine giornata. Per la disponibilità sono abbastanza flessibile, forse meglio il pomeriggio perché la mattina ho un po' di cose da sistemare, però se c'è un buco la mattina mi organizzo e vengo lo stesso.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Trois mois environ. Au début, c'était une simple gêne. J'ai cru que c'était le matelas. Je l'ai changé, sans résultat, et il était cher. Ensuite, ça a empiré, surtout en fin de journée. Pour les disponibilités, je suis assez flexible. L'après-midi, c'est mieux, parce que le matin j'ai des choses à régler. S'il y a un créneau le matin, je m'arrange et je viens quand même.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1660,
+    "output_tokens": 160,
+    "elapsed_ms": 2351.1849170026835,
+    "bot_input_tokens": 642,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "b",
+    "original": "Ok, trois mois, c'est noté, et le matelas qui change rien, la loose 😅 Alors l'aprèm, je te cale ça : j'ai jeudi 15h30 ou vendredi 14h, ça te branche lequel ? Et c'est à quel nom, je te mets ?",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Ok, tre mesi, annotato, e il materasso che non è servito a niente, che sfiga 😅 Allora il pomeriggio, ti sistemo io: ho giovedì alle 15:30 o venerdì alle 14, quale ti va meglio? E a che nome ti metto?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1769,
+    "output_tokens": 100,
+    "elapsed_ms": 1712.1503329981351,
+    "bot_input_tokens": 767,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "a",
+    "original": "Giovedì alle 15:30 va benissimo, grazie davvero, anche perché venerdì ho un impegno che forse si allunga e non vorrei rischiare di arrivare tardi, quindi giovedì è perfetto. Il nome è Giulia Ferraretto, con due \"r\" e una \"t\" sola, scusi se lo specifico ma mi capita sempre che lo scrivano storto, e se serve ti lascio anche un numero di telefono.",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Jeudi à 15h30. Vendredi, j'ai un engagement qui risque de se prolonger, je ne veux pas arriver en retard. Jeudi, c'est parfait. Le nom, c'est Giulia Ferraretto, avec deux « r » et un seul « t ». Je précise parce qu'on l'écrit toujours de travers. Je te laisse aussi un numéro de téléphone si tu en as besoin.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2100,
+    "output_tokens": 148,
+    "elapsed_ms": 1938.8004170032218,
+    "bot_input_tokens": 921,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "Nickel, jeudi 15h30, c'est calé ! 👌 Giulia Ferraretto, deux « r » et un seul « t », c'est noté, promis je l'écris pas de travers 😄 Vas-y balance ton numéro, ça me servira si jamais on doit décaler. Et pense à ramener ta carte vitale et tes anciens examens si t'en as, radio ou autre, ça aidera le doc.",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Perfetto, giovedì alle 15:30, fatto! 👌 Giulia Ferraretto, due \"r\" e una \"t\" sola, annotato, giuro che non lo scrivo storto 😄 Dai, dimmi pure il tuo numero, mi serve se per caso dobbiamo spostare. E ricordati di portare la tessera sanitaria e i vecchi esami, se ne hai, radiografie o altro, aiuteranno il dottore.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2185,
+    "output_tokens": 157,
+    "elapsed_ms": 1924.1936659964267,
+    "bot_input_tokens": 1017,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille, allora il numero è 347 555 0182 (è quello che uso di più, anche se ogni tanto non sento le chiamate perché il telefono lo lascio in borsa, quindi se non rispondo magari mandami pure un messaggio). Esami vecchi non ne ho, a parte una radiografia di tanti anni fa per un'altra cosa che non so nemmeno se ritrovo, però la tessera sanitaria la porto di sicuro, grazie per avermelo ricordato!",
+    "source_lang": "it",
+    "target_lang": "fr",
+    "translation": "Mon numéro : 347 555 0182. C'est celui que j'utilise le plus. Mon téléphone reste dans mon sac, donc je rate des appels. Si je ne réponds pas, envoie-moi un message. Je n'ai pas d'examens récents. J'ai juste une radio d'il y a des années, pour autre chose. Je ne sais pas si je la retrouve. J'apporte ma carte vitale.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2262,
+    "output_tokens": 145,
+    "elapsed_ms": 2057.7952080057003,
+    "bot_input_tokens": 1234,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "b",
+    "original": "Ok, j'ai ton numéro : 347 555 0182. Si tu décroches pas, je t'envoie un sms, pas de souci 👍 Pour la vieille radio, si tu la retrouves tant mieux, sinon c'est pas grave, le doc verra sur place. Du coup t'es bien notée jeudi 15h30, pense juste à arriver 5 min avant pour l'accueil. À jeudi Giulia, et courage d'ici là 😊",
+    "source_lang": "fr",
+    "target_lang": "it",
+    "translation": "Ok, ho il tuo numero: 347 555 0182. Se non rispondi, ti mando un messaggio, tranquilla 👍 Per la vecchia radiografia, se la ritrovi meglio, se no pazienza, il dottore vedrà direttamente lì. Quindi sei segnata per giovedì alle 15:30, ricordati solo di arrivare 5 minuti prima per l'accettazione. A giovedì Giulia, e forza fino ad allora 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2233,
+    "output_tokens": 165,
+    "elapsed_ms": 1985.525084004621,
+    "bot_input_tokens": 1308,
+    "bot_output_tokens": 164
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ti sistemo io",
+       "explanation": "«Ti sistemo io» італійською часто звучить як жартівлива погроза («я з тобою розберуся»). Тут малося на увазі «я тебе запишу», тож краще сказати це прямо.",
+       "better": "ti trovo un posto io"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "j'ai un engagement qui risque de se prolonger",
+       "explanation": "Французи в побутовій розмові рідко кажуть «engagement» про особисту справу. Природніше сказати «rendez-vous» або «truc».",
+       "better": "j'ai un rendez-vous qui risque de se prolonger"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Je n'ai pas d'examens récents.",
+       "explanation": "Пацієнтка написала, що старих обстежень у неї немає, а переклад каже «немає недавніх». Виходить, ніби старі обстеження в неї є, а це не так.",
+       "better": "Je n'ai pas d'anciens examens."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Mon téléphone reste dans mon sac, donc je rate des appels.",
+       "explanation": "Загубилося «іноді»: в оригіналі вона лише час від часу не чує дзвінків, а в перекладі це звучить як постійна проблема.",
+       "better": "Parfois je rate des appels, mon téléphone reste dans mon sac."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "e forza fino ad allora",
+       "explanation": "Таке побажання італійською звучить трохи незграбно. Природніше сказати «тримайся до того часу».",
+       "better": "e tieni duro fino ad allora"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний. Стилі витримано добре: італійські повідомлення пацієнтки перетворено на короткі прямі речення, а сленг реєстраторки переданий живою розмовною італійською («che sfiga», «tessera sanitaria» замість «carte vitale»). Головна помилка — «немає недавніх обстежень» замість «немає старих» у сьомому повідомленні. Решта — дрібні шорсткості у формулюваннях, які не заважають розумінню."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5835,
+  "output_tokens": 2120,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

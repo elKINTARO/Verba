@@ -1,0 +1,259 @@
+{
+ "key": "20261015-es-pl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "es",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Dobry wieczór. Piszę w związku z Pańską, jak się domyślam, skargą na hałas ubiegłej nocy. Chciałbym wyjaśnić, że była to uroczystość urodzinowa, która zdarza się raz w roku, i że sam bynajmniej nie mogę powiedzieć, by w Pańskim mieszkaniu panowała zawsze idealna cisza.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Buenas noches. Le escribo en relación con su queja, supongo, por el ruido de anoche. Quisiera aclarar que se trató de una celebración de cumpleaños, que ocurre una vez al año, y que yo, por mi parte, de ningún modo podría decir que en su vivienda reine siempre un silencio perfecto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1065,
+    "output_tokens": 115,
+    "elapsed_ms": 2115.161124995211,
+    "bot_input_tokens": 314,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "Buenas noches, vecino. Gracias por escribirme, de verdad. Entiendo q un cumpleños es especial y no pasa nada por una noche, yo tambien he hecho ruido alguna vez, tiene razon. Solo le pido q despues de las 22:00 bajemos un poco la musica y las voces, q yo madrugo mucho. Y si algun dia yo le molesto a usted, dígamelo sin problema y lo arreglamos.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Dobry wieczór, Panie Sąsiedzie. Dziękuję za wiadomość, naprawdę. Rozumiem, że urodziny są wyjątkową okazją i że jedna noc nie stanowi problemu; ja również zdarzało mi się kiedyś hałasować, ma Pan rację. Proszę jedynie o to, aby po godzinie 22:00 ściszyć nieco muzykę i głosy, ponieważ wstaję bardzo wcześnie. Jeśli zaś kiedykolwiek to ja będę przeszkadzał Panu, proszę dać mi znać bez wahania, a wspólnie rozwiążemy sprawę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1420,
+    "output_tokens": 234,
+    "elapsed_ms": 2518.293334011105,
+    "bot_input_tokens": 490,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "Dziękuję za tak uprzejmą odpowiedź, jest ona dla mnie miłym zaskoczeniem. Przyznaję, że ubiegłej nocy zabawa przeciągnęła się dłużej, niż planowałem, i rozumiem, że przy wczesnej pobudce było to uciążliwe. Obiecuję, że w przyszłości dopilnuję, aby po godzinie 22:00 zrobiło się znacznie ciszej. Będę też wdzięczny, jeśli i Pan zechce pamiętać o tym, że czasem przez ścianę dobiegają do mnie odgłosy kroków i przesuwanych mebli; nie czynię z tego zarzutu, lecz wspominam o tym w duchu wzajemnej wyrozumiałości.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Gracias por una respuesta tan amable; ha sido para mí una grata sorpresa. Reconozco que anoche la fiesta se alargó más de lo que había planeado, y entiendo que, madrugando usted tanto, resultó molesto. Le prometo que en el futuro me aseguraré de que, pasadas las 22:00, haya mucho más silencio. Le agradecería también que, por su parte, tuviera presente que a veces me llegan a través de la pared ruidos de pasos y de muebles que se arrastran; no se lo reprocho, pero lo menciono con espíritu de comprensión mutua.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1698,
+    "output_tokens": 209,
+    "elapsed_ms": 2374.0039999975124,
+    "bot_input_tokens": 688,
+    "bot_output_tokens": 274
+   },
+   {
+    "side": "a",
+    "original": "Muchas gracias a usted, vecino, se lo agradezco de corazon. Tomo nota de lo de los pasos y los muebles, tiene razon y voy a ponerle fieltro a las sillas y andar mas suave de noche. Y si alguna vez hay una fiesta, avíseme antes y asi estoy preparado, no hay problema. Quedamos asi entonces, un abrazo!",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Bardzo dziękuję Panu, Panie Sąsiedzie, i szczerze to doceniam. Przyjmuję do wiadomości uwagę dotyczącą kroków i przesuwanych mebli; ma Pan rację, dlatego zamontuję filc pod krzesłami i będę chodził ciszej w nocy. Jeśli zaś kiedykolwiek planowana będzie impreza, proszę mnie uprzedzić, a będę przygotowany; nie stanowi to żadnego problemu. Uznajmy zatem sprawę za uzgodnioną. Łączę wyrazy szacunku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2077,
+    "output_tokens": 216,
+    "elapsed_ms": 3084.63045800454,
+    "bot_input_tokens": 855,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "b",
+    "original": "Również dziękuję, Panie Sąsiedzie. Chętnie skorzystam z propozycji uprzedzenia Pana o ewentualnej uroczystości, a ze swej strony zadbam o to, by po godzinie 22:00 w moim mieszkaniu zapanował spokój. Uznajmy sprawę za zamkniętą i życzmy sobie nawzajem dobrej nocy. Łączę wyrazy szacunku.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Igualmente, muchas gracias, vecino. Aceptaré con gusto su propuesta de avisarle de una posible celebración y, por mi parte, me encargaré de que después de las 22:00 reine la calma en mi vivienda. Demos el asunto por cerrado y deseémonos buenas noches. Reciba mi más atento saludo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2217,
+    "output_tokens": 119,
+    "elapsed_ms": 1868.6611250013812,
+    "bot_input_tokens": 1178,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Perfecto vecino, quedamos asi entonces. Muchas gracis por su comprension, buenas noches y q descanse!",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Doskonale, Panie Sąsiedzie, zatem jesteśmy umówieni. Dziękuję serdecznie za wyrozumiałość. Dobrej nocy i życzę Panu spokojnego odpoczynku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2513,
+    "output_tokens": 82,
+    "elapsed_ms": 1642.2732500068378,
+    "bot_input_tokens": 1111,
+    "bot_output_tokens": 49
+   },
+   {
+    "side": "b",
+    "original": "Dziękuję, Panie Sąsiedzie, i wzajemnie: niech Pana noc będzie cicha, a poranek łaskawy. Do zobaczenia na schodach.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Gracias, vecino, y lo mismo digo yo: que su noche sea tranquila y su mañana sea llevadera. Hasta verlo en la escalera.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2191,
+    "output_tokens": 57,
+    "elapsed_ms": 1172.846457993728,
+    "bot_input_tokens": 1415,
+    "bot_output_tokens": 70
+   },
+   {
+    "side": "a",
+    "original": "Igualmente vecino, hasta la escalera entonces! Q tenga buena noche y buen finde.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Wzajemnie, Panie Sąsiedzie, do zobaczenia zatem na schodach. Życzę Panu dobrej nocy i udanego weekendu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2170,
+    "output_tokens": 60,
+    "elapsed_ms": 1330.497208997258,
+    "bot_input_tokens": 1213,
+    "bot_output_tokens": 41
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "ja również zdarzało mi się kiedyś hałasować",
+       "explanation": "Речення граматично зламане: поєднано «ja» (називний відмінок) і безособову конструкцію «zdarzało mi się». Носій польської помітить помилку.",
+       "better": "mnie również zdarzało się kiedyś hałasować"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "zamontuję filc pod krzesłami",
+       "explanation": "Поляки так не кажуть: фетр приклеюють під ніжки стільців, а не «монтують під стільцями».",
+       "better": "przykleję filcowe podkładki pod nogi krzeseł"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "planowana będzie impreza",
+       "explanation": "«Impreza» звучить розмовно для ділового стилю, обраного відправником.",
+       "better": "planowane będzie przyjęcie"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "su mañana sea llevadera",
+       "explanation": "«Llevadera» означає «стерпний», тобто має відтінок труднощів, тоді як польське «łaskawy» — це тепле побажання доброго ранку.",
+       "better": "su mañana sea apacible"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Hasta verlo en la escalera.",
+       "explanation": "Такий вираз звучить штучно, іспаномовні так зазвичай не прощаються.",
+       "better": "Nos vemos en la escalera."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає ввічливий тон обох сусідів. Діловий стиль для іспанського відправника витримано послідовно, а його друкарські помилки правильно зрозумілі. Слабкі місця — граматична помилка в польському реченні рядка 2 та кілька дрібних неприродних або надто розмовних висловів."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5663,
+  "output_tokens": 1570,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

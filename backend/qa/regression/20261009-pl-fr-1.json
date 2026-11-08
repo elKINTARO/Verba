@@ -1,0 +1,282 @@
+{
+ "key": "20261009-pl-fr-1",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hejka, mam do ciebie pytanie, bo pracujesz w urzedzie. Jakie dokumety trzeba złożyć na karte pobytu i ile mniej wiecej to trwa?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Salut, question pour toi, tu travailles à la préfecture. Quels documents faut-il déposer pour un titre de séjour, et combien de temps ça prend, à peu près ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 979,
+    "output_tokens": 63,
+    "elapsed_ms": 1541.0320410010172,
+    "bot_input_tokens": 366,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "Salut ! Alors déjà, petite précision, je ne suis pas à la préfecture même, je bosse dans un bureau qui voit passer pas mal de dossiers de ce genre, mais bon, je connais la routine, et ça dépend énormément du type de titre que tu vises (salarié, étudiant, vie privée et familiale, etc.), donc dis-moi lequel et je te précise, mais en gros il faut toujours le passeport, un justificatif de domicile récent, des photos d'identité aux normes, l'état civil avec traduction si besoin, et ensuite les pièces propres à ton motif, genre contrat de travail ou certificat de scolarité.\n\nPour les délais, compte souvent entre deux et quatre mois après le dépôt, parfois plus selon les départements, et tu reçois entre-temps une attestation de dépôt qui te protège, et l'erreur que presque tout le monde fait, c'est d'attendre le dernier moment pour demander le renouvellement alors qu'il faut s'y prendre environ deux à trois mois avant l'expiration, sinon tu te retrouves sans papiers valides pendant que ça traîne.",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Cześć! Najpierw małe sprostowanie: nie pracuję w samej prefekturze, tylko w biurze, przez które przechodzi sporo takich spraw, ale znam tę rutynę. Wszystko zależy od tego, o jaki rodzaj tytułu pobytowego się ubiegasz (pracowniczy, studencki, ze względu na życie prywatne i rodzinne itd.), więc napisz mi, o który chodzi, to podam ci szczegóły. Ogólnie zawsze potrzebny jest paszport, świeże potwierdzenie adresu zamieszkania, zdjęcia biometryczne zgodne z wymogami, akty stanu cywilnego z tłumaczeniem, jeśli trzeba, a do tego dokumenty właściwe dla twojego celu pobytu, np. umowa o pracę albo zaświadczenie o uczęszczaniu do szkoły.\n\nCo do czasu oczekiwania, licz zwykle od dwóch do czterech miesięcy od złożenia wniosku, czasem dłużej, zależnie od departamentu. W międzyczasie dostajesz zaświadczenie o złożeniu wniosku, które cię chroni. A błąd, który popełnia prawie każdy, to czekanie do ostatniej chwili z wnioskiem o przedłużenie, podczas gdy trzeba się za to zabrać mniej więcej na dwa–trzy miesiące przed wygaśnięciem karty, bo inaczej zostajesz bez ważnych dokumentów, kiedy sprawa się ciągnie.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1267,
+    "output_tokens": 548,
+    "elapsed_ms": 4674.172749997524,
+    "bot_input_tokens": 385,
+    "bot_output_tokens": 392
+   },
+   {
+    "side": "a",
+    "original": "Dzięki, to bardzo pomocne! Chodzi o karte pobytu zwiazana z praca, wiec pewnie umowa bedzie potrzebna. A czy pracodawca musi coś osobno zlożyc, czy ja sam wszystko skłądam?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Merci, ça aide beaucoup. C'est pour un titre de séjour lié au travail, donc il me faudra sûrement le contrat. L'employeur doit déposer quelque chose de son côté, ou est-ce que je dépose tout moi-même ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1528,
+    "output_tokens": 89,
+    "elapsed_ms": 1707.7632080035983,
+    "bot_input_tokens": 985,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Alors là, ça dépend de ta situation de départ, et je te dis ça de mémoire, donc vérifie sur le site de ta préfecture, mais en général pour un titre « salarié » c'est l'employeur qui doit d'abord déposer la demande d'autorisation de travail (le fameux formulaire avec le contrat ou la promesse d'embauche, souvent en ligne maintenant), et toi tu ne déposes ta demande de titre qu'ensuite, ou en parallèle si tu changes de statut, par exemple si tu étais étudiant et que tu passes à salarié, ce qui change un peu la marche à suivre.\n\nEt c'est justement là que beaucoup se plantent : ils déposent leur dossier de leur côté sans que l'employeur ait fait sa partie (ou avec un contrat qui ne correspond pas à ce que l'employeur a déclaré, poste, salaire, durée), et le dossier se retrouve bloqué des semaines. Du coup, tu es dans quelle situation, tu arrives de l'étranger ou tu as déjà un titre en France ?",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "No cóż, to zależy od twojej sytuacji wyjściowej, a mówię ci to z pamięci, więc sprawdź na stronie swojej prefektury, ale ogólnie przy karcie „pracownik\" to pracodawca musi najpierw złożyć wniosek o zezwolenie na pracę (ten słynny formularz z umową albo obietnicą zatrudnienia, dziś często online), a ty składasz swój wniosek o kartę dopiero potem albo równolegle, jeśli zmieniasz status, na przykład gdy byłeś studentem i przechodzisz na pracownika, co trochę zmienia procedurę.\n\nI właśnie tu wielu ludzi się wykłada: składają swoje dokumenty na własną rękę, zanim pracodawca zrobi swoją część (albo z umową, która nie zgadza się z tym, co pracodawca zadeklarował: stanowisko, wynagrodzenie, czas trwania), i sprawa utyka na tygodnie. No więc w jakiej jesteś sytuacji: przyjeżdżasz z zagranicy czy masz już kartę pobytu we Francji?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1738,
+    "output_tokens": 394,
+    "elapsed_ms": 3674.2913750058506,
+    "bot_input_tokens": 866,
+    "bot_output_tokens": 599
+   },
+   {
+    "side": "a",
+    "original": "Mam juz kartę, ale studencką, wiec zmieniam status na pracownika. Czyli najpierw pracodawca składa swoje, a ja dopiero potem? I czy mogę w tym czasie normalnie pracowac, czy musze czekac na decyzję?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "J'ai déjà un titre, mais étudiant. Je passe donc au statut de salarié. L'employeur dépose d'abord son dossier, et moi seulement après ? Dis-moi si je peux travailler normalement pendant ce temps ou si je dois attendre la décision.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1987,
+    "output_tokens": 96,
+    "elapsed_ms": 1873.6632080035633,
+    "bot_input_tokens": 1474,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Alors pour un changement de statut étudiant vers salarié, en général l'employeur dépose bien la demande d'autorisation de travail de son côté, et toi tu déposes ta demande de changement de statut en parallèle ou juste après selon ce que ta préfecture exige (certaines veulent que tu attendes d'avoir l'autorisation en main, d'autres te laissent tout envoyer d'un coup), donc regarde bien ce que dit le site de la tienne, parce que ça varie vraiment.\n\nEt pour travailler pendant ce temps, la réponse courte c'est : non, tu ne peux pas commencer le contrat salarié tant que tu n'as pas l'autorisation ou un récépissé qui t'y autorise explicitement (ton titre étudiant te permet de bosser, mais seulement dans la limite d'environ 964 heures par an, donc pas un temps plein), et là aussi c'est le piège classique, des gens démarrent le CDI en croyant que l'attestation de dépôt suffit, alors qu'il faut vérifier la mention écrite dessus, sinon l'employeur risque une grosse amende, et toi un refus au final.",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Co do zmiany statusu ze studenta na pracownika, zasadniczo pracodawca rzeczywiście składa wniosek o zezwolenie na pracę ze swojej strony, a ty składasz swój wniosek o zmianę statusu równolegle lub tuż po nim, zależnie od tego, czego wymaga twoja prefektura (niektóre chcą, żebyś poczekał, aż będziesz miał zezwolenie w ręku, inne pozwalają wysłać wszystko naraz), więc dokładnie sprawdź, co jest napisane na stronie twojej prefektury, bo to naprawdę bywa różnie.\n\nA jeśli chodzi o pracę w tym czasie, krótka odpowiedź brzmi: nie, nie możesz zacząć pracy na etacie, dopóki nie masz zezwolenia albo recepisu, który wyraźnie ci na to pozwala (twoja karta studencka pozwala ci pracować, ale tylko w granicach około 964 godzin rocznie, czyli nie na pełen etat), i tu też jest klasyczna pułapka: ludzie zaczynają pracę na umowie na czas nieokreślony, myśląc, że wystarczy zaświadczenie o złożeniu wniosku, a trzeba sprawdzić wzmiankę, która jest na nim napisana, bo inaczej pracodawcy grozi wysoka grzywna, a tobie ostatecznie odmowa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2221,
+    "output_tokens": 503,
+    "elapsed_ms": 4057.3524170031305,
+    "bot_input_tokens": 1334,
+    "bot_output_tokens": 394
+   },
+   {
+    "side": "a",
+    "original": "Okej, to juz sporo wyjasnia, dzieki! Ostatnie pytanie: ile tak mniej wiecej trwa caly ten proces przy zmianie statusu, od złozenia do decyzji? I czy moge w tym czasie dalej pracowac w tych 964 godzinach na studenckiej?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "D'accord, ça éclaircit déjà beaucoup, merci ! Dernière question : combien de temps dure en gros tout ce processus pour un changement de statut, du dépôt à la décision ? Et pendant ce temps, est-ce que je peux continuer à travailler dans la limite des 964 heures avec mon titre étudiant ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2426,
+    "output_tokens": 117,
+    "elapsed_ms": 2045.5705839995062,
+    "bot_input_tokens": 2072,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Pour la durée, compte en gros entre deux et quatre mois entre le dépôt complet et la décision, parfois cinq ou six dans les préfectures vraiment surchargées (et là c'est surtout l'autorisation de travail de l'employeur qui peut prendre un peu de temps, la DREETS a en principe deux mois pour répondre, mais ça glisse souvent), donc il vaut mieux prévoir large et ne pas fixer une date de début de contrat trop serrée.\n\nEt oui, pendant ce temps tu peux continuer à travailler dans la limite des 964 heures annuelles, à condition que ton titre étudiant soit encore valide ou que tu aies un récépissé qui prolonge ton droit au séjour avec la mention autorisant le travail (c'est vraiment ça à vérifier sur le papier, pas juste croire que ça va de soi), mais attention, si ton titre étudiant expire pendant l'attente, fais le dépôt avant la date d'expiration, sinon tu perds cette protection et là tout se complique.",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Jeśli chodzi o czas, licz mniej więcej od dwóch do czterech miesięcy od złożenia kompletnego wniosku do decyzji, czasem pięć albo sześć w naprawdę przeciążonych prefekturach (i tu przede wszystkim zezwolenie na pracę od pracodawcy może trochę potrwać — DREETS ma w zasadzie dwa miesiące na odpowiedź, ale to się często przeciąga), więc lepiej zaplanować z zapasem i nie ustalać zbyt ciasnej daty rozpoczęcia umowy.\n\nI tak, w tym czasie możesz dalej pracować w ramach limitu 964 godzin rocznie, pod warunkiem że Twoja karta studencka jest jeszcze ważna albo masz zaświadczenie (récépissé), które przedłuża Twoje prawo pobytu i zawiera adnotację zezwalającą na pracę (to naprawdę trzeba sprawdzić na dokumencie, a nie zakładać, że to oczywiste), ale uwaga: jeśli Twoja karta studencka wygaśnie w trakcie oczekiwania, złóż wniosek przed datą wygaśnięcia, bo inaczej tracisz tę ochronę i wtedy wszystko się komplikuje.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2230,
+    "output_tokens": 454,
+    "elapsed_ms": 3798.7561659974745,
+    "bot_input_tokens": 1845,
+    "bot_output_tokens": 361
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "tu travailles à la préfecture",
+       "explanation": "У польському оригіналі «pracujesz w urzędzie» — це просто «працюєш в установі», а переклад конкретизував це як «у префектурі». Сенс уточнено без підстав.",
+       "better": "tu travailles dans l'administration"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "tu travailles à la préfecture",
+       "explanation": "Через додану «префектуру» співрозмовник почав відповідь із виправлення: «я не в самій префектурі».",
+       "better": "tu bosses dans un bureau administratif"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ale znam tę rutynę",
+       "explanation": "Дослівна калька з французької. Польською природніше сказати, що знаєш, як це відбувається.",
+       "better": "ale wiem, jak to wygląda"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "obietnicą zatrudnienia",
+       "explanation": "Калька з «promesse d'embauche». Польською звичніше «przyrzeczenie zatrudnienia».",
+       "better": "przyrzeczeniem zatrudnienia"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "No cóż,",
+       "explanation": "«No cóż» звучить як покірне зітхання, а «Alors là» у французькій — просто вступ до пояснення.",
+       "better": "No to"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "recepisu",
+       "explanation": "Французьке «récépissé» відмінено як польське слово, що звучить дивно. Краще пояснити його і подати оригінал у дужках.",
+       "better": "zaświadczenia (récépissé)"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "wzmiankę, która jest na nim napisana",
+       "explanation": "«Wzmianka» — калька з французького «mention». Для позначки на документі польською кажуть «adnotacja».",
+       "better": "adnotację, która jest na nim"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Twoja karta studencka",
+       "explanation": "Займенник «Twoja» з великої літери — ознака офіційного листа. Попередні повідомлення писалися з малої, тож тон зненацька стає формальнішим.",
+       "better": "twoja karta studencka"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, строки й довгі заплутані речення передано повно та зрозуміло, а різкий стиль для польського відправника витримано без втрати змісту. Головна помилка — додана «префектура» в першому повідомленні, через яку співрозмовнику довелося виправляти непорозуміння. Решта — дрібні кальки у польському перекладі та непослідовне написання займенника з великої літери."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7721,
+  "output_tokens": 2257,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

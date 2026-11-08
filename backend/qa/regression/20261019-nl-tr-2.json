@@ -1,0 +1,268 @@
+{
+ "key": "20261019-nl-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba, umarım günün iyi geçiyordur. Oturma izni konusunda soru sormak istediğini duydum; size yardımcı olabilmem için hangi türde bir izin başvurusu düşündüğünüzü öğrenebilir miyim? Örneğin çalışma, öğrencilik ya da aile birleşimi gibi.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Goedemiddag, ik hoop dat uw dag goed verloopt. Ik heb vernomen dat u een vraag wilt stellen over een verblijfsvergunning. Om u van dienst te kunnen zijn, zou ik graag willen weten aan welk type vergunningsaanvraag u denkt, bijvoorbeeld voor werk, studie of gezinshereniging.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1185,
+    "output_tokens": 133,
+    "elapsed_ms": 1806.000957993092,
+    "bot_input_tokens": 346,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Dag, ja dat klopt hoor! Ik vraag het voor een kameraad van mij, die komt hier werken, dus 't zal een werkvergunning zijn denk ik. Weet gij toevallig welke papieren dat hij allemaal nodig heeft en hoelang da 't ongeveer duurt?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Evet, doğru. Bir arkadaşım için soruyorum. Buraya çalışmaya geliyor, yani çalışma izni olacak. Hangi belgelere ihtiyacı olduğunu ve yaklaşık ne kadar sürdüğünü biliyor musun? Söyle.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1400,
+    "output_tokens": 105,
+    "elapsed_ms": 1728.561957977945,
+    "bot_input_tokens": 434,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Elbette, memnuniyetle anlatayım. Genel olarak şunlar gerekir: geçerli bir pasaport, biyometrik fotoğraflar, işverenden alınmış imzalı iş sözleşmesi ya da teklif mektubu, ikametgâh adresini gösteren bir belge ve geçerli bir sağlık sigortası; ayrıca bazı durumlarda diploma onayı da istenir. Süreç ise çoğunlukla birkaç haftadan iki üç aya kadar uzayabilir. Hangi ülkeden söz ettiğimizi öğrenebilir miyim? Çünkü ayrıntılar ona göre biraz değişiyor.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Natuurlijk, ik leg het u graag uit. In het algemeen zijn de volgende documenten vereist: een geldig paspoort, biometrische pasfoto's, een door de werkgever ondertekend arbeidscontract of aanbiedingsbrief, een document waaruit het woonadres blijkt en een geldige ziektekostenverzekering. In sommige gevallen wordt bovendien een erkenning van het diploma gevraagd. De doorlooptijd varieert doorgaans van enkele weken tot twee of drie maanden. Mag ik vragen over welk land wij het hebben? De details verschillen namelijk enigszins per land.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1751,
+    "output_tokens": 223,
+    "elapsed_ms": 2521.186875004787,
+    "bot_input_tokens": 573,
+    "bot_output_tokens": 240
+   },
+   {
+    "side": "a",
+    "original": "Ah, dank u wel, da's al een goeie lijst! 't Gaat over België, hij komt in Vlaanderen werken. Moet de werkgever daar zelf ook iets voor regelen, of doet hij da allemaal zelf?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Teşekkürler, iyi bir liste bu. Belçika için soruyorum, Flanders'ta çalışacak. İşveren de bir şey halletmek zorunda mı, yoksa her şeyi o kendi mi yapıyor? Söyle.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1843,
+    "output_tokens": 90,
+    "elapsed_ms": 2371.588124980917,
+    "bot_input_tokens": 766,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Belçika'da, özellikle de Flandre bölgesinde, süreç işverenle çalışanın iş birliğini gerektirir. Önce işveren, bölgesel makamlara tek izin (single permit) başvurusunu yapar; arkadaşın ise bu aşamada genellikle pasaport kopyası, diploma ve sözleşme gibi belgeleri işverene iletir. Onay çıktıktan sonra arkadaşın, bulunduğu ülkedeki Belçika temsilciliğinde vize işlemlerini tamamlar ve Belçika'ya vardığında, genellikle sekiz iş günü içinde, oturduğu belediyeye giderek kaydını yaptırır. İnsanların en sık yanlış yaptığı adım tam da budur: belediyeye zamanında başvurmamak ya da adres kaydını eksik bırakmak, çünkü kart bu kayıt olmadan düzenlenmez. Bu arada kesin süreleri resmî internet sitesinden de teyit etmesini öneririm, zira uygulamalar zaman zaman değişebiliyor.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "In België, en met name in Vlaanderen, vereist de procedure samenwerking tussen de werkgever en de werknemer. Eerst dient de werkgever bij de regionale autoriteiten een aanvraag in voor de enkele vergunning (single permit). Uw vriend bezorgt de werkgever in die fase doorgaans documenten zoals een kopie van zijn paspoort, zijn diploma en het contract. Zodra de goedkeuring er is, rondt uw vriend de visumprocedure af bij de Belgische vertegenwoordiging in het land waar hij zich bevindt. Na aankomst in België moet hij zich doorgaans binnen acht werkdagen bij de gemeente van zijn woonplaats laten inschrijven. Juist deze stap gaat het vaakst mis: men meldt zich niet op tijd bij de gemeente of laat de adresregistratie onvolledig, terwijl de kaart zonder deze registratie niet wordt afgegeven. Ik raad u overigens aan de exacte termijnen ook te controleren op de officiële website, aangezien de praktijk van tijd tot tijd kan wijzigen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2454,
+    "output_tokens": 395,
+    "elapsed_ms": 3674.6116249996703,
+    "bot_input_tokens": 903,
+    "bot_output_tokens": 384
+   },
+   {
+    "side": "a",
+    "original": "Aha, dat is duidelijk, merci! Dus de werkgever begint eerst met de aanvraag en mijn kameraad moet pas daarna naar de ambassade voor 't visum. Da's goed om te weten.\n\nEn die acht werkdagen bij de gemeente, tellen die vanaf dat hij in België aankomt? Ik ga hem zeggen dat hij da zeker niet mag vergeten. Ik kijk straks ook nog eens op de officiële site, dank voor de tip!",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Anladım, teşekkürler. Önce işveren başvuruyu yapıyor, arkadaşım ancak ondan sonra vize için büyükelçiliğe gidiyor. Bunu bilmek iyi.\n\nBelediyedeki o sekiz iş günü, arkadaşım Belçika'ya vardığı andan itibaren mi sayılıyor? Bunu unutmaması gerektiğini ona söyleyeceğim. Birazdan resmî siteye de bakacağım. İpucu için sağ ol.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2504,
+    "output_tokens": 182,
+    "elapsed_ms": 4119.22583298292,
+    "bot_input_tokens": 1245,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Evet, genel kural olarak sayım, Belçika'ya giriş tarihinden itibaren başlar; yani vardığı günü başlangıç kabul etmesi en güvenlisidir. Ancak bazı belediyeler randevu sistemiyle çalıştığından, arkadaşının daha varmadan önce randevu almaya çalışması çok işine yarar. Belediye kaydından sonra genellikle bir görevli adresi kontrol etmeye gelir; bu ziyaret tamamlanmadan kart düzenlenmez, o yüzden o günlerde evde olmaya özen göstermeli. Kesin süreyi ise, dediğin gibi, resmî siteden bir kez daha doğrulamanızı öneririm.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Ja, als algemene regel begint de termijn te lopen vanaf de datum van binnenkomst in België. Het is dus het veiligst om de dag van aankomst als startdatum aan te houden. Aangezien sommige gemeenten met een afsprakensysteem werken, zou het uw vriend bovendien veel helpen als hij al vóór zijn aankomst probeert een afspraak te maken. Na de inschrijving bij de gemeente komt doorgaans een medewerker langs om het adres te controleren. Zolang dit bezoek niet heeft plaatsgevonden, wordt de kaart niet afgegeven. Hij moet er dus voor zorgen dat hij in die dagen thuis is. Zoals u zelf al aangaf, raad ik u aan de exacte termijn nog eens op de officiële website te controleren.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3033,
+    "output_tokens": 286,
+    "elapsed_ms": 3165.112666989444,
+    "bot_input_tokens": 1469,
+    "bot_output_tokens": 257
+   },
+   {
+    "side": "a",
+    "original": "Ah, da's handig, merci! Dan zeg ik hem da hij best vooraf al een afspraak maakt bij de gemeente en da hij thuis moet zijn voor den bezoek van de wijkagent. Ik heb nu alles wat ik moest weten, echt bedankt voor de moeite, hé!",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Bu işime yaradı. Ona belediyeden önceden randevu almasını ve mahalle polisinin ziyaretinde evde olmasını söyleyeceğim. İhtiyacım olan her şeyi öğrendim. Zahmetin için teşekkürler.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2712,
+    "output_tokens": 95,
+    "elapsed_ms": 1616.4058340073097,
+    "bot_input_tokens": 1702,
+    "bot_output_tokens": 113
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Goedemiddag",
+       "explanation": "В оригіналі нейтральне «Merhaba» без прив'язки до часу доби, а переклад додає «добрий день (після полудня)».",
+       "better": "Goedendag"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Söyle.",
+       "explanation": "Перекладач додав окреме слово-наказ «Скажи.», якого в оригіналі немає; прямий стиль має прибирати пом'якшення, а не вигадувати нові речення. Звучить різко й неприродно.",
+       "better": "Hangi belgelere ihtiyacı olduğunu ve yaklaşık ne kadar sürdüğünü biliyor musun?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aanbiedingsbrief",
+       "explanation": "«Aanbiedingsbrief» у нідерландській радше означає комерційну пропозицію; для пропозиції роботи природніше інше слово.",
+       "better": "schriftelijk jobaanbod"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Söyle.",
+       "explanation": "Знову додано наказ «Скажи.», якого відправник не писав, і він робить повідомлення грубуватим.",
+       "better": "İşveren de bir şey halletmek zorunda mı, yoksa her şeyi o kendi mi yapıyor?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Flanders'ta",
+       "explanation": "Англійська назва регіону; турецькою зазвичай кажуть «Flandre» або «Flaman Bölgesi».",
+       "better": "Flandre'da"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "de enkele vergunning (single permit)",
+       "explanation": "У Бельгії офіційна назва цього дозволу нідерландською — «gecombineerde vergunning»; «enkele vergunning» — дослівна калька, що звучить дивно.",
+       "better": "de gecombineerde vergunning (single permit)"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з турецької на нідерландську точні й витримані в діловому стилі, лише з дрібними термінологічними кальками («enkele vergunning»). У перекладах з нідерландської прямий стиль загалом вдалий, але двічі додано вигадане слово-наказ «Söyle.», що змінює зміст і робить тон грубішим, ніж задумав відправник."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6572,
+  "output_tokens": 1917,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,253 @@
+{
+ "key": "20261008-uk-ro-1",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Дякую за запрошння на співбесіду. Підкажіть будь ласка, яка зарплатна вилка на цій позиці та чи можлива віддалена робота?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Bună ziua! Mulțumesc pentru invitația la interviu. Mi-ați putea spune, vă rog, care e intervalul salarial pentru poziția asta și dacă se poate lucra de la distanță?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 773,
+    "output_tokens": 76,
+    "elapsed_ms": 1608.320958999684,
+    "bot_input_tokens": 399,
+    "bot_output_tokens": 65
+   },
+   {
+    "side": "b",
+    "original": "salut, cu placere. salariul il discutam la interviu dar e in jur de 6-8k net in functie de experienta, remote partial, 2 zile la birou. inainte sa stabilim ora, spune-mi pe scurt cati ani de experienta ai pe zona asta si cu ce tehnologii ai lucrat mai mult",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Вітаю! Будь ласка, радий допомогти. Зарплату ми обговоримо на співбесіді, але орієнтовно це 6–8 тис. на руки, залежно від досвіду. Віддалена робота часткова: два дні на тиждень в офісі. Перш ніж ми домовимося про час, не могли б ви коротко розповісти, скільки років досвіду маєте в цій сфері та з якими технологіями працювали найбільше?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1060,
+    "output_tokens": 156,
+    "elapsed_ms": 2011.4892499987036,
+    "bot_input_tokens": 415,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "a",
+    "original": "Дякую за відповідь! Маю близько трьох роківї досвіду, найбільше працбвала з React і Typescript, трохи з Node.js. Підкажіть, будь ласка, 6–8 тис. це в доларах чи в гривнях? І чи гібрид 2 дні в офісі — це фіксовані дні, чи можна обирати самій?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Mersi de răspuns! Am cam trei ani de experiență, am lucrat cel mai mult cu React și TypeScript, și puțin cu Node.js. Spune-mi te rog, cei 6–8k sunt în dolari sau în hrivne? Și cele 2 zile la birou sunt fixe, sau pot să le aleg eu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1078,
+    "output_tokens": 120,
+    "elapsed_ms": 1985.7460000021092,
+    "bot_input_tokens": 620,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "ok, 3 ani react si ts e bine. salariul e in lei, 6-8k net lei pe luna, nu dolari si nici hrivne :) zilele la birou sunt de obicei fixe, marti si joi, pentru sedintele de echipa, dar putem discuta la interviu daca ai nevoie de ceva anume. cand ti se potriveste pentru interviu, maine sau joi pe la 11 sau 15?",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Добре, три роки з React і TypeScript — це непогано. Зарплата вказана в леях: 6–8 тис. леїв нетто на місяць, не в доларах і не в гривнях :) Дні в офісі зазвичай фіксовані — вівторок і четвер, через командні наради, але якщо вам щось потрібно, можемо обговорити це на співбесіді. Коли вам буде зручно провести співбесіду — завтра чи в четвер, об 11:00 або о 15:00?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1324,
+    "output_tokens": 170,
+    "elapsed_ms": 2940.2410830007284,
+    "bot_input_tokens": 649,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "a",
+    "original": "Зрозуміла, дякую! Тоді в четвер о 15:00 мені буде зручно. А співбесіда буде онлайн чи в офісі? Бо в четвер якраз офісний день, тож хочу знти заздалегідь",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Am înțeles, mersi! Atunci joi la 15:00 mi se potrivește. Interviul e online sau la birou? Că joi e fix zi de birou și vreau să știu dinainte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1304,
+    "output_tokens": 69,
+    "elapsed_ms": 1533.792624999478,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "b",
+    "original": "joi la 15 e ok, ti-l notez. interviul e online pe meet, nu trebuie sa vii la birou. iti trimit linkul pe mail in seara asta, ai grija sa ai camera si microfonul pornite. ne vedem joi atunci",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Четвер о 15:00 підходить, я це записав. Співбесіда буде онлайн у Meet, приходити в офіс не потрібно. Сьогодні ввечері я надішлю вам посилання на пошту, і будьте, будь ласка, з увімкненими камерою та мікрофоном. Тож до зустрічі в четвер!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1491,
+    "output_tokens": 118,
+    "elapsed_ms": 1989.6514169995498,
+    "bot_input_tokens": 865,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам! Тоді чекаю посилання на пошті сьогодні ввечері. До зустрічі в четвнр!",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Mulțumesc! Atunci aștept linkul pe mail diseară. Ne vedem joi atunci!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1080,
+    "output_tokens": 29,
+    "elapsed_ms": 902.07241600001,
+    "bot_input_tokens": 1114,
+    "bot_output_tokens": 50
+   },
+   {
+    "side": "b",
+    "original": "perfect, atunci stam asa. dupa ce primesti linkul da-mi un semn ca a ajuns, sa fiu sigur ca nu a intrat in spam. o zi buna si pe joi",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді так і домовимося. Коли отримаєте посилання, будь ласка, дайте мені знати, що воно дійшло, щоб я був певен, що воно не потрапило в спам. Гарного вам дня і до четверга!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1432,
+    "output_tokens": 85,
+    "elapsed_ms": 2280.149750000419,
+    "bot_input_tokens": 995,
+    "bot_output_tokens": 74
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Bună ziua! Mulțumesc pentru invitația la interviu. Mi-ați putea spune, vă rog,",
+       "explanation": "Обрано розмовний стиль, а переклад звучить офіційно: шанобливе звертання на «ви» і формальні фрази. У наступних повідомленнях кандидатка вже пише невимушено, тож тон непослідовний.",
+       "better": "Salut! Mersi de invitația la interviu. Îmi zici, te rog,"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Будь ласка, радий допомогти.",
+       "explanation": "В оригіналі лише «cu plăcere» («будь ласка»). Слова «радий допомогти» додав перекладач.",
+       "better": "Будь ласка."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "це непогано",
+       "explanation": "В оригіналі «e bine», тобто «це добре». «Непогано» звучить трохи стриманіше за задум менеджера.",
+       "better": "це добре"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "будьте, будь ласка, з увімкненими камерою та мікрофоном",
+       "explanation": "Конструкція незграбна, українською так зазвичай не кажуть.",
+       "better": "не забудьте, будь ласка, увімкнути камеру й мікрофон"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, валюта, дні й час передано правильно, рід мовців дотримано, а м'який стиль менеджера вдало пом'якшено ввічливими зворотами. Головна вада — перше повідомлення кандидатки звучить надто офіційно для розмовного стилю. Є також кілька дрібних додавань і незграбних фраз."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5311,
+  "output_tokens": 1602,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

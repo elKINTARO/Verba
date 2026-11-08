@@ -1,0 +1,333 @@
+{
+ "key": "20261008-uk-pl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Пише ваш квартирант з Франика. Хочу домовитися за виїзд — думаю, що вибратися зможу п'ятнадцятого числа, як вам таке? І ще бим хотів файно залагодити питання із завдатком, щоби ви мені його повернули цілий.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Cześć! Tu Twój lokator z Frankowska. Chciałbym ustalić termin wyprowadzki — myślę, że dam radę wyjechać piętnastego, pasuje Ci? I jeszcze chciałbym ładnie dogadać sprawę kaucji, żebyś oddał mi ją w całości.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 824,
+    "output_tokens": 114,
+    "elapsed_ms": 2036.624500000471,
+    "bot_input_tokens": 323,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "Siema! Piętnastego spoko, pasuje, tylko daj znać, o której będziesz, to wpadnę zrobić odbiór mieszkania. Z kaucją to nie będzie tak pięknie, bo ten dywan w pokoju jest konkretnie zaplamiony, więc część muszę zatrzymać na czyszczenie albo wymianę. Wiadomo, wszystko wyjdzie po oględzinach, ale na całość bym nie liczył.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добрий день! П'ятнадцяте число мені підходить. Прошу повідомити, о котрій годині Ви будете, і я приїду, щоб прийняти квартиру. Щодо завдатку, на жаль, ситуація не така сприятлива: килим у кімнаті має помітні плями, тому частину суми я змушений буду утримати на чищення або заміну. Остаточне рішення залежатиме від результатів огляду, проте на повернення всієї суми радив би Вам не розраховувати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1053,
+    "output_tokens": 173,
+    "elapsed_ms": 2676.24245800107,
+    "bot_input_tokens": 445,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "Дякую, що п'ятнадцяте вам підходить. Приїжджайте десь на другу годину, я буду на місці. Але з тим килимом, пане, я не згідний: ті плями були вже тоді, як я заселявся, ще й у договорі про них записано. Я їх не робив, то чого мав би за них платити? Хіба що файно разом позирнемо на фото з акта прийому, і все стане ясно.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki, że piętnastego pasuje. Wpadnij koło drugiej, będę na miejscu. Ale z tym dywanem się nie zgodzę: te plamy były już, jak się wprowadzałem, i jeszcze są wpisane do umowy. Ja ich nie zrobiłem, to czemu miałbym za nie płacić? Zerknijmy razem na zdjęcia z protokołu odbioru, to wszystko się wyjaśni.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1196,
+    "output_tokens": 161,
+    "elapsed_ms": 2066.5442919998895,
+    "bot_input_tokens": 600,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "b",
+    "original": "Okej, druga jest ok. Jak jest w protokole, to spoko, sprawdzimy to razem na miejscu. Tylko nie wiem, czy to są te same plamy, bo ta największa przy oknie wygląda mi na świeższą. Weź też odszukaj to zdjęcie z protokołu, to porównamy na spokojnie. Jak to będzie to samo, to nie ma tematu, a jak nie, to coś tam odliczę.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добре, друга година мені підходить. Якщо це зазначено в протоколі, то питань немає, перевіримо це разом на місці. Водночас я не впевнений, що це ті самі плями, адже найбільша біля вікна виглядає свіжішою. Прошу також знайти фотографію з протоколу, щоб ми могли спокійно порівняти. Якщо плями однакові, питання буде закрите, а якщо ні, я утримаю певну суму із завдатку.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1358,
+    "output_tokens": 163,
+    "elapsed_ms": 2241.814916000294,
+    "bot_input_tokens": 770,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "Файно, фотографію з акта я віднайду і привезу, ще й свої знімки з дня заселення маю, там усе видно, де яка пляма. А та біля вікна — то якраз найстарша, я її ще першого дня зауважив і навіть вам про неї писав. Тож порівняємо на місці, і якщо все збігається, то завдаток ви мені віддаєте цілий, файно? Добре би ще, щоб ви принесли акт, бо мій примірник можу не найти.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Spoko, zdjęcie z protokołu znajdę i przywiozę, a mam jeszcze swoje fotki z dnia wprowadzenia, tam wszystko widać, która plama gdzie jest. A ta przy oknie to akurat najstarsza, zauważyłem ją już pierwszego dnia i nawet Ci o niej pisałem. Więc porównamy na miejscu, a jak wszystko się zgadza, to oddajesz mi kaucję w całości, okej? Dobrze by było, jakbyś wziął ze sobą protokół, bo mojego egzemplarza mogę nie znaleźć.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1520,
+    "output_tokens": 216,
+    "elapsed_ms": 2175.593416999618,
+    "bot_input_tokens": 907,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "b",
+    "original": "Okej, wezmę protokół ze sobą, ogarnę to. Jak fotki z protokołu i Twoje pokażą, że ta plama przy oknie była od początku, to nie będę się czepiał i dostaniesz całą kaucję. Ale jak wyjdzie, że coś doszło, to odliczę za to, tak będzie fair. Widzimy się piętnastego koło drugiej.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добре, я візьму протокол із собою й займуся цим питанням. Якщо фотографії з протоколу та Ваші знімки засвідчать, що пляма біля вікна була від самого початку, я не матиму жодних зауважень, і Ви отримаєте заставу в повному обсязі. Якщо ж виявиться, що з'явилися нові пошкодження, я утримаю відповідну суму, і це буде справедливо. Зустрінемося п'ятнадцятого числа близько другої години.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1666,
+    "output_tokens": 172,
+    "elapsed_ms": 2360.3807920007966,
+    "bot_input_tokens": 1143,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "Добре, домовилися: п'ятнадцятого близько другої буду на місці з фотографіями. Тільки прошу ще одне: якщо все збігається, то гроші віддайте того ж дня, при передачі ключів, файно? Бо я зразу маю платити за нову хату і мені то дуже треба.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Okej, to się umawiamy: piętnastego koło drugiej będę na miejscu ze zdjęciami. Mam tylko jedną prośbę: jak wszystko się zgodzi, oddaj kaucję tego samego dnia, przy przekazaniu kluczy, dobra? Bo od razu muszę płacić za nowe mieszkanie i naprawdę mi na tym zależy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1655,
+    "output_tokens": 138,
+    "elapsed_ms": 2039.4582499975513,
+    "bot_input_tokens": 1246,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "b",
+    "original": "Ej, tego samego dnia to nie obiecam na sto procent, bo muszę najpierw wszystko ogarnąć na spokojnie. Ale jak wszystko będzie git, to postaram się przelać od razu po odbiorze, najpóźniej następnego dnia. Pasuje Ci tak?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Не можу гарантувати повернення коштів у той самий день, оскільки спершу мені потрібно спокійно переглянути всі документи. Проте, якщо все буде гаразд, я постараюся здійснити переказ одразу після приймання квартири, а найпізніше — наступного дня. Чи влаштовує вас такий варіант?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1611,
+    "output_tokens": 116,
+    "elapsed_ms": 2086.936499999865,
+    "bot_input_tokens": 1420,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "a",
+    "original": "Та воно мене влаштує, пане, якщо найпізніше наступного дня. Тільки давайте так і запишемо в повідомленні: що п'ятнадцятого о другій приймаєте квартиру, а як усе збіжеться з актом, то цілий завдаток переказуєте до шістнадцятого. Я вам скину номер картки, то й не буде морочення. Файно?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Spoko, pasuje mi, panie, jak najpóźniej następnego dnia. Tylko zapiszmy to tu w wiadomości: że piętnastego o drugiej odbierasz mieszkanie, a jak wszystko będzie zgodne z protokołem, to całą kaucję przelewasz do szesnastego. Wyślę Ci numer konta, to nie będzie zamieszania. Okej?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1591,
+    "output_tokens": 143,
+    "elapsed_ms": 1948.2826250023209,
+    "bot_input_tokens": 1469,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "Okej, git, zapisuję: piętnastego o 14:00 odbieram mieszkanie, a jak wszystko zgodne z protokołem, to całą kaucję przelewam najpóźniej szesnastego. Ale jakby doszło coś nowego, to odliczę za to, tak jak mówiłem. Wal numer konta, to będę miał już przygotowany.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добре, домовилися, фіксую: п'ятнадцятого о 14:00 я приймаю квартиру, а якщо все відповідатиме акту, то перераховую весь завдаток не пізніше шістнадцятого. Водночас, якщо буде виявлено нові пошкодження, я зроблю відповідний відрахунок, як ми й обговорювали. Прошу надіслати номер рахунку, щоб я підготував усе заздалегідь.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1565,
+    "output_tokens": 157,
+    "elapsed_ms": 2211.969832998875,
+    "bot_input_tokens": 1671,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "a",
+    "original": "Дякую, пане, так і домовилися. Номер картки скину вам ось зараз, а ще завтра передам знімки з дня заселення, щоби ви могли заздалегідь позирнути. П'ятнадцятого о другій зустрічаємося, і до шістнадцятого чекаю на цілий завдаток. Файно!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki, tak się umówiliśmy. Numer karty wrzucę Ci zaraz, a jutro podeślę fotki z dnia wprowadzenia, żebyś mógł je wcześniej obejrzeć. Piętnastego o drugiej się widzimy, a do szesnastego czekam na całą kaucję. Super!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1510,
+    "output_tokens": 118,
+    "elapsed_ms": 1920.3215840025223,
+    "bot_input_tokens": 1758,
+    "bot_output_tokens": 118
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "z Frankowska",
+       "explanation": "«Франик» — це розмовна назва Івано-Франківська, а перекладач вигадав неіснуюче місто «Frankowsk». Орендодавець не впізнає, звідки пише квартирант.",
+       "better": "z Frankiwska"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dam radę wyjechać piętnastego",
+       "explanation": "«Вибратися» тут означає виселитися з квартири. «Wyjechać» звучить як просто поїхати кудись.",
+       "better": "dam radę się wyprowadzić piętnastego"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ви отримаєте заставу в повному обсязі",
+       "explanation": "У всій розмові гроші називають «завдатком», а тут раптом з'являється «застава». Це трохи збиває з пантелику.",
+       "better": "Ви отримаєте завдаток у повному обсязі"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "спершу мені потрібно спокійно переглянути всі документи",
+       "explanation": "В оригіналі сказано «спокійно все владнати», про документи там нічого немає. Перекладач додав деталь від себе.",
+       "better": "спершу мені потрібно спокійно все владнати"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Spoko, pasuje mi, panie",
+       "explanation": "Звертання «panie» поряд із дружнім «ти» звучить по-польськи дивно, наче з іронією. У невимушеному стилі його краще прибрати.",
+       "better": "Spoko, pasuje mi"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Wyślę Ci numer konta",
+       "explanation": "Квартирант писав про номер картки, а не рахунку. Розбіжність невелика, але в останньому повідомленні вже стоїть «karta».",
+       "better": "Wyślę Ci numer karty"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час і умови повернення завдатку передані правильно. Стилі витримані добре: діловий український і невимушений польський. Найпомітніша вада — вигадана назва міста «Frankowsk» замість Франківська; решта — дрібні неузгодженості в термінах (застава/завдаток, картка/рахунок) і зайве «panie» поряд із «ти»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7180,
+  "output_tokens": 1900,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

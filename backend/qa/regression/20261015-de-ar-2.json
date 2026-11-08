@@ -1,0 +1,260 @@
+{
+ "key": "20261015-de-ar-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "يا جار، شفت رسالتك عن الصوت مبارح. والله كان عيد ميلاد بس، مرة بالسنة يعني، وبعدين انتو كمان صوتكم عالي كل يوم تقريباً، مو معقول تزعل مني وبس 😅",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Lieber Nachbar, ich habe Ihre Nachricht wegen der Lautstärke von gestern gelesen. Es war lediglich eine Geburtstagsfeier, die findet schließlich nur einmal im Jahr statt. Außerdem sind auch Sie fast jeden Tag laut, daher erscheint es mir nicht angemessen, dass Sie sich ausschließlich über mich beschweren. 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1137,
+    "output_tokens": 148,
+    "elapsed_ms": 2377.2719999979017,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "a",
+    "original": "Hallo, danke für Ihre Antwort! Ich verstehe das mit dem Geburtstag total, sowas gönn ich jedem und ich wollte Ihnen auch nicht den Spaß verderben. Mir gehts nur um die Zeit nach 22 Uhr, da muss ich nähmlich früh raus und kann dann schlecht schlafen. Falls ich selbst mal zu laut bin, sagen Sie es mir bitte direkt, das meine ich ernst. Können wir uns darauf einigen, dass ab 22 Uhr bei beiden Ruhe ist?",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "أهلاً، شكراً على ردّك! أتفهّم أمر عيد الميلاد تماماً، فأنا أتمنى مثل هذه المناسبات لكل أحد، ولم أكن أقصد أن أفسد عليك فرحتك. مشكلتي فقط مع الوقت بعد العاشرة مساءً، لأنني أستيقظ باكراً ولا أستطيع النوم جيداً بعدها. وإن كنتُ أنا مزعجاً في يوم ما، فقل لي ذلك مباشرة، وأعني ما أقول. هل نتفق على أن يكون الهدوء من العاشرة مساءً عند كلينا؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1743,
+    "output_tokens": 238,
+    "elapsed_ms": 3100.146875003702,
+    "bot_input_tokens": 498,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "طيب يا جار، ما في مشكلة، بس عيد الميلاد مرة بالسنة يعني، أكيد ما رح نسوي حفلة كل يوم 😅 بس بصراحة أحياناً أصواتكم بالليل تصحّينا برضو، خصوصاً صوت التلفزيون والجري عالسقف. إذا اتفقنا على العاشرة للكل أنا موافق، بس خلينا نتفاهم من الطرفين، ماشي؟",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Gut, lieber Nachbar, das ist kein Problem. Ein Geburtstag findet nur einmal im Jahr statt, wir werden selbstverständlich nicht jeden Tag eine Feier veranstalten. 😅 Ehrlich gesagt wecken uns nachts aber auch manchmal Ihre Geräusche, insbesondere der Fernseher und das Laufen auf der Zimmerdecke. Wenn wir uns darauf verständigen, dass ab 22 Uhr für alle Ruhe gilt, bin ich einverstanden. Wir sollten allerdings beide Seiten berücksichtigen. Einverstanden?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1745,
+    "output_tokens": 228,
+    "elapsed_ms": 2677.865666002617,
+    "bot_input_tokens": 680,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "a",
+    "original": "Ja, einverstanden, das ist fair! Danke, dass Sie so offen sind. Das mit dem Fernseher und dem Laufen wusste ich nicht, ich werd ab 22 Uhr leiser stelen und versuche leise aufzutreten. Sagen Sie gern direkt Bescheid, wenn es mal wieder zu laut ist, dann klingeln wir nicht gleich mit Nachrichten. 🙂",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "نعم، موافق، هذا عادل! شكراً لأنك صريح معي. لم أكن أعرف شيئاً عن التلفزيون والجري، فسأخفض الصوت بعد العاشرة مساءً وسأحاول أن أمشي بهدوء. قل لي مباشرة إن زاد الصوت مرة أخرى، فلا داعي أن نتبادل الرسائل في كل مرة. 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2318,
+    "output_tokens": 152,
+    "elapsed_ms": 2077.0015829912154,
+    "bot_input_tokens": 932,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "تمام يا جار، اتفقنا 👍 وأنا كمان إذا صار شي بقولك مباشرة، ولا يهمك. وسامحني عن مبارح، المرة الجاية بنخفض الصوت قبل العاشرة وخلص 😄",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "In Ordnung, lieber Nachbar, dann sind wir uns einig. 👍 Sollte etwas sein, sage auch ich es Ihnen direkt, dafür müssen Sie sich keine Sorgen machen. Außerdem bitte ich um Entschuldigung für gestern. Beim nächsten Mal werden wir die Lautstärke schon vor 22 Uhr reduzieren, damit ist die Sache erledigt. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2235,
+    "output_tokens": 157,
+    "elapsed_ms": 3263.4877920063445,
+    "bot_input_tokens": 1004,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "a",
+    "original": "Das freut mich sehr, vielen Dank! Entschuldigung angenommen, ist alles gut. 😄 Und wenn Sie mal wieder feiern, sagen Sie einfach kurz vorher Bescheid, dann bin ich vorbereitet und kann mir zur Not Oherstöpsel einsetzen. Schönen Abend noch!",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "يسعدني هذا كثيراً، شكراً لك! اعتذارك مقبول، وكل شيء على ما يرام. 😄 وإن احتفلتم مرة أخرى، أخبرني قبلها بقليل فقط، فأكون مستعداً وأضع سدادات الأذن إن لزم الأمر. أتمنى لك مساءً سعيداً!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2704,
+    "output_tokens": 133,
+    "elapsed_ms": 1959.3000839959132,
+    "bot_input_tokens": 1242,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "حلو كتير يا جار، بخبرك قبلها أكيد 😄 تصبح على خير، ومرة ثانية سامحني عالإزعاج.",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Sehr gut, lieber Nachbar, ich werde Ihnen selbstverständlich vorher Bescheid geben. 😄 Gute Nacht, und noch einmal bitte ich um Entschuldigung für die Störung.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2330,
+    "output_tokens": 82,
+    "elapsed_ms": 1257.6707500120392,
+    "bot_input_tokens": 1232,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "a",
+    "original": "Alles gut, dafür muss man sich nicht mehr entschuldigen! Danke fürs nette Gespräch, ich bin froh dass wir das so unkomplizirt klären konnten. Gute Nacht und bis bald im Treppenhaus! 🙂",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "لا بأس، لا داعي للاعتذار بعد الآن! شكراً على الحديث اللطيف، يسعدني أننا حللنا الأمر بهذه السهولة. تصبح على خير، وإلى اللقاء قريباً على الدرج! 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2448,
+    "output_tokens": 97,
+    "elapsed_ms": 1887.0533339941176,
+    "bot_input_tokens": 1449,
+    "bot_output_tokens": 97
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "فأنا أتمنى مثل هذه المناسبات لكل أحد",
+       "explanation": "У німецькому сказано «я нікому такого не шкодую», а тут вийшло «я бажаю таких свят кожному». Зміст близький, але фраза звучить трохи штучно.",
+       "better": "فهذا حق كل شخص ولا ألوم أحداً عليه"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "das Laufen auf der Zimmerdecke",
+       "explanation": "Арабською мовець має на увазі біганину над головою, тобто тупіт сусідів згори. Німецькою ж вийшло, ніби хтось ходить по самій стелі, що звучить абсурдно.",
+       "better": "das Herumlaufen über unseren Köpfen"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Wir sollten allerdings beide Seiten berücksichtigen.",
+       "explanation": "В оригіналі прохання домовлятися й поступатися обом сторонам. «Berücksichtigen» звучить розмито і передає це неточно.",
+       "better": "Dies sollte allerdings für beide Seiten gelten."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dafür müssen Sie sich keine Sorgen machen",
+       "explanation": "Німецькою правильно казати «sich Sorgen machen darüber», а не «dafür». Звучить трохи незграбно.",
+       "better": "darüber müssen Sie sich keine Sorgen machen"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "noch einmal bitte ich um Entschuldigung für die Störung",
+       "explanation": "Порядок слів незвичний для німецької. Природніше поставити дієслово відразу після «und».",
+       "better": "ich bitte noch einmal um Entschuldigung für die Störung"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре витримує обрані стилі: німецькою виходить ввічливий діловий тон, арабською — проста літературна мова без діалектизмів, а помилки й сленг в оригіналах розпізнано правильно. Найпомітніша вада — дослівне «ходіння по стелі» в рядку 3. Решта зауважень дрібні й стосуються лише природності."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5817,
+  "output_tokens": 2307,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

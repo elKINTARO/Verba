@@ -1,0 +1,261 @@
+{
+ "key": "20261009-pl-en-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Cześć sąsiedzie! 👋😊 Mam do Ciebie małą prośbę, mam nadzieję, że się nie obrazisz! 🙏 Ostatnio po 22:00 często słychać u Ciebie głośną muzykę i hałasy 🎶🔊 a ja wtedy już próbuję zasnąć 😴 i rano muszę wcześnie wstawać ⏰! Czy moglibyśmy się jakoś dogadać i ciszej po 22:00? 🤝💛 Będę bardzo wdzięczny/wdzięczna! 🌙✨",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Hello, neighbor. I have a small request, and I hope you will not take offense. Recently, loud music and noise have often been audible from your apartment after 10:00 p.m. At that hour I am already trying to fall asleep, and I have to get up early in the morning. Could we come to an arrangement to keep the noise down after 10:00 p.m.? I would be very grateful.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1101,
+    "output_tokens": 122,
+    "elapsed_ms": 1948.3681670026272,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "hey sorry if it bothered u, that was my bday last sat so we had a few ppl over, not like its every night tbh. but ok i get u need sleep. also ur place isnt exactly silent either, i hear stuff thru the wall fairly often like tv or ur kid running around. so lets both keep it chill after 10 deal?",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Cześć, przepraszam, jeśli to Ci przeszkadzało. W zeszłą sobotę miałem urodziny, więc wpadło kilka osób, ale szczerze mówiąc, to nie zdarza się codziennie. Rozumiem jednak, że musisz się wyspać. Przy okazji, u Ciebie też nie zawsze jest idealnie cicho, dość często słychać przez ścianę np. telewizor albo Twoje dziecko biegające po mieszkaniu. Może więc oboje postarajmy się zachować spokój po 22:00, co Ty na to?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1362,
+    "output_tokens": 206,
+    "elapsed_ms": 2553.774040999997,
+    "bot_input_tokens": 452,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "a",
+    "original": "Jasne, bardzo dobry pomysł! 🙌😊 Dzięki, że tak spokojnie do tego podchodzisz! 💛 Urodziny to zupełnie inna sprawa, wszystkiego najlepszego spóźnionego! 🎂🎉 A za telewizor i bieganie dziecka przepraszam! 🙈📺👶 Postaram się pilnować, żeby po 22:00 było u nas ciszej 🤫🌙 Czyli umowa: po 22:00 oboje ciszej? 🤝✨",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Certainly, that is a very good idea. Thank you for taking this so calmly. A birthday is an entirely different matter, and I wish you a belated happy birthday. I also apologize for the noise from the television and my child running around. I will make sure that it is quieter in our home after 10:00 p.m. So we have an agreement: we will both keep the noise down after 10:00 p.m.?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1472,
+    "output_tokens": 125,
+    "elapsed_ms": 2061.164250000729,
+    "bot_input_tokens": 727,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "b",
+    "original": "yep deal, thx for the bday wishes lol. ill keep it down after 10 and if anything gets too loud just knock or text me and ill turn it down no drama",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Tak, umowa stoi, dziękuję za życzenia urodzinowe. Po 22:00 będę starał się być cicho, a gdyby coś było za głośne, wystarczy, że zapukasz albo napiszesz do mnie, a ja chętnie ściszę i nie będzie żadnego problemu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1599,
+    "output_tokens": 109,
+    "elapsed_ms": 2110.177709000709,
+    "bot_input_tokens": 685,
+    "bot_output_tokens": 58
+   },
+   {
+    "side": "a",
+    "original": "Super, dziękuję! 🙌😊 Tak zrobimy, a jakby coś u nas było za głośne, też śmiało pukaj albo pisz! 🚪💬 Miło się z Tobą dogadać! 💛🤝 Dobrej nocy i do usłyszenia, a właściwie do niesłyszenia po 22:00 😄🤫🌙✨",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Thank you, I appreciate it. We will do that, and should anything on our side be too loud, please feel free to knock on our door or send us a message. It was a pleasure to reach this understanding with you. Good night, and we will hear from you, or rather, not hear you, after 10:00 p.m.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 95,
+    "elapsed_ms": 1841.3558749962249,
+    "bot_input_tokens": 1027,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "b",
+    "original": "haha good one, not hearing each other sounds perfect. night man",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Haha, świetne! Brzmi idealnie, żeby się nawzajem nie słyszeć 😄 Dobranoc, sąsiedzie!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1746,
+    "output_tokens": 55,
+    "elapsed_ms": 1228.3403750043362,
+    "bot_input_tokens": 834,
+    "bot_output_tokens": 26
+   },
+   {
+    "side": "a",
+    "original": "Dobranoc, sąsiedzie! 😄🌙 Dzięki jeszcze raz za super rozmowę! 💛🤝 Miłego wieczoru i słodkich snów! 😴✨",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Good night, neighbor. Thank you once again for the constructive conversation. I wish you a pleasant evening and a good night's rest.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1535,
+    "output_tokens": 45,
+    "elapsed_ms": 1337.9842919966904,
+    "bot_input_tokens": 1213,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "good night, take care",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dobrej nocy, proszę na siebie uważać.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1518,
+    "output_tokens": 22,
+    "elapsed_ms": 832.0237090010778,
+    "bot_input_tokens": 901,
+    "bot_output_tokens": 11
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "I will make sure that it is quieter in our home after 10:00 p.m.",
+       "explanation": "В оригіналі «postaram się» — «постараюся». У перекладі це стало твердою обіцянкою.",
+       "better": "I will try to make sure that it is quieter in our home after 10:00 p.m."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Po 22:00 będę starał się być cicho",
+       "explanation": "Відправник прямо пообіцяв бути тихіше («I'll keep it down»). Переклад додав «намагатимусь», і обіцянка стала слабшою. М'який стиль не повинен пом'якшувати сам факт.",
+       "better": "Po 22:00 będę się zachowywał ciszej"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Good night, and we will hear from you, or rather, not hear you, after 10:00 p.m.",
+       "explanation": "Гра слів «do usłyszenia / do niesłyszenia» передана незграбно. Фраза «we will hear from you» звучить дивно й однобоко, хоча в оригіналі йдеться про обидві сторони.",
+       "better": "Good night, and until we hear from each other, or rather, until we do not hear each other after 10:00 p.m."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Brzmi idealnie, żeby się nawzajem nie słyszeć",
+       "explanation": "Порядок слів польською незграбний, носій сказав би інакше.",
+       "better": "Nie słyszeć się nawzajem — brzmi idealnie"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "proszę na siebie uważać",
+       "explanation": "Співрозмовники всю розмову звертаються одне до одного на «ти». Раптовий офіційний зворот «proszę» звучить холодно й відсторонено, а не тепло.",
+       "better": "uważaj na siebie"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: діловий стиль для A і м'який для B витримані добре, чоловічий рід відправника B передано правильно. Слабкі місця — незграбно передана гра слів «do niesłyszenia» і дрібні зміни в силі обіцянок. Наприкінці переклад раптово перейшов на офіційний тон, хоча сторони були на «ти»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5133,
+  "output_tokens": 2018,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

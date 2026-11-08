@@ -1,0 +1,334 @@
+{
+ "key": "20261009-pl-ar-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "هلا وغلا! معاك سارة من قسم التوظيف، شفت سيرتك الذاتية وعجبتني 👌 قبل ما نحدد موعد المقابلة، قولي شوي عن خبرتك، كم سنة اشتغلت بالمجال وين كنت آخر شي؟",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Witaj, miło Cię poznać! Tu Sara z działu rekrutacji. Przejrzałam Twoje CV i zrobiło na mnie dobre wrażenie 👌 Zanim umówimy termin rozmowy, opowiedz mi trochę o swoim doświadczeniu: ile lat pracowałaś w tej branży i gdzie pracowałaś ostatnio?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 809,
+    "output_tokens": 137,
+    "elapsed_ms": 2151.510000003327,
+    "bot_input_tokens": 350,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Hej Saro, miło mi! 😊 Pracuję w branży jakieś 4 lata, ostatnio siedziałam w średniej firmie software'owej jako project coordinator, ogarniałam głównie projekty i kontakt z klientami. Zanim się umówimy, mam szybkie pytanie: jakie widełki płacowe przewidujecie na to stanowisko? I czy w ogóle da się u Was pracować zdalnie, czy raczej na full w biurze?",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أهلًا سارة، يسعدني التعرّف عليكِ 😊 أعمل في هذا المجال منذ نحو أربع سنوات، وكنت مؤخرًا في شركة برمجيات متوسطة الحجم بمنصب منسّقة مشاريع، وكان عملي يتركّز على إدارة المشاريع والتواصل مع العملاء. وقبل أن نحدّد موعدًا، عندي سؤال سريع: ما نطاق الراتب المتوقّع لهذه الوظيفة؟ وهل يمكن العمل عن بُعد لديكم، أم أن الدوام في المكتب طوال الوقت؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1499,
+    "output_tokens": 233,
+    "elapsed_ms": 2788.7118750004447,
+    "bot_input_tokens": 471,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "حلو، أربع سنين في تنسيق المشاريع زي الفل 👌 بالنسبة للراتب، الرقم النهائي نحكيه في المقابلة حسب خبرتك، بس عادةً يكون في حدود معقولة للمنصب. أما الدوام فهجين، يعني كم يوم من المكتب وكم يوم من البيت، مو كله مكتب. بس قبل ما نحدد الموعد، وش أكثر أداة تستخدمينها بإدارة المشاريع؟ وكم عميل كنتي تتعاملين معهم بنفس الوقت تقريبًا؟",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Super, cztery lata w koordynacji projektów to jest coś, czego szukamy 👌 Co do wynagrodzenia, ostateczną kwotę omówimy na rozmowie, w zależności od Twojego doświadczenia, ale zazwyczaj mieści się w rozsądnych widełkach dla tego stanowiska. A jeśli chodzi o tryb pracy, to hybrydowy, czyli kilka dni w biurze i kilka dni z domu, nie wszystko z biura. Ale zanim ustalimy termin, jakiego narzędzia do zarządzania projektami używasz najczęściej? I z iloma klientami mniej więcej jednocześnie miałaś do czynienia?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1261,
+    "output_tokens": 245,
+    "elapsed_ms": 2918.0736250054906,
+    "bot_input_tokens": 692,
+    "bot_output_tokens": 218
+   },
+   {
+    "side": "a",
+    "original": "Spoko, czyli hybryda, to mi pasuje 👍 Ale z tymi widełkami to mnie trochę zbyłaś, \"rozsądne\" to może znaczyć wszystko 😅 Możesz mi rzucić jakiś przedział od-do, żebyśmy nie traciły czasu, jakby się okazało, że totalnie się mijamy?\n\nNa co dzień jadę na Jirze, czasem Asana albo Trello, zależy od klienta. Klientów miałam naraz tak 5-6, każdy z innym projektem.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "حسنًا، إذن الدوام هجين، وهذا يناسبني 👍 لكنكِ تهرّبتِ قليلًا من سؤال الراتب، فكلمة «معقول» قد تعني أي شيء 😅 هل يمكنكِ أن تعطيني نطاقًا تقريبيًا من كذا إلى كذا، حتى لا نضيّع وقتنا إن تبيّن أننا لا نلتقي إطلاقًا؟\n\nأستخدم في عملي اليومي Jira، وأحيانًا Asana أو Trello حسب العميل. كنتُ أتعامل مع خمسة أو ستة عملاء في الوقت نفسه، ولكل واحد منهم مشروع مختلف.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1910,
+    "output_tokens": 260,
+    "elapsed_ms": 3076.0136250028154,
+    "bot_input_tokens": 882,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "b",
+    "original": "عندك حق 😅 ما أبي ألف وأدور. النطاق عندنا للمنصب هذا بين ٩ آلاف و١٢ ألف ريال، والرقم يتحدد حسب الخبرة والمقابلة. إذا هالرقم يمشي معك، نحدد الموعد على طول 👌 وJira ممتاز، هذا اللي نشتغل عليه عندنا. متى يناسبك تقابلين هالأسبوع؟ عندي الأربعاء أو الخميس بعد الظهر.",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Masz rację 😅 nie będę się kręcić wokół tematu. Widełki na to stanowisko u nas to 9–12 tysięcy riali, a konkretna kwota zależy od doświadczenia i rozmowy. Jeśli ten przedział Ci pasuje, od razu ustalamy termin 👌 A Jira jest super, właśnie na niej u nas pracujemy. Kiedy będzie Ci pasowało spotkanie w tym tygodniu? Mam wolną środę albo czwartek po południu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1633,
+    "output_tokens": 183,
+    "elapsed_ms": 2212.1679999982007,
+    "bot_input_tokens": 1170,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Dzięki za konkrety 🙌 Ale czekaj, riali? 😅 To chyba jakaś pomyłka, bo myślałam, że rekrutujecie w Polsce. Chodzi o złotówki, czy to jakaś inna waluta i firma jest gdzieś za granicą? I brutto czy netto to jest? Bo jak już ogarniemy tę kwestię, to środa po południu mi pasuje 👍",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "شكرًا على التفاصيل 🙌 لكن انتظري، ريال؟ 😅 أظن أن هناك خطأً ما، لأنني كنت أظن أنكم توظفون في بولندا. هل المقصود الزلوتي، أم عملة أخرى والشركة في الخارج؟ وهل هذا المبلغ إجمالي أم صافٍ؟ فبعد أن نوضح هذه النقطة، يناسبني يوم الأربعاء بعد الظهر 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2242,
+    "output_tokens": 178,
+    "elapsed_ms": 2234.5477089984342,
+    "bot_input_tokens": 1256,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "b",
+    "original": "ههه لا لا، شكل في لخبطة صارت 😅 أنا أتكلم بالريال السعودي، والشركة هنا عندنا بالسعودية، مو في بولندا. يمكن انتبهتي لإعلان ثاني أو أحد خلط عليك الأمور. والمبلغ إجمالي قبل الخصومات، يعني ٩ إلى ١٢ ألف ريال شهريًا. إذا الوضع يناسبك ونمشي على الموقع هذا، الأربعاء بعد الظهر تمام، الساعة ٣ تناسبك؟ 👌",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Haha, nie, nie, chyba doszło do jakiegoś zamieszania 😅 Mówię o riałach saudyjskich, a firma jest tutaj u nas, w Arabii Saudyjskiej, nie w Polsce. Możliwe, że trafiłaś na inne ogłoszenie albo ktoś Ci namieszał w głowie. A kwota jest brutto, czyli przed potrąceniami, to znaczy od 9 do 12 tysięcy riali miesięcznie. Jeśli ta sytuacja Ci odpowiada i działamy dalej w tej lokalizacji, środa po południu jest w porządku, pasuje Ci godzina 15? 👌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1889,
+    "output_tokens": 239,
+    "elapsed_ms": 2719.956666995131,
+    "bot_input_tokens": 1537,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "a",
+    "original": "Aaa okej, czyli Arabia Saudyjska, to zmienia sprawę 😅 Nie wiedziałam, że to oferta za granicą, w ogłoszeniu chyba nic o tym nie było. Hybryda to u Was znaczy, że miałabym się przeprowadzić do Arabii? Bo jak tak, to to już zupełnie inna bajka, relokacja, wiza itp. Pomagacie w tym jakoś? Zanim wbiję na środę, wolę to ogarnąć, żebyśmy nie traciły czasu 😅",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "آه، فهمت، إذن هي السعودية، هذا يغيّر الموضوع 😅 لم أكن أعلم أنه عرض في الخارج، ويبدو أن الإعلان لم يذكر ذلك. هل الدوام الهجين عندكم يعني أن أنتقل للعيش في السعودية؟ لأنه إن كان الأمر كذلك فالوضع مختلف تمامًا: انتقال وتأشيرة وما إلى ذلك. هل تساعدون في هذا الأمر بأي شكل؟ قبل أن أحجز يوم الأربعاء، أفضّل أن نوضح هذه النقطة حتى لا نضيّع وقت بعضنا 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2381,
+    "output_tokens": 251,
+    "elapsed_ms": 2876.9704580045072,
+    "bot_input_tokens": 1646,
+    "bot_output_tokens": 197
+   },
+   {
+    "side": "b",
+    "original": "معاك حق، سؤال مهم 👌 إيه، الدوام الهجين يعني لازم تكونين في السعودية وتداومين من المكتب كم يوم بالأسبوع، يعني نعم لازم انتقال. بالنسبة للتأشيرة، الشركة تتكفل بإجراءات الإقامة وتصريح العمل، أما تكاليف السفر والسكن فهذي نتفاهم عليها بالمقابلة، ما أبي أوعدك بشي مو متأكدة منه. إذا الوضع يناسبك، أحجز لك الأربعاء الساعة ٣؟ وإذا تبين تفكرين شوي، خذي راحتك وقوليلي 😊",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Masz rację, to ważne pytanie 👌 Tak, praca hybrydowa oznacza, że musiałabyś mieszkać w Arabii Saudyjskiej i przychodzić do biura kilka dni w tygodniu, czyli tak, przeprowadzka jest konieczna. Jeśli chodzi o wizę, firma bierze na siebie formalności związane z pobytem i pozwoleniem na pracę, a koszty podróży i zakwaterowania omówimy na rozmowie, nie chcę Ci obiecywać niczego, czego nie jestem pewna. Jeśli ta sytuacja Ci odpowiada, zarezerwować Ci środę na 15:00? A jeśli chcesz się jeszcze zastanowić, nie spiesz się i daj mi znać 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1955,
+    "output_tokens": 279,
+    "elapsed_ms": 4093.168416999106,
+    "bot_input_tokens": 2001,
+    "bot_output_tokens": 251
+   },
+   {
+    "side": "a",
+    "original": "Dzięki za szczerość, doceniam 🙌 Ale szczerze, przeprowadzka do Arabii to dla mnie za duży temat, nie jestem na to gotowa, a w ogłoszeniu nic o tym nie było. Wolę nie marnować Twojego czasu na rozmowę, która i tak nie ma sensu 😅 Jakbyście kiedyś mieli coś w Polsce albo w pełni zdalnie, to dawaj znać! Miłego dnia 😊",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "شكرًا على صراحتك، أقدّرها 🙌 لكن بصراحة، الانتقال إلى السعودية أمر كبير بالنسبة لي، ولست مستعدة له، ولم يُذكر شيء عن ذلك في الإعلان. أفضّل ألّا أضيّع وقتك في مقابلة لن تفيد في النهاية 😅 وإن توفّرت لديكم فرصة في بولندا أو عمل عن بُعد بالكامل في يوم من الأيام، فأخبروني! أتمنى لك يومًا سعيدًا 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2391,
+    "output_tokens": 208,
+    "elapsed_ms": 2680.229416000657,
+    "bot_input_tokens": 2122,
+    "bot_output_tokens": 178
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Witaj, miło Cię poznać!",
+       "explanation": "В оригіналі дуже розмовне привітання «هلا وغلا», а польське «Witaj» звучить трохи офіційно, тож тон став стриманішим.",
+       "better": "Hejka, miło mi!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "zrobiło na mnie dobre wrażenie",
+       "explanation": "Для легкого «сподобалося» це надто книжний вислів.",
+       "better": "bardzo mi się spodobało"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "يسعدني التعرّف عليكِ",
+       "explanation": "Обраний стиль невимушений, а переклад вийшов досить офіційним і довгим, як ділове звернення.",
+       "better": "أهلًا سارة، تشرّفت 😊"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "to jest coś, czego szukamy",
+       "explanation": "В оригіналі просто «чудово» («زي الفل»). Переклад додає, що компанія шукає саме такого кандидата, а цього Сара не казала.",
+       "better": "to super sprawa"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "nie wszystko z biura",
+       "explanation": "Дослівна калька, по-польськи так не кажуть.",
+       "better": "nie cały czas w biurze"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "هل يمكنكِ أن تعطيني نطاقًا تقريبيًا من كذا إلى كذا",
+       "explanation": "Фраза ввічлива, але занадто формальна для невимушеного стилю.",
+       "better": "ممكن تعطيني نطاقًا تقريبيًا من كم إلى كم؟"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "nie będę się kręcić wokół tematu",
+       "explanation": "Ідіому «ألف وأدور» передано зрозуміло, але польською природніше сказати «owijać w bawełnę».",
+       "better": "nie będę owijać w bawełnę"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "riałach saudyjskich",
+       "explanation": "Назва валюти написана з помилкою: польською правильно «rialach».",
+       "better": "rialach saudyjskich"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Jeśli ta sytuacja Ci odpowiada i działamy dalej w tej lokalizacji",
+       "explanation": "Незграбна калька. Розмовний тон оригіналу тут втрачено.",
+       "better": "Jeśli Ci to pasuje i zostajemy przy tej lokalizacji"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає всі факти: суми, валюту, дні й години, тож сторони добре зрозуміли одна одну. Слабке місце в стилі: розмовний і сленговий тон часто згладжено до нейтрального чи офіційного. Є також кілька кальок, одна додана думка («czego szukamy») і помилка в слові «riałach»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7927,
+  "output_tokens": 2215,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,244 @@
+{
+ "key": "20261019-tr-en-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selamün aleyküm abi, nasılsın? Ben dairedeki kiracı, ayın 30'unda evi boşaltmayı düşünüyorum da, o güne göre anlaşalım mı? Depozitoyu da o gün anahtarı teslim ederken eksiksiz alırım inşallah, ev tertemiz olacak, hiç merak etme.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Peace be upon you, brother, how are you? I'm the tenant in the apartment. I'm planning to move out on the 30th of the month, so shall we arrange things around that date? I'll get my full deposit back that day when I hand over the keys, God willing. The place will be spotless, don't you worry.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 925,
+    "output_tokens": 98,
+    "elapsed_ms": 1672.5592919974588,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "b",
+    "original": "And peace be upon you, my friend; I am well, thank you, and I hope you are too. The 30th suits me perfectly, and I shall be glad to meet you that day to inspect the apartment and receive the keys. As for the deposit, I must be candid: the carpet in the living room bears a stain that I do not believe will lift, so I shall have to retain a portion of the sum to cover it. I trust we can settle the matter amicably once we have both seen the carpet together.",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Aleykümselam. İyiyim. 30'u uygun. O gün gelirim, daireye bakar, anahtarları alırım. Depozito konusunu açık söyleyeyim: salondaki halıda bir leke var, çıkacağını sanmıyorum. Depozitonun bir kısmını keseceğim. Halıyı ikimiz birlikte görelim, orada halledelim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1331,
+    "output_tokens": 136,
+    "elapsed_ms": 3194.7557080129627,
+    "bot_input_tokens": 422,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "a",
+    "original": "Tamam abi, 30'unda birlikte bakalım, ben de yanımda olurum. Ama halı meselesine gelince, o leke ben taşınmadan önce de vardı, hatta ilk geldiğimde de fotoğrafını çekmiştim, sana da atarım. Zaten halı eskiydi, bir de normal kullanımdan olan şeyler için depozito kesilmez ki abi. Ben yine de halıyı profesyonel yıkatırım, leke çıkarsa mesele kalmaz, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Alright, brother, let's look at it together on the 30th, and I'll be there with you. But as for the carpet, that stain was already there before I moved out. I even took a photo of it when I first arrived, and I'll send it to you. The carpet was old anyway, and a deposit can't be deducted for things that come from normal wear and tear, brother. Still, I'll have the carpet professionally cleaned, and if the stain comes out, there's no issue left, all right?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1440,
+    "output_tokens": 149,
+    "elapsed_ms": 1674.6751249884255,
+    "bot_input_tokens": 607,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "b",
+    "original": "That is a fair proposal, my friend, and I am glad you have kept a photograph. Please do send it, and I shall compare it carefully with the carpet as it stands. If the professional cleaning removes the stain entirely, I will have no grounds for any deduction; but if a mark remains that was not in your photograph, I must still retain a reasonable portion for it. Shall we meet at the apartment on the 30th, say at ten in the morning, to look at it together?",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Teklifin makul. Fotoğrafı sakladığın iyi olmuş. At, halıyla karşılaştıracağım. Profesyonel yıkama lekeyi tamamen çıkarırsa kesinti yapmam. Fotoğrafında olmayan bir iz kalırsa, makul bir kısmı keserim. 30'unda sabah saat onda dairede buluşuyoruz, birlikte bakarız.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1823,
+    "output_tokens": 149,
+    "elapsed_ms": 2166.395250009373,
+    "bot_input_tokens": 722,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "a",
+    "original": "Tamam abi, 30'unda sabah onda dairede oluruz. Fotoğrafı da şimdi atıyorum, bak bakalım, leke ilk günden orada valla. Yıkatıp makbuzunu da getiririm. Leke fotoğraftakiyle aynıysa kesinti olmaz, değil mi? Depozitoyu da o gün elden ya da havaleyle teslimde alırız, tamam mıdır abi?",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Alright, brother, we'll be at the apartment at ten in the morning on the 30th. I'm sending the photo now, have a look. I swear, the stain has been there since day one. I'll have it cleaned and bring the receipt too. If the stain is the same as in the photo, there won't be any deduction, right? And we'll settle the deposit that day at handover, either in cash or by transfer, all right, brother?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1902,
+    "output_tokens": 133,
+    "elapsed_ms": 2212.414457986597,
+    "bot_input_tokens": 942,
+    "bot_output_tokens": 468
+   },
+   {
+    "side": "b",
+    "original": "Ten o'clock on the 30th it is, my friend. I have received no photograph as yet, but once it arrives I shall study it with care. If the stain is truly the same as in your picture, I will make no deduction for it, and I give you my word on that. As for payment, I am content with either cash or a transfer, whichever is easier for you on the day.",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "30'unda saat on, tamam. Fotoğraf henüz gelmedi. Gelince dikkatle bakarım. Leke fotoğraftakiyle aynıysa kesinti yapmam, söz veriyorum. Ödeme için nakit de olur, havale de olur. O gün hangisi sana kolaysa onu yap.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2241,
+    "output_tokens": 117,
+    "elapsed_ms": 1737.88416699972,
+    "bot_input_tokens": 1003,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Tamam abi, çok sağ ol, söz senin. Fotoğrafı az önce attım, gelmemiş görünüyor, bir daha yolluyorum, bi' bak hele. Havaleyi tercih ederim, o gün anahtarı teslim ederken IBAN'ımı da veririm, orada yapıverirsin. 30'unda saat onda görüşürüz inşallah, Allah'a emanet ol abi.",
+    "source_lang": "tr",
+    "target_lang": "en",
+    "translation": "Alright, brother, thank you so much, I'll hold you to your word. I sent the photo a moment ago, but it doesn't seem to have come through, so I'm sending it again, take a look. I'd prefer a transfer. I'll give you my IBAN when I hand over the key that day, and you can just do it right there. See you on the 30th at ten, God willing. Take care, brother, and God keep you.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2068,
+    "output_tokens": 131,
+    "elapsed_ms": 1870.2059169881977,
+    "bot_input_tokens": 1214,
+    "bot_output_tokens": 154
+   },
+   {
+    "side": "b",
+    "original": "Transfer is perfectly acceptable, my friend, and I shall make it on the spot once you give me your IBAN. The photograph has still not reached me, but there is no harm in that; please bring it on your phone on the 30th, and we shall compare it with the carpet together. Until then, God keep you as well, and I look forward to seeing you at ten.",
+    "source_lang": "en",
+    "target_lang": "tr",
+    "translation": "Havale olur. IBAN'ını ver, orada yatırırım. Fotoğraf hâlâ gelmedi. Önemli değil, 30'unda telefonunda getir, halıyla birlikte karşılaştırırız. Sen de Allah'a emanet ol. Onda dairede görüşürüz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2215,
+    "output_tokens": 109,
+    "elapsed_ms": 1951.274333987385,
+    "bot_input_tokens": 1244,
+    "bot_output_tokens": 117
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "that stain was already there before I moved out",
+       "explanation": "У оригіналі мовиться, що пляма була ще до того, як орендар В'ЇХАВ, а переклад каже «до того, як я виїхав». Через це головний аргумент орендаря перетворюється на безглуздя і навіть звучить як визнання провини.",
+       "better": "that stain was already there before I moved in"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "a deposit can't be deducted for things that come from normal wear and tear",
+       "explanation": "Конструкція звучить незграбно: з депозиту утримують гроші, а не «утримують сам депозит».",
+       "better": "you can't take money out of the deposit for normal wear and tear"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "30'unda telefonunda getir, halıyla birlikte karşılaştırırız",
+       "explanation": "«Telefonunda getir» звучить трохи неприродно, а «halıyla birlikte» можна зрозуміти як «разом із килимом» замість «порівняємо разом».",
+       "better": "30'unda telefonunda olsun, halıyla birlikte karşılaştıralım"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом гладкий: турецький колорит («abi», «inşallah», «valla») передано живими англійськими відповідниками, а стиль «blunt» для англійського відправника витримано чітко, без утрати фактів. Найсерйозніша помилка — у рядку 3 «before I moved out» замість «before I moved in», що спотворює ключовий аргумент орендаря. Решта — дрібні шорсткості формулювань."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5729,
+  "output_tokens": 1631,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

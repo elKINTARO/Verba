@@ -1,0 +1,274 @@
+{
+ "key": "20261009-en-ro-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bună seara, vecine! Am înțeles că zgomotul de aseară v-a deranjat, însă țin să vă spun că a fost o aniversare, o seară care se întâmplă doar o dată pe an. Totodată, nici dumneavoastră nu sunteți tocmai discret: de multe ori se aud, până târziu, muzica și pașii de deasupra capului meu.",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Good evening, neighbor! I understand that the noise last night disturbed you, but I would like to explain that it was a birthday, an evening that only comes once a year. At the same time, if I may gently mention it, you aren't always the quietest yourselves: quite often I can hear music and footsteps above my head until late. Thank you for understanding.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1157,
+    "output_tokens": 109,
+    "elapsed_ms": 2050.97950000345,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Evening, mate. Ta for explaining, and fair play, a birthday's a birthday, I'm not tryin' to spoil anyone's fun, me. And you're right about the footsteps, I'll be honest, I'd no idea it carried that much, so I'll mind it from now on. All I'd ask is that after 10 at night we keep it down a bit, both of us, like. Would that work for ya?",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Seara bună, vecine. Mulțumesc pentru explicație. O aniversare e o aniversare, nu vreau să stric distracția nimănui. Ai dreptate cu pașii. Nu știam că se aude atât de tare, așa că voi avea grijă de acum încolo. După ora 10 seara facem liniște, amândoi. Ne înțelegem?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1303,
+    "output_tokens": 127,
+    "elapsed_ms": 2232.6754169989727,
+    "bot_input_tokens": 408,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "b",
+    "original": "Da, ne înțelegem perfect, vă mulțumesc pentru amabilitate și pentru deschiderea de a discuta civilizat. Voi avea și eu grijă ca, după ora 10, petrecerile, dacă vor mai fi, să nu se prelungească în zgomot. Să avem o seară liniștită!",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Yes, that works perfectly for me, and thank you so much for being so kind and for being open to talking this through so civilly. I'll make sure that after 10, if there are any more parties, they won't carry on noisily. Have a peaceful evening!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1586,
+    "output_tokens": 79,
+    "elapsed_ms": 1365.7397089991719,
+    "bot_input_tokens": 574,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "a",
+    "original": "Lovely, that's grand, thanks very much. Sound as a pound! And if ever it does get a bit loud, just knock on the door or drop me a message, no bother at all, I'd rather that than us stewin' over it. Have a good night, neighbour!",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Bine, perfect, mulțumesc. Totul e în regulă. Dacă se face prea zgomot, bate la ușă sau scrie-mi. Prefer asta decât să ne supărăm în tăcere. Noapte bună, vecine!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1651,
+    "output_tokens": 86,
+    "elapsed_ms": 1639.0983750025043,
+    "bot_input_tokens": 618,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "b",
+    "original": "Vă mulțumesc, vecine, e o propunere foarte înțeleaptă; voi proceda întocmai, iar dumneavoastră să faceți la fel. Noapte bună și o săptămână plăcută!",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Thank you, neighbor, that's a very sensible suggestion. I'll do exactly that, and I'd ask that you do the same. Good night, and I hope you have a pleasant week!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1845,
+    "output_tokens": 62,
+    "elapsed_ms": 1393.6708749970421,
+    "bot_input_tokens": 773,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "a",
+    "original": "Aye, will do, cheers! You have a grand week yourself, and sleep well tonight.",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Bine, facem așa, mulțumesc! Și tu să ai o săptămână bună, și să dormi bine în seara asta.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1865,
+    "output_tokens": 46,
+    "elapsed_ms": 1156.4402500007418,
+    "bot_input_tokens": 764,
+    "bot_output_tokens": 36
+   },
+   {
+    "side": "b",
+    "original": "Mulțumesc din inimă, vecine! Vă doresc și dumneavoastră o noapte liniștită și un somn odihnitor.",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Thank you so much, neighbour! I hope you have a quiet night and a restful sleep too.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1757,
+    "output_tokens": 33,
+    "elapsed_ms": 1048.1374170049094,
+    "bot_input_tokens": 895,
+    "bot_output_tokens": 54
+   },
+   {
+    "side": "a",
+    "original": "Cheers, neighbour, you too! Night night, and mind how ya go.",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Mulțumesc, vecine, și dumneavoastră! Noapte bună și aveți grijă pe drum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1588,
+    "output_tokens": 41,
+    "elapsed_ms": 1137.4373750004452,
+    "bot_input_tokens": 829,
+    "bot_output_tokens": 31
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Thank you for understanding.",
+       "explanation": "У перекладі з'явилося ціле речення, якого в оригіналі немає. Стиль «gentle» не дозволяє додавати власних речень.",
+       "better": "(речення слід прибрати)"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "if I may gently mention it,",
+       "explanation": "Ця вставка також додана перекладачем. Пом'якшення допустиме, проте фраза задовга і помітно розтягує текст.",
+       "better": "At the same time, you aren't always the quietest yourself:"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Seara bună, vecine.",
+       "explanation": "Румуни зазвичай кажуть «Bună seara», а зворотний порядок слів звучить незвично.",
+       "better": "Bună seara, vecine."
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "vecine",
+       "explanation": "Стать співрозмовника невідома, а переклад звертається до нього в чоловічому роді. Нейтральний варіант уник би такого припущення.",
+       "better": "Bună seara."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Dacă se face prea zgomot",
+       "explanation": "Граматично неправильно: румунською кажуть «prea mult zgomot» або «prea gălăgie».",
+       "better": "Dacă se face prea mult zgomot"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "și dumneavoastră!",
+       "explanation": "Досі переклад звертався на «ти», а тут раптом перейшов на ввічливе «ви». Через таку непослідовність тон стає дивним.",
+       "better": "și ție!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "aveți grijă pe drum",
+       "explanation": "«Mind how you go» — це просто побажання берегти себе. «Pe drum» натякає на поїздку, хоча сусіди нікуди не їдуть.",
+       "better": "ai grijă de tine"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і домовленість, а стиль «gentle» витримано добре. Проте в першому повідомленні додано зайві фрази, у румунських перекладах трапляються граматичні огріхи, а звертання непослідовно перескакує між «ти» та «ви». Регіональний колорит англійської сторони майже повністю втрачено, хоча для стилю «blunt» це прийнятно."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4705,
+  "output_tokens": 1889,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

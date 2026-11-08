@@ -1,0 +1,274 @@
+{
+ "key": "20261008-uk-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Хотів би записатися до лікаря на цьому тижні, бо мене болить щось уже не вперше, то приходить, то минає. Чи є якісь вільні віконця?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Goedemiddag! Ik zou graag deze week een afspraak met de arts willen maken, aangezien ik al niet voor het eerst pijn heb; de klachten komen en gaan. Zijn er nog vrije tijdstippen beschikbaar?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 788,
+    "output_tokens": 89,
+    "elapsed_ms": 1663.928042002226,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Goedemiddag! Ja hoor, ik kijk even in de agenda, want deze week is het eigenlijk best druk, al heb ik volgens mij nog wel een paar gaatjes, maar dan moet ik eerst even weten waar die pijn zit en sinds wanneer u er last van heeft, want dan kan ik beter inschatten of het een gewone afspraak wordt of dat de dokter wat meer tijd nodig heeft, en als u zegt dat het komt en gaat, hoe lang gaat dat dan al zo?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Добрий день! Звичайно, зараз гляну в розклад, бо цього тижня насправді досить напружено, хоча, здається, кілька вільних віконець ще є. Але спершу мені потрібно дізнатися, де саме у вас болить і відколи це вас турбує, бо тоді я зможу краще оцінити, чи це буде звичайний прийом, чи лікареві знадобиться трохи більше часу. А якщо ви кажете, що біль то з'являється, то минає, не підкажете, як довго це вже так триває?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1134,
+    "output_tokens": 184,
+    "elapsed_ms": 2318.6032499979774,
+    "bot_input_tokens": 388,
+    "bot_output_tokens": 185
+   },
+   {
+    "side": "a",
+    "original": "Та болить мені в боці, ген з правого, під ребрами, знаєте. Вже зо два місяці то вщухне, то знов вхопить, особливо як пожирного поїм. Дуже бавитися з цим не хочеться, тому й хотів би якнайскоріше до лікаря.",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "De pijn zit in mijn zij, aan de rechterkant, onder de ribben. Het is nu ongeveer twee maanden zo: de pijn trekt weg en komt dan weer terug, vooral nadat ik vet gegeten heb. Ik wil hier niet te lang mee wachten, daarom zou ik zo snel mogelijk een afspraak bij de arts willen maken.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1134,
+    "output_tokens": 134,
+    "elapsed_ms": 1886.5374169981806,
+    "bot_input_tokens": 595,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Oké, dat is goed om te weten, want rechts onder de ribben na vet eten, dat is iets waar de dokter zeker even naar wil kijken, en twee maanden is inderdaad al een tijdje, dus ik ga niet zeggen dat u tot volgende week moet wachten, al moet ik even kijken want donderdagochtend had ik nog iets vrij, tenminste als niemand dat intussen heeft afgebeld of ingenomen, maar past donderdag om 9.40 uur u eigenlijk, of werkt u dan?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Гаразд, дякую, що розповіли, це добре знати. Біль праворуч під ребрами після жирної їжі — це те, на що лікар неодмінно захоче поглянути, а два місяці — справді вже чималий термін, тож я б не радила вам чекати до наступного тижня. Дозвольте мені ще раз зазирнути до розкладу: у четвер зранку в мене було вільне віконце, якщо його тим часом ніхто не скасував і не зайняв. Скажіть, будь ласка, чи вам підходить четвер о 9:40, чи, можливо, в цей час ви на роботі?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1431,
+    "output_tokens": 211,
+    "elapsed_ms": 2784.2350829996576,
+    "bot_input_tokens": 707,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "a",
+    "original": "Та четвер о 9:40 мені пасує, на роботі якось домовлюся, здоров'я дорожче. Записуйте, будь ласка! Мені ще щось треба підготувати, може, натще прийти, чи з собою якісь папери взяти?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Donderdag om 9.40 uur komt mij goed uit. Ik zal op mijn werk een regeling treffen, want mijn gezondheid gaat voor. Wilt u de afspraak alstublieft inplannen? Moet ik mij nog op iets voorbereiden, bijvoorbeeld nuchter komen, of moet ik bepaalde documenten meenemen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1409,
+    "output_tokens": 131,
+    "elapsed_ms": 1930.856833998405,
+    "bot_input_tokens": 907,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Prima, dan zet ik u donderdag om 9.40 uur in de agenda, en goed dat u dat met uw werk regelt, want dat is inderdaad het belangrijkste. Nuchter hoeft u in principe niet te komen, tenzij de dokter straks bloed wil prikken, maar dat bepaalt hij pas ter plekke, dus ontbijt gewoon rustig, en neem uw identiteitsbewijs en uw zorgpasje mee, en als u medicijnen gebruikt een lijstje daarvan, en misschien is het handig om even op te schrijven wanneer de pijn precies optreedt, bijvoorbeeld na welke maaltijden, want dat helpt hem enorm. Heeft u trouwens ook last van misselijkheid of koorts, of is het echt alleen die pijn?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді я запишу вас на четвер о 9:40, і добре, що ви домовитеся з роботою, адже це справді найважливіше. Натще приходити, в принципі, не потрібно, хіба що лікар захоче взяти кров, але це він вирішить уже на місці, тож спокійно поснідайте. Будь ласка, візьміть із собою посвідчення особи та картку медичного страхування, а якщо ви приймаєте якісь ліки, то й список цих ліків. Може, вам було б зручно коротко записати, коли саме з'являється біль, наприклад після яких страв, бо це дуже допоможе лікареві. До речі, чи не турбують вас ще нудота або підвищена температура, чи це справді лише біль?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1798,
+    "output_tokens": 258,
+    "elapsed_ms": 3447.337707999395,
+    "bot_input_tokens": 1026,
+    "bot_output_tokens": 284
+   },
+   {
+    "side": "a",
+    "original": "Дякую красненько! Температури не було, а от нудить мене іноді, як той біль вхопить, особливо після жирного чи смаженого. Гірчить ще трохи вранці в роті. Усе запишу, як ви кажете, і в четвер о 9:40 буду як штик. А як раптом дуже схопить до четверга, то що мені робити, до вас дзвонити чи одразу на швидку?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hartelijk dank. Koorts heb ik niet gehad, maar ik ben soms misselijk wanneer de pijn opkomt, vooral na vet of gefrituurd eten. 's Ochtends heb ik bovendien enigszins een bittere smaak in mijn mond. Ik schrijf alles op, zoals u aangeeft, en ik zal donderdag om 9.40 uur stipt aanwezig zijn. Wat moet ik doen als de pijn voor donderdag plotseling heftig wordt: contact met u opnemen of direct de ambulance bellen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1768,
+    "output_tokens": 200,
+    "elapsed_ms": 2427.8828329988755,
+    "bot_input_tokens": 1254,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "Goed dat u dat vraagt, want als de pijn echt plotseling heel heftig wordt, of u krijgt koorts, of uw ogen of huid worden geelachtig, of u moet overgeven en het gaat niet meer weg, dan hoeft u niet eerst ons te bellen maar belt u direct 112, want dat kan namelijk een galblaasprobleem zijn dat niet kan wachten, al zeg ik er meteen bij dat ik geen arts ben en dat dit alleen de algemene regel is. Is de pijn wel vervelend maar draaglijk, dan kunt u ons gewoon bellen, en 's avonds of in het weekend de huisartsenpost, en dan zie ik u donderdag om 9.40 uur, tenzij het eerder moet, want dan schuiven we natuurlijk.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Добре, що ви про це питаєте. Якщо біль раптом стане дуже сильним, або підніметься температура, або очі чи шкіра зжовтіють, або з'явиться блювання, яке не вщухає, то, будь ласка, не телефонуйте спершу нам, а одразу набирайте 112, бо це може бути проблема з жовчним міхуром, яка не терпить зволікання. Одразу скажу, що я не лікар, і це лише загальне правило. Якщо ж біль неприємний, але його можна терпіти, то, будь ласка, просто зателефонуйте нам, а ввечері чи на вихідних — на чергову лікарську службу. А тоді я чекатиму на вас у четвер о 9:40, хіба що потрібно буде раніше, і тоді ми, звісно, перенесемо запис.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1971,
+    "output_tokens": 286,
+    "elapsed_ms": 3338.6590000009164,
+    "bot_input_tokens": 1510,
+    "bot_output_tokens": 284
+   },
+   {
+    "side": "a",
+    "original": "Дуже вам дякую, усе зрозумів! Тоді до четверга, буду вчасно. Якщо що, одразу дзвонитиму, а як дуже припече — то на 112. Бувайте здорові!",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hartelijk dank, ik heb het goed begrepen. Dan tot donderdag; ik zal op tijd aanwezig zijn. Mocht er iets zijn, dan bel ik direct, en bij hevige pijn bel ik 112. Een prettige dag verder.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1843,
+    "output_tokens": 96,
+    "elapsed_ms": 1851.016749998962,
+    "bot_input_tokens": 1678,
+    "bot_output_tokens": 79
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aangezien ik al niet voor het eerst pijn heb",
+       "explanation": "Це дослівна калька з української; нідерландець так не скаже, звучить незграбно.",
+       "better": "aangezien ik terugkerende pijnklachten heb"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "я б не радила",
+       "explanation": "Стать реєстратора невідома, а переклад робить її жінкою. Краще обрати форму без роду.",
+       "better": "я не хотіла б змушувати вас чекати → краще: не варто чекати"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "тож я б не радила вам чекати до наступного тижня",
+       "explanation": "В оригіналі реєстратор каже, що не змушуватиме пацієнта чекати до наступного тижня, а не дає пораду. Зміст трохи зсунуто.",
+       "better": "тож я не буду просити вас чекати до наступного тижня"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "enigszins een bittere smaak",
+       "explanation": "Порядок слів незграбний; природніше сказати «легкий гіркий присмак».",
+       "better": "een licht bittere smaak"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: медичні деталі, час і дати збережено, діловий стиль для пацієнта і м'який для реєстратора витримано. Є кілька незграбних кальок у нідерландському тексті та невиправдане приписування жіночого роду реєстраторові в рядку 4."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6738,
+  "output_tokens": 1568,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

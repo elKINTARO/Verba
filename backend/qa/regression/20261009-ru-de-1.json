@@ -1,0 +1,252 @@
+{
+ "key": "20261009-ru-de-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "ru",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! Мне куртку привезли не того размеру, я заказывала 46-й, а в пакете 50-й, ну куда мне такая, я в ней как в палатке утону. Чё делать-то будем? Мне бы либо деньги назад, либо обменять на мой размер.",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Guten Tag! Mir wurde eine Jacke in der falschen Größe geliefert: Ich hatte Größe 46 bestellt, im Paket befand sich jedoch Größe 50. Diese Jacke ist mir deutlich zu groß, ich würde darin regelrecht verschwinden. Wie sollen wir nun weiter vorgehen? Ich möchte entweder den Kaufpreis erstattet bekommen oder die Jacke gegen die von mir bestellte Größe umtauschen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 940,
+    "output_tokens": 177,
+    "elapsed_ms": 2151.3526250055293,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Guten Tag und danke für Ihre Nachricht! Das tut mir leid, dass da die falsche Gräße im Paket war. Am liebsten würde ich Ihnen die Jacke in Größe 46 zuschikcen, also einen Umtausch machen. Soll ich das fürn Sie veranlassen? Das Rücksendeetikett für die 50er bekommen Sie natürlich von uns.",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Добрый день, и спасибо за Ваше сообщение! Мне очень жаль, что в посылке оказался не тот размер. Я бы с радостью отправил Вам куртку 46-го размера, то есть оформил обмен. Не могли бы Вы подтвердить, чтобы я оформил его для Вас? Этикетку для обратной отправки куртки 50-го размера Вы, разумеется, получите от нас.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1243,
+    "output_tokens": 145,
+    "elapsed_ms": 2147.91683400108,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "a",
+    "original": "Ой, ну давайте обменяем, чё уж. Только скажите, 46-й точно в наличии есть? А то опять пришлют абы что, а я потом с этой курткой майся. И сколько ждать-то, дня три хоть?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Gut, dann lassen Sie uns die Jacke umtauschen. Können Sie mir bitte bestätigen, dass Größe 46 tatsächlich vorrätig ist? Ich möchte vermeiden, dass mir erneut ein falsches Modell geschickt wird und ich mich anschließend wieder um eine Rücksendung kümmern muss. Außerdem würde mich interessieren, wie lange die Lieferung dauert, ob etwa drei Tage realistisch sind.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1224,
+    "output_tokens": 171,
+    "elapsed_ms": 2495.5122500032303,
+    "bot_input_tokens": 592,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "Das verstehe ich gut! Ich schau grad im System nach, einen Moment bitte. Größe 46 ist laut Bestand verfügbar, ich reserveire sie gleich für Sie, damit sie nicht wegvergriffen wird. Die Lieferung dauert normalerweise 2-3 Werktage, drei Tage sind also realistisch. Ich schicke Ihnen das Rücksendeetiekett per Mail, ok?",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Я вас прекрасно понимаю! Сейчас посмотрю в системе, одну минуточку, пожалуйста. По складским остаткам 46-й размер в наличии, я сразу зарезервирую его для вас, чтобы его не раскупили. Доставка обычно занимает 2–3 рабочих дня, так что три дня вполне реальный срок. Могу я отправить вам возвратную этикетку по электронной почте?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1478,
+    "output_tokens": 148,
+    "elapsed_ms": 2127.3408330016537,
+    "bot_input_tokens": 864,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "a",
+    "original": "Ага, давайте на почту, пришлите. Только скажите, мне сперва эту куртку отправлять, или вы новую сразу высылаете? А то я пока свою пятидесятую не отдам, а вдруг вы потом скажете, что не получили, и останусь я ни с чем.",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Ja, bitte senden Sie mir das Etikett per E-Mail. Könnten Sie mir bitte noch mitteilen, ob ich zuerst diese Jacke zurückschicken soll oder ob Sie die neue Jacke sofort versenden? Ich möchte meine Jacke in Größe 50 erst abgeben, wenn dies geklärt ist, da ich vermeiden möchte, dass Sie später angeben, die Rücksendung nicht erhalten zu haben, und ich dann ohne Ersatz dastehe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1468,
+    "output_tokens": 188,
+    "elapsed_ms": 2256.340416999592,
+    "bot_input_tokens": 822,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "Das ist verständlich! Wir verschicken die 46er sofort, Sie müssen nicht auf unseren Rücksendeeingang warten. Die 50er schicken Sie dann einfach in Ruhe mit dem Etikett zurück, innerhlab von 14 Tagen bitte. Die Sendungsnummer bekommen Sie per Mail, damit haben Sie auch einen Nachweis.",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Вас вполне можно понять! Мы отправим куртку 46-го размера сразу же, дожидаться, пока мы получим ваш возврат, не нужно. Пятидесятый размер вы потом спокойно отправите обратно с этикеткой, пожалуйста, в течение 14 дней. Номер отправления придёт вам на почту, так что у вас будет и подтверждение.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1707,
+    "output_tokens": 132,
+    "elapsed_ms": 2085.6794999999693,
+    "bot_input_tokens": 1207,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "a",
+    "original": "Ну вот и ладно, это меня устраивает. Тогда высылайте, почту проверю. Только упакуйте нормально, а то прошлый раз пакет весь драный приехал. Спасибо вам, выручили!",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Das ist in Ordnung, damit bin ich einverstanden. Bitte versenden Sie die Jacke dann; ich werde meine E-Mails prüfen. Ich bitte Sie lediglich, sie sorgfältig zu verpacken, da das Paket beim letzten Mal stark beschädigt bei mir angekommen ist. Vielen Dank für Ihre Hilfe!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1590,
+    "output_tokens": 137,
+    "elapsed_ms": 2630.6373750048806,
+    "bot_input_tokens": 1053,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "b",
+    "original": "Sehr gerne, das gebe ich so an unser Lagre weiter! Ich vermekre einen Hinweis zur sorgfältigen Verpackung, dann kommt die Jacke hoffentlich heil bei Ihnen an. Ihnen auch vielen Dank für die Geduld und noch einen schönen Tag!",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "С удовольствием, я обязательно передам это на наш склад! Я добавлю пометку о бережной упаковке, чтобы куртка, надеюсь, приехала к вам целой. Вам тоже большое спасибо за терпение, и хорошего вам дня!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1663,
+    "output_tokens": 91,
+    "elapsed_ms": 1853.0350419969182,
+    "bot_input_tokens": 1486,
+    "bot_output_tokens": 119
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Не могли бы Вы подтвердить, чтобы я оформил его для Вас?",
+       "explanation": "Конструкція «подтвердить, чтобы я оформил» граматично незграбна, носій російської так не скаже. Звучить як калька.",
+       "better": "Хотите, я оформлю его для Вас?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Я бы с радостью отправил Вам куртку 46-го размера",
+       "explanation": "«Am liebsten» означає «найкраще / я б волів», тобто обмін як бажаний варіант. «С радостью» передає лише готовність, а не перевагу.",
+       "better": "Лучше всего я бы отправил Вам куртку 46-го размера"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "dass mir erneut ein falsches Modell geschickt wird",
+       "explanation": "«Абы что» означає «будь-що, не те». Переклад звужує це до «не тієї моделі», хоча проблема була в розмірі.",
+       "better": "dass mir erneut etwas Falsches geschickt wird"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "чтобы куртка, надеюсь, приехала к вам целой",
+       "explanation": "Поєднання «чтобы» з «надеюсь» звучить трохи незграбно. Природніше сказати «тогда куртка, надеюсь, доедет целой».",
+       "better": "тогда куртка, надеюсь, доедет до вас целой"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, розміри й терміни передано правильно, діловий стиль у німецьких повідомленнях клієнтки витримано добре. Регіональні слівця перекладено нейтрально, як і вимагає діловий стиль, а м'який стиль агента в російських повідомленнях загалом збережено. Слабкі місця — незграбне прохання про підтвердження в рядку 2 та кілька дрібних змістових звужень."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5611,
+  "output_tokens": 1834,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

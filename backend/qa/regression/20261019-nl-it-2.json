@@ -1,0 +1,275 @@
+{
+ "key": "20261019-nl-it-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao! 👋 Ho visto il tuo messaggio sul rumore di ieri sera 😅 Scusa se è stato un po' alto, ma era il mio compleanno! 🎂🎉 Capita una volta all'anno, dai! 🥳 E poi, diciamocelo, anche voi fate un bel po' di rumore certe sere! 🔊😉",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hoi! 👋 Ik zag je bericht over het lawaai van gisteravond 😅 Het spijt me als het wat te luid was, maar ik was jarig! 🎂🎉 Dat gebeurt maar één keer per jaar, hè! 🥳 En eerlijk gezegd, jullie maken op sommige avonden ook best veel lawaai, als ik het zo mag zeggen! 🔊😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1186,
+    "output_tokens": 146,
+    "elapsed_ms": 2157.0344580104575,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Oh gefeliciteerd nog, dat wist ik niet eens, anders had ik er misschien wel anders over geschreven, al blijft het wel zo dat het tot na twee uur duurde en ik om zeven uur op moet, maar goed, dat is dus niet bedoeld als aanval hoor! En je hebt waarschijnlijk wel een punt over ons, want de kinderen stuiteren soms nog wat rond en mijn man zet de tv weleens te hard, dus als je me vertelt wanneer het jou stoort, dan kijk ik of we daar iets aan kunnen doen.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Auguri per il compleanno. Non lo sapevo. Questo non cambia i fatti: è andata avanti fino a dopo le due e io mi alzo alle sette. Non è un attacco. Su di noi hai probabilmente ragione: i bambini a volte saltano in giro e mio marito alza troppo il volume della tv. Dimmi quando ti dà fastidio. Vedo cosa si può fare.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1379,
+    "output_tokens": 142,
+    "elapsed_ms": 2050.276791997021,
+    "bot_input_tokens": 467,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "Grazie per gli auguri! 🎂😊 Hai ragione, le due sono tardi, lo ammetto! 🙈 Non succede spesso, giuro! 🤞 Apprezzo che tu sia gentile, davvero! 🙏 Magari la prossima volta ti avviso prima e finisco entro mezzanotte! 🕛🎶 Per voi: la tv la sera tardi si sente un po' e i bimbi nel weekend mattina presto! 📺👶 Ma niente di grave, dai! 😄✌️",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Dank je wel voor de felicitaties! 🎂😊 Je hebt gelijk, twee uur is laat, dat geef ik toe! 🙈 Het gebeurt echt niet vaak, hoor! 🤞 Ik waardeer het echt dat je zo vriendelijk reageert! 🙏 Misschien kan ik je de volgende keer van tevoren waarschuwen en zorg ik dat het uiterlijk om middernacht afgelopen is! 🕛🎶 Wat jullie betreft: de tv hoor je 's avonds laat een beetje, en de kinderen in het weekend vroeg in de ochtend! 📺👶 Maar niets ernstigs, hoor! 😄✌️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1804,
+    "output_tokens": 249,
+    "elapsed_ms": 2778.884958999697,
+    "bot_input_tokens": 608,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "a",
+    "original": "Dat is lief van je, een waarschuwing vooraf zou echt al schelen, al denk ik eerlijk gezegd dat middernacht voor mij nog steeds aan de late kant is, zeker op een doordeweekse dag, want dan lig ik daarna nog wakker van de bas die door de muur trilt, en dat is niet jouw schuld natuurlijk, het zijn gewoon dunne muren! Zou 22:00 doordeweeks en misschien 23:30 in het weekend haalbaar zijn, en dan zorg ik dat de tv en de kinderen bij ons ook gedempt worden, zeker 's ochtends vroeg?",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "L'avviso in anticipo aiuta. Mezzanotte per me resta troppo tardi, soprattutto in settimana: dopo resto sveglia per il basso che fa vibrare il muro. Non è colpa tua, i muri sono sottili. Doveri finire alle 22:00 in settimana e alle 23:30 nel weekend. Io faccio abbassare tv e bambini da noi, soprattutto la mattina presto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1943,
+    "output_tokens": 149,
+    "elapsed_ms": 2057.083166000666,
+    "bot_input_tokens": 922,
+    "bot_output_tokens": 226
+   },
+   {
+    "side": "b",
+    "original": "Ok, capisco! 😊 Per il weekend le 23:30 va benissimo! 🎉👍 In settimana le 22:00 è un po' presto per una festa, però, dai! 😅 Facciamo che se è una vera occasione speciale ti avviso prima e finisco alle 23:00? 🕚🙏 Per il basso hai ragione, lo metto più basso o uso le cuffie! 🎧🔊 Grazie anche per voi, tv e bimbi! 📺👶💪 Siamo a posto così? 🤝😄",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Oké, ik begrijp het! 😊 Voor het weekend is 23:30 prima! 🎉👍 Doordeweeks is 22:00 voor een feestje wel wat vroeg, vind ik, als je het niet erg vindt! 😅 Zullen we afspreken dat ik je bij een echt bijzondere gelegenheid vooraf een seintje geef en om 23:00 stop? 🕚🙏 Wat de bas betreft heb je gelijk, ik zet hem zachter of gebruik een koptelefoon! 🎧🔊 Alvast bedankt ook voor jullie kant, tv en kinderen! 📺👶💪 Zijn we het zo eens? 🤝😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2481,
+    "output_tokens": 245,
+    "elapsed_ms": 3019.519041001331,
+    "bot_input_tokens": 943,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "a",
+    "original": "Ja, dat klinkt eigenlijk heel redelijk, een seintje vooraf en dan om 23:00 stoppen bij een echt bijzondere gelegenheid, want ik ben ook niet van plan je elk feestje te verbieden, alleen is het voor mij belangrijk dat het op gewone doordeweekse avonden na 22:00 echt rustig is, ook met de muziek op de koptelefoon, en dat het weekend dan 23:30 blijft, want anders weet ik straks niet meer wat de afspraak was! Als we dat zo houden, zijn we het helemaal eens, en dan zorg ik aan onze kant voor een zachtere tv en wat minder gestuiter 's ochtends vroeg.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Va bene. Un avviso in anticipo e stop alle 23:00 solo per un'occasione davvero speciale. Non voglio vietarti ogni festa. Ma nelle normali sere in settimana, dopo le 22:00, deve esserci silenzio vero, anche con la musica in cuffia. Nel weekend il limite resta le 23:30. Così nessuna delle due dimentica l'accordo. Se rispettiamo questo, siamo d'accordo su tutto. Da parte nostra abbasso la tv e riduco i salti la mattina presto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2554,
+    "output_tokens": 193,
+    "elapsed_ms": 2535.1087909948546,
+    "bot_input_tokens": 1393,
+    "bot_output_tokens": 252
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, siamo d'accordo! 🤝🎉 Settimana: silenzio dopo le 22:00, weekend fino alle 23:30, e per le occasioni speciali ti avviso prima e finisco alle 23:00! 🕚👍 Grazie per aver preso bene la cosa e scusa ancora per ieri sera! 🙏😊 Se ti do fastidio qualche volta, scrivimi pure! 💬✨ Buona giornata, vicina! ☀️😄",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Prima, dan zijn we het eens! 🤝🎉 Doordeweeks: rust na 22:00, in het weekend tot 23:30, en bij bijzondere gelegenheden geef ik je vooraf een seintje en stop ik om 23:00! 🕚👍 Hartelijk dank dat je het zo goed hebt opgevat, en nogmaals sorry voor gisteravond! 🙏😊 Als ik je ooit tot last ben, laat het me dan gerust weten, graag! 💬✨ Fijne dag, buurvrouw! ☀️😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2885,
+    "output_tokens": 200,
+    "elapsed_ms": 2315.149834001204,
+    "bot_input_tokens": 1324,
+    "bot_output_tokens": 176
+   },
+   {
+    "side": "a",
+    "original": "Heel fijn, dank je wel, en maak je maar geen zorgen over gisteravond, het is al vergeten, en ik had eerlijk gezegd ook best eerder even kunnen aankloppen in plaats van te appen, maar goed, nu weten we het in elk geval allebei! Laat het mij ook gewoon weten als de kinderen of de tv te veel worden, dan passen we het aan, en nog een fijne dag, buurvrouw!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Bene, grazie. Ieri sera non conta più, è dimenticato. Avrei potuto bussare prima invece di scriverti. Ora comunque lo sappiamo tutte e due. Se bambini o tv sono troppo forti, dimmelo. Li abbassiamo. Buona giornata, vicina.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2605,
+    "output_tokens": 109,
+    "elapsed_ms": 2144.09820799483,
+    "bot_input_tokens": 1845,
+    "bot_output_tokens": 160
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Non lo sapevo. Questo non cambia i fatti:",
+       "explanation": "Nell'originale lei dice che, se l'avesse saputo, forse avrebbe scritto diversamente. La traduzione omette questa frase e la sostituisce con «questo non cambia i fatti», che suona più duro e dice quasi il contrario.",
+       "better": "Non lo sapevo, altrimenti forse avrei scritto diversamente. Resta il fatto che"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "mio marito alza troppo il volume della tv",
+       "explanation": "Si è perso «weleens» («a volte»): così sembra che il marito lo faccia sempre.",
+       "better": "mio marito a volte alza troppo il volume della tv"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Doveri finire alle 22:00",
+       "explanation": "«Doveri» non è una parola italiana; mancano delle lettere e la frase risulta sgrammaticata.",
+       "better": "Dovresti finire alle 22:00"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Io faccio abbassare tv e bambini da noi",
+       "explanation": "«Abbassare i bambini» suona strano in italiano: si può abbassare la tv, ma i bambini si fanno stare più tranquilli.",
+       "better": "Da noi abbasso la tv e faccio stare più tranquilli i bambini"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Così nessuna delle due dimentica l'accordo.",
+       "explanation": "Nell'originale lei dice che è lei stessa a non volersi confondere sull'accordo. La traduzione lo estende a tutte e due, ma il senso generale resta.",
+       "better": "Altrimenti poi non so più qual era l'accordo."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "laat het me dan gerust weten, graag!",
+       "explanation": "Il «graag» aggiunto in fondo alla frase suona goffo in olandese, perché «gerust» rende già la gentilezza.",
+       "better": "laat het me dan gerust weten!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Se bambini o tv sono troppo forti, dimmelo. Li abbassiamo.",
+       "explanation": "«Bambini troppo forti» e «li abbassiamo» riferito ai bambini suonano strani; l'originale dice più in generale «allora sistemiamo».",
+       "better": "Se i bambini o la tv fanno troppo rumore, dimmelo. Sistemiamo."
+      }
+     ]
+    }
+   ],
+   "summary": "Le traduzioni nello stile «gentle» dall'italiano all'olandese sono fluide e naturali e mantengono emoji e tono. In quelle nello stile «blunt» verso l'italiano lo stile asciutto è reso bene, ma ci sono errori: nella riga 2 il senso è distorto in modo più duro e nella riga 4 compare la parola inesistente «Doveri». Ci sono anche alcune formulazioni goffe sui «bambini da abbassare»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6531,
+  "output_tokens": 2462,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

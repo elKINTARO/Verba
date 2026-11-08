@@ -1,0 +1,245 @@
+{
+ "key": "20261009-en-ru-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ну чё, подруга, на выходных чего учудим? Я вот гляжу, ты опять в своей берлоге закуклишься, как медведица зимой, а? 😄",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "So, girlfriend, what kind of trouble are we getting into this weekend? I see you're going to holE yourself up in your den again, like a bear hibernating for the winter, huh? 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 848,
+    "output_tokens": 63,
+    "elapsed_ms": 1283.5708749989863,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "a",
+    "original": "Ha, nae chance o' that, pal! Hibernatin' in this weather? Away wi' ye. I'm thinkin' we hop in the motor and head doon the coast this weekend, get some sea air in oor lungs. Whit d'ye say, eh? 🌊\n\n(Also, I'm a bloke, mind, no' yer girlfriend! 😄)",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Нет, этого не будет. Сидеть в берлоге в такую погоду я не намерен. Я предлагаю в эти выходные сесть в машину и поехать на побережье, подышать морским воздухом. Что вы на это скажете? 🌊\n\n(Кроме того, прошу заметить: я мужчина, а не ваша подруга. 😄)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1223,
+    "output_tokens": 120,
+    "elapsed_ms": 2190.8194170027855,
+    "bot_input_tokens": 384,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Ой, ну прости, обозналась! 😅 Шо ж ты сразу не сказал, а я тут \"подруга, подруга\"... Ну ладно, раз ты не медведица, а медведь, то хоть не в берлоге. 😄 На море я, може, и поеду, но ты мне скажи: шо там по жратве? Рыбку жареную, чебуреки горячие, шо-нибудь путнее будет? А то дюже не люблю на одном воздухе сидеть, он сытости не даёт. 🐟",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Oh, sorry, my mistake! 😅 Why didn't you just say so, and here I am going \"girlfriend, girlfriend\"... Well, fine, if you're not a she-bear but a he-bear, then at least you're not holed up in a den. 😄 I might go to the seaside, but tell me, what's the food situation there? Is there fried fish, hot chebureks, something proper? Because I really don't like sitting around on nothing but fresh air, it doesn't fill you up. 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1299,
+    "output_tokens": 163,
+    "elapsed_ms": 2384.0609999970184,
+    "bot_input_tokens": 520,
+    "bot_output_tokens": 347
+   },
+   {
+    "side": "a",
+    "original": "Ha, nae bother, pal! Och, the food's the best bit, so it is. Proper fish supper wi' chips drookit in vinegar, right on the front, an' if ye're feelin' fancy, a wee bag o' chips an' a pokey hat ice cream efter. Nae chebureks, mind, but I'll gie ye a battered haddock that'll make ye greet. Ye'll no' leave hungry, I promise ye! 🐟",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Ничего страшного, не беспокойтесь! Еда там как раз лучшее, что есть. Настоящая жареная рыба с картошкой фри, обильно политой уксусом, прямо на набережной, а если захочется чего-нибудь особенного, то небольшой пакетик картошки фри, а после него мороженое в вафельном рожке. Чебуреков там, конечно, нет, но я угощу вас рыбой в кляре, такой вкусной, что вы расчувствуетесь до слёз. Голодной вы точно не уйдёте, обещаю! 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1675,
+    "output_tokens": 197,
+    "elapsed_ms": 3031.784790997335,
+    "bot_input_tokens": 669,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "b",
+    "original": "Ой, ну ты меня прям разжалобил, а я ж баба жалостливая! 😄 Рыба в кляре, мороженое в рожке... Ладно, уговорил, едем! Только уговор: рыбу ты мне обещал, так шо без обману, а то я ж и обидеться могу. И картошки побольше, не жмись, дюже я её люблю. 🍟 Во сколько выезжаем-то?",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Oh, you've really tugged at my heartstrings, and I'm a soft-hearted woman! 😄 Battered fish, ice cream in a cone... Alright, you've talked me into it, let's go! But here's the deal: you promised me fish, so no tricks, or I might get offended. And plenty of chips, don't be stingy, I really love them. 🍟 So what time are we heading out?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1771,
+    "output_tokens": 130,
+    "elapsed_ms": 2257.072792002873,
+    "bot_input_tokens": 895,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "a",
+    "original": "Ha, ye've got a deal, nae tricks, cross ma heart! Fish an' a mountain o' chips, an' I'll no' be stingy, ye have ma word. 🍟 Let's hit the road aboot eight on Saturday mornin', beat the traffic an' get a good spot on the front. Will that suit ye, or are ye no' a morning person? 😄",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Договорились, никакого обмана, честное слово. Рыба и целая гора картошки, жадничать я не буду, даю вам слово. 🍟 Предлагаю выехать около восьми часов утра в субботу, чтобы не попасть в пробки и занять хорошее место на набережной. Вам это подходит или вы не относитесь к тем, кто рано встаёт? 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2170,
+    "output_tokens": 131,
+    "elapsed_ms": 2050.6374160031555,
+    "bot_input_tokens": 949,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "Ох, в восемь утра в субботу! 😅 Ты, видать, меня за жаворонка принял, а я ж сова, шо ты. Но ради рыбки в кляре, так и быть, встану, куда деваться. 🐟 Только ты за мной заедь, а то я просплю и буду потом в трусах бежать за машиной. 😄 Договорились, в восемь жду!",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Oh, eight in the morning on a Saturday! 😅 You must have taken me for an early bird, but I'm a night owl, I'll have you know. But for battered fish, fine, I'll get up, what choice do I have. 🐟 Just come pick me up, or I'll oversleep and end up running after the car in my underwear. 😄 Deal, I'll be waiting at eight!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2028,
+    "output_tokens": 127,
+    "elapsed_ms": 1601.696167002956,
+    "bot_input_tokens": 1171,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Haha, deal, I'll swing by at eight sharp an' chap yer door, nae runnin' efter the motor in yer breeks, I promise! 😄 I'll even bring a flask o' tea tae wake ye up. Get yersel' tae yer bed early the night, ye daft wee owl! 🦉🌊",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Договорились, я заеду за вами ровно в восемь и постучу в дверь, так что бегать за машиной в одном нижнем белье вам не придётся, обещаю! 😄 Я даже захвачу термос с чаем, чтобы вы проснулись. Сегодня ложитесь пораньше, соня вы моя! 🦉🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2227,
+    "output_tokens": 119,
+    "elapsed_ms": 1984.6646669975598,
+    "bot_input_tokens": 1201,
+    "bot_output_tokens": 112
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "holE yourself up",
+       "explanation": "У перекладі є друкарська помилка: велика літера «E» посеред слова. Вона виглядає неохайно, хоча зміст зрозумілий.",
+       "better": "hole yourself up"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "или вы не относитесь к тем, кто рано встаёт?",
+       "explanation": "Конструкція громіздка й звучить канцелярсько навіть для ділового стилю. Носій мови сказав би простіше.",
+       "better": "или вам тяжело вставать рано?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "соня вы моя!",
+       "explanation": "Обраний діловий стиль, а «соня вы моя» звучить ласкаво й інтимно: присвійне «моя» додає ніжності, якої в оригіналі немає. Крім того, «соня» означає того, хто багато спить, а не «сову», і жартівливе «daft» загубилося.",
+       "better": "Сегодня ложитесь спать пораньше, не засиживайтесь допоздна, как сова!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з російської точно передають зміст, гумор і грайливий тон, хоча регіональне забарвлення мовлення B майже згладжене. Переклади англійською → російською послідовно витримують діловий стиль, правильно передають рід і шотландські реалії. Проте в останньому повідомленні «соня вы моя» вибивається з ділового регістру й додає непрошеної ніжності, а в першому є друкарська помилка."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5581,
+  "output_tokens": 2083,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

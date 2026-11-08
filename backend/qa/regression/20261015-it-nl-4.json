@@ -1,0 +1,260 @@
+{
+ "key": "20261015-it-nl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "it",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Allez jongen, wat zijn we dit weekend van plan? 😄 Ge zijt toch niet weer de hele zondag in uw zetel aan het hangen zoals vorige week, hè? Als ge iets organiseert, moet er wel deftig eten bij zijn, anders blijf ik lekker thuis!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buongiorno, quali sono i nostri programmi per questo fine settimana? Spero che tu non intenda trascorrere nuovamente l'intera domenica sul divano, come la scorsa settimana. Se organizzi qualcosa, ti chiedo di prevedere anche un pasto adeguato; in caso contrario, preferirei rimanere a casa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1073,
+    "output_tokens": 124,
+    "elapsed_ms": 5438.790833999519,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno, caro amico! Sul divano mai più, te lo prometto: ho in serbo un piano ben più nobile. Che ne diresti di una gita al mare sabato? Una passeggiata sul lungomare, il profumo della salsedine e, soprattutto, un pranzo a base di pesce fresco in un localino affacciato sulle onde: il pasto adeguato che esigi sarà garantito, e abbondante.",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Goeiemorgen, maat! Nooit meer in de zetel, dat beloof ik je: ik heb een veel beter plan. Wat dacht je van een uitstapje naar zee op zaterdag? Wat wandelen op de zeedijk, de zilte zeelucht opsnuiven en vooral: lekker vers visje eten in een gezellig tentje met zicht op de golven. Dat deftige eten dat je eist, komt er zeker, en niet zuinig!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1299,
+    "output_tokens": 163,
+    "elapsed_ms": 2958.3998339949176,
+    "bot_input_tokens": 446,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "b",
+    "original": "Haha, nu begint ge te praten, jongen! 😄 Vers visje met zicht op de golven, daar kan ik inkomen. Maar als ge mij een droge kibbeling in een papieren zakje voorschotelt, ben ik direct weg, hè. Ik wil garnaalkroketten, een pot mosselen met frietjes en een koud pintje erbij. Als dat in het plan zit, ben ik mee, deal!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ora sì che iniziamo a ragionare. Del pesce fresco con vista sulle onde mi sembra una proposta valida. Tuttavia, se mi servirai un pezzo di pesce fritto asciutto in un sacchetto di carta, me ne andrò immediatamente. Desidero delle crocchette di gamberetti, una pentola di cozze con patatine fritte e una birra fredda. Se questo rientra nel programma, mi unisco volentieri: affare fatto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1579,
+    "output_tokens": 167,
+    "elapsed_ms": 2375.00812500366,
+    "bot_input_tokens": 611,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "a",
+    "original": "Affare fatto, dunque! Nessun sacchetto di carta ti oltraggerà: ti prometto crocchette di gamberetti dorate al punto giusto, una pentola di cozze fumanti con le patatine e una birra così gelida da appannare il boccale. Partiremo sabato mattina di buon'ora, così da goderci anche un po' di sole prima di metterci a tavola. Ti passo a prendere alle nove?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Deal dus! Geen papieren zakje meer, dat beloof ik je: garnaalkroketten die precies goed goudbruin zijn, een pot dampende mosselen met frietjes en een pintje zo ijskoud dat het glas beslaat. We vertrekken zaterdagochtend vroeg, dan kunnen we nog wat van de zon genieten voor we aan tafel gaan. Zal ik je om negen uur oppikken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1769,
+    "output_tokens": 153,
+    "elapsed_ms": 2181.555541988928,
+    "bot_input_tokens": 761,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "b",
+    "original": "Negen uur, allez, da's te doen, ge hebt mij overtuigd! 😄 Maar als die garnaalkroketten uit de diepvries komen, hoort ge ervan, hè. Ik sta klaar aan de deur, zorg dat ge niet te laat zijt en dat de tank vol zit. Tot zaterdag, maat!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Alle nove va benissimo, mi hai convinto. Tuttavia, se le crocchette di gamberetti dovessero provenire dal freezer, ne sentirai parlare. Sarò pronto davanti alla porta: ti prego di non arrivare in ritardo e di assicurarti che il serbatoio sia pieno. Ci vediamo sabato.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2036,
+    "output_tokens": 124,
+    "elapsed_ms": 1868.998999998439,
+    "bot_input_tokens": 914,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "a",
+    "original": "Puntualissimo, parola d'onore: alle nove in punto sarò sotto casa tua, con il serbatoio colmo e il buonumore in valigia. Quanto alle crocchette, vigilerò personalmente affinché provengano dal mare e non dal freezer, altrimenti avrai il diritto di rimproverarmi per l'intero viaggio di ritorno. A sabato, dunque!",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Supertijdig, erewoord: om stipt negen uur sta ik voor je deur, met een volle tank en m'n goeie luim in de koffer. En die kroketten, daar hou ik zelf een oogje op: die komen echt van de zee en niet uit de diepvries, anders mag je me de hele terugweg de huid vol zeuren. Tot zaterdag dus!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2197,
+    "output_tokens": 129,
+    "elapsed_ms": 2697.1889169944916,
+    "bot_input_tokens": 1034,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Haha, afgesproken, en ik ga u daar zeker aan houden, hè! 😄 Ik zorg voor wat goeie muziek in de auto, dan zijn we mee. Tot zaterdag, maat, en vergeet uw appetijt niet!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Siamo dunque d'accordo, e intendo certamente tenerti a quanto promesso. Provvederò a portare della buona musica in auto, così il viaggio sarà piacevole. Ci vediamo sabato, e non dimenticare di portare con te un buon appetito.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2154,
+    "output_tokens": 95,
+    "elapsed_ms": 1871.8125419982243,
+    "bot_input_tokens": 1164,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "a",
+    "original": "Eccellente idea, la musica: affiderò a te la colonna sonora, purché non si tratti di una playlist di melodie malinconiche che rovinerebbero il buonumore. L'appetito, invece, lo porterò con me in quantità più che dignitosa, te lo garantisco. A sabato, amico mio, e che il mare ci accolga a braccia aperte!",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Goed idee, die muziek! Jij regelt de soundtrack, als het maar geen playlist vol trieste nummers is, want dan is de sfeer meteen om zeep. M'n eetlust neem ik wel mee, daar zit je veilig, die is meer dan behoorlijk. Tot zaterdag, maat, en laat de zee ons maar met open armen ontvangen!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2135,
+    "output_tokens": 132,
+    "elapsed_ms": 2438.6938749958063,
+    "bot_input_tokens": 1267,
+    "bot_output_tokens": 131
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "ne sentirai parlare",
+       "explanation": "Нідерландський вислів «hoort ge ervan» (тобі від мене дістанеться) перекладено дослівно. Італійською «ne sentirai parlare» звучить як «ти про це почуєш» і втрачає відтінок погрози-жарту.",
+       "better": "dovrai renderne conto a me"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Supertijdig",
+       "explanation": "Такого слова в нідерландській немає, це вигадана конструкція. Носій сказав би просто «точно вчасно».",
+       "better": "Stipt op tijd"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "de huid vol zeuren",
+       "explanation": "Тут змішано два вирази: «de huid vol schelden» і «zeuren». Через це фраза звучить незграбно.",
+       "better": "de hele terugweg aan mijn kop zeuren"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "intendo certamente tenerti a quanto promesso",
+       "explanation": "«Tenere qualcuno a una promessa» — це калька з нідерландської, італійці так не кажуть.",
+       "better": "intendo certamente farti mantenere la promessa"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "daar zit je veilig, die is meer dan behoorlijk",
+       "explanation": "«Daar zit je veilig» у значенні «гарантую» звучить неприродно. Друга частина фрази теж трохи незграбна.",
+       "better": "daar kun je op rekenen, en niet zo'n klein beetje ook"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом дуже вдалий: діловий стиль для B і розмовний для A витримано послідовно, а в нідерландських версіях доречно використано фламандську лексику (zetel, deftig eten, pintje). Головні недоліки — вигадане слово «Supertijdig» і кілька кальок та незграбних висловів в окремих репліках. Сенс ніде не спотворено."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5623,
+  "output_tokens": 1839,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

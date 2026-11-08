@@ -1,0 +1,268 @@
+{
+ "key": "20261009-ru-nl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hoi, ik hoorde dat je gisteren klaagde over het geluid van ons feestje. Het was de verjaardg van mn zus en het was echt maar één keer, hoor. Jullie maken zelf ook regelmatig herrie tot laat in de avnd, dus ik snap niet zo goed waarom je nu zo moeilijk doet.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Привет. Я слышала, что ты вчера жаловался на шум от нашей вечеринки. Это был день рождения моей сестры, и такое было всего один раз. Вы сами регулярно шумите допоздна. Не понимаю, чего ты теперь придираешься.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1032,
+    "output_tokens": 94,
+    "elapsed_ms": 1450.9023329956108,
+    "bot_input_tokens": 391,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Здравствуй. Прежде всего, поздравляю твою сестру с днём рождения, и я вовсе не хотел портить вам праздник. Если один вечер был исключением, я это прекрасно понимаю и не держу зла.\n\nМеня тревожит другое: порой после десяти вечера шум доносится и в обычные дни, а мне рано вставать. Если же и мы вас беспокоим, скажи об этом прямо, и я постараюсь это исправить. Давай просто договоримся уважать тишину после 22:00, хорошо?",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Hoi. Allereerst gefeliciteerd met de verjaardag van je zus, en ik wilde jullie feestje echt niet verpesten. Als het die ene avond een uitzondering was, begrijp ik dat best en neem ik het je niet kwalijk.\n\nWat me meer zorgen baart, is dat er soms ook op gewone dagen na tienen 's avonds geluid te horen is, en ik moet vroeg op. Als wij jullie ook storen, zeg het dan gerust rechtstreeks, dan probeer ik dat te verhelpen. Laten we gewoon afspreken om na 22:00 uur de rust te respecteren, oké?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1140,
+    "output_tokens": 228,
+    "elapsed_ms": 3098.4361250011716,
+    "bot_input_tokens": 394,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "b",
+    "original": "Oke, bedankt voor je begrip, dat waardeer ik echt. Na tien uur rustig doen op gewone dagen is prima, dat kan ik wel afspreken. Wel eerlijk gezegd hoor ik jullie ook wel eens, vooral in het weekend met de tv of muziek. Dus laten we het gewoon beide proberen, dan hebebn we er geen last meer van.",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ладно. Я приняла твоё понимание. После десяти вечера в будни буду вести себя тихо, договорились. Но скажу прямо: вас я тоже слышу, особенно по выходным — телевизор или музыка. Обе стороны соблюдают тишину, и тогда шума не будет ни у кого.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1429,
+    "output_tokens": 109,
+    "elapsed_ms": 2034.2982500005746,
+    "bot_input_tokens": 741,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "Благодарю тебя, это очень справедливое предложение. Я рад, что мы услышали друг друга. За выходные я непременно поговорю с домашними и попрошу убавлять звук телевизора и музыки после десяти, ведь ты совершенно права.\n\nОдно маленькое уточнение: ты упомянула тишину в будни, а мне хотелось бы, чтобы после 22:00 было тихо и в выходные тоже, пусть и без крайней строгости. Если же у вас случится праздник, просто предупреди меня заранее, и я отнесусь к этому спокойно. Согласна?",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Bedankt, dat is een heel eerlijk voorstel. Ik ben blij dat we naar elkaar hebben geluisterd. In het weekend ga ik zeker met mijn huisgenoten praten en ze vragen het geluid van de tv en de muziek na tien uur zachter te zetten, want je hebt volkomen gelijk.\n\nEén klein puntje: je had het over rust op doordeweekse dagen, maar ik zou graag willen dat het na 22:00 ook in het weekend stil is, al hoeft dat niet al te strikt. Als jullie een feestje hebben, waarschuw me dan gewoon van tevoren, dan neem ik het er rustig bij. Akkoord?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1477,
+    "output_tokens": 242,
+    "elapsed_ms": 2871.334499999648,
+    "bot_input_tokens": 687,
+    "bot_output_tokens": 204
+   },
+   {
+    "side": "b",
+    "original": "Ja hoor, akkoord! Als we weer een feestje hebben stuur ik je van tevorne even een berichtje, dan weet je het alvast. En in het weekend probeer ik na tien uur ook wat zachter te doen, ook al wordt het dan misscien soms iets later. Fijn dat we dit zo konden oplossen!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Согласна. Если у нас снова будет вечеринка, напишу тебе заранее. По выходным после десяти тоже буду делать тише. Иногда может затянуться чуть дольше. Хорошо, что мы это решили.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1734,
+    "output_tokens": 79,
+    "elapsed_ms": 1950.9834589989623,
+    "bot_input_tokens": 1122,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Благодарю тебя, я очень рад, что мы пришли к согласию. Если вечер иной раз немного затянется, я отнесусь к этому с пониманием, главное, что мы предупреждаем друг друга. Если что-то будет мешать, я скажу тебе спокойно, без обид, и ты тоже говори мне без стеснения. Хорошего вечера!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Bedankt, ik ben erg blij dat we het eens zijn geworden. Als een avond af en toe een beetje uitloopt, heb ik daar begrip voor, de hoofdzaak is dat we elkaar waarschuwen. Als iets me hindert, zeg ik het je rustig, zonder wrok, en jij mag het me ook gerust zeggen zonder je te generen. Fijne avond!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1713,
+    "output_tokens": 141,
+    "elapsed_ms": 2252.5037090017577,
+    "bot_input_tokens": 970,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "b",
+    "original": "Dank je, jij ook een fijne avond! En ja, zeg het gerust als er iets is, dan lossen we het gewoon even op zonder gedoe. Tot ziens!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Спасибо, тебе тоже хорошего вечера. Если что-то не так, говори. Решим сразу, без лишних разговоров. Пока.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1809,
+    "output_tokens": 53,
+    "elapsed_ms": 1512.4280000018189,
+    "bot_input_tokens": 1380,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "a",
+    "original": "Спасибо тебе, до встречи! Всего доброго и спокойных вечеров нам обоим.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Dank je, tot ziens! Fijne avonden gewenst, voor ons allebei.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1513,
+    "output_tokens": 33,
+    "elapsed_ms": 1021.1698329949286,
+    "bot_input_tokens": 1150,
+    "bot_output_tokens": 41
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Я приняла твоё понимание.",
+       "explanation": "Дослівна калька, яка російською звучить дивно. До того ж загубилася подяка за розуміння, тож фраза звучить холодно й незрозуміло.",
+       "better": "Спасибо за понимание."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Обе стороны соблюдают тишину, и тогда шума не будет ни у кого.",
+       "explanation": "Пропозицію «давай обидва спробуємо» перекладено як канцелярську констатацію. Звучить штучно навіть для різкого стилю.",
+       "better": "Давай обе стороны соблюдать тишину, и тогда шума не будет ни у кого."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "met mijn huisgenoten",
+       "explanation": "«Домашні» — це родина. Нідерландське «huisgenoten» зазвичай означає сусідів по квартирі, тож читачка може подумати, що в A є співмешканці.",
+       "better": "met mijn gezin"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "de hoofdzaak is dat we elkaar waarschuwen",
+       "explanation": "Звучить трохи канцелярсько. Носій мови природніше сказав би «найголовніше».",
+       "better": "het belangrijkste is dat we elkaar waarschuwen"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "без лишних разговоров",
+       "explanation": "«Zonder gedoe» означає «без мороки, без сварок». «Без лишних разговоров» може прозвучати як «без обговорень», що трохи змінює зміст.",
+       "better": "без лишней возни"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Fijne avonden gewenst, voor ons allebei.",
+       "explanation": "Загубилося «Всего доброго». До того ж побудова фрази трохи незграбна.",
+       "better": "Het beste, en rustige avonden voor ons allebei."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і добре тримає стилі: різкий стиль для B та стриманий тон A. Головна вада — неприродна калька «Я приняла твоё понимание» у рядку 3. Є також кілька дрібних неточностей у виборі слів («huisgenoten», «без лишних разговоров») і пропущене побажання в останньому рядку."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5608,
+  "output_tokens": 2270,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

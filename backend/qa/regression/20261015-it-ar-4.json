@@ -1,0 +1,260 @@
+{
+ "key": "20261015-it-ar-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "هلا وغلا معاك مدير التوظيف شفت سيرتك الذاتية وعجبتني بس ابي اعرف كم سنة خبرتك بالمجال وش اخر شغلة اشتغلت فيها وبعدها نحدد موعد المقابلة",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Buongiorno, la contatta il responsabile delle assunzioni. Ho esaminato il suo curriculum e l'ho trovato interessante. Vorrei però sapere quanti anni di esperienza ha nel settore e quale sia stata la sua ultima posizione lavorativa. Successivamente fisseremo la data del colloquio.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1062,
+    "output_tokens": 117,
+    "elapsed_ms": 2243.240292009432,
+    "bot_input_tokens": 354,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno! 😊 Grazie mille per il messaggio, sono davvero contenta che il mio curriculum le sia piaciuto! 🎉\n\nHo 6 anni di esperienza nel settore 💼 e la mia ultima posizione è stata come project coordinator in un'azienda di Milano 🏢✨\n\nPrima di fissare il colloquio, posso farle due domandine? 🙏 Qual è la fascia salariale prevista per il ruolo 💶 e c'è la possibilità di lavorare da remoto? 🏠💻",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "صباح الخير! 😊 شكرًا جزيلًا على رسالتك، يسعدني حقًا أن سيرتي الذاتية نالت إعجابك! 🎉\n\nلدي ست سنوات من الخبرة في هذا المجال 💼، وكان آخر منصب شغلته منسقة مشاريع في شركة في ميلانو 🏢✨\n\nقبل تحديد موعد المقابلة، هل يمكنني أن أطرح عليك سؤالين صغيرين؟ 🙏 ما هي الفئة الراتبية المقررة لهذا المنصب 💶، وهل هناك إمكانية للعمل عن بُعد؟ 🏠💻",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1475,
+    "output_tokens": 240,
+    "elapsed_ms": 2454.0062500018394,
+    "bot_input_tokens": 446,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "b",
+    "original": "حلو ست سنوات زين\nبالنسبة للراتب والدوام عن بعد نتكلم عنها بالتفصيل بالمقابلة بس الدوام غالبا هجين يومين بالبيت وثلاث بالمكتب\nوش المجال اللي كنتي تنسقين مشاريعه بميلانو وهل تقدرين تداومين عندنا بالمكتب\nوايش الوقت اللي يناسبك للمقابلة هالاسبوع",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Ottimo, sei anni di esperienza sono un buon punto di partenza.\nPer quanto riguarda la retribuzione e il lavoro da remoto, ne parleremo in dettaglio durante il colloquio. Posso anticiparle che l'orario di lavoro è generalmente ibrido: due giorni da casa e tre in ufficio.\nIn quale settore coordinava i progetti a Milano? E sarebbe in grado di lavorare presso la nostra sede?\nInfine, quale giorno e quale orario le risulterebbero più comodi per il colloquio questa settimana?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1629,
+    "output_tokens": 200,
+    "elapsed_ms": 2596.9469160045264,
+    "bot_input_tokens": 692,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie per l'anticipazione sull'ibrido! 🙌🏠 Coordinavo progetti nel settore marketing digitale 📱💡 e sì, la vostra sede per me va benissimo! 🚀\n\nPer il colloquio sono libera giovedì o venerdì 📅 e preferirei il mattino, tipo alle 10:00 ⏰😊\n\nPerò mi permetto di insistere un attimo: potrebbe darmi almeno un'idea di massima della fascia salariale prima del colloquio? 💶🙏 Così sono sicura di non farle perdere tempo! ✨",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "رائع، شكرًا لك على إطلاعي مسبقًا على نظام العمل الهجين! 🙌🏠 كنتُ أنسّق مشاريع في قطاع التسويق الرقمي 📱💡، ونعم، مقرّكم يناسبني تمامًا! 🚀\n\nبالنسبة إلى المقابلة، أنا متاحة يوم الخميس أو الجمعة 📅، وأفضّل الفترة الصباحية، مثلًا عند الساعة العاشرة ⏰😊\n\nلكنني أستأذنك في أن ألحّ قليلًا: هل يمكنك أن تعطيني فكرة تقريبية على الأقل عن الفئة الراتبية قبل المقابلة؟ 💶🙏 حتى أكون على يقين من أنني لا أُضيّع وقتك! ✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2103,
+    "output_tokens": 298,
+    "elapsed_ms": 2782.3165000008885,
+    "bot_input_tokens": 835,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "b",
+    "original": "تمام التسويق الرقمي مناسب\nالجمعة عندنا اجازة فخلنا نخليها الخميس الساعة عشرة الصبح\nالراتب ما اقدر اعطيك رقم الحين لانه يعتمد على المقابلة وخبرتك بس اوعدك ما راح نضيع وقتك\nتناسبك الخميس عشرة",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Perfetto, il marketing digitale è un ambito adatto alla posizione.\nIl venerdì per noi è giorno festivo, quindi proporrei di fissare il colloquio giovedì alle ore 10:00.\nPer quanto riguarda la retribuzione, al momento non posso indicarle una cifra, poiché dipenderà dall'esito del colloquio e dalla sua esperienza. Posso però assicurarle che non le faremo perdere tempo.\nGiovedì alle 10:00 è un orario che le va bene?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2182,
+    "output_tokens": 182,
+    "elapsed_ms": 2471.998666995205,
+    "bot_input_tokens": 1157,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Giovedì alle 10:00 va benissimo, confermo! 🎉📅😊\n\nCapisco per la cifra, nessun problema! 🙏 Almeno sul remoto sono contenta di sapere che è ibrido, due giorni da casa 🏠💻✨\n\nMi può dire dove si trova la sede e se devo portare qualcosa di particolare? 📍📄",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "يوم الخميس عند الساعة العاشرة يناسبني تمامًا، وأؤكد الموعد! 🎉📅😊\n\nأتفهّم أمر الرقم، ولا مشكلة في ذلك! 🙏 يسعدني على الأقل أن أعرف أن العمل عن بُعد بنظام هجين، يومان من المنزل 🏠💻✨\n\nهل يمكنك أن تخبرني أين يقع المقر، وهل عليّ أن أحضر معي شيئًا محددًا؟ 📍📄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2679,
+    "output_tokens": 191,
+    "elapsed_ms": 2012.5724999961676,
+    "bot_input_tokens": 1228,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "حياك الله اكيد\nالمقابلة بمقرنا الرئيس وبرسلك الموقع على الخريطة بعد شوي\nجيبي معك نسخة من السيرة الذاتية وهويتك وامثلة من اشغالك اذا تقدرين\nنشوفك الخميس عشرة الصبح ان شاء الله",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Benvenuta, certamente.\nIl colloquio si terrà presso la nostra sede principale; tra poco le invierò la posizione sulla mappa.\nPorti con sé una copia del curriculum, un documento d'identità e, se possibile, alcuni esempi dei suoi lavori.\nCi vediamo giovedì alle 10:00, a Dio piacendo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2398,
+    "output_tokens": 128,
+    "elapsed_ms": 2100.199291991885,
+    "bot_input_tokens": 1480,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie mille! 🙏😊 Porterò il curriculum, un documento d'identità e qualche esempio dei miei lavori 📄🪪💼✨\n\nResto in attesa della posizione sulla mappa 📍 e ci vediamo giovedì alle 10:00! 🎉 Buona giornata! 🌞",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "رائع، شكرًا جزيلًا! 🙏😊 سأحضر معي السيرة الذاتية وإثبات هوية وبعض الأمثلة من أعمالي 📄🪪💼✨\n\nبانتظار الموقع على الخريطة 📍، وأراك يوم الخميس عند الساعة العاشرة! 🎉 أتمنى لك يومًا سعيدًا! 🌞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2579,
+    "output_tokens": 145,
+    "elapsed_ms": 1810.0767919968348,
+    "bot_input_tokens": 1486,
+    "bot_output_tokens": 122
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "الفئة الراتبية المقررة",
+       "explanation": "عبарабською «الفئة الراتبية» звучить штучно, як калька з італійської. Природніше сказати «نطاق الراتب».",
+       "better": "نطاق الراتب المحدد"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "sei anni di esperienza sono un buon punto di partenza",
+       "explanation": "В оригіналі просто «гарно, шість років — добре». Вираз «хороша відправна точка» додає відтінок, ніби цього досвіду лише замало для початку.",
+       "better": "Ottimo, sei anni di esperienza sono un buon risultato."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "الفئة الراتبية",
+       "explanation": "Той самий штучний термін для зарплатного діапазону. Носій мови сказав би «نطاق الراتب».",
+       "better": "نطاق الراتب"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Benvenuta, certamente.",
+       "explanation": "«حياك الله» тут означає «з радістю, будь ласка» у відповідь на запитання, а не «ласкаво просимо». «Benvenuta» звучить дивно, бо кандидатка нікуди не прибула.",
+       "better": "Con piacere, certamente."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "a Dio piacendo",
+       "explanation": "У діловому італійському листі цей вираз звучить архаїчно й надто релігійно. Нейтральний відповідник краще пасує до ділового стилю.",
+       "better": "Ci vediamo giovedì alle 10:00."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дати, час і граматичний рід (жіночий для кандидатки, чоловічий для менеджера) передано правильно. Діловий стиль для B витримано добре, а емоційний ввічливий тон A збережено разом з емодзі. Є дрібні недоліки: штучний термін «الفئة الراتبية», невдале «Benvenuta» замість «з радістю» та архаїчне «a Dio piacendo»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6188,
+  "output_tokens": 1751,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

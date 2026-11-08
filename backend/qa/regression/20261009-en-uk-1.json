@@ -1,0 +1,244 @@
+{
+ "key": "20261009-en-uk-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hiya, I'm after a bit of help, please. I ordered a jacket last week and they've sent me the wrong size, a medium instead of a small. I'd like either a refund or to swap it for the right one, whichever's easiest for you. Ta very much!",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Я минулого тижня замовила куртку. Ви надіслали не той розмір: M замість S. Повернете гроші або обміняєте на правильний розмір, як вам простіше. Зробіть це.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1131,
+    "output_tokens": 70,
+    "elapsed_ms": 1676.8089580000378,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Вітаю! 👋 Дуже шкодую, що так сталося з розміром! 😔 Давайте швидко все виправимо: пропоную обмін на куртку розміру S! 🧥✨ Надішлю вам правильний розмір за наш рахунок, а ви просто повернете M-ку 📦 Підійде такий варіант? 😊",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Hello! I sincerely apologise for the error with the size. Let us resolve this promptly: I propose an exchange for the jacket in size S. We will send you the correct size at our expense, and you would simply return the medium. Would this arrangement be acceptable to you?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1280,
+    "output_tokens": 86,
+    "elapsed_ms": 1751.530333996925,
+    "bot_input_tokens": 375,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Aye, that sounds grand, thanks. Is the return label going to come in the box with the new one, or will you email it over? I'd rather get the medium sent back sharpish so it doesn't end up sat on my sofa for weeks.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Підходить. Етикетку для повернення покладете в коробку з новою курткою чи надішлете на пошту? Розмір M мені треба відправити швидко, щоб він не лежав у мене на дивані тижнями.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1476,
+    "output_tokens": 76,
+    "elapsed_ms": 1713.8266660040244,
+    "bot_input_tokens": 515,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "b",
+    "original": "Чудово, дякую за розуміння! 🙏😊 Етикетку надішлю вам на пошту просто зараз 📧✨ Так ви зможете відправити M-ку одразу, не чекаючи нову куртку! 📦🚀 Нову S-ку відправимо одразу після оформлення обміну 🧥💨 Підкажіть, будь ласка, чи актуальна адреса доставки, яку ви вказали в замовленні? 🏠😊",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Thank you for your understanding. I will email the return label to you right now, so that you can send back the medium immediately, without waiting for the new jacket to arrive. We will dispatch the small as soon as the exchange has been processed. Could you please confirm whether the delivery address you provided with your order is still current?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1624,
+    "output_tokens": 96,
+    "elapsed_ms": 3005.1181250019,
+    "bot_input_tokens": 572,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "a",
+    "original": "Lovely, cheers. Aye, the address is still the same, nowt's changed there. Could you tell me roughly how long the small will take to get to me once it's gone out? I'm just wanting to know whether to be in for it.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Адреса та сама. Нічого не змінилося. Скажіть, за скільки днів після відправлення S дійде до мене. Мені треба знати, чи буду вдома.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1805,
+    "output_tokens": 61,
+    "elapsed_ms": 1803.1320840018452,
+    "bot_input_tokens": 687,
+    "bot_output_tokens": 73
+   },
+   {
+    "side": "b",
+    "original": "Дякую за підтвердження! 🙏😊 Зазвичай доставка займає 2–3 робочі дні 📦🚚 Як тільки куртку відправимо, надішлемо вам трекінг-номер, щоб ви могли слідкувати за посилкою 📲✨ Тож будете знати точну дату і зможете вчасно бути вдома! 🏠😉",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Thank you for confirming. Delivery usually takes two to three working days. As soon as the jacket has been dispatched, we will send you a tracking number so that you can follow the parcel. This will allow you to know the exact delivery date and to be at home when it arrives.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1937,
+    "output_tokens": 85,
+    "elapsed_ms": 1573.7507919984637,
+    "bot_input_tokens": 793,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Champion, that's me sorted then. Cheers for your help, I'll keep an eye out for the label in my inbox and get the medium back to you sharpish. Ta-ra!",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Зрозуміло, мене це влаштовує. Етикетку чекаю на пошті, M відправлю швидко. Бувайте.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1906,
+    "output_tokens": 48,
+    "elapsed_ms": 1725.8164160011802,
+    "bot_input_tokens": 845,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Дякую вам за терпіння та розуміння! 🙏😊 Етикетка вже летить на вашу пошту 📧🚀 Як тільки отримаємо M-ку, одразу відправимо S-ку 🧥✨ Гарного вам дня і приємного носіння нової куртки! 🌸😉",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Thank you for your patience and understanding. The label is already on its way to your inbox. As soon as we receive the medium, we will dispatch the small. I wish you a pleasant day, and I hope you enjoy wearing your new jacket.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1907,
+    "output_tokens": 77,
+    "elapsed_ms": 1520.6632080007694,
+    "bot_input_tokens": 971,
+    "bot_output_tokens": 113
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Зробіть це.",
+       "explanation": "Цього речення в оригіналі немає. Клієнтка сама пропонує обрати, «як вам простіше», а доданий наказ робить її різкою та вимогливою. Прямий стиль має прибрати ввічливості, а не вигадувати нові вимоги.",
+       "better": ""
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Скажіть, за скільки днів після відправлення S дійде до мене.",
+       "explanation": "Загубилося слово «roughly» («приблизно»). Клієнтка просить лише орієнтовний строк, а не точну цифру.",
+       "better": "Скажіть, приблизно за скільки днів після відправлення S дійде до мене."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Мені треба знати, чи буду вдома.",
+       "explanation": "Фраза звучить так, ніби клієнтка не знає, де сама буде. Насправді вона вирішує, чи чекати посилку вдома.",
+       "better": "Мені треба знати, чи чекати її вдома."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з української на англійську бездоганні: діловий стиль витримано, емодзі доречно прибрано, факти передано точно. Прямий стиль англійською → українською загалом вдалий, і жіночий рід клієнтки збережено. Проте в першому повідомленні додано вигаданий наказ «Зробіть це», який робить клієнтку грубою, а в п'ятому загубилося слово «приблизно»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5090,
+  "output_tokens": 1513,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

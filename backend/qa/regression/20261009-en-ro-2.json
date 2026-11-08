@@ -1,0 +1,283 @@
+{
+ "key": "20261009-en-ro-2",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut, fetio! Ce facem in weekned, ai vreun plna sau stam iar ca doua pisici pe canapea? 😂",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Hey, girl! What are we doing this weekend, do you have any plans or are we going to sit around like two cats on the couch again? 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1009,
+    "output_tokens": 46,
+    "elapsed_ms": 796.2165420030942,
+    "bot_input_tokens": 391,
+    "bot_output_tokens": 49
+   },
+   {
+    "side": "a",
+    "original": "Okay first of all, the two cats on the couch thing was a *lifestyle choice* and I stand by it, but listen, I was scrolling through the weather forecast last night when I should have been sleeping, and it says Saturday is going to be like 27 degrees and sunny, which got me thinking, and don't laugh, what if we just grabbed a bag and went to the sea for the weekend, like actually went, instead of just talking about it for the hundredth time? 🌊",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "În primul rând, chestia cu cele două pisici pe canapea a fost o *alegere de stil de viață* și o susțin, dar ascultă-mă o clipă: aseară mă uitam pe prognoza meteo când ar fi trebuit să dorm, și scrie că sâmbătă o să fie vreo 27 de grade și soare, ceea ce m-a pus pe gânduri, și te rog să nu râzi, dar ce-ar fi să luăm doar un rucsac și să plecăm la mare în weekend, adică să plecăm cu adevărat, nu doar să vorbim despre asta pentru a suta oară? 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1327,
+    "output_tokens": 220,
+    "elapsed_ms": 2961.9347080006264,
+    "bot_input_tokens": 364,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "b",
+    "original": "Hahaha, \"alegere de stil de viata\", ma omori 😂 Ok, nu rad, dar sa stii ca ma tenteaza rau ideea cu marea. Ia zi, ce mancam acolo? Daca e vorba de peste prajit, mici si o limonada rece pe plaja, sunt a ta! Da daca ma duci sa mananc doar seminte si un sandvis de la benzinarie, raman cu pisica pe canapea, ca sa stii 🐱",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Ha, \"lifestyle choice,\" you're killing me 😂 Fine, I'm not laughing, and the sea idea tempts me badly. So what do we eat there? Fried fish, mici and a cold lemonade on the beach, I'm yours. Feed me sunflower seeds and a gas station sandwich and I'm staying home on the couch with the cat. Just so you know 🐱",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1457,
+    "output_tokens": 129,
+    "elapsed_ms": 2005.5490839949925,
+    "bot_input_tokens": 660,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "Okay, deal, deal, absolutely no gas station sandwiches, I swear on the cat, because I was already picturing those little beach shacks with the plastic chairs where the guy brings you a whole grilled fish with a lemon half and way too many fries, and honestly the mici thing is a great shout, I'll find us a place that does both, and if it turns out to be bad you can scream at me in public and I'll just eat your fries 🐟 So are we in? Should I look up buses or do you want to drive, because I'll bring the snacks, and by snacks I mean real ones, not seeds!",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Bine, am stabilit, am stabilit, niciun sandviș de la benzinărie, jur pe pisică, fiindcă mi-i imaginam deja pe acele căsuțe de pe plajă, cu scaune de plastic, unde domnul îți aduce un pește întreg la grătar cu o jumătate de lămâie și mult prea mulți cartofi prăjiți, și, sincer, ideea cu micii e foarte bună, o să caut un loc care are și una, și alta, iar dacă se dovedește că nu e bun, poți să mă certi în văzul lumii, iar eu o să-ți mănânc cartofii 🐟 Deci, mergem? Aș putea să caut autobuze, sau preferi să conduci tu? Eu mă ocup de gustări, și prin gustări înțeleg unele adevărate, nu semințe!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1921,
+    "output_tokens": 292,
+    "elapsed_ms": 4219.816249998985,
+    "bot_input_tokens": 644,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "b",
+    "original": "Haha, bine, ma convingi, mergem! 🎉 Dar sa stii ca cartofii mei nu ii atinge nimeni, nici macar tu 😂 Eu conduc, ca la autobuze ne trezim la 5 dimineata si nu ma ve vezi eu pe mine asa. Tu cauti locul cu peste si mici, si imi trimiti pozza cu meniul inainte sa plecam, ca vreau sa vad ca nu mint! 🐟🍟",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Ha, fine, you've convinced me, we're going! 🎉 But nobody touches my fries. Not even you 😂 I'm driving. Buses mean waking up at 5 a.m., and that's not happening. You find the place with the fish and mici. Send me a photo of the menu before we leave. I want proof they're not lying! 🐟🍟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1963,
+    "output_tokens": 116,
+    "elapsed_ms": 1617.530291005096,
+    "bot_input_tokens": 1119,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "a",
+    "original": "Yesss, okay, goal achieved, I'm so proud of us 🎉 I'll dig up a place tonight, and I'll send you the menu photo, or if they don't have one online I'll call them like a very serious adult and make them read it out loud to me, and fine, your fries are sacred, I'll only steal from the plate of whoever sits next to us, kidding, kind of 😂 You drive, I'll handle the music and the snacks, and let's leave early enough that we actually get a good spot on the beach, like 8-ish, not 5, I would never do that to you 🌊",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Daaa, bine, obiectiv îndeplinit, sunt foarte mândră de noi 🎉 Mă ocup diseară să găsesc un loc și îți trimit poza cu meniul, iar dacă nu au așa ceva pe net, o să-i sun ca un adult foarte serios și o să le cer, dacă nu te superi, să mi-l citească cu voce tare, și, bine, cartofii tăi sunt sacri, o să iau doar de pe farfuria celui care stă lângă noi, glumesc, mai mult sau mai puțin 😂 Tu conduci, iar eu mă ocup de muzică și de gustări, și hai să plecăm destul de devreme cât să prindem un loc bun pe plajă, cam pe la 8, nu la 5, nu ți-aș face asta niciodată 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2591,
+    "output_tokens": 285,
+    "elapsed_ms": 3888.6304999978165,
+    "bot_input_tokens": 951,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "b",
+    "original": "Perfect, la 8 sunt trează, promit! 😂 Da muzica sa fie buna, nu iar playlistul ala cu manele triste de la 3 noaptea, ca ma arunc din masina 🚗 Hai ca ne vedem sambata, si nu uita pozza cu meniul, ca fara peste prajit nu pornesc motorul! 🐟🍟",
+    "source_lang": "ro",
+    "target_lang": "en",
+    "translation": "Fine, 8 works, I'll be awake. 😂 The music had better be good. No more of that sad manele playlist from 3 a.m., or I'm jumping out of the car 🚗 See you Saturday. Send the menu photo. No fried fish, no engine starting! 🐟🍟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2300,
+    "output_tokens": 98,
+    "elapsed_ms": 1880.9437500021886,
+    "bot_input_tokens": 1574,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Okay, no sad 3 a.m. manele, I promise, although in my defense that playlist was a very emotional moment in my life and you were there, you saw things, but fine, I'll make a proper road trip one with singing-at-the-top-of-your-lungs songs, and I'll send the menu photo tonight, no photo no engine, got it, see you Saturday at 8, don't you dare oversleep or I'm coming to bang on your door with a pot 🍳🌊",
+    "source_lang": "en",
+    "target_lang": "ro",
+    "translation": "Bine, fără manele triste la 3 dimineața, promit, deși, în apărarea mea, playlistul acela a fost un moment foarte emoționant din viața mea și tu ai fost acolo, ai văzut lucruri, dar în regulă, o să fac unul cum se cuvine pentru drum, cu melodii pe care le poți cânta din toți rărunchii, și îți trimit poza cu meniul diseară, fără poză, nu pornește motorul, am înțeles, ne vedem sâmbătă la 8, te rog să nu cumva să dormi mai mult, că altfel vin să bat la ușa ta cu o oală 🍳🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2735,
+    "output_tokens": 226,
+    "elapsed_ms": 2747.493458999088,
+    "bot_input_tokens": 1237,
+    "bot_output_tokens": 158
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "What are we doing this weekend, do you have any plans or are we going to sit around like two cats on the couch again?",
+       "explanation": "Для стилю «прямо» речення задовге й розлоге; його можна було скоротити до коротких рівних фраз.",
+       "better": "What's the weekend plan? Or are we two cats on the couch again?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "să luăm doar un rucsac",
+       "explanation": "«doar» тут читається як «лише один рюкзак», а в оригіналі «just» означає «просто взяти й поїхати».",
+       "better": "să ne luăm pur și simplu un rucsac"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "the sea idea tempts me badly",
+       "explanation": "Дослівна калька з румунського «mă tentează rău»; англійською так не кажуть.",
+       "better": "the sea idea really tempts me"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "mi-i imaginam deja pe acele căsuțe de pe plajă",
+       "explanation": "Граматика зламана: виходить «я уявляла їх (сендвічі) на тих будиночках», замість «я вже уявляла ті будиночки».",
+       "better": "îmi imaginam deja căsuțele alea de pe plajă"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "unde domnul îți aduce",
+       "explanation": "«domnul» звучить надто офіційно для дружнього «the guy».",
+       "better": "unde nenea îți aduce"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "o să le cer, dacă nu te superi, să mi-l citească",
+       "explanation": "Додано «якщо ти не проти», якого в оригіналі немає, і воно незграбно вклинюється у фразу про працівників ресторану.",
+       "better": "o să le cer să mi-l citească"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "ca un adult foarte serios",
+       "explanation": "Відправниця — жінка, тож природніше вжити жіночий рід.",
+       "better": "ca o adultă foarte serioasă"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "te rog să nu cumva să dormi mai mult",
+       "explanation": "«dormi mai mult» незграбно передає «проспати»; румуни скажуть «să adormi».",
+       "better": "te rog să nu cumva să adormi"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст, жарти й деталі плану, стилі «прямо» та «м'яко» витримано добре. Головна вада — зламана граматика в рядку 4 і кілька дрібних кальок та зайвих вставок у румунських перекладах."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6129,
+  "output_tokens": 2432,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

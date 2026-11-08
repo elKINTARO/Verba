@@ -1,0 +1,403 @@
+{
+ "key": "20261015-es-pl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "es",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ey, qué tal tío! Oye, te escribo porque tú curras en la oficina esa de extranjería, ¿no? Quería preguntarte una cosilla del tema de la residencia: ¿qué papeles hacen falta y más o menos cuánto tarda todo el royo? Me estoy agobiando un poco jaja",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Cześć, jak się masz? Piszę do Ciebie, bo pracujesz w tym urzędzie do spraw cudzoziemców, prawda? Chciałbym Cię o coś krótko zapytać w sprawie pobytu: jakie dokumenty są potrzebne i mniej więcej ile trwa cała ta procedura? Trochę mnie to przytłacza, haha. Będę bardzo wdzięczny za odpowiedź, kiedy znajdziesz chwilę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1160,
+    "output_tokens": 171,
+    "elapsed_ms": 2258.4830409905408,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Cześć! No dobra, dobra, nie ma co się stresować, jakoś to ogarniemy. Robota w urzędzie, to prawda, ale ja siedzę przy papierach, nie przy decyzjach, to żebyś wiedział, haha.\n\nPowiedz mi najpierw, na jaki pobyt się ciśniesz: czasowy czy stały, i z jakiego powodu, praca, studia, rodzina? Bo od tego zależy cały zestaw papierów. Z grubsza to wniosek, paszport, zdjęcia, ubezpieczenie i jakiś dowód, że masz z czego żyć. Ale wolę Ci to powiedzieć na konkretach, a nie na pałę.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "¡Hola! Bueno, tranquilo, no hace falta agobiarse, ya lo iremos arreglando entre los dos. Es verdad que trabajo en la oficina, pero yo estoy con el papeleo, no con las decisiones, para que lo sepas, jaja.\n\n¿Podrías decirme primero a qué tipo de residencia te refieres: temporal o permanente, y por qué motivo: trabajo, estudios, familia? Es que de eso depende todo el conjunto de documentos. A grandes rasgos serían la solicitud, el pasaporte, fotos, el seguro y algún justificante de que tienes de qué vivir. Pero prefiero explicártelo con datos concretos y no a ojo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1480,
+    "output_tokens": 246,
+    "elapsed_ms": 2982.3625830031233,
+    "bot_input_tokens": 500,
+    "bot_output_tokens": 248
+   },
+   {
+    "side": "a",
+    "original": "Uf, mil gracias tío, de verdad. Pues mira, es temporal, y sería por trabajo, que ya tengo una oferta apalabrada con una empresa. Lo que no sé es si me la tienen que tramitar ellos o me toca a mí currármelo todo, ¿tú sabes cómo va eso? Y lo del tiempo, ¿se tarda mucho o es una locura?",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Uff, wielkie dzięki, naprawdę. No więc to byłby pobyt czasowy i w celu pracy, bo mam już wstępnie umówioną ofertę z jedną firmą. Nie wiem tylko, czy muszą to załatwić oni, czy ja będę musiał sam wszystko ogarnąć. Czy mógłbyś mi powiedzieć, jak to wygląda? I jeszcze kwestia czasu: czy trwa to długo, czy to jakieś szaleństwo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1792,
+    "output_tokens": 178,
+    "elapsed_ms": 2211.9750840065535,
+    "bot_input_tokens": 701,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "No to słuchaj, w tym przypadku to w większości rzecz pracodawcy, ale wniosek o pobyt czasowy i pracę składasz ty sam, w imieniu własnym. Firma daje ci swoje papiery: zaświadczenie o powierzeniu pracy albo zezwolenie, umowę czy ofertę, dane firmy, że ma z czego płacić. Ty dokładasz paszport, zdjęcia, ubezpieczenie, adres zamieszkania i wypełniony wniosek.\n\nTermin: wniosek musisz złożyć najpóźniej ostatniego dnia legalnego pobytu, bo inaczej się robi kołomyja. Sama sprawa trwa zwykle kilka miesięcy, czasem i pół roku, zależy od województwa, więc nie licz na szybko.\n\nA błąd, co ludzie robią najczęściej? Składają papiery za późno albo ze złym kompletem, i potem urząd wzywa do uzupełnienia, i się wszystko przeciąga. Sprawdź dokładnie, czy każdy papier jest aktualny i w oryginale, to oszczędzi ci nerwów.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Mira, en este caso la mayor parte corresponde al empleador, pero la solicitud de residencia temporal y trabajo la presentas tú mismo, en nombre propio. La empresa te facilita sus documentos: el certificado de encomienda de trabajo o la autorización, el contrato o la oferta, los datos de la empresa y la prueba de que tiene con qué pagarte. Tú aportas el pasaporte, las fotos, el seguro, la dirección de residencia y la solicitud ya rellenada.\n\nEn cuanto al plazo: tendrías que presentar la solicitud, como muy tarde, el último día de tu estancia legal, porque si no se lía todo. El trámite suele durar varios meses, a veces hasta medio año, depende de la provincia, así que mejor no contar con que sea rápido.\n\n¿Y el error que más se comete? Presentar los papeles demasiado tarde o con la documentación incompleta, y luego la oficina requiere que se subsane y todo se alarga. Si te parece bien, revisa con calma que cada documento esté vigente y sea el original; te ahorrará muchos nervios.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2290,
+    "output_tokens": 381,
+    "elapsed_ms": 3952.9473330039764,
+    "bot_input_tokens": 926,
+    "bot_output_tokens": 402
+   },
+   {
+    "side": "a",
+    "original": "Joder tío, cuánta info buena, mil gracias jaja. Entonces, resumiendo pa' ver si me he enterado: la empresa me da su parte, yo pongo pasaporte, fotos, seguro y dirección, y a presentarlo antes de que se me acabe la estancia legal, ¿no? Una última cosilla: ¿los papeles de fuera, tipo antecedentes penales, hay que traerlos legalizados o traducidos? Es que me da miedo pillarme los dedos con eso.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Ojej, ile cennych informacji, bardzo Ci dziękuję, haha. Podsumuję więc, żeby sprawdzić, czy dobrze zrozumiałem: firma daje mi swoje dokumenty, ja dokładam paszport, zdjęcia, ubezpieczenie i adres, a całość składam przed końcem legalnego pobytu, tak? I jeszcze jedno małe pytanie: czy dokumenty z zagranicy, takie jak zaświadczenie o niekaralności, trzeba przywieźć zalegalizowane albo przetłumaczone? Po prostu obawiam się, że w tej kwestii mogę się pomylić. Będę wdzięczny za odpowiedź, kiedy znajdziesz chwilę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2574,
+    "output_tokens": 265,
+    "elapsed_ms": 2811.877749991254,
+    "bot_input_tokens": 1219,
+    "bot_output_tokens": 176
+   },
+   {
+    "side": "b",
+    "original": "Tak, dobrze to ogarnąłeś, tylko pamiętaj, że to ostatni dzień legalnego pobytu, nie \"mniej więcej\" przed końcem, bo z tym nie ma żartów.\n\nCo do papierów z zagranicy: tłumaczenie trzeba mieć na pewno, i to przysięgłe, takie z pieczątką tłumacza, zwykły przekład z internetu nie przejdzie. A z legalizacją to zależy od kraju, z którego papier pochodzi, bo czasem wystarczy apostille, a czasem nic. Sprawdź to u siebie, zanim zapłacisz za cokolwiek, bo szkoda pieniędzy.\n\nAle uwaga, zaświadczenie o niekaralności to w ogóle nie zawsze jest wymagane przy pracy, więc zerknij na listę, co urząd u was w województwie żąda. Jak masz wątpliwości, to napisz, z jakiego kraju jesteś, to ci powiem, czego się trzymać.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Sí, lo has entendido bien, solo te pido que tengas en cuenta que es el último día de la estancia legal, no «más o menos» antes de que termine, porque con eso no se juega.\n\nEn cuanto a los documentos del extranjero: la traducción sí que hace falta, y tiene que ser jurada, con el sello del traductor; una traducción normal sacada de internet no sirve. Y con la legalización depende del país de procedencia del documento, porque a veces basta con la apostilla y otras veces no hace falta nada. Si te parece bien, compruébalo por tu cuenta antes de pagar nada, que sería una pena gastar dinero en balde.\n\nEso sí, ten en cuenta que el certificado de antecedentes penales no siempre se exige para trabajar, así que échale un vistazo a la lista de lo que pide la oficina de vuestra provincia. Si tienes dudas, escríbeme de qué país eres y te diré a qué atenerte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3220,
+    "output_tokens": 327,
+    "elapsed_ms": 3694.2331250029383,
+    "bot_input_tokens": 1593,
+    "bot_output_tokens": 357
+   },
+   {
+    "side": "a",
+    "original": "Perfecto tío, entendido lo del último día, no me la juego jaja. Soy de Colombia, así que si me dices qué toca con los papeles de allá (apostilla, traducción y tal), te debo una birra, en serio.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Świetnie, rozumiem, że chodzi o ostatni dzień, nie będę ryzykował, haha. Jestem z Kolumbii, więc czy mógłbyś mi powiedzieć, co trzeba zrobić z tamtejszymi dokumentami, czyli apostille, tłumaczenie i tak dalej? Naprawdę będę Ci bardzo wdzięczny, stawiam Ci piwo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2990,
+    "output_tokens": 149,
+    "elapsed_ms": 1962.625833999482,
+    "bot_input_tokens": 1722,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "b",
+    "original": "No to masz łatwiej, bo Kolumbia jest w konwencji haskiej, więc wystarczy apostille, bez żadnej dalszej legalizacji. Apostille na oryginale załatwiasz w kolumbijskim MSZ (Cancillería), a dopiero potem idziesz z tym do tłumacza przysięgłego.\n\nTłumaczenie robisz na polski, u tłumacza przysięgłego, może być już w Polsce. I tu ludzie najczęściej robią bajzel: tłumacz musi przetłumaczyć też samo apostille, razem z pieczątkami, a nie tylko dokument. Pilnuj też daty, bo takie zaświadczenia zwykle mają ważność kilka miesięcy, więc nie rób go za wcześnie.\n\nPiwo chętnie, ale najpierw sprawdź na liście swojego urzędu, czy to zaświadczenie w ogóle ci będą chcieli. 😄",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Pues entonces lo tienes más fácil, porque Colombia forma parte del Convenio de La Haya, así que basta con la apostilla, sin ninguna legalización adicional. La apostilla del original la gestionas en el Ministerio de Relaciones Exteriores de Colombia (la Cancillería), y solo después vas con eso a un traductor jurado.\n\nLa traducción tendrías que hacerla al polaco, con un traductor jurado, y puede ser ya en Polonia. Y aquí es donde la gente suele liarla: el traductor tiene que traducir también la propia apostilla, con sus sellos, y no solo el documento. Fíjate también en la fecha, porque este tipo de certificados suelen tener una validez de pocos meses, así que mejor no lo saques demasiado pronto.\n\nLa cerveza, con mucho gusto, pero antes, si no te importa, comprueba en la lista de tu oficina si ese certificado te lo van a pedir siquiera. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3351,
+    "output_tokens": 334,
+    "elapsed_ms": 3316.6493750031805,
+    "bot_input_tokens": 2099,
+    "bot_output_tokens": 678
+   },
+   {
+    "side": "a",
+    "original": "Ey, espera, tío, que me he quedado loco con lo de \"al polaco\" jaja. ¿Polonia? Yo hablaba de España, ¿no era extranjería de aquí? Si me hacen traducir al polaco me da algo, ¿seguro que no te has liado de país? 😅",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Hej, poczekaj chwilę, bo trochę mnie zatkało przez to „na polski\", haha. Polska? Ja mówiłem o Hiszpanii, to nie chodziło o urząd do spraw cudzoziemców tutaj? Jeśli mam to tłumaczyć na polski, to chyba się załamię. Czy mógłbyś sprawdzić, czy aby nie pomyliłeś krajów? 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3005,
+    "output_tokens": 151,
+    "elapsed_ms": 2082.0130000065546,
+    "bot_input_tokens": 2135,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Ino spokojnie, haha! Ale o Hiszpanii to ty nie pisałeś, przejrzałem całą rozmowę. Ja siedzę w polskim urzędzie, więc przez cały czas mówiłem o Polsce, i dlatego wyszło to tłumaczenie na polski. 😅\n\nJeśli masz robić pobyt w Hiszpanii, to moje rady o Polsce nie obowiązują, tam są inne przepisy i inny urząd. Apostille z Kolumbii nadal by się przydało, ale tłumaczenie z hiszpańskiego pewnie nie będzie ci potrzebne. Gdzie w końcu składasz ten wniosek, w Polsce czy w Hiszpanii?",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Tranquilo, jaja. Pero de España no habías escrito nada, he revisado toda la conversación. Yo trabajo en una oficina polaca, así que todo el tiempo he estado hablando de Polonia, y por eso salió lo de la traducción al polaco. 😅\n\nSi lo que quieres es tramitar la residencia en España, mis consejos sobre Polonia no sirven, allí rigen otras normas y otra oficina. La apostilla de Colombia seguiría haciendo falta, pero la traducción del español probablemente no la necesitarás. ¿Al final dónde vas a presentar esta solicitud, en Polonia o en España?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3124,
+    "output_tokens": 222,
+    "elapsed_ms": 2339.2321670107776,
+    "bot_input_tokens": 2581,
+    "bot_output_tokens": 594
+   },
+   {
+    "side": "a",
+    "original": "Jajaja madre mía, vaya lío, tío 😅 Pues mira, es verdad que yo nunca dije país, me lo imaginé yo solo. Es para España, así que lo de Polonia me lo apunto pero no me vale. ¿Tú sabrías algo de cómo va aquí o mejor me voy directo a la web de extranjería? Y gracias igual por la paciencia, jaja.",
+    "source_lang": "es",
+    "target_lang": "pl",
+    "translation": "Hahaha, rany, ale bałagan 😅 Faktycznie, nigdy nie podałem kraju, sam sobie to wyobraziłem. Chodzi o Hiszpanię, więc to, co mówiłeś o Polsce, sobie zanotuję, ale mi się nie przyda. Czy mógłbyś mi powiedzieć, czy wiesz coś o tym, jak to wygląda tutaj, czy lepiej od razu pójdę na stronę urzędu do spraw cudzoziemców? I tak dziękuję Ci za cierpliwość, haha.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2707,
+    "output_tokens": 203,
+    "elapsed_ms": 2313.9657499996247,
+    "bot_input_tokens": 2459,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "Haha, nie ma sprawy, każdemu się plącze. 😄 Ale lepiej idź od razu na stronę hiszpańskiego urzędu, bo ja się znam tylko na naszych polskich przepisach i nie chcę ci naopowiadać głupot, co by cię potem drogo kosztowało.\n\nZ grubsza wiem tyle, że w Hiszpanii to się nazywa Extranjería, a pracodawca zwykle sam składa wniosek o zezwolenie na pracę, więc ty tego nie ogarniasz sam jak u nas. Ale to wszystko sprawdź na oficjalnej stronie albo u jakiegoś hiszpańskiego prawnika, nie na mój rozum.\n\nApostille z Kolumbii i tak ci się przyda, więc to możesz załatwiać już teraz. Reszty się nie trzymaj, dopóki nie zobaczysz listy z tamtego urzędu.",
+    "source_lang": "pl",
+    "target_lang": "es",
+    "translation": "Jaja, no te preocupes, a cualquiera le pasa. 😄 Eso sí, ¿te importaría ir directamente a la web del organismo español? Yo solo conozco las normas polacas y no quisiera contarte algo equivocado que luego te acabe saliendo caro.\n\nA grandes rasgos, sé que en España eso se llama Extranjería y que normalmente es el empleador quien presenta la solicitud del permiso de trabajo, así que no te encargas tú solo del trámite como pasa aquí. Pero te agradecería que lo compruebes todo en la web oficial o con algún abogado español, y no te fíes de mi criterio.\n\nLa apostilla de Colombia te va a hacer falta en cualquier caso, así que ya puedes ir gestionándola. Del resto, mejor no te agarres a nada hasta que veas la lista de documentos de ese organismo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2948,
+    "output_tokens": 301,
+    "elapsed_ms": 3130.1102920115227,
+    "bot_input_tokens": 3041,
+    "bot_output_tokens": 331
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Będę bardzo wdzięczny za odpowiedź, kiedy znajdziesz chwilę.",
+       "explanation": "Цього речення в оригіналі немає. Перекладач додав власну подяку-прохання, а стиль «gentle» прямо забороняє додавати нові речення.",
+       "better": "(прибрати речення)"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "czy trwa to długo, czy to jakieś szaleństwo?",
+       "explanation": "«Es una locura» тут означає «це божевільно довго». Дослівне «szaleństwo» звучить польською трохи неприродно.",
+       "better": "czy trwa to długo, czy to jakaś masakra?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "el certificado de encomienda de trabajo",
+       "explanation": "Це калька польського терміна, іспанською так не кажуть. Зрозуміліше описати документ.",
+       "better": "la declaración de encomienda de trabajo (documento polaco)"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Si te parece bien, revisa con calma",
+       "explanation": "В оригіналі — порада перевірити «ретельно». Тут вона стала необов'язковою («якщо хочеш»), а «ретельно» перетворилося на «спокійно».",
+       "better": "Revisa con cuidado"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Będę wdzięczny za odpowiedź, kiedy znajdziesz chwilę.",
+       "explanation": "Знову додано речення, якого відправник не писав.",
+       "better": "(прибрати речення)"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "compruébalo por tu cuenta",
+       "explanation": "«U siebie» означає «для своєї країни». Переклад каже «самостійно», тож уточнення про країну загубилося.",
+       "better": "compruébalo para tu país"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Naprawdę będę Ci bardzo wdzięczny, stawiam Ci piwo.",
+       "explanation": "Фраза «буду дуже вдячний» додана від себе. В оригіналі лише «з мене пиво, серйозно».",
+       "better": "Naprawdę, stawiam Ci piwo."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Czy mógłbyś sprawdzić, czy aby nie pomyliłeś krajów?",
+       "explanation": "Просте запитання «ти точно не переплутав країну?» перетворилося на прохання щось перевірити. М'який стиль не повинен робити з питання прохання.",
+       "better": "Na pewno nie pomyliłeś krajów?"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "allí rigen otras normas y otra oficina",
+       "explanation": "Дієслово «rigen» не поєднується з «oficina», фраза звучить незграбно.",
+       "better": "allí hay otras normas y otra oficina"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Czy mógłbyś mi powiedzieć, czy wiesz coś o tym",
+       "explanation": "Конструкція «чи міг би ти сказати, чи ти знаєш» громіздка й неприродна.",
+       "better": "Wiesz może coś o tym"
+      }
+     ]
+    },
+    {
+     "line": 12,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Pero te agradecería que lo compruebes todo",
+       "explanation": "Порада для користі самого читача подана як особисте прохання до відправника. Звучить так, ніби читач робить відправникові послугу. До того ж граматично має бути «comprobaras».",
+       "better": "Pero compruébalo todo, si puedes,"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "¿te importaría ir directamente a la web del organismo español?",
+       "explanation": "Порада «краще йди одразу на сайт» стала проханням про послугу, що в цьому контексті звучить дивно.",
+       "better": "Mejor ve directamente a la web del organismo español"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точні: терміни, строки й факти передано правильно, сленг і регіоналізми зрозуміло перекладено. Головні вади пов'язані з м'яким стилем. Перекладач додає власні речення подяки та перетворює поради й запитання на прохання, через що зміст місцями трохи зсувається. Плутанина з країною виникла через самих співрозмовників, а не через переклад."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 9718,
+  "output_tokens": 3586,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

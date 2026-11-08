@@ -1,0 +1,298 @@
+{
+ "key": "20261015-de-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "de",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Servus! Du arbeitest doch im Amt, gell? Magst mir kurz helfen? I bräucht a Aufenthaltstitel und wüsst gern, welche Unterlagen i dafür mitbringen muss und wia lang des ungefähr dauert.",
+    "source_lang": "de",
+    "target_lang": "ro",
+    "translation": "Salut! Tu lucrezi la primărie, nu-i așa? Mă poți ajuta puțin? Am nevoie de un permis de ședere și aș vrea să știu ce acte trebuie să aduc pentru el și cam cât durează.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 912,
+    "output_tokens": 86,
+    "elapsed_ms": 2203.0324170045787,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Salut! Nu lucrez chiar la primărie, ci într-un birou care se ocupă de acte și formalități, dar mă pricep destul de bine la subiect. În linii mari, ți se cer: pașaportul valabil (cu cel puțin trei luni peste durata ședinței), dovada unui spațiu de locuit, dovada mijloacelor de întreținere și motivul șederii, adică contractul de muncă, înscrierea la studii sau actele de familie. Spune-mi, te rog, pentru ce motiv ceri permisul, ca să îți pot răspunde cu precizie?",
+    "source_lang": "ro",
+    "target_lang": "de",
+    "translation": "Hallo! Ich arbeite nicht direkt im Rathaus, sondern in einem Büro für Papiere und Formalitäten. Ich kenne mich aber ziemlich gut aus. Grob verlangt man von dir: einen gültigen Reisepass (mindestens drei Monate über die Aufenthaltsdauer hinaus), den Nachweis einer Wohnung, den Nachweis deiner Unterhaltsmittel und den Aufenthaltsgrund, also Arbeitsvertrag, Studieneinschreibung oder Familienunterlagen. Sag mir, wofür du den Aufenthaltstitel beantragst. Dann kann ich dir genau antworten.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1332,
+    "output_tokens": 240,
+    "elapsed_ms": 2368.884833995253,
+    "bot_input_tokens": 417,
+    "bot_output_tokens": 205
+   },
+   {
+    "side": "a",
+    "original": "Ah, dank dir, des hilft scho amal! I wü bei uns in Österreich arbeiten, i hab a Jobzusag von an Betrieb in Linz. Brauch i do no was Extra, zum Beispiel a Krankenversicherung oder a Geburtsurkunde? Und wia lang dauert des meistens, bis ma a Antwort kriagt?",
+    "source_lang": "de",
+    "target_lang": "ro",
+    "translation": "Ah, mulțumesc, mă ajută deja destul de mult! Vreau să lucrez la noi în Austria, am o promisiune de angajare de la o firmă din Linz. Mai am nevoie și de altceva, de exemplu o asigurare de sănătate sau un certificat de naștere? Și cât durează de obicei până primești un răspuns?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1418,
+    "output_tokens": 123,
+    "elapsed_ms": 2296.56495800009,
+    "bot_input_tokens": 668,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "Da, certificatul de naștere se cere de regulă, însoțit de apostilă și de o traducere făcută de un traducător autorizat; la fel, certificatul de căsătorie, dacă e cazul. Dovada asigurării de sănătate este, de asemenea, necesară, deși, odată angajat, firma te înscrie la casa de asigurări. Termenul obișnuit este de aproximativ opt săptămâni de la depunerea dosarului complet, iar greșeala cea mai frecventă este să începi lucrul înainte de a primi aprobarea sau să depui acte care nu sunt legalizate și traduse corespunzător, ceea ce prelungește mult așteptarea. Dar spune-mi, te rog: ești cetățean al Uniunii Europene? Căci, în acest caz, procedura este mult mai simplă.",
+    "source_lang": "ro",
+    "target_lang": "de",
+    "translation": "Ja. Die Geburtsurkunde wird in der Regel verlangt, mit Apostille und mit einer Übersetzung von einem beeideten Übersetzer. Dasselbe gilt für die Heiratsurkunde, falls es sie gibt. Du brauchst auch einen Krankenversicherungsnachweis. Sobald du angestellt bist, meldet dich die Firma bei der Krankenkasse an. Die übliche Frist beträgt etwa acht Wochen ab Einreichung der vollständigen Unterlagen. Der häufigste Fehler: Du fängst vor der Genehmigung mit der Arbeit an oder reichst Unterlagen ein, die nicht beglaubigt und ordentlich übersetzt sind. Das verlängert die Wartezeit enorm. Sag mir jetzt: Bist du EU-Bürger? Dann ist das Verfahren viel einfacher.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1992,
+    "output_tokens": 317,
+    "elapsed_ms": 2845.131207999657,
+    "bot_input_tokens": 745,
+    "bot_output_tokens": 648
+   },
+   {
+    "side": "a",
+    "original": "Na, i bin koa EU-Bürger, i komm aus Serbien. Dann wird's wohl die Rot-Weiß-Rot-Karte sein, oder? Muass i den Antrag do bei der Botschaft stelln, bevor i einreis? Und braucht da der Betrieb in Linz a no was Bsonders?",
+    "source_lang": "de",
+    "target_lang": "ro",
+    "translation": "Nu, nu sunt cetățean UE, vin din Serbia. Atunci probabil că e vorba de Cartea Roșu-Alb-Roșu, nu? Trebuie să depun cererea la ambasadă, înainte să intru în țară? Și mai are nevoie și firma din Linz de ceva special?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1949,
+    "output_tokens": 110,
+    "elapsed_ms": 1828.682833001949,
+    "bot_input_tokens": 1114,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "Ai dreptate, este vorba de Cartea Roșu-Alb-Roșu, destinată lucrătorilor calificați, și da, cererea se depune, de regulă, la ambasada sau consulatul Austriei din Serbia, înainte de intrarea în țară; nu ai voie să o depui după ce ai sosit ca turist. Firma din Linz trebuie să îți furnizeze contractul sau promisiunea de angajare, în care să fie menționat salariul brut, care trebuie să atingă minimul cerut pentru profesia ta. Mai trebuie să-ți atestăm calificarea prin diplome recunoscute, iar punctajul tău (studii, experiență, cunoștințe de germană) se calculează după un sistem pe puncte. Verifică totuși condițiile exacte pe site-ul oficial al ambasadei, fiindcă pragurile se modifică de la un an la altul.",
+    "source_lang": "ro",
+    "target_lang": "de",
+    "translation": "Du hast recht, es geht um die Rot-Weiß-Rot-Karte für Fachkräfte. Den Antrag stellst du in der Regel bei der österreichischen Botschaft oder dem Konsulat in Serbien, vor der Einreise. Du darfst ihn nicht als Tourist nach deiner Ankunft einreichen. Die Firma in Linz muss dir den Arbeitsvertrag oder die Anstellungszusage geben. Darin muss das Bruttogehalt stehen, und es muss das Mindestgehalt für deinen Beruf erreichen. Außerdem musst du deine Qualifikation mit anerkannten Zeugnissen nachweisen. Deine Punktzahl (Ausbildung, Erfahrung, Deutschkenntnisse) wird nach einem Punktesystem berechnet. Prüf die genauen Bedingungen auf der offiziellen Website der Botschaft. Die Schwellenwerte ändern sich von Jahr zu Jahr.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2762,
+    "output_tokens": 349,
+    "elapsed_ms": 2758.929542003898,
+    "bot_input_tokens": 1142,
+    "bot_output_tokens": 312
+   },
+   {
+    "side": "a",
+    "original": "Bist du sicher, dass i die Geburtsurkunde mit Apostille braucht? Servus, des mit der Apostille is ma neu, weil bei uns in Serbien gibt's die ja eigentlich scho, aber i hab ghört, dass des Amt manchmal eh nur a normale beglaubigte Kopie nimmt. Und gibt's a Mindestpunktzahl, die i erreichen muass? Dank dir jedenfalls, du hilfst ma echt weiter!",
+    "source_lang": "de",
+    "target_lang": "ro",
+    "translation": "Ești sigură că am nevoie de certificatul de naștere cu apostilă? Salut, chestia cu apostila mi-e nouă, pentru că la noi în Serbia ea există de fapt deja, dar am auzit că uneori instituția acceptă oricum doar o copie legalizată obișnuită. Și există un punctaj minim pe care trebuie să-l ating? Oricum, îți mulțumesc, chiar mă ajuți mult!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2371,
+    "output_tokens": 156,
+    "elapsed_ms": 2328.6927080043824,
+    "bot_input_tokens": 1578,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "b",
+    "original": "Nu pot fi sigură în privința acestui detaliu, fiindcă fiecare autoritate își stabilește propriile exigențe. Cum Serbia face parte din Convenția de la Haga, apostila este modalitatea obișnuită de legalizare, iar o simplă copie legalizată poate fi respinsă; de aceea, te sfătuiesc să întrebi ambasada în scris, înainte de a plăti traducerile. Cât despre punctaj, pentru majoritatea categoriilor de lucrători calificați pragul este, dacă nu mă înșel, de 55 de puncte, însă cifra variază după categorie și se poate modifica, așa că verific-o pe site-ul oficial.",
+    "source_lang": "ro",
+    "target_lang": "de",
+    "translation": "Bei diesem Detail bin ich nicht sicher. Jede Behörde legt ihre eigenen Anforderungen fest. Serbien gehört zum Haager Übereinkommen. Die Apostille ist deshalb die übliche Form der Beglaubigung. Eine einfache beglaubigte Kopie kann abgelehnt werden. Frag die Botschaft schriftlich, bevor du die Übersetzungen bezahlst. Zur Punktzahl: Für die meisten Kategorien von Fachkräften liegt die Schwelle, wenn ich mich nicht irre, bei 55 Punkten. Die Zahl hängt von der Kategorie ab und kann sich ändern. Prüf sie auf der offiziellen Website.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2983,
+    "output_tokens": 259,
+    "elapsed_ms": 2192.913959006546,
+    "bot_input_tokens": 1610,
+    "bot_output_tokens": 511
+   },
+   {
+    "side": "a",
+    "original": "Alles klar, dank dir, des is a gute Auskunft! Dann schreib i der Botschaft glei a Mail wegen der Apostille und der Punkte, bevor i irgendwas übersetzen lass. Wennst no was weißt, sag ma's gern, aber sonst hast ma scho richtig weitergholfen. Pfiat di!",
+    "source_lang": "de",
+    "target_lang": "ro",
+    "translation": "Perfect, mulțumesc, e o informație bună! Atunci le scriu imediat un e-mail celor de la ambasadă în legătură cu apostila și cu punctajul, înainte să dau ceva la tradus. Dacă mai știi ceva, spune-mi cu drag, dar altfel m-ai ajutat deja cum trebuie. Pa!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2431,
+    "output_tokens": 125,
+    "elapsed_ms": 2316.241540989722,
+    "bot_input_tokens": 2007,
+    "bot_output_tokens": 125
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Tu lucrezi la primărie, nu-i așa?",
+       "explanation": "„Amt” înseмає загалом державну установу чи відомство, а не саме мерію. Переклад звузив зміст до „мерії”.",
+       "better": "Tu lucrezi la o instituție de stat, nu-i așa?"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "la primărie",
+       "explanation": "Через слово „мерія” співрозмовниця почала відповідь із виправлення: „я працюю не зовсім у мерії”. Цієї плутанини спричинив переклад.",
+       "better": "la o autoritate / la un oficiu de stat"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "in einem Büro für Papiere und Formalitäten",
+       "explanation": "„Papiere” у такому поєднанні звучить трохи незграбно. Природніше сказати „Dokumente”.",
+       "better": "in einem Büro, das sich um Dokumente und Formalitäten kümmert"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "mă ajută deja destul de mult",
+       "explanation": "В оригіналі сказано „для початку це вже допомагає”, без „досить багато”. Переклад трохи посилив оцінку.",
+       "better": "asta mă ajută deja pentru început"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "falls es sie gibt",
+       "explanation": "„Dacă e cazul” означає „якщо це стосується тебе”. „Falls es sie gibt” звучить трохи дивно.",
+       "better": "falls zutreffend"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "la noi în Serbia ea există de fapt deja",
+       "explanation": "Займенник „ea” і порядок слів роблять фразу неприродною для румунської мови.",
+       "better": "la noi în Serbia apostila există de fapt"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "spune-mi cu drag",
+       "explanation": "„Sag ma's gern” означає „не соромся сказати”. Буквальне „cu drag” звучить незвично і надто тепло.",
+       "better": "nu ezita să-mi spui"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, терміни (Rot-Weiß-Rot-Karte, апостиль, 55 балів, вісім тижнів) і жіночий рід співрозмовниці передано правильно. Стиль „blunt” у німецьких репліках витримано добре. Головна вада — слово „Amt” перекладено як „мерія”, що спричинило непорозуміння; також трапляються дрібні незграбні кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7168,
+  "output_tokens": 2092,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

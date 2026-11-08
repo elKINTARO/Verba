@@ -1,0 +1,357 @@
+{
+ "key": "20261015-de-it-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey, sorry dass ich dich so random anschreibe, aber du arbeitest doch bei der Ausländerbehörde, oder? Ich muss meine Aufenthaltserlaubnis verlängern und check null, welche Unterlagen ich alles brauch. Und wie lange das dann dauert, weißt du das zufällig? 🙈",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Ehi, scusa se ti scrivo così a caso, ma tu lavori all'ufficio stranieri, giusto? Devo rinnovare il permesso di soggiorno e non ho la minima idea di quali documenti mi servano. E per caso sai anche quanto tempo ci vuole? 🙈",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1008,
+    "output_tokens": 106,
+    "elapsed_ms": 1715.0665830122307,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Ciao! Tranquillo, nessun problema, scrivi pure. Allora, io ti rispondo alla romana, eh: dipende un po' dal tipo di permesso che hai, ma più o meno servono passaporto in corso di validità, quattro foto tessera, marca da bollo da 16 euro e il contributo che si paga con il bollettino. Poi i documenti sul motivo del soggiorno, tipo contratto di lavoro e ultime buste paga se lavori, oppure iscrizione se studi. 😉\n\nChe permesso hai, di lavoro, studio o famiglia? Così te lo dico meglio.",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Hi! Alles gut, kein Problem, schreib ruhig. Also, ich antworte dir mal ganz locker, ohne großes Drumherum: Das hängt ein bisschen davon ab, welchen Aufenthaltstitel du hast, aber so ungefähr brauchst du einen gültigen Reisepass, vier Passfotos, eine Stempelmarke über 16 Euro und die Gebühr, die man per Zahlschein bezahlt. Dazu kommen die Unterlagen zum Aufenthaltszweck, zum Beispiel Arbeitsvertrag und die letzten Gehaltsabrechnungen, wenn du arbeitest, oder eine Immatrikulationsbescheinigung, wenn du studierst. 😉\n\nWelchen Aufenthaltstitel hast du denn, zur Erwerbstätigkeit, zum Studium oder aus familiären Gründen? Dann kann ich dir genauer Bescheid geben.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1300,
+    "output_tokens": 334,
+    "elapsed_ms": 2950.453708996065,
+    "bot_input_tokens": 413,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "a",
+    "original": "Krass, danke dir, das hilft schon mega! 🙏 Ich hab nen Aufenthaltstitel zur Erwerbstätigkeit, also arbeite ganz normal Vollzeit. Brauch ich dann echt nur Arbeitsvertrag und Gehaltsabrechnungen oder noch so Zeug wie Mietvertrag und Krankenversicherung? Und wie lang dauert das ungefähr, bis man die neue Karte hat? Hab bisschen Schiss, dass meine abläuft, bevor ich was Neues krieg 😅",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Fantastico, grazie mille, mi aiuta un sacco! 🙏 Ho un permesso di soggiorno per lavoro, quindi lavoro normalmente a tempo pieno. Mi servono davvero solo il contratto di lavoro e le buste paga, o anche altra roba come il contratto d'affitto e l'assicurazione sanitaria? E più o meno quanto ci vuole per avere la nuova carta? Ho un po' paura che la mia scada prima che ne arrivi una nuova 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1613,
+    "output_tokens": 178,
+    "elapsed_ms": 2187.057041999651,
+    "bot_input_tokens": 793,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "b",
+    "original": "Aò, no, non ti agitare! 😄 Per il lavoro subordinato servono contratto, ultime buste paga e, se ce l'hai, anche il CUD o l'ultima dichiarazione dei redditi. Il contratto d'affitto o la dichiarazione di ospitalità sì, portali, perché ti chiedono il certificato di residenza o il domicilio. Per l'assicurazione sanitaria di solito basta la tessera sanitaria, quindi se sei iscritto al servizio sanitario sei a posto.\n\nIl punto importante sono i tempi: la domanda va fatta con il kit delle poste almeno 60 giorni prima della scadenza, e questo è lo sbaglio che fanno in tanti, si riducono all'ultimo. Poi l'attesa è lunga, anche mesi, ma tranquillo: la ricevuta delle poste vale come permesso provvisorio, quindi puoi continuare a lavorare e restare regolare. 😉 Quando scade il tuo?",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Hey, nein, reg dich nicht auf! 😄 Für eine nichtselbstständige Beschäftigung brauchst du den Arbeitsvertrag, die letzten Gehaltsabrechnungen und, falls du ihn hast, auch den Jahreslohnsteuerbeleg oder den letzten Steuerbescheid. Den Mietvertrag oder die Wohnungsgeberbestätigung bring auf jeden Fall mit, denn die verlangen die Meldebescheinigung oder den Nachweis deines Wohnsitzes. Für die Krankenversicherung reicht in der Regel die Gesundheitskarte, wenn du also in der gesetzlichen Krankenversicherung bist, hast du da alles beisammen.\n\nWichtig ist vor allem das Timing: Den Antrag musst du mit dem Postkit mindestens 60 Tage vor Ablauf stellen, und genau da machen viele den Fehler, dass sie es bis zur letzten Minute aufschieben. Danach ist die Wartezeit lang, teils mehrere Monate, aber keine Sorge: Die Quittung der Post gilt als vorläufige Aufenthaltsgenehmigung, du kannst also ganz normal weiterarbeiten und bleibst rechtmäßig hier. 😉 Wann läuft deiner denn ab?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2199,
+    "output_tokens": 468,
+    "elapsed_ms": 4112.621624997701,
+    "bot_input_tokens": 804,
+    "bot_output_tokens": 345
+   },
+   {
+    "side": "a",
+    "original": "Ah okay, das beruhigt mich schon mal bisschen 😅 Mein Titel läuft Ende nächsten Monats ab, also ich bin schon knapp dran, oder? Hä, aber was meinst du mit Postkit und Quittung der Post? Ich dachte, man macht da einfach nen Termin bei euch und gibt alles persönlich ab? 🤔",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Ah ok, già mi tranquillizza un po' 😅 Il mio permesso scade alla fine del prossimo mese, quindi sono già agli sgoccioli, giusto? Ma scusa, cosa intendi con kit delle poste e ricevuta delle poste? Pensavo che si prendesse semplicemente un appuntamento da voi e si consegnasse tutto di persona 🤔",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2286,
+    "output_tokens": 137,
+    "elapsed_ms": 1894.0898750006454,
+    "bot_input_tokens": 1461,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "Eh sì, sei un po' agli sgoccioli, ma non è tragedia: i 60 giorni sono quelli consigliati per il rinnovo, se sei dentro al mese mandalo subito e basta, anzi, vai domani! 😅\n\nAllora, il kit è una busta gialla che trovi gratis agli sportelli degli uffici postali \"Sportello Amico\". Dentro ci sono i moduli da compilare, ci metti fotocopie dei documenti, marca da bollo e così via, e la spedisci direttamente dall'ufficio postale. Paghi lì anche il bollettino e le spese di spedizione. Non si va da noi a consegnare, aò, la questura ti chiama dopo per l'appuntamento: prendono le impronte e ti dicono quando è pronto.\n\nQuando spedisci, la posta ti dà una ricevuta: quella è la tua prova, quindi tienila da conto, e porta sempre con te anche la fotocopia del permesso vecchio. 😉",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Ja, du bist schon ein bisschen auf der letzten Rille, aber das ist keine Tragödie: Die 60 Tage sind nur der empfohlene Zeitraum für die Verlängerung. Wenn du schon innerhalb des Monats bist, schick es einfach sofort ab, am besten gleich morgen! 😅\n\nAlso, das Kit ist ein gelber Umschlag, den du kostenlos an den Schaltern der Postfilialen \"Sportello Amico\" bekommst. Da sind die Formulare drin, die du ausfüllen musst, dazu kommen Fotokopien der Unterlagen, die Stempelmarke und so weiter, und du schickst alles direkt von der Postfiliale aus ab. Den Zahlschein und die Versandkosten bezahlst du auch gleich dort. Man geht nicht zu uns, um etwas abzugeben, aò, die Questura ruft dich danach für den Termin an: Da werden die Fingerabdrücke genommen und man sagt dir, wann der Titel fertig ist.\n\nBeim Abschicken bekommst du von der Post eine Quittung: Die ist dein Nachweis, also heb sie gut auf, und nimm immer auch eine Kopie des alten Aufenthaltstitels mit. 😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3152,
+    "output_tokens": 443,
+    "elapsed_ms": 3593.3188749913825,
+    "bot_input_tokens": 1286,
+    "bot_output_tokens": 341
+   },
+   {
+    "side": "a",
+    "original": "Moment, Sportello Amico? Questura? Das klingt ja eher nach Italien 😅 Ich bin in Deutschland, hier läuft das doch anders, oder? Hier macht man doch nen Termin bei der Ausländerbehörde und kein gelbes Postkit. Hast du mich grad mit nem Italien-Fall verwechselt? 🤔",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Un attimo, Sportello Amico? Questura? Mi sa tanto di Italia 😅 Io sono in Germania, qui funziona diversamente, no? Qui si prende un appuntamento all'Ufficio stranieri, mica si usa un kit giallo delle poste. Mi hai per caso confuso con un caso italiano? 🤔",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2661,
+    "output_tokens": 120,
+    "elapsed_ms": 3680.3688750078436,
+    "bot_input_tokens": 2036,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "b",
+    "original": "Ah, scusa, hai ragione! 😅 Ho dato per scontato che fossi in Italia, perché ti ho risposto in italiano. Il kit giallo, lo Sportello Amico e la questura valgono solo qui da noi, per la Germania non c'entrano niente, lascia perdere.\n\nTi dico quello che so in generale, ma per i dettagli fidati del sito della tua Ausländerbehörde: di solito si prende l'appuntamento online, e conviene farlo subito, perché i tempi lì sono lunghi. Servono passaporto, foto biometrica, contratto di lavoro, buste paga, contratto d'affitto o Meldebescheinigung e assicurazione sanitaria. Lo sbaglio classico è aspettare troppo a chiedere l'appuntamento. Se scade a fine mese, scrivi subito una mail all'ufficio per chiedere la Fiktionsbescheinigung, che è il documento che ti tiene in regola durante l'attesa. 😉",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Ah, sorry, du hast recht! 😅 Ich bin davon ausgegangen, dass du in Italien bist, weil ich dir auf Italienisch geantwortet habe. Das gelbe Kit, der Sportello Amico und die Questura gelten nur bei uns hier, für Deutschland haben die gar nichts zu tun, vergiss das einfach.\n\nIch sag dir, was ich allgemein weiß, aber für die Details verlass dich auf die Website deiner Ausländerbehörde: Normalerweise bekommt man den Termin online, und den solltest du am besten sofort buchen, weil die Wartezeiten dort lang sind. Du brauchst Reisepass, biometrisches Foto, Arbeitsvertrag, Gehaltsabrechnungen, Mietvertrag oder Meldebescheinigung und Krankenversicherung. Der klassische Fehler ist, zu lange zu warten, bis man den Termin anfragt. Wenn deiner Ende des Monats abläuft, schreib sofort eine Mail an die Behörde und frag nach der Fiktionsbescheinigung, das ist das Dokument, das dich während der Wartezeit in der Legalität hält. 😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3403,
+    "output_tokens": 420,
+    "elapsed_ms": 3474.327332995017,
+    "bot_input_tokens": 1747,
+    "bot_output_tokens": 345
+   },
+   {
+    "side": "a",
+    "original": "Ahh okay, krass, hab mich schon gewundert 😂 Dann bin ich ja froh, dass ich nachgefragt hab. Also sofort Termin online buchen und parallel ne Mail wegen der Fiktionsbescheinigung schicken, check. 👍\n\nEine Frage noch: Wie lange dauert das in Deutschland normalerweise, bis die neue Karte dann da ist? Meinst du so 4 bis 6 Wochen oder eher länger? 🙈",
+    "source_lang": "de",
+    "target_lang": "it",
+    "translation": "Ahh ok, assurdo, mi ero già insospettito 😂 Allora meno male che ho chiesto. Quindi prenotare subito l'appuntamento online e intanto mandare una mail per la Fiktionsbescheinigung, ricevuto. 👍\n\nAncora una domanda: quanto ci mette di solito in Germania ad arrivare la nuova tessera? Dici circa 4-6 settimane o più a lungo? 🙈",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2716,
+    "output_tokens": 155,
+    "elapsed_ms": 2668.9072079898324,
+    "bot_input_tokens": 2584,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Aò, sì, in Germania di solito la tessera (eAT) la stampa a Berlino, alla Bundesdruckerei, e ci vogliono circa 4-6 settimane dopo l'appuntamento, quindi la tua stima è giusta. 😉 Però in certe città con tanto arretrato può volerci di più, quindi non contarci troppo.\n\nPer questo la Fiktionsbescheinigung è importante: ti tiene regolare finché non arriva la tessera. Quando vai all'appuntamento, porta tutto in originale e in fotocopia, e tieni da conto ogni carta che ti danno. Se hai dubbi sulle tempistiche della tua città, guarda il sito della tua Ausländerbehörde. In bocca al lupo! 🍀",
+    "source_lang": "it",
+    "target_lang": "de",
+    "translation": "Aò, ja, in Deutschland wird die Karte (eAT) normalerweise in Berlin bei der Bundesdruckerei gedruckt, und das dauert etwa 4-6 Wochen nach dem Termin, deine Schätzung passt also. 😉 In manchen Städten mit viel Rückstau kann es aber länger dauern, also verlass dich nicht zu sehr darauf.\n\nDeshalb ist die Fiktionsbescheinigung so wichtig: Sie hält dich legal im Land, bis die Karte da ist. Wenn du zum Termin gehst, nimm alles im Original und als Kopie mit, und heb jedes Papier, das sie dir geben, gut auf. Wenn du Zweifel wegen der Dauer in deiner Stadt hast, schau auf der Website deiner Ausländerbehörde nach. Viel Glück! 🍀",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3238,
+    "output_tokens": 305,
+    "elapsed_ms": 2725.043457990978,
+    "bot_input_tokens": 2247,
+    "bot_output_tokens": 269
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "ich antworte dir mal ganz locker, ohne großes Drumherum",
+       "explanation": "У перекладі зникло «alla romana» — «по-римськи». Це був натяк, що співрозмовник в Італії, у Римі. Без нього A не міг помітити, що мова про італійські правила.",
+       "better": "ich antworte dir mal auf römische Art, ne"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Welchen Aufenthaltstitel hast du denn, zur Erwerbstätigkeit, zum Studium oder aus familiären Gründen?",
+       "explanation": "В оригіналі просте розмовне питання «робочий, навчальний чи сімейний?». Переклад звучить канцелярськи, як бланк відомства.",
+       "better": "Was für einen hast du denn, Arbeit, Studium oder Familie?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "Ho un po' paura",
+       "explanation": "Сленгове «Schiss haben» передано нейтральним «paura», тож розмовний колорит трохи втрачено.",
+       "better": "Ho un po' di fifa"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "reg dich nicht auf",
+       "explanation": "«Reg dich nicht auf» радше означає «не злись». Тут ідеться про хвилювання, тож краще «не панікуй».",
+       "better": "keine Panik"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Jahreslohnsteuerbeleg",
+       "explanation": "Такого усталеного німецького терміна немає. Звичний документ називається «Lohnsteuerbescheinigung».",
+       "better": "Lohnsteuerbescheinigung"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "aò",
+       "explanation": "Римський вигук залишено без перекладу. Німецький читач не зрозуміє, що це означає.",
+       "better": "Mensch"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "auf der letzten Rille",
+       "explanation": "Цей вислів означає «з останніх сил». Про стислий термін німці кажуть інакше.",
+       "better": "schon ziemlich knapp dran"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mi hai per caso confuso con un caso italiano?",
+       "explanation": "Слово «caso» повторюється двічі поспіль, тому фраза звучить незграбно.",
+       "better": "Non è che mi hai scambiato per uno che vive in Italia?"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "für Deutschland haben die gar nichts zu tun",
+       "explanation": "Це граматично неправильно: у німецькій кажуть «mit etwas nichts zu tun haben».",
+       "better": "mit Deutschland haben die gar nichts zu tun"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "in der Legalität hält",
+       "explanation": "Це дослівна калька з італійської, німці так не кажуть.",
+       "better": "dich während der Wartezeit legal hier bleiben lässt"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mi ero già insospettito",
+       "explanation": "«Insospettito» означає «запідозрив щось недобре». В оригіналі просто «я вже дивувався».",
+       "better": "me lo stavo già chiedendo"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Aò, ja",
+       "explanation": "Діалектний вигук знову залишено як є. Німецькому читачеві він нічого не каже.",
+       "better": "Jo, genau"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, терміни й документи передано правильно, а німецький сленг в італійських версіях звучить природно. Слабкі місця — непереданий римський колорит («aò» лишається без перекладу, «alla romana» зник) та кілька канцелярських або граматично хибних фраз у німецьких версіях."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8739,
+  "output_tokens": 3061,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

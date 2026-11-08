@@ -1,0 +1,318 @@
+{
+ "key": "20261015-de-uk-1",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "de",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hallo, ich hab vor drei Tagen ene Jacke bestellt, aber es wurde Gösse L geliefert statt M. Kann ich die umtuaschen oder mein Geld zurükbekommen?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Вітаю, я три дні тому замовив куртку, але мені доставили розмір L замість M. Чи можу я її обміняти або повернути гроші?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1022,
+    "output_tokens": 54,
+    "elapsed_ms": 1415.2677500096615,
+    "bot_input_tokens": 372,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "b",
+    "original": "Добрий день! Дуже перепрошую за цю плутанину з розміром, це справді прикро, бо ви чекали куртку, а отримали не те, що замовляли, і, думаю, ще й витратили час на розпаковування та перевірку. Давайте я спершу запропоную обмін на правильний розмір M, бо якщо він є на складі (а я зараз перевірю, щоб не обіцяти зайвого), то ми відправимо його вам швидко і без додаткових витрат, а ту куртку L ви просто повернете нам за нашою безкоштовною накладною. Як вам такий варіант?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Guten Tag! Es tut mir wirklich sehr leid für die Verwechslung bei der Größe. Das ist ausgesprochen ärgerlich, denn Sie haben eine Jacke erwartet und etwas anderes erhalten, als Sie bestellt hatten, und vermutlich haben Sie auch noch Zeit mit dem Auspacken und Prüfen verloren. Wenn Sie einverstanden sind, würde ich Ihnen zunächst gern einen Umtausch gegen die richtige Größe M anbieten: Falls sie auf Lager ist (ich schaue gleich nach, damit ich nichts Unnötiges verspreche), schicken wir sie Ihnen schnell und ohne zusätzliche Kosten zu, und die Jacke in Größe L senden Sie einfach mit unserem kostenlosen Rücksendeschein an uns zurück. Wäre das für Sie in Ordnung?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1476,
+    "output_tokens": 324,
+    "elapsed_ms": 10094.60675000446,
+    "bot_input_tokens": 379,
+    "bot_output_tokens": 207
+   },
+   {
+    "side": "a",
+    "original": "Ja, ein Umtausch wäre ok, ich brauch die Jacke ja eigentlcih in M. Kannst du bitte nachschaun ob sie auf Lager ist? Und wie bekomm ich den Rücksendeschien?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, обмін мене влаштовує, адже куртка мені насправді потрібна саме в розмірі M. Можеш, будь ласка, перевірити, чи вона є на складі? І як мені отримати накладну для повернення?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1448,
+    "output_tokens": 79,
+    "elapsed_ms": 8717.117332998896,
+    "bot_input_tokens": 772,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Звісно, зараз зазирну в залишки по складу, хоча, чесно кажучи, їх інколи оновлюють із запізненням, тож я б іще й колезі в складську дзвінко подзвонила, щоб напевно ніхто не забрав останню M-ку просто в нас під носом. Накладну для повернення я вам надішлю в цей чат одразу після підтвердження наявності, там буде номер і всього-на-всього треба буде віднести посилку у відділення, а упаковку від L-ки краще не викидайте (хоча якщо вже викинули, то нічого страшного). Підкажіть, будь ласка, номер вашого замовлення, щоб я знайшла його в системі?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Selbstverständlich, ich schaue gleich in den Lagerbestand. Ehrlich gesagt wird er manchmal verspätet aktualisiert, deshalb würde ich zusätzlich gern kurz bei einer Kollegin im Lager anrufen, damit uns die letzte M nicht direkt vor der Nase weggeschnappt wird. Den Rücksendeschein schicke ich Ihnen hier im Chat zu, sobald die Verfügbarkeit bestätigt ist. Er enthält eine Nummer, und Sie müssen das Paket dann nur noch in einer Filiale abgeben. Die Verpackung der Größe L würde ich Ihnen bitten, nach Möglichkeit nicht wegzuwerfen (falls sie schon entsorgt ist, ist das aber nicht schlimm). Könnten Sie mir bitte Ihre Bestellnummer nennen, damit ich die Bestellung im System finden kann?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2127,
+    "output_tokens": 333,
+    "elapsed_ms": 3144.029709001188,
+    "bot_input_tokens": 665,
+    "bot_output_tokens": 238
+   },
+   {
+    "side": "a",
+    "original": "Klar, die Bestellnummer ist 48213976. Die Verpakung hab ich zum Glück noch, die Jacke ist auch ungetragen un das Etikett ist noch dran.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Звісно, номер замовлення 48213976. Упаковку я, на щастя, ще маю, куртка також нерозношена, і бирка ще на місці.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1846,
+    "output_tokens": 55,
+    "elapsed_ms": 1941.457791996072,
+    "bot_input_tokens": 1190,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Дякую, що так детально все описали, бо нерозношена куртка з биркою і з упаковкою — це якраз те, що нам потрібно, щоб обмін пройшов без жодних питань (хоча я б і так вам не відмовила, бо помилка наша). Номер 48213976 я вже зберегла й зараз знайду це замовлення в системі, а ви тим часом, будь ласка, підтвердіть, що адреса доставки лишається та сама, що й була, бо M-ку я відправлятиму саме туди, якщо вона знайдеться на складі.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Vielen Dank, dass Sie alles so genau beschrieben haben. Eine ungetragene Jacke mit Etikett und Originalverpackung ist genau das, was wir brauchen, damit der Umtausch reibungslos klappt (ich hätte ihn Ihnen allerdings auch sonst nicht verweigert, denn der Fehler liegt bei uns). Die Nummer 48213976 habe ich mir notiert und suche die Bestellung gleich im System heraus. Könnten Sie mir in der Zwischenzeit bitte bestätigen, dass die Lieferadresse dieselbe geblieben ist wie zuvor? Ich würde die Jacke in M nämlich genau dorthin schicken, falls sie im Lager vorrätig ist.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2744,
+    "output_tokens": 266,
+    "elapsed_ms": 2878.574166999897,
+    "bot_input_tokens": 958,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "a",
+    "original": "Ja, die Adresse ist gleich geblieben, es hat sich nix geändert. Weißt du schon ob die M noch da ist?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, адреса та сама, нічого не змінилося. Ти вже знаєш, чи M ще є на складі?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2022,
+    "output_tokens": 41,
+    "elapsed_ms": 1143.2326670037583,
+    "bot_input_tokens": 1523,
+    "bot_output_tokens": 49
+   },
+   {
+    "side": "b",
+    "original": "Так, щойно глянула, і, слава Богу, одна куртка M у вас у замовленні лишилась на складі, хоча я б ще й сама собі не повірила, якби колега зі складу не підтвердив голосом, що вона лежить на полиці і ніхто її не резервував (а таке теж буває). Тож я зараз оформлюю обмін, відклала її саме під ваше замовлення 48213976, і щойно накладну на повернення L-ки сформує система, я скину її сюди, щоб ви могли віднести посилку у відділення, коли вам буде зручно. Нову M-ку ми відправимо на ту ж адресу, ну і, звісно, жодних доплат не буде.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Ja, ich habe gerade nachgesehen, und zum Glück ist noch eine Jacke in M im Lager. Ich hätte es ehrlich gesagt selbst kaum geglaubt, wenn mir der Kollege aus dem Lager nicht auch mündlich bestätigt hätte, dass sie im Regal liegt und niemand sie reserviert hat (das kommt nämlich auch vor). Ich bearbeite den Umtausch jetzt und habe die Jacke direkt für Ihre Bestellung 48213976 zurückgelegt. Sobald das System den Rücksendeschein für die Jacke in L erstellt hat, schicke ich ihn Ihnen hier im Chat, damit Sie das Paket bei einer Filiale abgeben können, wann immer es Ihnen passt. Die neue Jacke in M senden wir an dieselbe Adresse, und Zuzahlungen fallen selbstverständlich keine an.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2691,
+    "output_tokens": 329,
+    "elapsed_ms": 10224.753457994666,
+    "bot_input_tokens": 1192,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Super, vielen Dank! Dann warte ich jetzt auf den Rücksendeschien hier im Chat. Wie lange dauert es ungefähr bis die neue Jacke bei mir ist?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Чудово, щиро дякую! Тоді чекатиму на накладну для повернення тут, у чаті. Приблизно скільки часу піде, поки нова куртка дійде до мене?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1994,
+    "output_tokens": 66,
+    "elapsed_ms": 2320.2790420036763,
+    "bot_input_tokens": 1901,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "Будь ласка, радий... тобто рада допомогти! Накладну система зазвичай формує протягом години-двох, і я одразу скину її сюди, а що стосується доставки, то нову M-ку ми зазвичай відправляємо в день, коли вона на складі вже зібрана, тож по Україні це виходить десь два-три дні (іноді четвертий, якщо відділення перевізника перевантажене, а так буває перед святами), але я б не хотіла обіцяти точно, бо не бачу, що там у них на маршруті. Якщо вам зручно, можете віднести L-ку у відділення вже сьогодні чи завтра, як тільки накладна з'явиться, і тоді обмін піде ще швидше.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Sehr gern geschehen, ich helfe Ihnen gern! Den Rücksendeschein erstellt das System in der Regel innerhalb von ein bis zwei Stunden, und ich schicke ihn Ihnen dann sofort hier im Chat. Was die Lieferung betrifft: Die neue Jacke in M versenden wir normalerweise noch an dem Tag, an dem sie im Lager fertig zusammengestellt ist, sodass sie innerhalb der Ukraine etwa zwei bis drei Tage unterwegs ist (manchmal auch vier, wenn die Filiale des Paketdienstes überlastet ist, was vor Feiertagen vorkommen kann). Ich möchte aber lieber nichts fest versprechen, denn ich sehe nicht, wie die Lage auf ihrer Route aussieht. Wenn es Ihnen passt, könnten Sie die Jacke in L schon heute oder morgen in einer Filiale abgeben, sobald der Rücksendeschein da ist, dann geht der Umtausch noch schneller.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2678,
+    "output_tokens": 371,
+    "elapsed_ms": 3732.662666006945,
+    "bot_input_tokens": 1495,
+    "bot_output_tokens": 247
+   },
+   {
+    "side": "a",
+    "original": "Ok, passt. Aber \"innerhalb der Ukraine\"? Ich wohne in Deutschland, hoffe das ist kein Problem bei der Lieferunng?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Добре, зрозуміло. Але \"по Україні\"? Я живу в Німеччині, це не буде проблемою для доставки?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2010,
+    "output_tokens": 46,
+    "elapsed_ms": 1156.7567090096418,
+    "bot_input_tokens": 2343,
+    "bot_output_tokens": 65
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я три дні тому замовив куртку",
+       "explanation": "Стать клієнта невідома, а переклад одразу робить його чоловіком. Нейтральне формулювання уникло б цього припущення.",
+       "better": "я три дні тому оформив(-ла) замовлення на куртку"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Die Verpackung der Größe L würde ich Ihnen bitten, nach Möglichkeit nicht wegzuwerfen",
+       "explanation": "Речення граматично неправильне: має бути «Sie bitten», а не «Ihnen bitten», і сама конструкція плутана. Носій мови помітить помилку.",
+       "better": "Ich würde Sie bitten, die Verpackung der Jacke in Größe L nach Möglichkeit nicht wegzuwerfen"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "bei einer Kollegin im Lager anrufen",
+       "explanation": "В оригіналі стать колеги не вказана, а пізніше з'ясовується, що це чоловік («колега підтвердив»). Тому «Kollegin» тут суперечить подальшій розмові.",
+       "better": "bei einem Kollegen im Lager anrufen"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "куртка також нерозношена",
+       "explanation": "«Нерозношена» стосується радше взуття, яке ще не розносили. Про одяг, який не одягали, природніше сказати «неношена».",
+       "better": "куртка також неношена"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: номери, розміри й умови обміну передано правильно, а м'який стиль агентки добре звучить німецькою. Найпомітніша вада — граматична помилка в рядку 4 («würde ich Ihnen bitten»). Дрібніші недоліки: безпідставний вибір статі (клієнт-чоловік, колега-жінка) і невдале слово «нерозношена». Плутанина з Україною в кінці виникла через зміст оригіналу, а не через переклад."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7439,
+  "output_tokens": 1647,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

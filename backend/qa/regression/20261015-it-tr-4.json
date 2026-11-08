@@ -1,0 +1,268 @@
+{
+ "key": "20261015-it-tr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba, ben şirketteki işe alım müdürüyüm, yani aslında ekibin müdürüyüm ama işe alımlarla da ben ilgileniyorum, neyse, başvurunu gördüm ve özgeçmişin ilginç duruyor, özellikle son çalıştığın yerdeki projeler, ama önce şunu sorayım, o projelerde tam olarak hangi rolü üstlenmiştin, çünkü CV'de biraz havada kalmış gibi geldi bana, sonra da seninle bir görüşme ayarlayalım diye düşünüyordum.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno, sono il responsabile delle assunzioni dell'azienda; in realtà sono il responsabile del team, ma mi occupo io anche delle assunzioni. Ho visto la Sua candidatura e il Suo curriculum mi sembra interessante, in particolare i progetti svolti presso la Sua ultima sede di lavoro. Vorrei però chiederLe innanzitutto quale ruolo ha ricoperto esattamente in tali progetti, poiché nel curriculum questo punto mi è parso piuttosto vago. Successivamente avevo pensato di fissare un colloquio con Lei.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1178,
+    "output_tokens": 213,
+    "elapsed_ms": 2131.14158299868,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 208
+   },
+   {
+    "side": "a",
+    "original": "Buongiorno e grazie mille per il messaggio! 😊🙏 Che bello sapere che il mio curriculum Le è piaciuto! ✨\n\nNei progetti dell'ultima sede ero project coordinator: gestivo le scadenze 📅, coordinavo il team di sviluppo 👩‍💻 e facevo da referente con i clienti 🤝. Nel CV sono stata troppo sintetica, hai ragione! 😅 Posso dettagliare meglio al colloquio!\n\nPrima di fissare, posso chiederLe due cose? 💶 Qual è la fascia salariale prevista per il ruolo? E c'è la possibilità di lavorare da remoto 🏠💻? Grazie! 🌟",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Günaydın, mesajın için çok teşekkürler! 😊🙏 Özgeçmişimi beğendiğini duymak çok güzel! ✨\n\nSon işyerindeki projelerde proje koordinatörüydüm: teslim tarihlerini yönetiyordum 📅, yazılım ekibini koordine ediyordum 👩‍💻 ve müşterilerle de muhatap kişi bendim 🤝. CV'de fazla kısa tutmuşum, haklısın! 😅 Detayları görüşmede daha iyi anlatabilirim!\n\nGörüşmeyi ayarlamadan önce iki şey sorabilir miyim? 💶 Pozisyon için öngörülen maaş aralığı nedir? Bir de uzaktan çalışma imkânı var mı 🏠💻? Teşekkürler! 🌟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1496,
+    "output_tokens": 294,
+    "elapsed_ms": 2849.813416993129,
+    "bot_input_tokens": 542,
+    "bot_output_tokens": 252
+   },
+   {
+    "side": "b",
+    "original": "Günaydın, rolü açıkladığın için sağ ol, koordinatörlük kısmı artık daha net, ama merak ettiğim bir şey var, yazılım ekibini koordine ederken hangi yöntemle çalışıyordunuz, yani Scrum mıydı Kanban mıydı yoksa kendi aranızda oturttuğunuz başka bir düzen mi vardı, çünkü bu görüşmede konuşacağımız şeyin yarısı bu olacak gibi duruyor.\n\nMaaş aralığını ve uzaktan çalışmayı da konuşuruz elbette, bence bunları görüşmede yüz yüze netleştirmek daha doğru olur, ama sen bu hafta hangi gün ve saat uygun olursun, bir de onu söyle ki takvime bakayım.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno, la ringrazio per aver chiarito il ruolo: la parte relativa al coordinamento ora mi è più chiara. Vorrei però sapere con quale metodologia lavoravate nel coordinare il team di sviluppo software, ossia se si trattava di Scrum, di Kanban oppure di un'altra organizzazione definita internamente, perché questo sembra destinato a occupare metà del colloquio.\n\nNaturalmente discuteremo anche della fascia salariale e del lavoro da remoto; ritengo più opportuno chiarire questi aspetti di persona durante il colloquio. Potrebbe indicarmi in quale giorno e a quale ora della settimana Le sarebbe comodo? Così posso consultare il calendario.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2006,
+    "output_tokens": 259,
+    "elapsed_ms": 3036.9710420054616,
+    "bot_input_tokens": 841,
+    "bot_output_tokens": 283
+   },
+   {
+    "side": "a",
+    "original": "Certo! 😊 Lavoravamo in Scrum 🏉: sprint di due settimane 📆, daily ogni mattina ☀️, planning e retrospettiva a fine sprint 🔄. Io facevo un po' da Scrum master e un po' da referente col cliente! 💪\n\nCapisco che preferisca parlarne di persona 🙏, però mi aiuterebbe tanto sapere almeno a grandi linee la fascia salariale 💶 e se il remoto è possibile 🏠, così so già se siamo in linea prima di venire! 😅✨ Mi basta anche una risposta breve! 🙏\n\nPer il colloquio sono libera martedì o giovedì pomeriggio dopo le 15 📅🕒. Va bene? 🌟",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Tabii! 😊 Scrum'la çalışıyorduk 🏉: iki haftalık sprintler 📆, her sabah daily ☀️, sprint sonunda da planlama ve retrospektif 🔄. Ben hem biraz Scrum master'lık yapıyordum hem de müşteriyle muhatap kişi bendim! 💪\n\nBunu yüz yüze konuşmayı tercih ettiğini anlıyorum 🙏 ama en azından maaş aralığını kabaca 💶 ve uzaktan çalışmanın mümkün olup olmadığını 🏠 bilmem çok işime yarar, böylece gelmeden önce aynı yerde miyiz görmüş olurum! 😅✨ Kısa bir cevap bile yeter! 🙏\n\nGörüşme için salı ya da perşembe öğleden sonra, saat 15'ten sonra müsaitim 📅🕒. Uyar mı? 🌟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2349,
+    "output_tokens": 330,
+    "elapsed_ms": 3748.5702499980107,
+    "bot_input_tokens": 1053,
+    "bot_output_tokens": 262
+   },
+   {
+    "side": "b",
+    "original": "Scrum master'lık kısmı güzel, onu görüşmede biraz kurcalarım, ama tamam, haklısın, boşuna gizemli davranmayayım, uzaktan çalışma haftada iki gün mümkün, yani üç gün ofiste, iki gün evden, maaş aralığını ise tam rakam vermeden söyleyeyim, deneyime göre değişiyor ve ben de önce seni dinlemek istiyorum, o yüzden onu görüşmede konuşalım olur mu?\n\nPerşembe 15.30 bana uyar, yarım saat kadar sürer, yalnız bir şey daha var ki aklıma şimdi geldi, görüşmeye gelirken son projelerden birini kısaca anlatacak şekilde hazırlanırsan çok iyi olur, hangisini seçeceğin de sana kalmış.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "La parte relativa al ruolo di Scrum master è interessante e la approfondirò durante il colloquio. Ha ragione Lei, però: non ha senso che io resti inutilmente sul vago. Il lavoro da remoto è possibile due giorni a settimana, ovvero tre giorni in ufficio e due da casa. Per quanto riguarda la fascia salariale, non Le indicherò una cifra precisa: varia in base all'esperienza e preferirei prima ascoltare Lei. Possiamo quindi parlarne durante il colloquio?\n\nGiovedì alle 15.30 mi va bene; il colloquio durerà circa mezz'ora. Mi è venuta in mente un'ultima cosa: sarebbe molto utile che Lei si preparasse a presentare brevemente uno dei Suoi ultimi progetti. La scelta di quale presentare è lasciata a Lei.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2838,
+    "output_tokens": 307,
+    "elapsed_ms": 3179.6047079988057,
+    "bot_input_tokens": 1454,
+    "bot_output_tokens": 297
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille per la chiarezza sul remoto! 🙌 Due giorni da casa 🏠 e tre in ufficio 🏢 per me va benissimo! 😊\n\nSul salario capisco 🙏, però una fascia indicativa, anche molto larga, mi aiuterebbe davvero a non farLe perdere tempo 💶😅 Ad esempio un minimo e un massimo per il ruolo? ✨ Se proprio non può, ne parleremo giovedì! 🌟\n\nGiovedì alle 15.30 è perfetto! 📅🕞 Preparerò con piacere la presentazione di un progetto 💻📊 Grazie ancora! 😊🙏",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Uzaktan çalışma konusunda net olduğun için çok sağ ol! 🙌 İki gün evden 🏠, üç gün ofiste 🏢 bana gayet uyar! 😊\n\nMaaş konusunda anlıyorum 🙏 ama çok geniş bile olsa kabaca bir aralık söylersen, ikimizin de vaktini boşa harcamamış oluruz 💶😅 Mesela pozisyon için bir alt, bir de üst sınır olsa? ✨ Gerçekten söyleyemeyeceksen perşembe konuşuruz! 🌟\n\nPerşembe 15.30 benim için çok uygun! 📅🕞 Bir projenin sunumunu seve seve hazırlarım 💻📊 Tekrar teşekkürler! 😊🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3227,
+    "output_tokens": 280,
+    "elapsed_ms": 2967.618415990728,
+    "bot_input_tokens": 1622,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "b",
+    "original": "Haklısın, ikimizin de vaktini düşünmen hoşuma gitti, o yüzden ağzımdan çıkan şu olsun ki aralık kabaca 55 ile 70 bin arasında, tabii bu net mi brüt mü diye soracaksın diye hemen ekleyeyim, brüt, ama son rakam senin deneyimine ve perşembe günü anlatacaklarına göre şekillenir.\n\nO zaman perşembe 15.30'da görüşelim, takvime şimdi yazıyorum, adresi ve kimi soracağını da birazdan ayrıca yollarım, sunumu da çok uzatma, on dakika yeter, gerisini sohbet ederiz.",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ha ragione Lei: apprezzo che abbia pensato al tempo di entrambi. Le indico quindi la fascia in modo orientativo: si colloca all'incirca tra 55.000 e 70.000. Anticipo la Sua probabile domanda: si tratta di importi lordi; la cifra definitiva dipenderà dalla Sua esperienza e da quanto Lei presenterà giovedì.\n\nCi vediamo dunque giovedì alle 15.30. Sto inserendo l'appuntamento in calendario. Le invierò a breve, con un messaggio separato, l'indirizzo e il nome della persona a cui rivolgersi. Per la presentazione, La prego di non dilungarsi: dieci minuti sono sufficienti, e per il resto ne parleremo in modo informale.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3210,
+    "output_tokens": 276,
+    "elapsed_ms": 3416.1938750039553,
+    "bot_input_tokens": 2031,
+    "bot_output_tokens": 248
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille per la trasparenza! 🙏✨ Ora è tutto chiaro: fascia 55.000-70.000 lordi 💶 e due giorni di remoto 🏠, per me è in linea! 😊🎉\n\nPreparo una presentazione di dieci minuti 💻⏱️, promesso che non mi dilungo! 😄 Aspetto il messaggio con indirizzo e nome della persona 📍📩.\n\nCi vediamo giovedì alle 15.30! 📅🕞 Buona giornata! 🌟👋",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Şeffaf olduğun için çok sağ ol! 🙏✨ Artık her şey net: brüt 55.000-70.000 aralığı 💶 ve iki gün uzaktan çalışma 🏠, bana uyar! 😊🎉\n\nOn dakikalık bir sunum hazırlıyorum 💻⏱️, söz uzatmayacağım! 😄 Adres ve kişinin adıyla ilgili mesajını bekliyorum 📍📩.\n\nPerşembe 15.30'da görüşürüz! 📅🕞 İyi günler! 🌟👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3188,
+    "output_tokens": 202,
+    "elapsed_ms": 2156.4399169874378,
+    "bot_input_tokens": 2135,
+    "bot_output_tokens": 193
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "presso la Sua ultima sede di lavoro",
+       "explanation": "«Sede di lavoro» означає радше місце розташування офісу, а не останнє місце роботи. Для «son çalıştığın yer» природніше сказати про останню роботу.",
+       "better": "presso il Suo ultimo impiego"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "in quale giorno e a quale ora della settimana Le sarebbe comodo",
+       "explanation": "В оригіналі йдеться саме про «цей тиждень», а в перекладі лише про «день тижня». Уточнення про цей тиждень загубилося.",
+       "better": "in quale giorno e a che ora di questa settimana Le sarebbe comodo"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "la ringrazio",
+       "explanation": "Ввічливе «Lei» далі пишеться з великої літери, а тут займенник написано з малої. Це дрібна непослідовність у діловому листі.",
+       "better": "La ringrazio"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aynı yerde miyiz görmüş olurum",
+       "explanation": "Це буквальна калька італійського «siamo in linea». Турецькою природніше сказати, чи збігаються очікування.",
+       "better": "beklentilerimiz örtüşüyor mu görmüş olurum"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "ikimizin de vaktini boşa harcamamış oluruz",
+       "explanation": "Кандидатка писала, що діапазон допоможе їй не марнувати час менеджера, а переклад перетворив це на «не марнуватимемо час обох». Менеджер у відповіді повторив саме цю спотворену думку.",
+       "better": "vaktini boşa harcamamana çok yardımcı olur"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Adres ve kişinin adıyla ilgili mesajını bekliyorum",
+       "explanation": "Фраза «повідомлення, пов'язане з адресою та ім'ям» звучить незграбно. Природніше сказати, що вона чекає повідомлення з адресою та ім'ям.",
+       "better": "Adresi ve kimi soracağımı yazacağın mesajı bekliyorum"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дні, час і умови віддаленої роботи передано правильно. Діловий стиль для менеджера та розмовний для кандидатки витримано добре. Головна вада — у репліці 6 зміст змінився («час обох» замість «вашого часу»), також трапляються дрібні кальки та незграбні звороти."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7704,
+  "output_tokens": 2490,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

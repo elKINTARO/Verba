@@ -1,0 +1,267 @@
+{
+ "key": "20261019-tr-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba, ilanı gördükten sonra size yazmaya karar verdim, yani aslında bir hafta önce görmüştüm ama hemen yazamadım çünkü önce mevcut işimdeki bazı şeyleri bitirmem gerekiyordu, neyse, görüşme için uygun olduğunuz bir gün var mı, bir de görüşmeden önce maaş aralığını ve uzaktan çalışmanın mümkün olup olmadığını öğrenebilir miyim?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hallo, ik heb jullie advertentie gezien en schrijf nu. Ik zag hem al een week geleden, maar kon niet meteen reageren. Ik moest eerst dingen afronden in mijn huidige baan. Op welke dag kun je voor een gesprek? Geef me vóór het gesprek het salarisbereik en laat weten of thuiswerken mogelijk is.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1158,
+    "output_tokens": 135,
+    "elapsed_ms": 2100.869125017198,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "hoi, bedankt voor je bericht. eerst even kort over jouw ervaring, wat doe je nu en hoeveel jaar zit je al in het vak? salaris en thuiswerken bespreken we in het gesprek zelf, dan weet ik ook beter wat bij je past. ik kan donderdag of vrijdag middag, schikt een van die dagen?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Selam. Mesajını aldım. Önce deneyimini kısaca yaz: şu an ne iş yapıyorsun, kaç yıldır bu alandasın? Maaş ve uzaktan çalışmayı görüşmede konuşuruz. O zaman sana neyin uyduğunu da daha iyi bilirim. Perşembe ya da cuma öğleden sonra müsaitim. Bu günlerden biri uyar mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1361,
+    "output_tokens": 154,
+    "elapsed_ms": 1964.398792013526,
+    "bot_input_tokens": 474,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Tabii, şu an bir lojistik şirketinde operasyon planlama uzmanı olarak çalışıyorum, yaklaşık altı yıl oldu, aslında ilk iki yılı farklı bir departmandaydım ama sonra geçiş yaptım, neyse, perşembe öğleden sonra bana uyar, saat üç gibi olabilir mi, yalnız şunu da sormadan edemeyeceğim, maaş aralığını görüşmeden önce kabaca söyleme şansınız yok mu, çünkü şu anki işimden izin alıp gelmem gerekecek ve boşuna vakit harcamak istemem, uzaktan çalışma konusunda da en azından haftada kaç gün ofis olduğunu bilsem yeter?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Ik werk nu als operatieplanner bij een logistiek bedrijf. Dat is nu zo'n zes jaar. De eerste twee jaar zat ik op een andere afdeling, daarna ben ik overgestapt. Donderdagmiddag past. Drie uur kan. Noem het salarisbereik voor het gesprek, bij benadering. Ik moet vrij nemen van mijn huidige werk en ik ga geen tijd verspillen. Zeg ook hoeveel dagen per week het kantoor is bij thuiswerken. Meer hoef ik niet te weten.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1763,
+    "output_tokens": 203,
+    "elapsed_ms": 2610.4711669904646,
+    "bot_input_tokens": 667,
+    "bot_output_tokens": 266
+   },
+   {
+    "side": "b",
+    "original": "nl donderdag 15u is prima, zet ik in de agenda. salaris en kantoordagen hou ik liever voor het gesprek, ik wil eerst weten wat je zoekt. wel kan ik alvast kwijt dat we hybride werken, dus thuiswerken kan deels. nog een vraag voor ik het bevestig, met welke planningssoftware of systemen werk je nu en hoe groot is je team?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Perşembe 15.00 olur, takvime ekliyorum. Maaşı ve ofis günlerini görüşmede konuşacağız. Önce senin ne aradığını bilmem gerek. Tek bir şeyi şimdiden söyleyeyim: hibrit çalışıyoruz, yani uzaktan çalışma kısmen mümkün. Onaylamadan önce bir sorum var. Şu an hangi planlama yazılımlarıyla veya sistemlerle çalışıyorsun ve ekibin kaç kişi?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1942,
+    "output_tokens": 189,
+    "elapsed_ms": 2702.5591250276193,
+    "bot_input_tokens": 803,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Tamam, perşembe üç için teşekkürler, hibrit olması da iyi haber, yani tam uzaktan beklemiyordum zaten ama yine de haftada kaç gün ofiste olunduğunu görüşmede kesin konuşuruz herhalde, neyse, yazılım olarak SAP'nin planlama modülünü ve bir de rota optimizasyonu için şirketin kendi geliştirdiği bir aracı kullanıyoruz, bir de tabii ki Excel, o olmadan hiçbir şey yürümüyor, ekibimiz de sekiz kişi ama bunun ikisi yarı zamanlı çalışıyor, bir de ben dolaylı olarak iki lojistik koordinatörle iş yapıyorum, yani onlar resmen bana bağlı değil ama günlük işleri ben yönlendiriyorum, son bir şey, maaş aralığı için görüşmeden önce çok kesin bir rakam değil de en azından alt sınırı söyleseniz çok işime yarar, çünkü beklentilerimiz çok farklıysa ikimizin de vaktini almayalım?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Donderdag drie uur staat. Hybride is goed nieuws. Ik verwachtte geen volledig thuiswerken. Het aantal kantoordagen per week bespreken we in het gesprek. We gebruiken de planningsmodule van SAP en een eigen tool van het bedrijf voor routeoptimalisatie. Verder Excel, zonder Excel loopt niets. Ons team bestaat uit acht mensen, twee werken parttime. Daarnaast werk ik indirect samen met twee logistiek coördinatoren. Ze rapporteren formeel niet aan mij, maar ik stuur hun dagelijkse werk aan. Noem vóór het gesprek de ondergrens van het salaris, geen exact bedrag. Liggen onze verwachtingen ver uit elkaar, dan verspillen we elkaars tijd niet.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2530,
+    "output_tokens": 294,
+    "elapsed_ms": 3080.4917910136282,
+    "bot_input_tokens": 1122,
+    "bot_output_tokens": 393
+   },
+   {
+    "side": "b",
+    "original": "fijn, sap en excel is precies wat we gebruiken dus dat sluit mooi aan. over het salaris snap ik je punt, ik noem geen ondergrens vooraf maar zeg wel alvast dat we marktconform zitten voor zes jaar ervaring. als je hem liever eerst weet kun je ook je eigen verwachting noemen dan zeg ik of dat in de buurt komt. donderdag 15u dan, tot dan",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "İyi. SAP ve Excel tam olarak bizim kullandığımız araçlar, bu yüzden uyuyor. Maaş konusunda derdini anlıyorum ama önceden alt sınır söylemeyeceğim. Altı yıllık deneyim için piyasa seviyesinde olduğumuzu şimdiden söyleyeyim. Önce rakamı bilmek istiyorsan kendi beklentini yaz, ona yakın olup olmadığını ben söylerim. O halde perşembe 15.00. Görüşürüz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2692,
+    "output_tokens": 191,
+    "elapsed_ms": 2514.326999982586,
+    "bot_input_tokens": 1242,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "Anladım, alt sınırı söylemeyeceğinizi kabul ediyorum, ama kendi beklentimi yazmadan önce şunu da söyleyeyim, çünkü bu işte biraz tuhaf bir denge var, ben rakamı söylersem ya çok düşük kalır ya da çok yüksek, neyse, şu anki maaşıma yakın ya da biraz üstünde, net 85 bin lira civarı bir şey düşünüyorum, size yakın mıdır, yoksa perşembeye kadar beklesem mi, bir de hibritte ofis gününü hâlâ öğrenemedim, haftada iki üç gün müdür?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Begrepen, je noemt de ondergrens niet. Dat accepteer ik. Mijn verwachting: dicht bij mijn huidige salaris of iets erboven, ongeveer 85 duizend lira netto. Zit dat in de buurt of moet ik tot donderdag wachten? Het aantal kantoordagen bij hybride weet ik nog steeds niet. Zijn het twee of drie dagen per week?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2901,
+    "output_tokens": 146,
+    "elapsed_ms": 1951.8590410007164,
+    "bot_input_tokens": 1706,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "b",
+    "original": "ok dank voor je openheid, 85 duizend lira netto kan ik zo niet inschatten, ik wil eerst met de collega van hr checken wat daar binnen valt, dat hoor je donderdag. kantoordagen zijn twee of drie, dat leggen we donderdag vast samen met jou. verder heb ik wat ik nodig had, tot donderdag 15u",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Açık olduğun için sağ ol. 85 bin lira net rakamını şimdi değerlendiremem. Önce İK'daki meslektaşımla neyin kapsama girdiğini kontrol etmem gerek. Cevabı perşembe alırsın. Ofis günleri iki veya üç. Bunu perşembe seninle birlikte netleştiririz. İhtiyacım olan başka bir şey kalmadı. Perşembe 15.00'te görüşürüz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2794,
+    "output_tokens": 167,
+    "elapsed_ms": 2256.1026670155115,
+    "bot_input_tokens": 1542,
+    "bot_output_tokens": 134
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "operatieplanner",
+       "explanation": "У нідерландській «operatie» передусім означає хірургічну операцію, тож посада звучить дивно. Природніше сказати «операційний планувальник».",
+       "better": "operationeel planner"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Zeg ook hoeveel dagen per week het kantoor is bij thuiswerken.",
+       "explanation": "Фраза граматично незграбна: «скільки днів на тиждень є офіс». Носій сказав би «скільки офісних днів».",
+       "better": "Zeg ook hoeveel kantoordagen per week er zijn bij thuiswerken."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "logistiek coördinatoren",
+       "explanation": "Тут потрібен прикметник з відмінковим закінченням або злите складне слово. Окреме «logistiek» звучить як помилка.",
+       "better": "logistieke coördinatoren"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Liggen onze verwachtingen ver uit elkaar, dan verspillen we elkaars tijd niet.",
+       "explanation": "Вийшла дивна констатація замість задуму «щоб не витрачати час одне одного, якщо очікування різні».",
+       "better": "Als onze verwachtingen ver uit elkaar liggen, verspillen we zo elkaars tijd niet."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Mijn verwachting: dicht bij mijn huidige salaris of iets erboven, ongeveer 85 duizend lira netto.",
+       "explanation": "Пропущено пояснення, чому кандидатові незручно називати суму першим: вона може виявитися або занизькою, або зависокою. Для прямого стилю це можна стиснути, але не викидати зовсім.",
+       "better": "Als ik een bedrag noem, is het te laag of te hoog. Mijn verwachting: dicht bij mijn huidige salaris of iets erboven, ongeveer 85 duizend lira netto."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "neyin kapsama girdiğini",
+       "explanation": "«Wat daar binnen valt» означає, що вкладається в зарплатну вилку. Турецьке «kapsama girmek» звучить розмито, ніби йдеться про охоплення.",
+       "better": "bu rakamın bütçemize girip girmediğini"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і послідовно витримує прямий стиль: зайві відступи й ввічливості прибрано, усі цифри, дні й час передано правильно. Слабкі місця — кілька незграбних нідерландських формулювань («operatieplanner», «het kantoor is»). Також у сьомому рядку випало пояснення кандидата, чому йому незручно називати суму першим."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6735,
+  "output_tokens": 2270,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

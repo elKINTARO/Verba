@@ -1,0 +1,282 @@
+{
+ "key": "20261009-en-uk-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Good morning, my friend! I have a proposition of the utmost importance: the forecast promises a glorious, cloudless weekend, and I can think of no worthier use for it than a pilgrimage to the sea. Say you will come, and I shall even pretend to be a tolerable driver.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Доброго ранку. На вихідні обіцяють сонце без жодної хмаринки. Їдемо на море. Їду я, за кермом буду стараться, як вмію. Їдь зі мною.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1137,
+    "output_tokens": 70,
+    "elapsed_ms": 2415.550749996328,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Ото так \"доброго ранку\"! 😄 Ти за кермом \"стараєшся, як вмієш\" — то я вже хрещуся наперед, най Бог береже. А як там з харчуванням, га? Бо як їдемо на море, то я не хочу гризти самі сухарики. Шо будемо їсти? Як буде файна їда — то я з тобою, а як ні, то лишаюся дома.",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Well, that's quite a \"good morning\"! 😄 You say you'll be driving as best you can, so I'm already crossing myself in advance, God help us. But what about the food, if I may ask? If we're going to the sea, I'd rather not nibble on nothing but crackers. Could you tell me what we'll be eating? If there's some lovely food, I'm with you, but if not, I'd rather stay at home, if you don't mind.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1390,
+    "output_tokens": 140,
+    "elapsed_ms": 2080.5543339956785,
+    "bot_input_tokens": 373,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "Crackers, indeed! You wound me, for I would never subject a friend to such austerity. I propose grilled sea bream at a little harbourside tavern, a bowl of garlicky mussels, and a bottle of something cold and golden to toast my heroic driving. Now, shall I tell the sea to expect us?",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Які ще сухарики. Я тебе голодним не залишу. Їмо запечену дораду в таверні біля порту, мідії з часником, а до того холодне золоте вино за мій героїчний виїзд. То їдеш чи ні? Мені треба знати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1535,
+    "output_tokens": 91,
+    "elapsed_ms": 3436.394417003612,
+    "bot_input_tokens": 568,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "b",
+    "original": "Ну то бимся на те! 😄 Дорада, мідії з часником і вино — то вже зовсім інша розмова, тут я не буду кобенитися. Їду, але з умовою: ти за кермом не геройствуй, бо «героїчний виїзд» най буде тільки на словах. А мідій мені лишиш хоч половину, не зʼїж усе сам, файно?",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Well then, you've got a deal! 😄 Sea bream, garlic mussels and wine are a different matter altogether, so I won't be difficult about this one. I'll come, but on one condition, if you don't mind: could you please not play the hero behind the wheel? Let the \"heroic drive\" stay in words only. And would you mind leaving me at least half the mussels rather than eating them all yourself, please?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1780,
+    "output_tokens": 131,
+    "elapsed_ms": 2096.011166999233,
+    "bot_input_tokens": 603,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Splendid, the sea shall be duly notified! I solemnly swear to drive like a nervous grandmother on an icy road, and to leave you a full half of the mussels, though I reserve the right to inspect the shells for signs of fraud. Shall I collect you at eight on Saturday morning, so that we reach the water before the crowds?",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Гаразд, море попереджу. Їхатиму як перелякана бабця по ожеледиці. Половину мідій залишу. Мушлі перевірю, щоб ти не обдурив. У суботу заїжджаю по тебе о восьмій ранку. Будемо на березі до натовпу.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1879,
+    "output_tokens": 103,
+    "elapsed_ms": 2541.478625003947,
+    "bot_input_tokens": 802,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Ха, \"як перелякана бабця по ожеледиці\" — то я вже спокійний, най їде хоч і на тракторі! 😄 О восьмій так о восьмій, буду стояти на порозі з рушником і голодними очима. Тільки не запізнюйся, бо без сніданку я стану злий, як собака. Ну то до суботи, їдемо!",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Ha, \"like a nervous grandmother on an icy road\" — well, that puts my mind at ease, you may drive even a tractor if you like! 😄 Eight o'clock it is, I'll be waiting on the doorstep with a towel and hungry eyes. Just please try not to be late, because without breakfast I get rather grumpy. So, until Saturday, off we go!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2168,
+    "output_tokens": 123,
+    "elapsed_ms": 1914.5397909960593,
+    "bot_input_tokens": 837,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "a",
+    "original": "Eight o'clock sharp, I give you my word, and I shall arrive early enough to spare you any grumpiness. Keep those hungry eyes ready, for the sea bream awaits! Until Saturday, my friend.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Рівно о восьмій. Слово даю. Приїду раніше, тож злим не будеш. Готуй голодні очі, дорада чекає. До суботи, друже.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2023,
+    "output_tokens": 60,
+    "elapsed_ms": 1584.5374579948839,
+    "bot_input_tokens": 1035,
+    "bot_output_tokens": 78
+   },
+   {
+    "side": "b",
+    "original": "Ну то файно, дорада най чекає, а я вже слинку ковтаю! 😄 Тільки раніше не приїжджай аж так, бо я ще буду в одній шкарпетці бігати по хаті. До суботи, друже, їдемо до моря!",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Well then, lovely, let the sea bream wait, because my mouth is already watering! 😄 Just please don't arrive too early, as I may still be running around the house in one sock. Until Saturday, my friend, off to the sea we go!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2076,
+    "output_tokens": 77,
+    "elapsed_ms": 1516.0324999960721,
+    "bot_input_tokens": 1022,
+    "bot_output_tokens": 95
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Їду я, за кермом буду стараться, як вмію.",
+       "explanation": "«Їду я» звучить незграбно й незрозуміло, бо мається на увазі «я за кермом». «Стараться» — русизм, літературно буде «старатися».",
+       "better": "Кермую я — і старатимусь як можу."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "за кермом буду стараться, як вмію",
+       "explanation": "Зник жарт оригіналу: автор обіцяв «навіть прикинутися стерпним водієм», а не просто старатися.",
+       "better": "навіть удаватиму пристойного водія"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "I'd rather stay at home, if you don't mind.",
+       "explanation": "Додане «if you don't mind» після «лишуся вдома» звучить трохи дивно, бо дозволу тут не просять.",
+       "better": "I'd rather stay at home."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "запечену дораду",
+       "explanation": "В оригіналі дорада на грилі, а не запечена в духовці.",
+       "better": "дораду на грилі"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "а до того холодне золоте вино за мій героїчний виїзд",
+       "explanation": "«Виїзд» означає від'їзд, а не водіння, а «а до того» читається як «перед тим». Фраза виходить незграбною.",
+       "better": "і пляшка чогось холодного й золотистого — за моє героїчне водіння"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Мені треба знати.",
+       "explanation": "Цього речення немає в оригіналі. Перекладач його додав.",
+       "better": "То їдеш чи ні?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "would you mind leaving me at least half the mussels rather than eating them all yourself, please?",
+       "explanation": "«Would you mind» разом із «please» у кінці — зайве нагромадження ввічливості, звучить трохи важко.",
+       "better": "would you mind leaving me at least half the mussels rather than eating them all yourself?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Будемо на березі до натовпу.",
+       "explanation": "«До натовпу» звучить неприродно. Природніше сказати «раніше за натовпи».",
+       "better": "Будемо на березі раніше за натовпи."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і добре тримає стилі: різкий для A і м'який для B, а жарти й умови щодо їжі дійшли до співрозмовника. Слабкі місця — незграбні фрази українською («Їду я», «стараться», «героїчний виїзд», «до натовпу») та дрібні неточності на кшталт «запеченої» доради. В англійських перекладах ввічливі звороти часом нагромаджуються надміру."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5276,
+  "output_tokens": 2735,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

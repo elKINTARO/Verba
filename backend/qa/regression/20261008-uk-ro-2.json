@@ -1,0 +1,319 @@
+{
+ "key": "20261008-uk-ro-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bună seara, vecine! 👋😊 Am văzut că ai fost supărat/ă de zgomotul de aseară 🎉🙈 Era ziua mea, o dată pe an! 🎂🥳 Și, sincer, nici voi nu sunteți chiar liniștiți 🔊😅 dar hai să ne înțelegem frumos! 🤝❤️",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Добрий вечір, сусіде! 👋 Бачила, що вчорашній шум тебе розлютив 🎉 Це був мій день народження. Раз на рік! 🎂 І ви самі теж не тихі 🔊 Але давай домовимося нормально. 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 871,
+    "output_tokens": 97,
+    "elapsed_ms": 1823.3501670001715,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Добрий вечір! Слухай, з днем народження тебе, до речі, запізнено, але щиро, я ж не знав, що то був саме він, бо інакше, мабуть, просто постукав би і, не знаю, може, навіть зайшов би на шматок торта, ха, хоча о другій ночі це було б дивно, правда? Я не розлючений, чесно, просто вчора мені зранку на роботу, а музика гупала десь до пів на третю, і я вже лежав і рахував баси замість овець, тож давай справді домовимось нормально, бо я не хочу з тобою ворогувати, ми ж тут ще невідомо скільки сусідами будемо.",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Bună seara! Apropo, te felicit pentru ziua ta de naștere, chiar dacă cu întârziere, dar o fac din inimă. Nu am știut că a fost chiar ziua ta; altfel, probabil, aș fi bătut pur și simplu la ușă și poate aș fi intrat chiar să iau o bucată de tort, deși la ora două noaptea ar fi fost, desigur, neobișnuit. Nu sunt furios, vorbesc serios. Doar că ieri trebuia să mă trezesc devreme pentru serviciu, iar muzica a răsunat tare până pe la două și jumătate, așa că stăteam întins și număram bașii în loc să număr oi. De aceea aș dori să ajungem cu adevărat la o înțelegere rezonabilă. Nu doresc să ajungem în conflict; vom fi vecini încă destul de mult timp.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1150,
+    "output_tokens": 308,
+    "elapsed_ms": 4105.22229200069,
+    "bot_input_tokens": 418,
+    "bot_output_tokens": 229
+   },
+   {
+    "side": "b",
+    "original": "Mulțumesc mult pentru felicitări! 🥰🎂 Chiar mă bucur că ai luat-o așa frumos! 🙏😊 Îmi pare rău că ai stat treaz și ai numărat bașii 😅🔊 dar, hai să fiu sinceră, și la voi se aude uneori muzică sau pași târziu! 👣🎶 Totuși, sunt de acord, să ne înțelegem! 🤝✨ Data viitoare te anunț ddinainte și dăm volumul mai încet după ora 23! 🕚🔉😉",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Дякую за привітання. Добре, що ти це спокійно сприйняв. Шкода, що ти не спав і рахував баси. Але скажу прямо: у вас теж іноді чути музику чи кроки пізно ввечері. Домовитись можна. Наступного разу попереджу заздалегідь, а після 23:00 музика буде тихіше.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1359,
+    "output_tokens": 122,
+    "elapsed_ms": 2190.1660000003176,
+    "bot_input_tokens": 777,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "Слухай, дякую, що ти так нормально до цього, бо я чесно боявся, що буде якась сварка на пів під'їзду, і щодо наших кроків та музики ти, мабуть, маєш рацію, я сам не завжди помічаю, як воно лунає через підлогу, то якщо щось чутно, просто напиши мені, от як зараз, і я приглушу, без образ. А щодо 23:00, то я б, чесно, попросив трохи раніше, десь о 22:00, бо в будні я встаю о шостій і вже до десятої, коли все стихає, ледве доживаю, а на вихідних, ну, якщо ти попередиш заздалегідь, то я потерплю і, може, навіть вуха затичками забезпечу, ха. Ото годиться так?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Vă mulțumesc că ați abordat situația cu atâta înțelegere. Mărturisesc că mă temeam că va degenera într-o ceartă în fața întregii scări. În ceea ce privește pașii și muzica noastră, cred că aveți dreptate: nu sesizez întotdeauna cât de bine se aud prin podea. Dacă se aude ceva, vă rog să-mi scrieți, ca acum, iar eu voi reduce volumul, fără resentimente.\n\nCât privește ora 23:00, aș dori să propun un interval puțin mai devreme, în jurul orei 22:00. În zilele lucrătoare mă trezesc la ora șase și, până la ora zece, când se liniștește totul, abia mai rezist. În weekend, dacă mă anunțați din timp, voi avea răbdare și mă voi echipa chiar și cu dopuri pentru urechi. Vi se pare acceptabil?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1605,
+    "output_tokens": 321,
+    "elapsed_ms": 3979.857374997664,
+    "bot_input_tokens": 769,
+    "bot_output_tokens": 341
+   },
+   {
+    "side": "b",
+    "original": "Sigur, mi se pare corect! 👍😊 În zilele lucrătoare las muzica încet după ora 22:00 🕙🔉 iar în weekend te anunț ddinainte, promit! 🤞🎉 Și mulțumesc că ai înțeles, și eu sper să rămânem vecini buni! 🏡❤️ Dacă se aude ceva de la mine, scrie-mi liniștit, fără supărare! 💬😉",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Згоден. Будні: після 22:00 музика тихо. Вихідні: попереджаю заздалегідь. Дякую, що зрозумів. Хочу, щоб ми залишились нормальними сусідами. Якщо від мене щось чутно, пиши. Образи не буде. 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1779,
+    "output_tokens": 102,
+    "elapsed_ms": 1921.9191669981228,
+    "bot_input_tokens": 1297,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "a",
+    "original": "Ото чудово, домовились! Дякую тобі, що так спокійно поставилась до цього, бо я, чесно, думав, що буде гірше, а вийшло як між нормальними людьми, і якщо в мене щось гупатиме, я теж одразу приглушу, ти тільки черкни, а як будуть наступні іменини, то можеш просто попередити, і я, може, ще й привітаю з порога, ха. Гарного вечора тобі!",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Excelent, ne-am înțeles! Vă mulțumesc că ați abordat situația cu atâta calm. Sincer, mă așteptam la o discuție mai dificilă, însă am reușit să ne înțelegem ca între oameni rezonabili. Dacă la mine se va auzi vreun zgomot, voi reduce imediat volumul; vă rog doar să-mi scrieți. Iar la următoarea aniversare, puteți pur și simplu să mă anunțați din timp, iar eu, poate, vă voi felicita chiar de la ușă. O seară plăcută!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1918,
+    "output_tokens": 202,
+    "elapsed_ms": 2640.7393750014307,
+    "bot_input_tokens": 1139,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "b",
+    "original": "Mulțumesc și eu, ne-am înțeles perfect! 🤝🥰 Data viitoare te invit chiar la o felie de tort, promit! 🎂😄 Seară liniștită și somn ușor! 😴🌙✨",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Дякую, домовились. Наступного разу запрошу на шматок торта. Обіцяю. Тихого вечора. Спи.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1894,
+    "output_tokens": 47,
+    "elapsed_ms": 1440.2814579989354,
+    "bot_input_tokens": 1655,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "a",
+    "original": "Ха, оце я розумію, торт замість скарги, за такий обмін я точно не відмовлюсь, тільки скажи заздалегідь, щоб я хоч чогось смачного приніс у відповідь, бо з порожніми руками якось незручно, правда? Тихої тобі ночі, і ще раз з днем народження!",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Ha, aceasta da, tort în loc de reclamație; la un asemenea schimb nu voi refuza cu siguranță. Te rog doar să-mi spui din timp, ca să pot aduce și eu ceva bun în schimb, pentru că a veni cu mâinile goale ar fi puțin incomod, nu crezi? Îți doresc o noapte liniștită și, încă o dată, la mulți ani!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1752,
+    "output_tokens": 144,
+    "elapsed_ms": 2563.173500002449,
+    "bot_input_tokens": 1341,
+    "bot_output_tokens": 118
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Бачила, що вчорашній шум тебе розлютив",
+       "explanation": "В оригіналі сусід був «засмучений», а не «розлючений»; переклад посилив емоцію, і A потім виправдовується: «Я не розлючений».",
+       "better": "Бачила, що тебе засмутив учорашній шум"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "тебе розлютив",
+       "explanation": "Через надто сильне слово A відповідає, ніби його звинуватили у злості.",
+       "better": "тебе засмутив"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "te felicit pentru ziua ta de naștere",
+       "explanation": "У діловому стилі доречніше звертатися на «ви», як у наступних повідомленнях; тут звертання на «ти», тож тон непослідовний.",
+       "better": "vă felicit cu ocazia zilei dumneavoastră de naștere"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "музика буде тихіше",
+       "explanation": "Граматично незграбно: прислівник замість прикметника.",
+       "better": "музика гратиме тихіше"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Домовитись можна.",
+       "explanation": "В оригіналі пряма згода («я згодна, домовмося»), а переклад звучить як неохоче припущення.",
+       "better": "Згодна, домовимось."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "o ceartă în fața întregii scări",
+       "explanation": "«Сварка на пів під'їзду» означає сварку, яку чути на весь під'їзд, а не сварку «перед» ним.",
+       "better": "o ceartă care să se audă în toată scara"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Згоден.",
+       "explanation": "Пише жінка, тому має бути жіночий рід.",
+       "better": "Згодна."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "після 22:00 музика тихо",
+       "explanation": "Ламана граматика: бракує дієслова або прикметника.",
+       "better": "після 22:00 музика тиха"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Вихідні: попереджаю заздалегідь.",
+       "explanation": "Втрачено «обіцяю».",
+       "better": "Вихідні: попереджаю заздалегідь, обіцяю."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Спи.",
+       "explanation": "«Somn ușor» — це побажання на добраніч, а голе «Спи» звучить як наказ.",
+       "better": "Добраніч."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ha, aceasta da, tort în loc de reclamație",
+       "explanation": "Вигук «Ha» і звертання на «ти» не відповідають діловому стилю та розходяться з формою «ви» у рядках 4 і 6.",
+       "better": "Un tort în loc de o reclamație este un schimb excelent"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "aceasta da",
+       "explanation": "Дослівна калька, румун так не скаже; природно звучить «asta da».",
+       "better": "asta da"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "nu crezi?",
+       "explanation": "Розмовне запитання на «ти» не пасує до ділового тону.",
+       "better": "nu-i așa?"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точно передають домовленості, час і числа, а ділові румунські версії рядків 4 і 6 звучать гладко. Проте в рядку 1 емоцію посилено до «розлютив», у рядку 5 жінка говорить у чоловічому роді, а в діловому стилі A звертання хаотично перемикається між «ти» і «ви», з'являються розмовні вигуки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6247,
+  "output_tokens": 2701,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

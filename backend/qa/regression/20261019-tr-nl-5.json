@@ -1,0 +1,261 @@
+{
+ "key": "20261019-tr-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba komşum, rahatsız ediyorum ama bi' derdimi anlatayım mı? Akşamları saat onu geçince üst kattan hep bi' gürültü geliyor, çocuklar da uyuyamıyor valla. Gönül koymazsan, onu bi' halledelim e mi, kırgınlık olmasın aramızda.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hallo buurman, sorry dat ik je stoor, maar mag ik je iets vertellen wat me dwarszit? Als het na tienen 's avonds is, komt er altijd lawaai van boven en de kinderen kunnen er echt niet van slapen. Neem het me niet kwalijk, maar laten we dit samen oplossen, goed? Zo komt er geen wrok tussen ons.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1048,
+    "output_tokens": 138,
+    "elapsed_ms": 2162.591457978124,
+    "bot_input_tokens": 317,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "b",
+    "original": "Hoi buurman! 👋😊 Ja hoor, fijn dat je het eerlijk zegt! 🙏 Maar eergisteren was het gewoon mijn verjaardag! 🎂🎉 Dan is er één keertje wat meer muziek en gezelligheid, hè! 😅🥳 En eerlijk is eerlijk: bij jou hoor ik ook regelmatig gestommel en deuren knallen, ook laat! 🚪💥😬 Maar goed, laten we er rustig over praten! 🤝👍",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Selam komşu! 👋😊 Tabii canım, dürüst söylemen çok iyi oldu! 🙏 Ama evvelsi gün benim doğum günümdü yahu! 🎂🎉 Bir kereliğine biraz müzik, biraz eğlence olur artık, değil mi! 😅🥳 Doğrusunu istersen, sizden de sık sık tıkırtı geliyor, kapılar çarpılıyor, hem de geç saatte! 🚪💥😬 Neyse, gel biz bunu sakin sakin konuşalım! 🤝👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1430,
+    "output_tokens": 204,
+    "elapsed_ms": 4362.730124994414,
+    "bot_input_tokens": 460,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "a",
+    "original": "Ooo, doğum günün kutlu olsun komşum, valla bilmiyordum! 🎂 Bir kereliğine zerre sıkıntım yok, asıl derdim o gün değil, geceleri sürekli olan şey. Kapı meselesine gelince, haklısın, bize de dikkat ederiz, çocuklar bazen çarpıyor, ben de uyarırım onlara. Sen de saat ondan sonra sesi kısarsan, ikimiz de rahat ederiz, ne dersin?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Oo, gefeliciteerd met je verjaardag, buurman, dat wist ik echt niet! 🎂 Voor één keertje heb ik er helemaal geen probleem mee, mijn probleem is niet die dag, maar wat er 's nachts steeds gebeurt. Wat de deuren betreft, je hebt gelijk, wij letten er ook op, de kinderen laten ze soms dichtknallen en ik zal ze erop aanspreken. Als jij na tien uur het geluid zachter zet, hebben we er allebei geen last van, wat denk je?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1651,
+    "output_tokens": 197,
+    "elapsed_ms": 2475.1830419991165,
+    "bot_input_tokens": 645,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "Dankjewel, en fijn dat je de deuren ook oppakt! 🙏😊 Dat is een goed voorstel hoor! 👍🤝 Na tien uur zet ik de muziek zachter, dat beloof ik! 🎶🔉 Ik moet wel eerlijk zeggen dat ik niet elke nacht lawaai maak, hè! 😅 Maar als het ooit toch te hard is, klop gerust even aan! 🚪😄 Dan lossen we het gewoon meteen op! 🙌✨",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Sağ ol, kapı konusunu da ele alman çok iyi oldu! 🙏😊 Teklifin gayet güzel bence! 👍🤝 Ondan sonra müziği kısarım, söz! 🎶🔉 Yalnız dürüst olayım, her gece gürültü yapmıyorum ha! 😅 Ama yine de bir ara fazla sesli gelirse, çekinme, kapıyı bi' çal! 🚪😄 Hemen halleder, işi uzatmayız! 🙌✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2021,
+    "output_tokens": 185,
+    "elapsed_ms": 3391.3909579860047,
+    "bot_input_tokens": 844,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Eyvallah komşum, çok sağ olasın, içim rahatladı valla! 🙏 Hiç kırgınlığımız kalmadı e mi. Gerekirse kapını çalarım, ama inşallah gerek kalmaz. Bi' de bizim çocuklar kapıyı çarparsa sen de bana söyle, hemen tembihlerim. Allah rahatlık versin, kolay gelsin!",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Dank je wel, buurman, echt bedankt, nu ben ik gerust! 🙏 Dan is er geen wrok meer tussen ons, hè. Als het nodig is, klop ik wel even bij je aan, maar hopelijk hoeft dat niet. En als onze kinderen de deur dicht laten knallen, zeg het dan ook tegen mij, dan spreek ik ze er meteen op aan. Fijne avond, en sterkte met alles!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2184,
+    "output_tokens": 160,
+    "elapsed_ms": 2250.1205000153277,
+    "bot_input_tokens": 1010,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "b",
+    "original": "Dank je wel, buurman, jij ook een fijne avond! 😊🙏 Ik zal het zeker laten weten als de deuren weer knallen, afgesproken! 🚪👍 Geen wrok, gewoon goede buren! 🤝🏡✨ Slaap lekker en knuffel voor de kinderen! 😴🌙💤",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Sağ ol komşu, sana da iyi akşamlar! 😊🙏 Kapılar yine çarparsa mutlaka haber veririm, anlaştık! 🚪👍 İçimizde kırgınlık yok, iyi komşuyuz işte! 🤝🏡✨ İyi uykular, çocukları da benim yerime bi' sarıl! 😴🌙💤",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2487,
+    "output_tokens": 136,
+    "elapsed_ms": 2055.7596670114435,
+    "bot_input_tokens": 1189,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Sağ ol komşum, sana da iyi uykular, çocuklara selamını söylerim valla! 🌙 Allah gönlüne göre versin, hadi kolay gelsin, görüşürüz inşallah!",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Dank je wel, buurman, jij ook lekker slapen, ik zal de kinderen de groeten doen! 🌙 Het ga je goed, sterkte ermee, tot ziens hè!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2290,
+    "output_tokens": 69,
+    "elapsed_ms": 1838.2334999914747,
+    "bot_input_tokens": 1293,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "b",
+    "original": "Tot ziens, buurman! 👋😊 Fijn dat we het zo rustig hebben opgelost! 🙏🤝 Fijne nacht en tot snel! 🌙✨🏡",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Görüşürüz, komşum! 👋😊 Sakin bir şekilde hallettik, iyi ki! 🙏🤝 İyi geceler, yakında görüşürüz! 🌙✨🏡",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2255,
+    "output_tokens": 75,
+    "elapsed_ms": 1379.837583983317,
+    "bot_input_tokens": 1380,
+    "bot_output_tokens": 74
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "sizden de sık sık tıkırtı geliyor",
+       "explanation": "«Gestommel» — це гупання й тупотіння, а «tıkırtı» означає легке клацання. Скарга через це звучить слабше, ніж в оригіналі.",
+       "better": "sizden de sık sık tangır tungur sesler geliyor"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ondan sonra müziği kısarım, söz!",
+       "explanation": "Пропущено конкретну годину «після десятої». «Ondan sonra» («після того») звучить розмито, хоча з контексту це можна здогадатися.",
+       "better": "Saat ondan sonra müziği kısarım, söz!"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Fijne avond, en sterkte met alles!",
+       "explanation": "«Sterkte» нідерландською кажуть людині, яка переживає горе чи труднощі, тож побажання звучить дивно. Турецьке «kolay gelsin» — це легке дружнє побажання.",
+       "better": "Fijne avond nog, en succes met alles!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Het ga je goed, sterkte ermee",
+       "explanation": "«Sterkte ermee» («тримайся з цим») незрозуміло, до чого стосується, і звучить як співчуття. В оригіналі це просто тепле прощальне побажання.",
+       "better": "Het beste, hè, en succes"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Sakin bir şekilde hallettik, iyi ki!",
+       "explanation": "Порядок слів трохи незграбний, носій сказав би простіше.",
+       "better": "Ne güzel, sakin sakin hallettik!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і теплий, а емодзі та невимушений тон Б добре збережено турецькою. Слабке місце — турецькі побажання «kolay gelsin», перекладені нідерландським «sterkte», що звучить як співчуття. Також кілька разів трапляються дрібні неточності в деталях, як-от пропущена «десята година» чи «tıkırtı»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5748,
+  "output_tokens": 2051,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

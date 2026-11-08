@@ -1,0 +1,318 @@
+{
+ "key": "20261019-nl-uk-2",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Слухай, я тут сидів і думав про вихідні — ну, точніше, спершу думав про те, що в холодильнику в мене живе тільки сумна цибулина і якийсь майонез з минулого року, але потім якось само перейшло на те, що треба ж кудись вибратися, тільки не питай куди, бо я ще не придумав, ти ж у нас генератор ідей, га?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Ik zat na te denken over het weekend. Eerlijk gezegd dacht ik eerst aan het feit dat er in mijn koelkast alleen nog een treurige ui en een pot mayonaise van vorig jaar staan, maar die gedachte ging vanzelf over in het besef dat ik er toch eens op uit moet. Vraag me alleen niet waarheen, want dat heb ik nog niet bedacht. Jij bent immers onze ideeëngenerator, is het niet?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1112,
+    "output_tokens": 169,
+    "elapsed_ms": 2822.949916997459,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Wat een poëtisch portret van een koelkast: een treurige ui en een mayonaise met een verleden. Gelukkig heb ik het antwoord al klaar, want ik stel zonder aarzeling de zee voor. Dit weekend nog, met wind in je haren, zout op je lippen en een bakje friet dat je met een brutale meeuw moet delen. Zeg me dat je meegaat, dan beloof ik dat jouw ui rustig mag uitrusten.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ото портрет холодильника, прямо поезія: сумна цибулина і майонез з минулого, у якого є своя історія. Але в мене вже є відповідь, і я без вагань кажу — море! Цими вихідними, з вітром у волоссі, з сіллю на губах і кульком картоплі фрі, яку доведеться ділити з нахабною чайкою. Скажи, що їдеш, і я обіцяю, що твоя цибулина нарешті спокійно відпочине.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1363,
+    "output_tokens": 167,
+    "elapsed_ms": 10046.034708997468,
+    "bot_input_tokens": 494,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "b",
+    "original": "Ой, ти мене на картоплі фрі купив, але не повністю, бо я ж знаю цих чайок, вони ще й соус вимагатимуть, і взагалі, ти мені скажи, а що ми там їстимо крім тієї картоплі, бо якщо план \"море, вітер і фрі з чайкою\" на цілий день, то я, може, і з цибулиною залишусь, вона хоч мовчить, а ти ж знаєш, як я з голоду починаю філософствувати?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Daar heeft u mij met die friet bijna overgehaald, maar niet helemaal, want ik ken die meeuwen: die eisen er ook nog saus bij. Bovendien wil ik graag weten wat we daar verder eten naast die friet. Als het plan \"zee, wind en friet met een meeuw\" de hele dag moet duren, blijf ik misschien liever bij mijn ui, die zwijgt tenminste. U weet immers hoe filosofisch ik word wanneer ik honger heb.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1704,
+    "output_tokens": 174,
+    "elapsed_ms": 2520.2591250126716,
+    "bot_input_tokens": 636,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Filosofisch én hongerig: dat is een gevaarlijke combinatie, dus ik zal het programma met zorg samenstellen. 's Ochtends een kop koffie en een warm broodje op de boulevard, rond het middaguur een bordje gebakken vis of mosselen, en 's middags een lange wandeling langs de vloedlijn, gevolgd door een ijsje waar de meeuwen hun snavel van af moeten houden. Je ui mag thuis blijven mijmeren, maar jij verdient werkelijk een dag aan zee. Zullen we zaterdag gaan?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Філософ і ще й голодний — це ж небезпечна комбінація, тому програму я складу з розумом. Зранку кава і тепла булочка на набережній, ближче до обіду тарілка smażеної риби або мідій, а після обіду довга прогулянка вздовж лінії прибою, а потім морозиво, до якого чайкам краще й дзьобом не лізти. Твоя цибулина може лишитися вдома роздумувати, а от ти реально заслужив день біля моря. Може, поїдемо в суботу?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1914,
+    "output_tokens": 181,
+    "elapsed_ms": 4852.798250009073,
+    "bot_input_tokens": 832,
+    "bot_output_tokens": 205
+   },
+   {
+    "side": "b",
+    "original": "Ну оце вже інша розмова, бо булочка зранку і риба в обід — це вже не план, а майже обіцянка, і я, чесно, вже наполовину в електричці, хоча ти там написав якесь \"smażеної\" і я трохи завис, ти що, польською перейшов, чи це риба така особлива, що її навіть написати треба з гідністю?\n\nАле добре, в суботу так в суботу, тільки умова: рибу смажену беремо справді хрустку, а не ту, що сумна, як моя цибулина, і мідій ще, щоб без жодних \"ми потім якось перекусимо\", домовились?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Nu spreekt u mijn taal, want een broodje 's ochtends en vis tussen de middag is geen plan meer, maar bijna een belofte. Eerlijk gezegd zit ik in gedachten al half in de trein. U schreef er alleen iets als \"smażeной\" bij, waar ik even over struikelde: bent u op Pools overgestapt, of is die vis zo bijzonder dat zelfs het opschrijven ervan met waardigheid moet gebeuren?\n\nMaar goed, zaterdag dan. Ik heb wel één voorwaarde: de gebakken vis moet werkelijk krokant zijn, niet zo treurig als mijn ui, en er moeten ook mosselen bij, zonder dat we later \"wel ergens iets happen\". Zijn we het eens?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2308,
+    "output_tokens": 271,
+    "elapsed_ms": 3352.0494580152445,
+    "bot_input_tokens": 986,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "a",
+    "original": "Het spijt me oprecht: dat vreemde woord is geen Pools en geen bijzondere waardigheid, maar een onbedoelde uitglijder van mijn toetsenbord. In mijn bericht stond gewoon \"gebakken vis\", zoals het hoort. Dat de vis krokant zal zijn, beloof ik plechtig, en de mosselen krijgen een eigen bord, zodat er nergens nog \"ergens iets gehapt\" hoeft te worden. Dan is het afgesproken: zaterdag, de zee, en een middagmaal waar je ui jaloers op zou zijn.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Вибач, щиро: те дивне слово — то не польська і не якась особлива гідність, а просто моя клавіатура випадково оступилась. Там мало бути звичайне «смажена риба», як і годиться. Що риба буде хрустка — урочисто обіцяю, а мідіям дамо окрему тарілку, щоб ніхто нікуди не бігав «перекусити чимось по дорозі». Тож домовились: субота, море і обід, якому позаздрила б навіть твоя цибулина.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2527,
+    "output_tokens": 174,
+    "elapsed_ms": 6438.8228339958005,
+    "bot_input_tokens": 1308,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "b",
+    "original": "Ото ти мене розсмішив, «клавіатура оступилась» — це я візьму собі в скарбничку відмазок, бо в мене теж часто то пальці, то телефон, то взагалі Меркурій у ретрограді. Але раз риба хрустка, мідії на окремій тарілці і ніхто нікуди по дорозі не бігає, то я в ділі, субота, море, і цибуліну я вже попередив, щоб не ображалась, що її не взяли.",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "U hebt mij aan het lachen gemaakt met \"mijn toetsenbord is uitgegleden\". Die uitleg neem ik graag over in mijn verzameling excuses, want bij mij zijn het ook regelmatig mijn vingers, mijn telefoon of gewoon Mercurius die retrograde staat. Aangezien de vis krokant is, de mosselen een eigen bord krijgen en niemand onderweg ergens anders heen hoeft te gaan, doe ik mee: zaterdag, de zee. Mijn ui heb ik alvast ingelicht, zodat zij het niet verkeerd opvat dat zij niet mee mag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2649,
+    "output_tokens": 226,
+    "elapsed_ms": 3329.0174159919843,
+    "bot_input_tokens": 1371,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "Wat een attente vriendin ben jij, dat je je ui persoonlijk hebt ingelicht; zulke egards verdienen waardering. Dan is het nu definitief: zaterdag, de zee, krokante vis en mosselen op een eigen bord. Ik zoek vanavond nog de treintijden op en stuur je morgen een voorstel, zodat we niets aan het toeval hoeven over te laten. Trek warme kleding aan, want de wind aan zee heeft nooit gehoord van beleefdheid.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ото яка ти уважна подруга, що цибулину особисто попередила, за таку увагу тільки дякую. Тож тепер усе остаточно: субота, море, хрустка риба і мідії на окремій тарілці. Увечері ще пошукаю розклад електричок, а завтра кину тобі варіант, щоб нічого не лишати на волю випадку. Одягнись тепло, бо вітер біля моря про ввічливість ніколи не чув.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2583,
+    "output_tokens": 158,
+    "elapsed_ms": 2349.8474169755355,
+    "bot_input_tokens": 1743,
+    "bot_output_tokens": 184
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "is het niet?",
+       "explanation": "Такий хвостик-питання звучить у нідерландській книжно й калькує англійське «isn't it». Природніше сказати «toch?» або перебудувати речення.",
+       "better": "Jij bent toch degene met de ideeën?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Eerlijk gezegd dacht ik eerst",
+       "explanation": "В оригіналі «точніше» (тобто уточнення), а не «чесно кажучи». Зміст зсунувся несуттєво.",
+       "better": "Of eigenlijk dacht ik eerst"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "майонез з минулого, у якого є своя історія",
+       "explanation": "Фраза вийшла задовгою й незграбною: «з минулого» та «своя історія» повторюють одне одне.",
+       "better": "майонез із бурхливим минулим"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Daar heeft u mij met die friet bijna overgehaald",
+       "explanation": "У першому повідомленні перекладач звертався на «jij», а тут раптом перейшов на «u». Для подруги це звучить дивно й холодно, а діловий стиль такої вимоги не ставить. Ця непослідовність тягнеться й далі.",
+       "better": "Met die friet heb je mij bijna overgehaald"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "critical",
+       "quote": "smażеної",
+       "explanation": "Замість українського слова з'явився покалічений гібрид із польською літерою «ż». Через це співрозмовник у наступному повідомленні розгублено питає, чи це польська.",
+       "better": "смаженої"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "smażеної",
+       "explanation": "Через спотворене слово Б заплутався і змушений був перепитувати, чи співрозмовниця перейшла на польську.",
+       "better": "смаженої"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "zonder dat we later \"wel ergens iets happen\"",
+       "explanation": "Конструкція трохи незграбна. Природніше було б «we eten later wel ergens iets».",
+       "better": "zonder dat het later wordt: \"we eten straks wel ergens iets\""
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "щоб ніхто нікуди не бігав «перекусити чимось по дорозі»",
+       "explanation": "В оригіналі сказано лише «щоб не треба було десь щось перехопити». Слова «бігав» і «по дорозі» перекладач додав від себе, і ця деталь далі пішла в розмову.",
+       "better": "щоб нам не довелося «десь там щось перехопити»"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Aangezien de vis krokant is",
+       "explanation": "Йдеться про обіцянку на майбутнє, а переклад подає її як факт.",
+       "better": "Aangezien de vis krokant zal zijn"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "niemand onderweg ergens anders heen hoeft te gaan",
+       "explanation": "Вийшло «ніхто не мусить кудись іще йти», хоча мова була про перекуси на ходу. Сенс трохи зсунувся.",
+       "better": "we onderweg niet ergens snel iets hoeven te happen"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Ото яка ти уважна подруга, що цибулину особисто попередила",
+       "explanation": "Б — чоловік, а переклад звертається до нього в жіночому роді («уважна подруга», «попередила»). Перекладач мав узгодити рід зі співрозмовником.",
+       "better": "Ото який ти уважний друг, що цибулину особисто попередив"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом жваві, зберігають жарти й гру з цибулиною, а розмовний стиль українською вдається добре. Головні збої — покалічене слово «smażеної», яке збентежило співрозмовника, і жіночий рід у зверненні до чоловіка в останньому повідомленні. Нідерландською перекладач непослідовно переходить із «jij» на холодне «u»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6576,
+  "output_tokens": 4097,
+  "unconfirmed": [
+   {
+    "line": 5,
+    "issue": {
+     "criterion": "meaning",
+     "severity": "minor",
+     "quote": "\"smażеной\"",
+     "explanation": "Б процитував слово «smażеної», а в перекладі воно стало ще іншим, з російським закінченням «-ной».",
+     "better": "\"smażеної\""
+    },
+    "reason": "not_shown"
+   }
+  ],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

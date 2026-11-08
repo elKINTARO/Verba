@@ -1,0 +1,303 @@
+{
+ "key": "20261019-tr-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ula kardeşim, bu hafta sonu n'apıyon? Gel de şu denize bi gidek, kafayı dağıtak ha! Yoksa yine evde çürüyecen, bilirim seni 😄",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ehi fratello, che fai questo weekend? Dai, andiamo al mare a staccare un po' la spina! Altrimenti finisci di nuovo a marcire in casa, ti conosco 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 884,
+    "output_tokens": 71,
+    "elapsed_ms": 1506.086375011364,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "Ahahah ma che dici, io non marcisco, io \"recupero energie\" 😂🛋️ Comunque il mare mi tenta eh! 🌊😎 Però dimmi una cosa: si mangia bene o ci tocca il panino tristissimo con la sabbia dentro?! 🥪😱 Se c'è pesce fresco e spaghetti alle vongole io ci sto! 🍝🦐🔥",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Ahaha, ne diyorsun, ben çürümüyorum, \"enerji topluyorum\" 😂🛋️ Yine de deniz fikri cazip geldi! 🌊😎 Ancak bana bir şey söyler misin: orada düzgün bir yemek yenebiliyor mu, yoksa içinde kum olan o hüzünlü sandviçe mi mecbur kalacağız? 🥪😱 Taze balık ve vongole soslu spagetti varsa ben varım! 🍝🦐🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1269,
+    "output_tokens": 182,
+    "elapsed_ms": 2968.344041990349,
+    "bot_input_tokens": 392,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Ula enerji topluyomuş, gülmekten öldüm 😂 Yok yaa, sandviç mandviç yok, hele bi gidek! Orda balıkçı lokantası var, çipurayı ızgaradan yeni çıkarmış gibi getiriyolar, yanına da bi rakı koyduk mu tamam. Spagetti de bulunur belki ama sen bi balığı yiy de gör, vongole'yi unutursun 🐟🔥 Cumartesi sabah erkenden çıkalım, ne dersin?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ahah, \"recupero energie\", mi fai morire dal ridere 😂 Ma dai, niente panino triste, vieni e basta! Lì c'è una trattoria di pesce che ti porta l'orata appena tolta dalla griglia, e se ci aggiungiamo un bel rakı siamo a posto. Magari gli spaghetti si trovano pure, ma assaggia il pesce e vedrai che ti scordi le vongole 🐟🔥 Partiamo presto sabato mattina, che ne dici?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1374,
+    "output_tokens": 179,
+    "elapsed_ms": 2606.4029580156785,
+    "bot_input_tokens": 598,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "b",
+    "original": "Orata appena tolta dalla griglia?! 😍🐟🔥 Ok, mi hai fregato, ci sto! 🙌🎉 Però il rakı lo reggo poco eh, dopo due bicchieri parlo con i gabbiani 🤣🕊️🥴 Sabato mattina va bene, ma \"presto\" quanto?! ⏰😅 Se dici le 6 io arrivo in pigiama e continuo a dormire in macchina 😴🚗 Dai, facciamo le 8 e porto io i dolcetti per il viaggio! 🍪🍰😎",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Çipura henüz ızgaradan çıkmış olarak mı servis ediliyor? 😍🐟🔥 Tamam, beni ikna ettiniz, katılıyorum. 🙌🎉 Ancak rakıya pek dayanıklı değilim; iki kadehten sonra martılarla sohbet etmeye başlıyorum. 🤣🕊️🥴 Cumartesi sabahı uygundur, ancak \"erken\" derken saat kaçı kastediyorsunuz? ⏰😅 Saat altı derseniz pijamamla gelirim ve yolda arabada uyumaya devam ederim. 😴🚗 Saat sekizde buluşalım, yol için tatlıları ben getireyim. 🍪🍰😎",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1857,
+    "output_tokens": 262,
+    "elapsed_ms": 3082.302292023087,
+    "bot_input_tokens": 716,
+    "bot_output_tokens": 204
+   },
+   {
+    "side": "a",
+    "original": "Ula martılarla sohbet ha, tamam o zaman rakıyı sana bi kadeh veririz, martıya da bi lokma ekmek atarsın 😂 Sekiz olur valla, ben seni kapıdan alırım, pijamayla gelmeyesin ama yaa! Tatlıyı da sen getir, yolda mıncırık diye bi şey yok, ağzımız yorulmasın 🍪🌊 Cumartesi sekizde kapıdayım, sakın \"bi on dakka daha\" deme, bilirim seni!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ahah, \"Ula\" a chiacchierare con i gabbiani, va bene allora: a te diamo un bicchierino di rakı e al gabbiano butti un pezzetto di pane 😂 Facciamo le otto, giuro, passo io a prenderti sotto casa, ma almeno non venire in pigiama, eh! I dolcetti portali tu, in viaggio la bocca non deve restare ferma, ci mancherebbe 🍪🌊 Sabato alle otto sono sotto casa tua, e non azzardarti a dire \"ancora dieci minuti\", ti conosco!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1958,
+    "output_tokens": 204,
+    "elapsed_ms": 2771.5842079778668,
+    "bot_input_tokens": 1048,
+    "bot_output_tokens": 195
+   },
+   {
+    "side": "b",
+    "original": "Affare fatto, sabato alle 8 sono giù! 🤝⏰🎉 Ma niente \"ancora dieci minuti\"... al massimo \"cinque\", eh! 😂😴 Vestito e con i dolcetti, promesso, niente pigiama! 👕🍪😎 Tu pensa all'orata e al gabbiano ubriaco! 🐟🕊️🥂🤣 Si parte, mare arriviamo! 🌊🚗🔥",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Anlaştık, cumartesi saat sekizde aşağıda olacağım. 🤝⏰🎉 Ancak \"on dakika daha\" yok; olsa olsa \"beş dakika\" olur. 😂😴 Giyinmiş ve tatlılarla birlikte hazır olacağım, söz veriyorum, pijama yok. 👕🍪😎 Sen çipurayı ve sarhoş martıyı düşün yeter. 🐟🕊️🥂🤣 Yola çıkıyoruz, deniz geliyoruz. 🌊🚗🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2490,
+    "output_tokens": 201,
+    "elapsed_ms": 2347.6775839808397,
+    "bot_input_tokens": 1124,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "a",
+    "original": "Ula beş dakka da olmaz, bi dakka bile geçmesin, yoksa kornaya basıp mahalleyi ayaklandırırım 😂 Tamam o zaman, cumartesi sekizde kapıdayım, tatlıyı da unutma! Çipura da martı da bizi bekler, hele bi yola çıkalım 🐟🌊🚗",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Ahah, nemmeno cinque minuti, neanche uno deve passare, altrimenti suono il clacson e metto in subbuglio tutto il quartiere 😂 Va bene allora, sabato alle otto sono sotto casa tua, e non dimenticarti i dolcetti! L'orata e il gabbiano ci aspettano, basta che ci mettiamo in strada 🐟🌊🚗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2313,
+    "output_tokens": 141,
+    "elapsed_ms": 2793.0720409785863,
+    "bot_input_tokens": 1440,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Ahahah il clacson no, ti prego, i vicini mi linciano! 😱📢🤣 Va bene, nemmeno un minuto, giuro sul pesce! 🐟🤞 Dolcetti nello zaino, orata nel cuore! 🍪❤️😍 Sabato alle 8 sono pronto, mare arriviamo! 🌊🚗🎉",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Ahaha, lütfen kornaya basmayın, komşular beni linç eder! 😱📢🤣 Pekâlâ, bir dakika bile geçmeyecek, balık üzerine yemin ederim! 🐟🤞 Tatlılar çantada, çipura gönlümde! 🍪❤️😍 Cumartesi saat sekizde hazır olacağım, deniz geliyoruz! 🌊🚗🎉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2551,
+    "output_tokens": 153,
+    "elapsed_ms": 1723.9121659949888,
+    "bot_input_tokens": 1427,
+    "bot_output_tokens": 136
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ahaha, ne diyorsun, ben çürümüyorum",
+       "explanation": "Gönderen iş üslubunu seçmişti, ama çeviri arkadaşça ve gündelik kalmış. Kahkaha ve «ne diyorsun» gibi ifadeler iş yazışmasına uymuyor.",
+       "better": "Çürümüyorum, yalnızca \"enerji topluyorum\""
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "ben varım!",
+       "explanation": "«Ben varım» gündelik bir deyim; iş üslubunda daha ölçülü bir ifade gerekir.",
+       "better": "memnuniyetle katılırım."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "o hüzünlü sandviçe",
+       "explanation": "«Hüzünlü sandviç» İtalyancadan kelimesi kelimesine çevrilmiş. Türkçede yemek için «hüzünlü» denmez.",
+       "better": "o yavan sandviçe"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Tamam, beni ikna ettiniz, katılıyorum.",
+       "explanation": "Çeviri burada arkadaşına birden «siz» diye hitap etmeye başlıyor. Oysa önceki ve sonraki mesajlarda «sen» kullanılıyor; bu tutarsızlık garip duruyor.",
+       "better": "Tamam, beni ikna ettin, katılıyorum."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Çipura henüz ızgaradan çıkmış olarak mı servis ediliyor?",
+       "explanation": "Cümle ağır ve resmî bir soru gibi kurulmuş, asıl mesajdaki şaşkınlık kaybolmuş. «Henüz» de burada doğal değil.",
+       "better": "Çipura ızgaradan yeni çıkmış olarak mı geliyor?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Ahah, \"Ula\" a chiacchierare con i gabbiani",
+       "explanation": "Yöresel hitap sözü «Ula» çevrilmemiş, tırnak içinde bir isim ya da alıntıymış gibi bırakılmış. İtalyan okur bunu anlayamaz.",
+       "better": "Ahah, a chiacchierare con i gabbiani, eh"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "in viaggio la bocca non deve restare ferma, ci mancherebbe",
+       "explanation": "Asıl mesajda yolda atıştıracak bir şey bulunmadığı söyleniyor. Çeviride bu bilgi kaybolmuş.",
+       "better": "per strada non c'è niente da sgranocchiare, e la bocca non può restare a riposo"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Sen çipurayı ve sarhoş martıyı düşün yeter.",
+       "explanation": "Bir önceki mesajda «siz» kullanılmıştı, burada yeniden «sen»e dönülmüş. Hitap tutarsız.",
+       "better": "Sen çipurayı ve sarhoş martıyı düşün yeter."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "deniz geliyoruz",
+       "explanation": "Seslenme anlaşılsın diye virgül gerekiyor; virgülsüz hâli kelimesi kelimesine çeviri gibi duruyor.",
+       "better": "Deniz, geliyoruz!"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "lütfen kornaya basmayın",
+       "explanation": "Yakın arkadaşa yine «siz» diye hitap ediliyor; konuşma boyunca hitap tutarsız.",
+       "better": "lütfen kornaya basma"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Ahaha,",
+       "explanation": "Seçilen iş üslubunda kahkaha ifadesine yer yok.",
+       "better": "Lütfen kornaya basma"
+      }
+     ]
+    }
+   ],
+   "summary": "Türkçeden İtalyancaya yapılan çeviriler canlı ve doğal; espriler ve anlam büyük ölçüde korunmuş. Yalnızca beşinci mesajda «Ula» çevrilmeden bırakılmış ve küçük bir anlam kaybı var. İtalyancadan Türkçeye çevirilerde iş üslubu tutarsız uygulanmış: kimi zaman gündelik dil kalmış, «sen» ile «siz» arasında gidip gelinmiş ve birkaç ifade kelimesi kelimesine çevrilmiş."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6284,
+  "output_tokens": 3280,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

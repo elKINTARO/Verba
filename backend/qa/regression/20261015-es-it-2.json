@@ -1,0 +1,274 @@
+{
+ "key": "20261015-es-it-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "es",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Buongiorno! Sono la segretaria della clinica, mi dica pure. Come possiamo aiutarla? Che problema ha, e da quanto tempo, così intanto le cerco un posticino libero, eh!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Buenos días! Soy la secretaria de la clínica, dígame, por favor. ¿En qué podemos ayudarle? ¿Qué problema tiene y desde cuándo, si le parece bien? Así, mientras tanto, le busco un huequito libre, ¿de acuerdo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1217,
+    "output_tokens": 103,
+    "elapsed_ms": 1659.444707998773,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "a",
+    "original": "¡Buenos días! 😊 Tengo un dolor que me viene y me va 😣 desde hace como 3 semanas, en la zona lumbar 🔙 y ya no aguanto más 😫 ¿Tendría algún huequito esta semana? 🙏📅 ¡Se lo agradecería muchísimo! 🙌",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Buongiorno! 😊 Ho un dolore che va e viene 😣 da circa 3 settimane, nella zona lombare 🔙 e ormai non ne posso più 😫 Avrebbe un posticino libero questa settimana? 🙏📅 Gliene sarei grata! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1182,
+    "output_tokens": 104,
+    "elapsed_ms": 2050.464167012251,
+    "bot_input_tokens": 407,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Mi dispiace, poverina, tre settimane son tante! Guardi, ho un buco giovedì alle 16 oppure venerdì mattina verso le 10, qual è che le va meglio? Mi dica pure anche il nome e cognome, così la segno subito, eh!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Lamento mucho oír eso, tres semanas es bastante tiempo. Mire, tengo un hueco el jueves a las 16:00 o el viernes por la mañana hacia las 10:00. ¿Cuál le viene mejor, por favor? Si es tan amable, dígame también su nombre y apellido, y así la anoto enseguida, ¿le parece?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1621,
+    "output_tokens": 126,
+    "elapsed_ms": 1864.5009999891045,
+    "bot_input_tokens": 521,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "a",
+    "original": "¡Muchas gracias! 🙏😊 El viernes a las 10:00 me viene perfecto ⏰✅ Me llamo Carlos Ramírez 📝 ¡Ahí estaré puntual! 💪😄",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Grazie mille! 🙏😊 Venerdì alle 10:00 mi va perfetto ⏰✅ Mi chiamo Carlos Ramírez 📝 Ci sarò puntuale! 💪😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1477,
+    "output_tokens": 78,
+    "elapsed_ms": 1062.127250013873,
+    "bot_input_tokens": 649,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, la segno subito: venerdì alle 10 a nome Carlos Ramírez, mal di schiena lombare da tre settimane. Per stare tranquilli, mi lascia anche un numero di telefono, che se c'è qualche cambiamento la avviso? E se può, porti con sé eventuali esami o radiografie, eh!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Perfecto, se lo anoto enseguida: el viernes a las 10:00 a nombre de Carlos Ramírez, por dolor lumbar desde hace tres semanas. Para mayor tranquilidad, ¿sería tan amable de dejarme también un número de teléfono? Así, si hubiera algún cambio, le aviso. Y, si le es posible, le agradecería que trajera consigo los análisis o radiografías que tenga, ¿de acuerdo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1968,
+    "output_tokens": 162,
+    "elapsed_ms": 2215.709374999278,
+    "bot_input_tokens": 694,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "¡Claro que sí! 📱😊 Mi número es el 612 345 678 ✍️✅ Y sí, llevaré las radiografías que tengo 🩻📂 ¡Muchas gracias por su amabilidad! 🙏💙 ¡Hasta el viernes! 👋😄",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Certo che sì! 📱😊 Il mio numero è 612 345 678 ✍️✅ E sì, porterò le radiografie che ho 🩻📂 Grazie mille per la gentilezza! 🙏💙 A venerdì! 👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1793,
+    "output_tokens": 90,
+    "elapsed_ms": 1551.2604579998879,
+    "bot_input_tokens": 892,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Ma si figuri, è un piacere! Allora siamo intesi: venerdì alle 10, la aspettiamo. Intanto cerchi di non sforzare la schiena e stia al caldo, eh! A venerdì, signor Ramírez, e buona giornata!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "¡Por favor, no tiene nada que agradecer, es un placer! Entonces quedamos así: el viernes a las 10:00, lo esperamos. Mientras tanto, le pido que procure no forzar la espalda y que se mantenga abrigado, ¿de acuerdo? Hasta el viernes, señor Ramírez, ¡y que tenga un buen día!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2146,
+    "output_tokens": 128,
+    "elapsed_ms": 1917.9033749969676,
+    "bot_input_tokens": 903,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "¡Perfecto, así lo haré! 🙌😊 Intentaré no forzar la espalda 🚫💪 y abrigarme bien 🧣🔥 ¡Muchísimas gracias por todo! 🙏💙 ¡Hasta el viernes y buen día! 👋☀️",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Perfetto, così farò! 🙌😊 Cercherò di non sforzare la schiena 🚫💪 e di coprirmi bene 🧣🔥 Grazie mille per tutto! 🙏💙 A venerdì e buona giornata! 👋☀️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1789,
+    "output_tokens": 94,
+    "elapsed_ms": 1473.6596250004368,
+    "bot_input_tokens": 1124,
+    "bot_output_tokens": 108
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "¿Qué problema tiene y desde cuándo, si le parece bien?",
+       "explanation": "Фраза «si le parece bien», приклеєна до запитання про проблему, звучить трохи незграбно. Пом’якшення доречне, але краще поставити його на початок.",
+       "better": "Si no le importa, cuénteme qué problema tiene y desde cuándo."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Gliene sarei grata!",
+       "explanation": "Стать автора невідома, а перекладач без підстав ужив жіночу форму «grata». Насправді пише чоловік (Carlos), тож краще було уникнути родової форми.",
+       "better": "La ringrazio moltissimo!"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Gliene sarei grata!",
+       "explanation": "Через жіночу форму секретарка сприйняла пацієнта як жінку й у відповіді назвала його «poverina» та «la segno».",
+       "better": "La ringrazio moltissimo!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Gliene sarei grata!",
+       "explanation": "Втрачено підсилення «muchísimo»: пацієнт дякує дуже палко.",
+       "better": "Gliene sarei davvero molto grato!"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Lamento mucho oír eso, tres semanas es bastante tiempo.",
+       "explanation": "Пропущено співчутливе «poverina» («бідолашна»), тож тепла репліки поменшало.",
+       "better": "Lo siento mucho, pobre, ¡tres semanas es mucho tiempo!"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "así la anoto enseguida",
+       "explanation": "Займенник «la» вказує на жінку, хоча пише чоловік. Помилка тягнеться з попереднього рядка; краще було обрати нейтральне формулювання.",
+       "better": "así le apunto enseguida"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mi va perfetto",
+       "explanation": "Італієць так майже не каже, це калька з іспанської.",
+       "better": "per me va benissimo"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і природний: числа, дати, ім’я та телефон передано без помилок, а м’який стиль секретарки збережено, зокрема вдало знайдено «huequito» для «posticino». Головна вада — довільна жіноча форма «grata» у рядку 2, через яку секретарка звернулася до пацієнта-чоловіка як до жінки. Є також кілька дрібних кальок і втрачених відтінків."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5195,
+  "output_tokens": 2338,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

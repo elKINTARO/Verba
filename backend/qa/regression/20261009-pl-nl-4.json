@@ -1,0 +1,267 @@
+{
+ "key": "20261009-pl-nl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Goeiedag! Hier de balie van de praktijk, madam of mijnheer. Ge wilt een afspraak maken, zeker? Zeg maar waarmee ge zit en sinds wanneer, dan kijk ik wat er vrij is.",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! Tu recepcja gabinetu. Czy mogłaby Pani lub mógłby Pan powiedzieć, w jakiej sprawie chce się Pan lub Pani umówić? Domyślam się, że chodzi o wizytę. Gdyby Pan lub Pani zechciał(a) powiedzieć, z czym się Pan lub Pani zgłasza i od kiedy trwają dolegliwości, chętnie sprawdzę, jakie terminy są wolne.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1020,
+    "output_tokens": 174,
+    "elapsed_ms": 2426.187167002354,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "a",
+    "original": "Dzień dobry! 👋😊 Tak, chodzi o wizytę! 🏥 Od kilku tygodni wraca do mnie ból pleców 😣⬇️, raz mija, raz wraca! 🔁 Czy da się umówić jakiś termin jeszcze w tym tygodniu? 🙏📅",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Goeiedag! 👋😊 Ja, het gaat om een afspraak! 🏥 Al een paar weken komt mijn rugpijn steeds terug 😣⬇️, soms gaat het weg en dan is het er weer! 🔁 Is het mogelijk om nog deze week iets te plannen? 🙏📅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1130,
+    "output_tokens": 114,
+    "elapsed_ms": 1587.2765840031207,
+    "bot_input_tokens": 499,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Ah, da's vervelend, rugpijn die altijd terugkomt. 😕 Deze week hebben we nog donderdag om 10u20 of vrijdag om 14u. Wat past er u het best? En is de pijn eerder onderaan de rug of hoger, en hebt ge u ergens aan verhoven of gestoten?",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Ach, to bardzo niemiłe, taki ból pleców, który wciąż wraca. 😕 W tym tygodniu mamy jeszcze wolny termin w czwartek o 10:20 albo w piątek o 14:00. Który z nich byłby dla Pana dogodniejszy? I jeszcze mała prośba: czy mógłby Pan powiedzieć, czy ból jest raczej w dolnej części pleców, czy wyżej, i czy mógł się Pan gdzieś przeciążyć albo uderzyć?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1317,
+    "output_tokens": 186,
+    "elapsed_ms": 2510.5119580039172,
+    "bot_input_tokens": 544,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję! 😊🙏 Poproszę czwartek na 10:20! ✅🕙 Ból jest raczej w dolnej części pleców ⬇️😣, czasem lekko promieniuje do biodra. 🦵 Nie uderzyłem się, ale ostatnio sporo siedzę przy komputerze 💻🪑 i dźwigałem kartony przy przeprowadzce 📦💪😅",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Dankjewel! 😊🙏 Doe mij donderdag om 10u20 maar! ✅🕙 De pijn zit vooral onderaan in mijn rug ⬇️😣, soms straalt het een beetje uit naar mijn heup. 🦵 Ik heb me nergens aan gestoten, maar ik zit de laatste tijd veel achter de computer 💻🪑 en ik heb kartonnen dozen gesjouwd tijdens mijn verhuizing 📦💪😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1391,
+    "output_tokens": 174,
+    "elapsed_ms": 2606.7104169997037,
+    "bot_input_tokens": 799,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "b",
+    "original": "Allé, genoteerd: donderdag om 10u20. 👍 Op welke naam mag ik de afspraak zetten? En breng gerust uw identiteitskaart mee, dan is dat in orde.",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dobrze, zapisane: czwartek o 10:20. 👍 Na jakie nazwisko mogę zapisać wizytę? I proszę, jeśli to nie kłopot, zabrać ze sobą dowód osobisty, wtedy wszystko będzie załatwione.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1535,
+    "output_tokens": 99,
+    "elapsed_ms": 1761.726083997928,
+    "bot_input_tokens": 833,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "a",
+    "original": "Super, dziękuję! 😊🙏 Nazwisko: Kowalski, Jan Kowalski 📝👨 Dowód osobisty zabiorę na pewno! 🪪✅ Do zobaczenia w czwartek o 10:20! 🕙👋😄",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Top, bedankt! 😊🙏 De naam is Kowalski, Jan Kowalski 📝👨 Mijn identiteitskaart neem ik zeker mee! 🪪✅ Tot donderdag om 10u20! 🕙👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1560,
+    "output_tokens": 90,
+    "elapsed_ms": 1590.8894579988555,
+    "bot_input_tokens": 1046,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "b",
+    "original": "Prima, meneer Kowalski, ge staat erop voor donderdag om 10u20. 👍 Als de pijn tegen dan erger wordt of ge voelt ge uw been niet goed meer, belt ge maar direct. Tot donderdag en beterschap!",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Doskonale, Panie Kowalski, jest Pan zapisany na czwartek na 10:20. 👍 Gdyby do tego czasu ból się nasilił albo gdyby miał Pan problem z czuciem w nodze, proszę zadzwonić od razu. Do zobaczenia w czwartek i życzę szybkiego powrotu do zdrowia!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1635,
+    "output_tokens": 128,
+    "elapsed_ms": 2119.415917004517,
+    "bot_input_tokens": 995,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję bardzo za wszystko! 😊🙏 Jeśli coś się nasili albo noga zacznie drętwieć, od razu zadzwonię! 📞🦵⚠️ Miłego dnia! ☀️👋😄",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Hartelijk bedankt voor alles! 😊🙏 Als het erger wordt of mijn been begint te slapen, bel ik meteen! 📞🦵⚠️ Fijne dag nog! ☀️👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1527,
+    "output_tokens": 80,
+    "elapsed_ms": 1621.8724159989506,
+    "bot_input_tokens": 1271,
+    "bot_output_tokens": 91
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Czy mogłaby Pani lub mógłby Pan powiedzieć, w jakiej sprawie chce się Pan lub Pani umówić? Domyślam się, że chodzi o wizytę.",
+       "explanation": "Перекладач додав зайве запитання про мету звернення, якого в оригіналі немає. Через це повідомлення роздуте й повторює те саме двічі.",
+       "better": "Chce się Pan/Pani umówić na wizytę, prawda?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Gdyby Pan lub Pani zechciał(a) powiedzieć, z czym się Pan lub Pani zgłasza",
+       "explanation": "Постійне повторення «Pan lub Pani» і форма «zechciał(a)» звучать як канцелярський шаблон, а не як жива мова.",
+       "better": "Proszę powiedzieć, z czym Pan/Pani przychodzi i od kiedy to trwa, a sprawdzę wolne terminy."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Is het mogelijk om nog deze week iets te plannen?",
+       "explanation": "Фраза трохи офіційна для невимушеного стилю. Розмовніше було б простіше запитання.",
+       "better": "Kan ik nog deze week ergens terecht?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "czy mógł się Pan gdzieś przeciążyć albo uderzyć",
+       "explanation": "«Verhoven» означає «надірватися, піднімаючи щось важке». «Przeciążyć» передає це неточно, а «mógł się Pan» звучить як припущення замість прямого запитання.",
+       "better": "czy nie nadwyrężył się Pan przy dźwiganiu albo czy się Pan nie uderzył"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mijn been begint te slapen",
+       "explanation": "«Drętwieć» тут означає оніміння ноги як медичний симптом. «Begint te slapen» звучить незграбно й несерйозно.",
+       "better": "mijn been gevoelloos wordt"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Hartelijk bedankt voor alles!",
+       "explanation": "Звучить трохи формально для невимушеного стилю.",
+       "better": "Echt bedankt voor alles!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точні: числа, час, ім'я та симптоми передано правильно, емодзі збережено, а невимушений нідерландський стиль пацієнта звучить природно. Найслабше місце — перше повідомлення польською: воно роздуте доданим запитанням і канцелярськими повторами «Pan lub Pani». Решта зауважень дрібні й стосуються окремих не надто вдалих слів."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5475,
+  "output_tokens": 2197,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

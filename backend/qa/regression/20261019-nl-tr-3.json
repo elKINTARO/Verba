@@ -1,0 +1,253 @@
+{
+ "key": "20261019-nl-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Yo, wat ga jij dit weekend doen? Zeg alsjeblieft niet weer niks op de bank hangen lol. Zullen we gewoon naar zee gaan zaterdag? Beetje chillen op het strand, patatje erbij, kan niet misgaan toch 🌊",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Selam, bu hafta sonu ne yapmayı düşünüyorsun? Rica ediyorum, yine hiçbir şey yapmadan kanepede yatma lütfen, ne dersin 😄 Cumartesi günü denize gitmeye ne dersin? Biraz sahilde dinleniriz, yanında da patates kızartması olur, bundan güzeli olamaz değil mi 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1266,
+    "output_tokens": 142,
+    "elapsed_ms": 2767.375958006596,
+    "bot_input_tokens": 321,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Aleyküm selam hahaha kanepe benim sadık yaarim, onu bırakmak zor 😄 Deniz fikri fena değil ama patates kızartması yetmez bence, baligı da olsun yanında, yoksa ben şezlonga yapışıp kalırım. Nereye gidiyoruz bakalım?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hé, haha, de bank is mijn trouwe maat, die laat ik niet zomaar vallen 😄 Zee is prima. Patat alleen is niet genoeg, er moet ook vis bij. Anders blijf ik aan de ligstoel plakken. Waar gaan we heen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1363,
+    "output_tokens": 102,
+    "elapsed_ms": 2085.2870829985477,
+    "bot_input_tokens": 516,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Haha lekker bezig, vis erbij is geregeld bro 😂 Zandvoort of Scheveningen? Daar heb je zat tenten voor een kibbeling of lekker broodje haring. Ik rij wel als jij de snacks betaalt, deal? 🐟",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Haha harika, balık işi tamam o zaman kardeşim 😂 Zandvoort mu, Scheveningen mi? İkisinde de kibbeling ya da güzel bir ringa balıklı sandviç yiyebileceğiniz bir sürü yer var. Sen atıştırmalıkların parasını ödersen ben arabayı kullanırım, olur mu? 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1708,
+    "output_tokens": 135,
+    "elapsed_ms": 2191.7538749985397,
+    "bot_input_tokens": 525,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "b",
+    "original": "Hahaha anlaştık bence, ben yemek parasını verim sen de direksiyonda ter dök 😄 Ama Scheveningende kibbeling yeriz bence, orası daha bi canlı oluyor. Yalnız ringa sandviçini sen ye ben ona yaklaşmam 🐟",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Haha, deal. Ik betaal het eten, jij zweet achter het stuur 😄 We eten kibbeling in Scheveningen. Daar is het drukker. Het haringbroodje eet jij, ik kom er niet in de buurt 🐟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1691,
+    "output_tokens": 88,
+    "elapsed_ms": 2113.0831250047777,
+    "bot_input_tokens": 766,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Haha top, Scheveningen it is dan 🔥 Lekker, dan eet ik jouw haring ook wel op, scheelt weer 😂 Zullen we rond een uurtje of 11 ophalen? Dan zijn we er voor de grootste drukte en hebben we nog een beetje plek op het strand 🌊",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Haha süper, o zaman Scheveningen olsun 🔥 Çok güzel, senin ringanı da ben yerim, hem iyi de olur 😂 Saat 11 gibi seni almaya gelsem olur mu? Böylece en kalabalık saatlerden önce orada oluruz, plajda da biraz yer bulabiliriz 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2077,
+    "output_tokens": 125,
+    "elapsed_ms": 2459.7696250129957,
+    "bot_input_tokens": 710,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Olur valla, 11 iyi bence 😄 Ama sabah erken kalkmak zor, kapıya gelince arayıp beni uyandırmaa 😂 Kibbeling bizi bekliyor, geliyorum!",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Prima, 11 uur is goed 😄 Vroeg opstaan is zwaar, dus bel me wakker als je voor de deur staat 😂 De kibbeling wacht op ons, ik kom!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1973,
+    "output_tokens": 72,
+    "elapsed_ms": 1588.7698750011623,
+    "bot_input_tokens": 1000,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "a",
+    "original": "Haha chill, ik bel je wel wakker, anders sta je om 12 uur nog met je haar in de knoop 😂 Nice man, zaterdag 11 uur, kibbeling komt eraan! Vergeet je zonnebril niet, bro 😎🌊",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Haha merak etme, seni ararım uyandırırım; yoksa saat 12'de hâlâ saçların birbirine girmiş şekilde ortalıkta dolaşırsın 😂 Çok güzel, cumartesi saat 11'de, kibbeling geliyor! Güneş gözlüğünü unutma lütfen, kardeşim 😎🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2138,
+    "output_tokens": 128,
+    "elapsed_ms": 1863.7442080071196,
+    "bot_input_tokens": 895,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "Hahaha saçım ne alaka yaa, ben sabahları da yakışıklıyım 😄 Gözlüğü unutmam merak etme, kibbelingi de unutma sen ama! Cumartesi 11de görüşürüz 😎🌊",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hahaha, wat heeft mijn haar er nou mee te maken? Ik zie er 's ochtends ook goed uit 😄 Mijn zonnebril vergeet ik niet, geen zorgen. Vergeet jij de kibbeling niet! Zaterdag 11 uur zie ik je 😎🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1918,
+    "output_tokens": 112,
+    "elapsed_ms": 1906.1227090132888,
+    "bot_input_tokens": 1209,
+    "bot_output_tokens": 94
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Rica ediyorum, yine hiçbir şey yapmadan kanepede yatma lütfen, ne dersin 😄",
+       "explanation": "«Rica ediyorum» і «lütfen» дублюють одне одного. До того ж додано «ne dersin», якого немає в оригіналі, і воно повторюється в наступному реченні. Звучить незграбно й нелогічно.",
+       "better": "Lütfen yine kanepede yatıp hiçbir şey yapmayacağım deme 😄"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "yiyebileceğiniz",
+       "explanation": "Форма множини чи ввічливого «ви» дивно звучить у розмові двох друзів. Природніше звернутися на «ти».",
+       "better": "yiyebileceğin"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Daar is het drukker.",
+       "explanation": "«Canlı» означає «жвавіше, веселіше». Голландське «drukker» передусім означає «людніше», тож позитивний відтінок трохи втрачено.",
+       "better": "Daar is het levendiger."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zaterdag 11 uur zie ik je",
+       "explanation": "Порядок слів незвичний, носій мови сказав би це інакше.",
+       "better": "Zie je zaterdag om 11 uur"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: жарти, домовленості про їжу, місце і час передано правильно, а стилі «blunt» і «gentle» витримано добре. Головна вада — незграбний перший рядок турецькою з подвійною ввічливістю та зайвим «ne dersin». Решта зауважень дрібні: нюанси слів і порядок слів."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5353,
+  "output_tokens": 1991,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

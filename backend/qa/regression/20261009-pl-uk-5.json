@@ -1,0 +1,267 @@
+{
+ "key": "20261009-pl-uk-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ej, Marcin, słuchaj no! Pogoda na weekend ma być jak malowanie, to może byśmy się nad morze ruszyli, co? Ino nie mów, że znowu masz jakieś fuchy, bo cię znam, ty byś i w niedzielę gnój wywoził! 😄",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Марцін, слухай, будь ласка! На вихідні обіцяють чудову погоду, може, ми б вибралися до моря? Тільки, будь ласка, не кажи, що в тебе знову якісь підробітки, бо я ж тебе знаю, ти б і в неділю працював без перепочинку! 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1053,
+    "output_tokens": 110,
+    "elapsed_ms": 1881.1050420044921,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Ха, ну ти мене, звісно, добре знаєш, хоча от цього разу я, між іншим, ніяких підробітків не планував, тільки збирався проспати пів суботи, а потім якось по-справжньому, з розстановкою, з'їсти щось нормальне, бо на тому тижні я харчувався одними бутербродами, і то не завжди свіжими, ото було життя! 😄 До моря я, в принципі, за, але скажи мені чесно, що ми там будемо їсти: якщо ти знову запропонуєш узяти з собою «щось легеньке» і ми закінчимо чипсами на пляжі, то я краще залишуся вдома, а от якщо мова про свіжу рибу, чи смажену, чи хоч би гарну шашличну історію десь біля води, то я вже майже збираю наплічник!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ha, no ty mnie oczywiście dobrze znasz, chociaż tym razem akurat żadnych fuch nie planowałem, miałem tylko przespać pół soboty, a potem jakoś porządnie, na spokojnie, zjeść coś normalnego, bo w zeszłym tygodniu żywiłem się samymi kanapkami, i to nie zawsze świeżymi, no to było życie! 😄 Nad morze w zasadzie jestem za, ale powiedz mi szczerze, co my tam będziemy jeść: jeśli znowu zaproponujesz, żeby wziąć „coś lekkiego\" i skończymy na chipsach na plaży, to ja wolę zostać w domu, a jeśli mowa o świeżej rybie, smażonej albo chociaż o jakimś porządnym grillu gdzieś nad wodą, to ja już prawie pakuję plecak!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1151,
+    "output_tokens": 312,
+    "elapsed_ms": 3098.578583005292,
+    "bot_input_tokens": 408,
+    "bot_output_tokens": 286
+   },
+   {
+    "side": "a",
+    "original": "Ha, no to żeś mnie na dobrą stronę wziął! 😄 Jaka tam lekka przekąska, ja ci zaraz świeżą flądrę z frytkami zafunduję, taką prosto z kutra, że jeszcze oczami łypie! A jak będziesz grzeczny, to i po piwku z bałtyckim wiatrem się znajdzie. Pakuj no ten plecak, a ja się zajmę resztą, bo kanapek to ci już po tygodniu dosyć, nie?",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ха, ну, цього разу ти мене просто підкупив, чесно кажучи! 😄 Яка там легка закуска, я тобі зараз свіжу камбалу з картоплею фрі замовлю, таку просто з рибальського катера, що ще дивиться на тебе виряченими очима! А якщо добре поводитимешся, то знайдеться й по пивечку під балтійським вітерцем. Пакуй, будь ласка, той наплічник, а я про решту подбаю, бо бутербродів тобі вже, мабуть, за тиждень вистачило, так?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1587,
+    "output_tokens": 199,
+    "elapsed_ms": 4220.0150420030695,
+    "bot_input_tokens": 736,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "Ото ти мене вмієш брати за живе, камбала з катера, та ще й із картоплею фрі, я вже ледь не чую той запах, хоча сиджу тут над своєю вчорашньою гречкою, яку, чесно кажучи, навіть гречкою назвати соромно, бо це більше схоже на її далеку родичку! 😄 Гаразд, домовились, наплічник пакую, пиво під балтійським вітерцем беру на себе як моральну підтримку, а ти тільки не забудь про ту рибу, бо якщо замість неї виявиться якийсь «сюрприз від шефа» за сімсот гривень, я ображуся і піду їсти чайок!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "No i weź się tu nie złap na haczyk, flądra prosto z kutra, i to jeszcze z frytkami, już prawie czuję ten zapach, choć siedzę tu nad swoją wczorajszą kaszą gryczaną, której, szczerze mówiąc, wstyd nawet kaszą gryczaną nazywać, bo to raczej jej daleka krewna! 😄 Dobra, stoi, plecak pakuję, a piwo na bałtyckim wietrzyku biorę na siebie jako wsparcie moralne, tylko nie zapomnij o tej rybie, bo jak zamiast niej wyskoczy jakaś „niespodzianka od szefa kuchni\" za siedemset hrywien, to się obrażę i pójdę żreć mewy!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1557,
+    "output_tokens": 270,
+    "elapsed_ms": 3325.3344589975313,
+    "bot_input_tokens": 892,
+    "bot_output_tokens": 240
+   },
+   {
+    "side": "a",
+    "original": "Ha ha, no i git, stoi! 😄 Żadnych niespodzianek od szefa, słowo harcerza, ino flądra, frytki i bałtycki wiatr. A hrywny se daruj, tam się w złotówkach płaci, chyba żeś się już w mewach rozsmakował i chcesz po ukraińsku zamawiać! To jak, w sobotę z rana ruszamy? Ja bym już o szóstej wyjechał, żeby nam te korki nie zjadły pół dnia, no a ty se pośpisz w aucie, skoro tak lubisz! 😄",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ха-ха, ну і добре, домовились! 😄 Жодних сюрпризів від шефа, слово скаута, тільки камбала, картопля фрі й балтійський вітер. А гривні, будь ласка, залиш удома, там платять у злотих, хіба що ти вже так розсмакував чайок і хочеш замовляти їх українською! То як, у суботу зранку вирушаємо? Я б виїхав уже о шостій, щоб нам ці затори не з'їли півдня, а ти собі поспиш у машині, раз так любиш, якщо тобі не складно! 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2027,
+    "output_tokens": 204,
+    "elapsed_ms": 3023.625791996892,
+    "bot_input_tokens": 1186,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "Ох, о шостій ранку, ти це серйозно, я ж казав, що хочу проспати хоча б пів суботи, а ти мені пропонуєш спати в машині, як якомусь мішку з картоплею, яку, до речі, ми потім їстимемо у вигляді фрі, тож це майже родинна традиція! 😄 Але добре, камбала вартує того, щоб раз у житті побачити, як виглядає схід сонця не з боку «ще не лягав», а з боку «вже встав», тільки домовимося, що по дорозі ми десь зупинимося на каву, бо без неї я буду не веселим супутником, а радше мовчазним овочем, і то не найсвіжішим!\n\nОтже, в суботу о шостій, я готовий, камбало, чекай на мене!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Oj, o szóstej rano, serio mówisz? Przecież mówiłem, że chcę przespać chociaż pół soboty, a ty mi proponujesz spanie w samochodzie jak jakiemuś workowi ziemniaków, które zresztą potem zjemy w postaci frytek, więc to prawie rodzinna tradycja! 😄 Ale dobra, flądra jest tego warta, żeby raz w życiu zobaczyć, jak wygląda wschód słońca nie od strony „jeszcze nie spałem\", tylko „już wstałem\", tylko umówmy się, że po drodze gdzieś staniemy na kawę, bo bez niej nie będę wesołym towarzyszem podróży, tylko raczej milczącym warzywem, i to nie najświeższym!\n\nNo to w sobotę o szóstej, jestem gotów, flądro, czekaj na mnie!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2045,
+    "output_tokens": 307,
+    "elapsed_ms": 6234.060333001253,
+    "bot_input_tokens": 1332,
+    "bot_output_tokens": 274
+   },
+   {
+    "side": "a",
+    "original": "Ha ha, milczące warzywo, no to mi się trafił towarzysz podróży! 😄 Kawa po drodze jak najbardziej, zajedziemy do jakiejś stacji, to ci nawet drożdżówkę kupię, żebyś się nie rozsypał. To po ciebie podjadę o szóstej pod blok, tylko nie każ mi trąbić pod oknem, bo sąsiedzi mnie jeszcze za tego, co kury budzi, wezmą! Do soboty, flądra czeka!",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ха-ха, мовчазний овоч, ну й супутника мені послали! 😄 Кава по дорозі, звісно, зупинимося на якійсь заправці, і булочку тобі куплю, щоб ти не розсипався. То я заїду по тебе о шостій до під'їзду, тільки, будь ласка, не змушуй мене сигналити під вікном, бо сусіди ще вирішать, що я той, хто півнів будить! До суботи, камбала чекає!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2378,
+    "output_tokens": 165,
+    "elapsed_ms": 2464.1288749990053,
+    "bot_input_tokens": 1699,
+    "bot_output_tokens": 188
+   },
+   {
+    "side": "b",
+    "original": "Ха, обіцяю, що вийду сам, без сигналів і без сусідських скарг, хоча якщо я раптом не вийду, то можеш дзвонити, тільки не в двері, бо там дзвінок такий, що і мертвого підніме, а мені ще, між іншим, хочеться дожити до камбали! 😄 Булочку з кавою я запам'ятав, тож записую це у свій внутрішній реєстр твоїх боргів, поряд із рибою і пивом, і якщо щось із цього списку зникне, то я просто тихенько піду шукати чайок. До суботи, шофере!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ha, obiecuję, że wyjdę sam, bez sygnałów i bez skarg od sąsiadów, choć jakbym jednak nie wyszedł, to możesz dzwonić, tylko nie do drzwi, bo tam dzwonek jest taki, że i umarłego obudzi, a ja jeszcze, nawiasem mówiąc, chciałbym dożyć flądry! 😄 Drożdżówkę z kawą zapamiętałem, więc wpisuję to do mojego wewnętrznego rejestru twoich długów, obok ryby i piwa, a jak coś z tej listy zniknie, to po prostu po cichutku pójdę szukać mew. Do soboty, kierowco!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2044,
+    "output_tokens": 247,
+    "elapsed_ms": 2610.54987499665,
+    "bot_input_tokens": 1767,
+    "bot_output_tokens": 213
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "я тобі зараз свіжу камбалу з картоплею фрі замовлю",
+       "explanation": "«Zafunduję» означає «пригощу, заплачу за тебе», а «замовлю» губить те, що друг обіцяє платити сам.",
+       "better": "я тобі зараз свіжу камбалу з картоплею фрі поставлю за свій рахунок"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ти мене просто підкупив, чесно кажучи!",
+       "explanation": "«Чесно кажучи» додано від себе. Це зайве слово-заповнювач, якого в оригіналі немає.",
+       "better": "ну ти мене цим і купив!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "pójdę żreć mewy",
+       "explanation": "«Żreć» — грубе слово («жерти»), а в оригіналі нейтральне «їсти». Тон трохи огрубів.",
+       "better": "pójdę jeść mewy"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "раз так любиш, якщо тобі не складно!",
+       "explanation": "Фразу «якщо тобі не складно» додано від себе. Про сон у машині вона звучить безглуздо і перетворює жарт на дивне прохання.",
+       "better": "раз ти так любиш поспати!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "хочеш замовляти їх українською",
+       "explanation": "В оригіналі йдеться про те, що друг хоче замовляти українською взагалі, а не замовляти чайок. Слово «їх» трохи спотворює жарт.",
+       "better": "хіба що ти вже так розсмакував чайок, що й замовляти хочеш українською"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bez sygnałów",
+       "explanation": "Поляк про автомобільний сигнал скаже «bez trąbienia». «Sygnałów» звучить як калька.",
+       "better": "bez trąbienia"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий: жарти, каламбури й гра слів збережені, а польські репліки звучать природно. Слабкі місця трапляються в «м'якому» стилі: подекуди додано зайві ввічливі фрази («якщо тобі не складно»), які спотворюють жарт. Є й дрібні зсуви в нюансах та тоні («замовлю» замість «пригощу», грубе «żreć»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7086,
+  "output_tokens": 2605,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

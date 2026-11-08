@@ -1,0 +1,244 @@
+{
+ "key": "20261008-uk-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "uk",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Пишу щодо звіту: він має бути готовий завтра до дев’ятої ранку, а мені досі бракує Ваших цифр. Чи не могли б Ви надіслати їх сьогодні, щоб я встигла все ретельно звести докупи?",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Selam! Rapor için yazıyorum: yarın sabah dokuza kadar hazır olması lazım ama hâlâ senin rakamların bende yok. Bugün gönderebilir misin? Hepsini düzgünce birleştirmeye yetişeyim diye.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 808,
+    "output_tokens": 96,
+    "elapsed_ms": 2018.2789999998931,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "b",
+    "original": "Selam, valla ben de tam sana yazacaktım, yani söylemesi biraz utanç verici ama rakamlar bugün çıkmayacak gibi, çünkü dünkü satış verisini sistemden çekerken yarısı eksik geldi (bölge ayrımı olan sütunlar boş kalmıştı, bilmiyorum IT bir şey mi değiştirdi) ve ben de baştan elle toparlamaya girişince iş uzadı gitti. Bana bir gün daha tanıyabilir misin, yani yarın öğlene kadar kesin sana atarım, sen de birleştirmeyi öğleden sonra yaparsın, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Доброго дня! Чесно кажучи, я саме збирався Вам писати. Мені трохи ніяково про це говорити, але, схоже, цифри сьогодні не будуть готові: коли я витягував учорашні дані з продажів із системи, половина з них не підтягнулася (стовпці з розбивкою за регіонами лишилися порожніми, не знаю, може, ІТ щось змінили), і оскільки я взявся збирати все наново вручну, робота затяглася. Чи не могли б Ви дати мені ще один день? Обіцяю, що до обіду завтра точно надішлю, а Ви тоді зведете все після обіду, якщо Вам так підійде?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1211,
+    "output_tokens": 234,
+    "elapsed_ms": 3222.7835420017072,
+    "bot_input_tokens": 409,
+    "bot_output_tokens": 234
+   },
+   {
+    "side": "a",
+    "original": "Дякую, що чесно все пояснили, проте відтермінування до обіду завтра нам, на жаль, не підходить: звіт має бути у керівництва о дев’ятій ранку, тож після обіду він уже нікому не знадобиться. Чи не могли б Ви надіслати хоча б те, що вже зібрано, навіть у чорновому вигляді? Я б одразу взялася до роботи, а решту ми доповнили б, щойно вона буде готова.",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Dürüstçe anlattığın için sağ ol ama yarın öğleye kadar beklemek maalesef olmaz: rapor yönetimin elinde sabah dokuzda olmalı, yani öğleden sonra artık kimsenin işine yaramaz. En azından şu ana kadar topladığını, taslak halinde bile olsa gönderebilir misin? Hemen işe koyulurum, kalanını da hazır olur olmaz ekleriz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1259,
+    "output_tokens": 160,
+    "elapsed_ms": 2669.8114999999234,
+    "bot_input_tokens": 673,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Tamam, haklısın, dokuz olunca öğlen hiçbir işe yaramıyor, onu anladım, şimdi taslak olarak elimdekini atarım ama şunu da baştan söyleyeyim ki yanlış anlaşılmasın: bölge kırılımı olan kısımlar henüz sağlam değil, yani toplamlar büyük ihtimalle doğru ama bölgelere göre dağılım yer yer tahmini kalacak, ben onları işaretlerim sarıyla. Bu akşam da oturup kalanı bitirmeye çalışırım, sabah sekizde falan son halini atabilirsem sen de dokuzdan önce yerine koyarsın, yoksa çok mu sıkışık olur senin için?",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Добре, Ви маєте рацію: якщо звіт потрібен до дев'ятої, обід уже нічого не дає, це я зрозумів. Зараз надішлю те, що в мене є, у вигляді чернетки, але одразу попереджу, щоб не було непорозумінь: частини з розбивкою по регіонах ще не надійні. Загальні підсумки, найімовірніше, правильні, а от розподіл за регіонами подекуди буде орієнтовним, такі місця я позначу жовтим. Увечері я ще посиджу й постараюся дороблю решту. Якщо вдасться надіслати остаточну версію десь о восьмій ранку, чи встигнете Ви внести її до дев'ятої? Чи для Вас це буде надто тісно?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1623,
+    "output_tokens": 265,
+    "elapsed_ms": 3455.7305420021294,
+    "bot_input_tokens": 803,
+    "bot_output_tokens": 261
+   },
+   {
+    "side": "a",
+    "original": "Дякую Вам, це дуже виручає. Чернетку з жовтими позначками я прийму з вдячністю й одразу почну зводити загальні підсумки. Остаточну версію о восьмій ранку внести встигну, хоча буде справді тісно, тому, будь ласка, якщо вдасться, надішліть її трохи раніше, бодай частинами: спершу ті регіони, що вже перевірені. Чи зможете надіслати чернетку найближчим часом?",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Çok sağ ol, gerçekten kurtardın beni. Sarı işaretli taslağı memnuniyetle alırım, hemen genel toplamları birleştirmeye başlarım. Son hali sekizde girmeye yetişirim ama açıkçı çok sıkışık olacak. O yüzden mümkünse biraz daha erken at, parça parça da olur: önce kontrol edilmiş bölgeleri gönder. Taslağı en kısa zamanda atabilir misin?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1688,
+    "output_tokens": 171,
+    "elapsed_ms": 5815.447332999611,
+    "bot_input_tokens": 1099,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "b",
+    "original": "Tabii, taslağı şimdi atıyorum, yani zaten büyük kısmı hazırdı, sadece sarıları son bir kez gözden geçireyim derken (bir de yanlış sayıyı gönderip sonra düzeltme yazmak istemem, o daha kötü olur) biraz oyalandım, ama on beş dakika içinde elinde olur. Sonra akşam bölgeleri tek tek bitirdikçe, kontrol ettiğim her biri hazır olur olmaz sana atarım, böylece sabaha kalan şey çok az olur, hatta belki sekizden önce bile bitiririm, söz vermeyeyim ama deneyeceğim.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Звісно, чернетку надсилаю зараз. Більша її частина, власне, вже була готова, я лише хотів ще раз переглянути жовті позначки (не хотілося б надіслати хибну цифру, а потім писати виправлення, це було б гірше), тому трохи затримався, але за п'ятнадцять хвилин вона буде у Вас. Потім увечері, коли закінчуватиму регіони по одному, надсилатиму Вам кожен одразу після перевірки, тож на ранок залишиться зовсім небагато. Можливо, навіть до восьмої встигну, не обіцяю, але постараюся.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2018,
+    "output_tokens": 215,
+    "elapsed_ms": 2643.183500000305,
+    "bot_input_tokens": 1235,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую, така домовленість мене цілком влаштовує. Чекатиму на чернетку за чверть години, а регіони, які надсилатимете увечері, одразу вноситиму до звіту. Якщо раптом з’являться запитання щодо жовтих позначок, напишу Вам одразу, щоб ми нічого не переплутали.",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Çok sağ ol, bu şekilde benim için gayet iyi. Çeyrek saat sonra taslağı bekliyorum, akşam attığın bölgeleri de gelir gelmez rapora işlerim. Sarı işaretlerle ilgili bir şey takılırsa hemen yazarım, karışıklık olmasın.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1945,
+    "output_tokens": 118,
+    "elapsed_ms": 2041.4427499999874,
+    "bot_input_tokens": 1478,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Harika, o zaman anlaştık, çeyrek saat içinde taslağı atıyorum, sarılara bir şey takılırsa hemen yaz, ben de bakarım (telefonum yanımda olacak zaten, akşam da bilgisayar başından kalkmam herhalde). Bu arada anlayış gösterdiğin için gerçekten sağ ol, bir dahaki sefere sistemde bir tuhaflık görürsem daha erken haber veririm, böyle son ana bırakmam.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Чудово, тоді домовилися: за чверть години надішлю чернетку. Якщо щось виникне щодо жовтих позначок, будь ласка, напишіть мені одразу, і я перевірю (телефон буде під рукою, та й увечері, мабуть, від комп'ютера не відійду). До речі, щиро дякую Вам за розуміння: наступного разу, якщо помічу в системі якусь дивину, повідомлю раніше й не залишатиму цього на останню мить.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1995,
+    "output_tokens": 169,
+    "elapsed_ms": 2454.2707079999673,
+    "bot_input_tokens": 1590,
+    "bot_output_tokens": 180
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "постараюся дороблю решту",
+       "explanation": "Граматична помилка: після «постараюся» потрібен інфінітив, а не дієслово в майбутньому часі.",
+       "better": "постараюся доробити решту"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Чи для Вас це буде надто тісно?",
+       "explanation": "«Тісно» про час звучить як дослівна калька з турецької; українською кажуть «впритул» або «надто стисло».",
+       "better": "Чи для Вас це буде надто впритул?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "açıkçı",
+       "explanation": "Такого слова в турецькій немає, це помилка у слові «açıkçası» («чесно кажучи»).",
+       "better": "açıkçası"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: числа, час і всі подробиці збережено, невимушений стиль турецькою та м’який стиль українською витримано послідовно. Трапилися лише дрібні мовні огріхи: граматична помилка «постараюся дороблю», калька «тісно» та описка «açıkçı» в турецькому тексті."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6447,
+  "output_tokens": 1231,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

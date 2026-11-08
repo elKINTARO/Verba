@@ -1,0 +1,267 @@
+{
+ "key": "20261019-nl-ro-4",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "bună ziua sper ca sunteti bine revin cu mesaj legat de mutare si garantie, pe 30 ar fi ok sa predati cheile? am vazut ca la covor e o pata destul de mare in living si o sa tin o parte din garantie pt curatare sau inlocuire, vedem suma dupa ce ma uit mai bine",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Hoi, hoop dat het goed met je gaat! Ik kom even terug op de verhuizing en de borg. Zou de 30e goed zijn om de sleutels af te geven? Ik zag dat er een best grote vlek op het tapijt in de woonkamer zit, dus ik hou een deel van de borg in voor reiniging of vervanging. Het bedrag zie ik nog wel als ik er beter naar gekeken heb.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1093,
+    "output_tokens": 150,
+    "elapsed_ms": 2394.804875017144,
+    "bot_input_tokens": 355,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "a",
+    "original": "hoi goed hoor dank. de 30e is prima voor de sleutels dan spreken we dat af\n\ndie vlek ken ik wel maar dat was er al toen ik erin kwam denk ik, staat ook op het inspectieformulier van toen? ik zoek het even op. zonder bewijs van schade door mij hou je niet zomaar borg in, dus ik ga uit van de volle borg terug",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bună ziua, vă mulțumesc, mă simt bine. Data de 30 este în regulă pentru predarea cheilor, deci stabilim astfel.\n\nCunosc pata respectivă, însă cred că exista deja când m-am mutat eu, iar aceasta ar trebui să figureze și în formularul de inspecție de la acel moment. Îl caut imediat. Fără o dovadă a unui prejudiciu produs de mine, garanția nu poate fi reținută pur și simplu, prin urmare mă aștept să primesc garanția integral înapoi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1300,
+    "output_tokens": 196,
+    "elapsed_ms": 2647.520500002429,
+    "bot_input_tokens": 488,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "ok daca gasiti formularul trimiteti il va rog sa compar cu ce am eu, eu nu imi amintesc pata la predare dar poate gresesc. daca nu apare in el atunci ramane cum am zis, retin pt covor, iar suma o stabilesc dupa ce cer o oferta de curatare",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Oké, als je het formulier vindt, stuur je het me dan even door? Dan vergelijk ik het met wat ik zelf heb. Ik herinner me die vlek niet van de oplevering, maar misschien vergis ik me. Als hij er niet op staat, blijft het zoals ik zei: ik hou iets in voor het tapijt, en het bedrag bepaal ik zodra ik een offerte voor reiniging heb opgevraagd.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1559,
+    "output_tokens": 155,
+    "elapsed_ms": 2284.457208996173,
+    "bot_input_tokens": 670,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "ja ik zoek het op en stuur het vandaag nog door, dan kun je vergelijken\n\nals de vlek erop staat is het klaar en krijg ik de volle borg terug. en ook als hij er niet op staat moet je wel kunnen laten zien dat ik het heb gedaan en wat het echt kost, een offerte alleen is nog geen schade. kunnen we voor de zekerheid ook de 30e samen een oplevering doen met foto's? dan staat alles vast",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Da, voi căuta formularul și vi-l trimit chiar astăzi, astfel încât să puteți face comparația.\n\nDacă pata figurează în formular, chestiunea este închisă, iar mie mi se restituie garanția integral. Iar dacă nu figurează, tot dumneavoastră trebuie să puteți dovedi că eu am produs-o și care este costul real; o ofertă singură nu constituie încă un prejudiciu. Pentru siguranță, putem efectua împreună și un proces-verbal de predare pe data de 30, cu fotografii? În acest fel, totul va fi consemnat.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1796,
+    "output_tokens": 211,
+    "elapsed_ms": 2570.692709006835,
+    "bot_input_tokens": 779,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "b",
+    "original": "da e ok sa facem proces verbal pe 30 cu poze, ma intalnesc cu dvs la apartament si ne uitam impreuna. daca pata nu e in formularul vechi o consemnam in proces verbal si retin pt ea, ofertei ii atasez factura sau devizul ca sa vedeti costul real, nu inventez nimic",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Ja, prima om op de 30e samen een oplevering te doen met foto's. Ik spreek met je af bij het appartement en dan kijken we er samen naar. Staat de vlek niet op het oude formulier, dan zet ik het in het proces-verbaal en hou ik er geld voor in. Bij de offerte voeg ik de factuur of de kostenraming, zodat je de echte kosten kunt zien. Ik verzin niks.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2021,
+    "output_tokens": 151,
+    "elapsed_ms": 1829.1930829873309,
+    "bot_input_tokens": 991,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "goed, dan doen we dat zo: 30e samen oplevering met foto's en dan geef ik de sleutels af. hoe laat schikt jou?\n\nik zoek het formulier straks op en stuur het door. als de vlek erop staat dan is het gewoon klaar en maken we de borg over zonder gedoe. en zo niet dan zien we de kostenraming, maar dan wil ik wel eerst weten wat er precies op staat voor ik akkoord ga. kun je ook zeggen binnen hoeveel dagen je de borg terugstort?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bine, atunci procedăm astfel: pe data de 30 efectuăm împreună predarea, cu fotografii, iar după aceea vă predau cheile. La ce oră vă convine?\n\nVoi căuta formularul mai târziu și vi-l voi trimite. Dacă pata figurează în el, chestiunea este pur și simplu închisă, iar garanția se restituie fără alte complicații. Dacă nu figurează, vom analiza devizul estimativ, însă înainte de a-mi da acordul doresc să știu exact ce cuprinde acesta. Ați putea să-mi precizați și în câte zile restituiți garanția?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2325,
+    "output_tokens": 220,
+    "elapsed_ms": 2430.122707999544,
+    "bot_input_tokens": 1094,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "b",
+    "original": "la 10 dimineata ar fi ok pt mine, daca vi se potriveste si dvs. restitui garantia in maxim 14 zile de la predare, scad doar ce e justificat cu devizul si va trimit si poze cu pata, si trimiteti formularul cand il gasiti sa nu ramana nimic neclar",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Om 10 uur 's ochtends komt mij goed uit, als het jou ook past. Ik stort de borg binnen 14 dagen na de oplevering terug, ik trek alleen af wat gerechtvaardigd is met de kostenraming erbij en ik stuur je ook foto's van de vlek. En stuur jij het formulier door als je het vindt, dan blijft er niks onduidelijk.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2205,
+    "output_tokens": 139,
+    "elapsed_ms": 2140.693666995503,
+    "bot_input_tokens": 1332,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "10 uur is goed voor mij, dan zien we elkaar de 30e om 10 uur bij het appartement\n\n14 dagen is ok, wettelijk is het volgens mij max 14 dagen als er niks is afgetrokken, en bij aftrek moet je binnen die termijn ook specificeren. ik stuur het formulier vanavond door en hoop dat de vlek erop staat, dan krijg ik de volle borg terug",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Ora 10 îmi convine, așadar ne vedem pe data de 30, la ora 10, la apartament.\n\nTermenul de 14 zile este acceptabil. Din câte știu, termenul legal este de maximum 14 zile dacă nu se face nicio rețineri, iar în cazul în care se efectuează rețineri, acestea trebuie specificate în cadrul aceluiași termen. Vă trimit formularul în cursul serii și sper ca pata să figureze în el, caz în care mi se va restitui garanția integral.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2365,
+    "output_tokens": 182,
+    "elapsed_ms": 4009.505625028396,
+    "bot_input_tokens": 1422,
+    "bot_output_tokens": 152
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "iar aceasta ar trebui să figureze și în formularul de inspecție de la acel moment",
+       "explanation": "В оригіналі це запитання з сумнівом («це ж є у формулярі огляду?»), а в перекладі воно звучить як твердження. Сенс майже той самий, але відтінок невпевненості послаблено.",
+       "better": "oare nu figurează și în formularul de inspecție de la acel moment?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ik spreek met je af bij het appartement",
+       "explanation": "Нідерландською так кажуть рідко, коли мова про домовлену зустріч. Природніше сказати «побачимося біля квартири».",
+       "better": "Ik zie je bij het appartement"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "dan zet ik het in het proces-verbaal",
+       "explanation": "У Нідерландах «proces-verbaal» — це насамперед поліцейський протокол. Для здачі квартири кажуть «opleveringsrapport». Крім того, слово «vlek» вимагає займенника «hem», а не «het».",
+       "better": "dan zet ik hem in het opleveringsrapport"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Bij de offerte voeg ik de factuur of de kostenraming",
+       "explanation": "Дієслову «voegen» тут бракує частки «toe», тому речення граматично неповне.",
+       "better": "Bij de offerte voeg ik de factuur of de kostenraming toe"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "efectuăm împreună predarea, cu fotografii, iar după aceea vă predau cheile",
+       "explanation": "Слово «predare/predau» повторюється двічі поспіль, через що речення звучить незграбно. Для огляду краще вжити «proces-verbal de predare» або «inspecția».",
+       "better": "efectuăm împreună inspecția, cu fotografii, iar după aceea vă predau cheile"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "dacă nu se face nicio rețineri",
+       "explanation": "Граматична помилка: після «nicio» має стояти однина «reținere», а не множина «rețineri».",
+       "better": "dacă nu se face nicio reținere"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст: дати, суми й терміни збережено, а регістри (розмовний нідерландський для A і діловий румунський для B) витримано послідовно. Основні вади — граматичні огріхи («voeg ... toe», «nicio reținere») та невдалий вибір терміна «proces-verbaal» нідерландською. Непорозумінь між сторонами переклад не спричинив."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6075,
+  "output_tokens": 2070,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

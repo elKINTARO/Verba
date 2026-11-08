@@ -1,0 +1,365 @@
+{
+ "key": "20261009-pl-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bonjour ! 👋😊 Alors, on se met d'accord pour la date de départ ? 📅🏠 J'ai vu que la moquette 🧶 avait une belle tache après l'état des lieux 😅, du coup je vais devoir retenir une petite partie de la caution 💶 pour ça, j'espère que tu comprends ! 🙏✨",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! 👋😊 Czy moglibyśmy ustalić termin wyprowadzki? 📅🏠 Zauważyłam, że po spisaniu stanu mieszkania na wykładzinie 🧶 została ładna plama 😅, więc będę musiała zatrzymać niewielką część kaucji 💶 z tego tytułu, mam nadzieję, że to zrozumiesz! 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1107,
+    "output_tokens": 150,
+    "elapsed_ms": 2443.1456250022165,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "a",
+    "original": "Hej! No jasne, możemy ustalić termin 😊 Ale z tą plamą to się nie zgodzę, wykładzina była już mocno wysiedziana jak wchodziłem, mam zdjęcia z dnia wprowadzki. Kaucja ma wrócić w całości, tak jak w umowie. Co do wyprowadzki, mnie pasuje 30-ty, ogarnie Ci to?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Salut ! Oui bien sûr, on peut fixer la date 😊 Par contre, pour la tache, je ne suis pas d'accord : la moquette était déjà bien usée quand je suis arrivé, j'ai des photos du jour de l'emménagement. La caution doit être rendue en entier, comme prévu dans le contrat. Pour le départ, le 30 m'arrange, ça te va ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1227,
+    "output_tokens": 139,
+    "elapsed_ms": 2011.6587090014946,
+    "bot_input_tokens": 459,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "b",
+    "original": "Le 30 me va très bien ! 📅✅ Pour la moquette 🧶, merci pour les photos 📸, tu peux me les envoyer ? 😊 Je les regarde et on compare avec l'état des lieux ! 🔍 Mais une tache pareille 😬 ne vient pas de l'usure normale, donc je pense quand même retenir une petite somme 💶, mais on peut trouver un arrangement raisonnable ! 🤝✨",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "30-ty mi bardzo odpowiada! 📅✅ Co do wykładziny 🧶, dziękuję za zdjęcia 📸, czy mógłbyś mi je przesłać? 😊 Przejrzę je i porównamy ze stanem z protokołu zdawczo-odbiorczego! 🔍 Taka plama 😬 jednak nie wynika ze zwykłego zużycia, więc nadal uważam, że zatrzymam niewielką kwotę 💶, ale myślę, że możemy dojść do rozsądnego porozumienia! 🤝✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1476,
+    "output_tokens": 202,
+    "elapsed_ms": 2368.280542003049,
+    "bot_input_tokens": 605,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "Spoko, zaraz Ci wrzucę te fotki 📸 Ale sprawdź też protokół z wprowadzki, bo jak dobrze pamiętam, wykładzina już wtedy była zaznaczona jako zużyta, z jakimiś plamami. Jak się okaże, że plama była od początku, to kaucja leci w całości, bez kombinowania. Git? 30-ty zatem stoi, tak?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Ça marche, je t'envoie les photos tout de suite 📸 Mais jette aussi un œil au protocole d'entrée, parce que si mes souvenirs sont bons, la moquette était déjà notée comme usée à l'époque, avec quelques taches. S'il s'avère que la tache était là dès le départ, la caution est rendue en totalité, sans chipoter. Ça te va ? Donc le 30, c'est bon, c'est ça ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1535,
+    "output_tokens": 156,
+    "elapsed_ms": 2034.6524170017801,
+    "bot_input_tokens": 806,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "b",
+    "original": "Oui, le 30 c'est parfait ! 📅✅ D'accord, je regarde le protocole d'entrée 📝🔍 en même temps que tes photos 📸, c'est normal ! 😊 Si la tache y figure déjà, je te rendrai tout, promis ! 🤝✨ Par contre, si c'est une nouvelle tache 🧶😬, je retiendrai une petite somme pour le nettoyage, ok ? 💶🙏",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Tak, trzydziesty jak najbardziej mi odpowiada! 📅✅ Dobrze, sprawdzę protokół z wprowadzki razem z Twoimi zdjęciami 📝🔍📸, to całkiem naturalne! 😊 Jeśli plama już tam widnieje, oddam Ci całą kaucję, obiecuję! 🤝✨ Natomiast jeśli to nowa plama 🧶😬, zatrzymam niewielką kwotę na czyszczenie, może być? 💶🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1771,
+    "output_tokens": 186,
+    "elapsed_ms": 2534.1938749988913,
+    "bot_input_tokens": 919,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Okej, 30-ty stoi 👍 Ale \"niewielka kwota\" to dla mnie za mało konkretnie, więc jak coś wyjdzie, to chcę rachunek za czyszczenie, a nie kwotę z kapelusza. Wrzucam fotki, zerknij i dej znać 📸 Jak plama jest na zdjęciach z wprowadzki, to bez gadania oddajesz całą kaucję, ok? I do kiedy mogę liczyć na kasę po oddaniu kluczy?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Ok, le 30, c'est bon 👍 Mais « une petite somme », c'est trop vague pour moi, donc si jamais il y a quelque chose, je veux la facture du nettoyage, pas un montant sorti de nulle part. Je t'envoie les photos, regarde et dis-moi 📸 Si la tache est déjà sur les photos de l'emménagement, tu me rends toute la caution sans discuter, ok ? Et jusqu'à quand je peux compter sur mon argent après la remise des clés ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1866,
+    "output_tokens": 179,
+    "elapsed_ms": 2185.0237920007203,
+    "bot_input_tokens": 1140,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "b",
+    "original": "Ok pour la facture du nettoyage 🧾✅ Si je retiens quelque chose, tu auras le justificatif, c'est normal ! 😊 Et si la tache est déjà sur tes photos 📸 ou dans le protocole 📝, je te rends tout sans discuter, promis ! 🤝✨ Pour le délai ⏰💶, je te rembourse sous un mois après la remise des clés 🔑, c'est ce qui est prévu ! 🙏😊",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Dobrze, co do rachunku za czyszczenie 🧾✅ Jeśli coś potrącę, dostaniesz stosowne potwierdzenie, to oczywiste! 😊 A jeśli plama jest już widoczna na Twoich zdjęciach 📸 albo w protokole 📝, oddam Ci całość bez dyskusji, obiecuję! 🤝✨ Jeśli chodzi o termin ⏰💶, zwrócę Ci pieniądze w ciągu miesiąca od oddania kluczy 🔑, tak jest to przewidziane! 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1989,
+    "output_tokens": 209,
+    "elapsed_ms": 2346.0785829956876,
+    "bot_input_tokens": 1257,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "a",
+    "original": "Ok, czyli 30-ty, a kasa max miesiąc od oddania kluczy, git 👍 Tylko jedna sprawa: jak oddam klucze i zrobimy odbiór, to spiszmy w protokole wyjścia, że wykładzina jest w takim stanie jak przy wprowadzce, żebyśmy się potem nie przerzucali. Dasz radę tak to zapisać?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Ok, donc le 30, et l'argent au plus tard un mois après la remise des clés, ça marche 👍 Juste un truc : quand je rendrai les clés et qu'on fera l'état des lieux de sortie, on note dans le protocole que la moquette est dans le même état qu'à mon arrivée, comme ça on ne se renvoie pas la balle après. Tu peux le mettre par écrit comme ça ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1906,
+    "output_tokens": 145,
+    "elapsed_ms": 1940.3068750034436,
+    "bot_input_tokens": 1531,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Hmm, ça je ne peux pas te le promettre à l'avance ! 😅🧶 Je ne vais pas écrire que la moquette est dans le même état avant d'avoir comparé tes photos 📸 et le protocole d'entrée 📝 ! 🔍 Par contre, on fera l'état des lieux de sortie ensemble 🔑✅ et on notera honnêtement ce qu'on voit, avec les deux versions si on n'est pas d'accord ! 🤝😊",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Hm, tego niestety nie mogę Ci obiecać z góry 😅🧶 Nie chciałabym wpisywać, że wykładzina jest w tym samym stanie, zanim porównam Twoje zdjęcia 📸 z protokołem z wprowadzki 📝 🔍 Za to protokół wyjścia sporządzimy razem 🔑✅ i zapiszemy uczciwie to, co zobaczymy, a gdybyśmy się nie zgadzali, wpiszemy obie wersje 🤝😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2002,
+    "output_tokens": 186,
+    "elapsed_ms": 2263.8584160013124,
+    "bot_input_tokens": 1568,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "a",
+    "original": "No ok, ma to sens 👍 Tylko wrzuciłem Ci już fotki, więc zerknij na nie przed 30-tym, żebyśmy nie kłócili się dopiero przy kluczach. Jak plama jest na zdjęciach z wprowadzki, to w protokole wyjścia ma być, że to stan z wprowadzki, i kaucja wraca w całości. Umowa stoi? 🤝",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Ok, ça se tient 👍 Par contre, je t'ai déjà envoyé les photos, jette-leur un œil avant le 30, comme ça on ne se dispute pas seulement au moment des clés. Si la tache est déjà sur les photos de l'emménagement, dans le protocole de sortie il faudra noter que c'est l'état de l'entrée, et la caution me revient en entier. Marché conclu ? 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1921,
+    "output_tokens": 148,
+    "elapsed_ms": 2071.5155419966322,
+    "bot_input_tokens": 1859,
+    "bot_output_tokens": 147
+   },
+   {
+    "side": "b",
+    "original": "Marché conclu ! 🤝😊 Je regarde tes photos 📸 et le protocole d'entrée 📝 avant le 30, promis ! ⏰✅ Si la tache y est déjà, je le note dans l'état des lieux de sortie 🔑 et je te rends toute la caution 💶🎉 Sinon, je retiens seulement le coût du nettoyage, facture à l'appui 🧾🙏 À très vite pour les clés ! 👋✨",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Umowa stoi! 🤝😊 Obejrzę Twoje zdjęcia 📸 i protokół wprowadzki 📝 przed 30-tym, obiecuję! ⏰✅ Jeśli plama jest już na nich widoczna, zapiszę to w protokole wyjścia 🔑 i oddam Ci całą kaucję 💶🎉 Jeśli nie, zatrzymam tylko koszt czyszczenia, oczywiście z rachunkiem 🧾🙏 Do zobaczenia przy oddawaniu kluczy! 👋✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2003,
+    "output_tokens": 203,
+    "elapsed_ms": 2144.2613330000313,
+    "bot_input_tokens": 1886,
+    "bot_output_tokens": 167
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "została ładna plama",
+       "explanation": "Ironiczne «belle tache» передано дослівно як «ładna plama». Польською іронію природніше передає «niezła plama».",
+       "better": "została niezła plama"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "nadal uważam, że zatrzymam niewielką kwotę",
+       "explanation": "Конструкція «uważam, że zatrzymam» звучить незграбно. Авторка мала на увазі «все ж планую утримати».",
+       "better": "mimo wszystko chciałabym zatrzymać niewielką kwotę"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "protocole d'entrée",
+       "explanation": "Це калька з польської. Французькою акт приймання житла називається «état des lieux d'entrée».",
+       "better": "l'état des lieux d'entrée"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "to całkiem naturalne!",
+       "explanation": "«C'est normal» тут означає «це ж логічно / звісно». Польський варіант звучить штучно.",
+       "better": "to przecież oczywiste!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "jusqu'à quand je peux compter sur mon argent",
+       "explanation": "Дослівна калька з польської, французькою так не питають про строк повернення грошей.",
+       "better": "je récupère mon argent dans combien de temps"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Dobrze, co do rachunku za czyszczenie 🧾✅",
+       "explanation": "В оригіналі це чітка згода («ок щодо рахунку»). У перекладі вийшов обірваний вступ «Добре, щодо рахунку…», і згоду легко не помітити.",
+       "better": "Dobrze, rachunek za czyszczenie – jasne 🧾✅"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tak jest to przewidziane!",
+       "explanation": "Звучить канцелярсько й незграбно.",
+       "better": "tak przewiduje umowa!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "on note dans le protocole",
+       "explanation": "«Protocole» — калька. Французькою кажуть «état des lieux».",
+       "better": "on note dans l'état des lieux"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "comme ça on ne se dispute pas seulement au moment des clés",
+       "explanation": "Польське «dopiero» перекладено дослівно. Французькою фраза двозначна: ніби «сперечатимемося не лише під час передачі ключів», а мало бути «щоб не сперечатися вже при ключах».",
+       "better": "pour éviter de se prendre la tête au moment de rendre les clés"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dans le protocole de sortie",
+       "explanation": "Знову калька. Правильний термін — «état des lieux de sortie».",
+       "better": "dans l'état des lieux de sortie"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає суть домовленостей: дату, умови повернення застави, строк і рахунок за чистку. Граматичний рід обох співрозмовників витримано, стилі здебільшого дотримано. Слабкі місця — калька «protocole» замість «état des lieux» у французькому, кілька незграбних дослівних фраз і розмита згода щодо рахунку в рядку 7."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7561,
+  "output_tokens": 2833,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

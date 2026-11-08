@@ -1,0 +1,298 @@
+{
+ "key": "20261019-tr-ro-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut, vecine/vecine, am văzut că ai bătut în perete aseară. Frate, a fost ziua mea, o dată pe an se întâmplă și ea, nu făceam nimic dubios 😅 Plus că și voi faceți gălăgie destul de des, serios, io nu mă plâng la fiecare petrecere de la voi.",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Selam komşu, dün akşam duvara vurduğunu gördüm. Kardeşim, doğum günümdü, yılda bir kez oluyor o da, şüpheli bir şey yapmıyordum 😅 Hem sizin de oldukça sık gürültü yaptığınız oluyor, ciddi söylüyorum, ben sizin yaptığınız her partiye şikâyet etmiyorum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1046,
+    "output_tokens": 143,
+    "elapsed_ms": 2197.2829999867827,
+    "bot_input_tokens": 320,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Selam komşum, ya önce doğum günün kutlu olsun tabii, geç de olsa, yani vurmak istememiştim de saat gecenin on biri buçuğu geçmişti, sabah da erken kalkıyorum, işe giderken servis yetişsin diye, neyse uzatmayayım, sen haklısın belki ben de önce gelip kapıyı çalmalıydım, bunu kabul ediyorum.\n\nŞöyle diyeyim, sorun müzik ya da misafir değil, yılda bir gün olsun zaten sorun etmem, sadece 22:00'den sonra sesi biraz kısarsak ikimiz de rahat ederiz diye düşünüyorum, sen ne dersin?",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Salut, vecine! Întâi de toate, La mulți ani, chiar dacă cam târziu 😊 Nu voiam să bat în perete, dar trecuse de unsprezece și jumătate noaptea, iar eu mă trezesc devreme dimineața, să prind microbuzul firmei când merg la serviciu. Dar nu mă lungesc, ai dreptate, poate trebuia să vin întâi să bat la ușă, recunosc.\n\nUite cum văd eu situația: problema nu e muzica sau musafirii, o zi pe an nu mă deranjează oricum, doar că, dacă dăm sonorul un pic mai încet după ora 22:00, e bine și pentru tine, și pentru mine. Tu ce zici?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1499,
+    "output_tokens": 257,
+    "elapsed_ms": 4029.9407910206355,
+    "bot_input_tokens": 462,
+    "bot_output_tokens": 250
+   },
+   {
+    "side": "b",
+    "original": "Mersi de urări, rămâne cu \"la mulți ani\" 😄 Băi, ok, înțeleg că te trezești devreme, dar nu era chiar zi de lucru pentru toți, și o dată pe an nu strică nimănui. Io zic că ne putem înțelege, dar și voi mai dați volumul tare, să știi, că am auzit de multe ori filme sau muzică la voi după zece. Dacă dăm amândoi mai încet, e ok, dar să nu fie doar io de vină 🙂",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Teşekkürler dilekler için, \"nice yıllara\" diyelim 😄 Bak, tamam, erken kalktığını anlıyorum ama herkes için iş günü değildi ki, hem yılda bir kez olması kimseye zarar vermez. Bence anlaşabiliriz ama sizin tarafta da ses zaman zaman fazla yükseliyor, bilesin; saat ondan sonra defalarca film ya da müzik sesi duydum. İkimiz de sesi biraz kısarsak sorun yok, ama suçlu hep ben olmayayım 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1696,
+    "output_tokens": 203,
+    "elapsed_ms": 3044.155290990602,
+    "bot_input_tokens": 697,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "a",
+    "original": "Haklısın valla, suçlu sen değilsin, hatta şimdi düşününce film işini ben de fark etmiyorum bazen, akşam yorgun geliyorum, kulaklığım da bozuldu geçen ay, hoparlörden açıp izliyorum, o da duvardan geçiyor herhalde, yani bunu sana söylediğime göre kendi tarafımı da toparlayacağım.\n\nO zaman şöyle yapalım mı, ikimiz de saat 22:00'den sonra sesi kısalım, bir de ben fazla yükselirse sen de vurmak yerine bana mesaj at, ben hemen kısarım, sen de aynısını yaparsan çok iyi olur, anlaştık mı?",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Ai dreptate, zău, nu tu ești de vină. Acum, că mă gândesc, nici eu nu-mi dau seama uneori cu filmele astea, vin seara obosit, iar căștile mi s-au stricat luna trecută, așa că mă uit pe boxe, și probabil se aude prin perete. Dacă tot ți-am zis, o să mă ocup și eu de partea mea.\n\nHai să facem așa: după ora 22:00 dăm amândoi mai încet, iar dacă o dau eu prea tare, scrie-mi un mesaj în loc să bați în perete, și o las imediat mai încet. Ar fi super dacă ai face și tu la fel. Ne-am înțeles?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2204,
+    "output_tokens": 246,
+    "elapsed_ms": 3272.056417015847,
+    "bot_input_tokens": 915,
+    "bot_output_tokens": 253
+   },
+   {
+    "side": "b",
+    "original": "Da, mă, ne-am înțeles, e ok deal 👍 După 22:00 dăm mai încet amândoi, și dacă e vreo problemă, ne scriem aici în loc să dăm în perete. Și la următoarea petrecere te anunț dinainte, să nu te ia pe nepregătite. Mersi că ai luat-o lejer, chiar ai fost om cumsecade 😄",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Tamam, anlaştık, bence de sorun yok 👍 Saat 22:00'den sonra ikimiz de sesi kısarız, bir sorun olursa da duvara vurmak yerine buradan yazışırız. Bir sonraki partide de önceden haber veririm, hazırlıksız yakalanmazsın. Konuyu hoş karşıladığın için sağ ol, gerçekten efendi bir insanmışsın 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2315,
+    "output_tokens": 154,
+    "elapsed_ms": 2186.7791670083534,
+    "bot_input_tokens": 1122,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "a",
+    "original": "Ben de sağ ol derim valla, bak ne güzel çözdük, aslında en başta kapını çalıp konuşsaydım hiç uzamazdı bu iş, neyse geçmiş olsun, bir de partiden önce haber vereceğin çok iyi oldu, hatta istersen o gün ben de erkenden uyku düzenimi ayarlarım, belki bir ara çay içeriz de tanışmış oluruz iyice 😄",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Și eu îți mulțumesc, zău, vezi ce bine am rezolvat-o, dacă băteam la ușă de la început, nu se mai lungea povestea asta deloc, dar gata, uităm de ea. Mi se pare super că mă anunți înainte de petrecere, chiar dacă vrei, în ziua aia îmi pun și eu somnul la punct din timp. Poate ne întâlnim într-o zi la un ceai, să ne cunoaștem mai bine 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2754,
+    "output_tokens": 170,
+    "elapsed_ms": 2722.030083008576,
+    "bot_input_tokens": 1322,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Hai mă, deal, la un ceai sau o bere, cum vrei tu 😄 Mă anunți tu când ai chef și facem o seară chill, fără gălăgie după 22:00, promit 🤝 Somn ușor și spor mâine la microbuz!",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Hadi be, anlaştık, bir çay ya da bir bira, nasıl istersen 😄 Canın ne zaman isterse sen haber ver, saat 22:00'den sonra gürültüsüz, rahat bir akşam yaparız, söz 🤝 İyi uykular, yarın servise yetişmen için kolay gelsin!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2457,
+    "output_tokens": 120,
+    "elapsed_ms": 2440.677374979714,
+    "bot_input_tokens": 1431,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "Çok sağ ol komşum, sana da iyi geceler, yarın sabah servisi kaçırmazsam ki geçen hafta kaçırmıştım, ayrıca bir tane taksiye de yazık ettim neyse, o zaman hafta sonu gibi çayı ayarlarız, bira da olur, yeter ki kapıyı çalarak gel, duvara vurma 😄",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Mersi mult, vecine, și ție noapte bună! Doar să nu pierd mâine dimineață microbuzul, că săptămâna trecută l-am ratat și am dat o grămadă de bani pe un taxi degeaba, dar na. Atunci ne înțelegem pe la sfârșitul săptămânii pentru ceai, merge și o bere, doar să vii bătând la ușă, nu în perete 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2525,
+    "output_tokens": 146,
+    "elapsed_ms": 2472.834624990355,
+    "bot_input_tokens": 1599,
+    "bot_output_tokens": 141
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ben sizin yaptığınız her partiye şikâyet etmiyorum",
+       "explanation": "У турецькій кажуть «скаржитися на щось» через «-den şikâyet etmek»; «partiye şikâyet» звучить граматично криво.",
+       "better": "ben sizin her partinizden şikâyet etmiyorum"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Salut, vecine!",
+       "explanation": "Стать B невідома, а «vecine» — звертання до чоловіка; в оригіналі «komşum» стать не вказує.",
+       "better": "Salut, vecine/vecină!"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Teşekkürler dilekler için",
+       "explanation": "Порядок слів калькований; природно турецькою — спершу «за що», потім «дякую».",
+       "better": "Dilekler için teşekkürler"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "suçlu hep ben olmayayım",
+       "explanation": "В оригіналі «не тільки я винен», а переклад каже «не завжди я», що трохи зміщує сенс.",
+       "better": "ama suçlu sadece ben olmayayım"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Tamam, anlaştık, bence de sorun yok",
+       "explanation": "Сленгові «mă» і «deal» згладжено до нейтрального, а «bence de» («я теж думаю») додано від себе.",
+       "better": "Tamam be, anlaştık, oldu bu iş"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "Konuyu hoş karşıladığın için sağ ol",
+       "explanation": "«Ai luat-o lejer» означає «поставився спокійно, не роздмухував», а «hoş karşılamak» — радше «схвально сприйняв».",
+       "better": "Kafana takmadığın için sağ ol"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "chiar dacă vrei, în ziua aia îmi pun și eu somnul la punct din timp",
+       "explanation": "«Chiar dacă» означає «навіть якщо», тож вийшла плутанина; в оригіналі «більше того, якщо хочеш, я підлаштую сон».",
+       "better": "ba chiar, dacă vrei, în ziua aia îmi potrivesc și eu somnul din timp"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "yarın servise yetişmen için kolay gelsin",
+       "explanation": "«Kolay gelsin» кажуть про роботу, а не про те, щоб встигнути на автобус; фраза звучить дивно.",
+       "better": "yarın servisi de kaçırma, kolay gelsin"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "am dat o grămadă de bani pe un taxi degeaba",
+       "explanation": "«O grămadă de bani» («купу грошей») додано; в оригіналі просто «змарнував гроші на таксі».",
+       "better": "am dat bani degeaba pe un taxi"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Mersi mult, vecine",
+       "explanation": "Стать B невідома, а звертання чоловічого роду.",
+       "better": "Mersi mult, vecine/vecină"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і живий, розмовний стиль для A витримано добре, довгі речення розплутано без втрат. Сленг B у турецькій версії часто згладжено, є кілька незграбних конструкцій, а в рядку 6 «chiar dacă» спотворює сенс фрази. Звертання «vecine» припускає чоловічу стать B, хоча вона невідома."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6387,
+  "output_tokens": 2836,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

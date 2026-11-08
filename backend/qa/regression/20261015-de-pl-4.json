@@ -1,0 +1,286 @@
+{
+ "key": "20261015-de-pl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "de",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Dobry wieczór, widze ze miał pan pretensje o halas wczoraj. Miałem urodziny, jeden wieczór w roku, a sam pan tez czasem robi hałas, wiec bez przesady",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Guten Abend, ich hab gesehen, dass Sie sich gestern über den Lärm beschwert haben. Ich hatte Geburtstag, das ist nur einen Abend im Jahr, und Sie machen ja selbst auch mal Lärm, also übertreiben Sie mal nicht.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1104,
+    "output_tokens": 105,
+    "elapsed_ms": 1535.4532079945784,
+    "bot_input_tokens": 388,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "a",
+    "original": "Guten Abend, und nachträglich herzlichen Glückwunsch zum Geburtstag! Ich gönne Ihnen Ihre Feier von Herzen, und ich verstehe auch, dass ein solcher Abend nicht bei jedem Schlag der Uhr endet. Mir liegt nur daran, dass wir künftig eine freundliche Lösung finden: Könnten Sie die Lautstärke nach 22:00 Uhr bitte so weit dämpfen, dass ich in meinem Schlafzimmer schlafen kann? Und sollte ich selbst einmal zu laut sein, sagen Sie es mir bitte ohne Scheu.",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Dobry wieczór i spóźnione, serdeczne życzenia urodzinowe! Z całego serca życzę panu tej imprezy i rozumiem też, że taki wieczór nie kończy się równo z wybiciem zegara. Zależy mi tylko na tym, żebyśmy w przyszłości znaleźli polubowne rozwiązanie: czy mógłby pan po 22:00 ściszyć dźwięk na tyle, żebym mógł spać w swojej sypialni? A gdybym sam kiedyś hałasował zbyt głośno, proszę mi o tym powiedzieć bez skrępowania.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1298,
+    "output_tokens": 217,
+    "elapsed_ms": 2623.5714579961495,
+    "bot_input_tokens": 403,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "b",
+    "original": "Dziękuje za życzenia. No dobra, po 22 mozna ściszyc, to nie problem. Ale muzyka u pana tez czasem leci wieczorem, wiec niech pan tez pilnuje, ok?",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Danke für die Glückwünsche. Na gut, nach 22 Uhr kann ich's leiser machen, das ist kein Ding. Aber bei Ihnen läuft abends ja auch mal Musik, also achten Sie da bitte auch drauf, ok?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1603,
+    "output_tokens": 93,
+    "elapsed_ms": 1909.8244170018006,
+    "bot_input_tokens": 681,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "a",
+    "original": "Das ist ein sehr faires Wort, vielen Dank! Selbstverständlich werde ich ebenfalls darauf achten und die Musik abends maßvoll halten; sollte sie Sie einmal stören, klopfen Sie einfach kurz oder schreiben mir. Auf eine gute Nachbarschaft!",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "To bardzo uczciwe podejście, serdecznie dziękuję! Oczywiście również będę na to uważał i wieczorami będę trzymał muzykę na umiarkowanym poziomie; jeśli kiedyś panu przeszkadzała, proszę po prostu krótko zapukać albo napisać do mnie. Za dobre sąsiedztwo!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1714,
+    "output_tokens": 127,
+    "elapsed_ms": 1960.0209170021117,
+    "bot_input_tokens": 727,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "b",
+    "original": "Jasne, zgoda. Jak coś bedzie przeszkadzać, to dam znac, a pan niech też pukna jak cos. Miłego wieczoru!",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Klar, abgemacht. Wenn mich was stört, sag ich Bescheid, und Sie klopfen einfach, wenn's bei Ihnen auch mal nervt. Schönen Abend noch!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1889,
+    "output_tokens": 73,
+    "elapsed_ms": 1127.709208012675,
+    "bot_input_tokens": 887,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "a",
+    "original": "Vielen Dank, das klingt nach einer guten Abmachung! Ihnen ebenfalls einen schönen Abend und eine geruhsame Nacht.",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Bardzo dziękuję, brzmi to jak dobre porozumienie! Panu również miłego wieczoru i spokojnej nocy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1984,
+    "output_tokens": 51,
+    "elapsed_ms": 1445.093917005579,
+    "bot_input_tokens": 914,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Dzięki, nawzajem. Dobranoc i spokojnej nocy!",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Danke, gleichfalls. Gute Nacht und eine ruhige Nacht!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1866,
+    "output_tokens": 32,
+    "elapsed_ms": 1035.7650420046411,
+    "bot_input_tokens": 997,
+    "bot_output_tokens": 34
+   },
+   {
+    "side": "a",
+    "original": "Gute Nacht, und schlafen Sie gut! Man sieht sich im Treppenhaus.",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Dobranoc i śpij dobrze! Do zobaczenia na klatce schodowej.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1570,
+    "output_tokens": 34,
+    "elapsed_ms": 1250.1443329965696,
+    "bot_input_tokens": 1004,
+    "bot_output_tokens": 41
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Z całego serca życzę panu tej imprezy",
+       "explanation": "«Życzyć komuś imprezy» po polsku brzmi dziwnie. Niemieckie «gönnen» oznacza «щиро не мати нічого проти, радіти за когось».",
+       "better": "Z całego serca cieszę się, że mógł pan świętować"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ściszyć dźwięk na tyle",
+       "explanation": "«Ściszyć dźwięk» звучить як калька; природніше сказати «ściszyć muzykę» або «przyciszyć».",
+       "better": "ściszyć muzykę na tyle"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "żebym mógł spać",
+       "explanation": "Стать автора невідома, а переклад без підстав робить його чоловіком. Варто було б уникнути родової форми.",
+       "better": "żeby dało się spać"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "hałasował zbyt głośno",
+       "explanation": "«Hałasować zbyt głośno» — це тавтологія, звучить незграбно.",
+       "better": "był zbyt głośny"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "jeśli kiedyś panu przeszkadzała",
+       "explanation": "Тут ужито граматично неправильний минулий час. Мовець говорить про можливе майбутнє: «якщо колись заважатиме».",
+       "better": "jeśli kiedyś będzie panu przeszkadzać"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Gute Nacht und eine ruhige Nacht!",
+       "explanation": "Слово «Nacht» повторюється двічі поспіль, і німецькою це звучить незграбно.",
+       "better": "Gute Nacht und schlafen Sie gut!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "śpij dobrze",
+       "explanation": "Переклад раптово переходить на «ти», хоча весь діалог і оригінал ведуться на «Ви» («pan»). Сусідові це може здатися фамільярним.",
+       "better": "niech pan dobrze śpi"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з польської на німецьку точні й природні: розмовний стиль передано добре, помилки в оригіналі розпізнано правильно. У перекладах з німецької на польську трапляються незграбні звороти («życzę panu tej imprezy»), граматична помилка в часі дієслова та раптовий перехід на «ти» в останньому повідомленні. Крім того, автору без підстав приписано чоловічий рід."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5051,
+  "output_tokens": 2163,
+  "unconfirmed": [
+   {
+    "line": 4,
+    "issue": {
+     "criterion": "gender",
+     "severity": "minor",
+     "quote": "będę uważał i wieczorami będę trzymał",
+     "explanation": "Чоловічий рід автору знову приписано без жодних підстав.",
+     "better": "postaram się uważać i wieczorami trzymać"
+    },
+    "reason": "not_shown"
+   }
+  ],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

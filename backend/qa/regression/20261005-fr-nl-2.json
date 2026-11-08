@@ -1,0 +1,317 @@
+{
+ "key": "20261005-fr-nl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "hoi, ik wou even afstemmen over je uitverhuizing en de borg, heb je al een datum in gedachten voor de sleuteloverdracht? btw er zit een vlek in het tapijt in de woonkamer dus daar houd ik een deel van de borg voor in",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Salut, je voulais juste qu'on cale ça pour ton déménagement et la caution : t'as déjà une date en tête pour la remise des clés ? Au fait, il y a une tache sur la moquette du salon, donc je vais retenir une partie de la caution pour ça.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 723,
+    "output_tokens": 95,
+    "elapsed_ms": 1713.605709024705,
+    "bot_input_tokens": 353,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "a",
+    "original": "Salut ! Moi je pensais rendre les clés le 30 du mois, ça te va ? Par contre pour la tache, wesh j'ai pas trop envie de lâcher une partie de la caution là-dessus. Elle était déjà là à mon arrivée, y'a même une mention dans l'état des lieux d'entrée, je vais vérifier et te renvoyer ça. Et puis une moquette ça s'use avec le temps, c'est normal quoi 😅",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Hoi! Ik dacht erover om de sleutels op de 30e van de maand terug te geven, komt dat jou uit? Wat de vlek betreft: ik zou liever geen deel van de borg daarvoor inleveren, als je het niet erg vindt. Hij zat er al toen ik hier kwam wonen, er staat zelfs een vermelding over in het inventarisrapport bij de ingang. Ik ga het even nakijken en stuur het je dan door. En een tapijt slijt nu eenmaal na verloop van tijd, dat is toch normaal 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1031,
+    "output_tokens": 197,
+    "elapsed_ms": 2751.9425000064075,
+    "bot_input_tokens": 402,
+    "bot_output_tokens": 160
+   },
+   {
+    "side": "b",
+    "original": "de 30e komt prima uit, zeg maar hoe laat dan zorg ik dat ik er ben. stuur dat rapport maar door dan kijk ik ernaar, ik weet niet zeker of het dezelfde vlek is want deze is behoorlijk groot en vers volgens mij. slijtage is normaal maar een vlek is geen slijtage",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Le 30, ça marche très bien pour moi, dis-moi à quelle heure et je serai là. Envoie-moi le rapport, je jetterai un œil. Je ne suis pas sûr que ce soit la même tache, parce que celle-ci est plutôt grande et assez fraîche, je trouve. L'usure, c'est normal, mais une tache, ce n'est pas de l'usure.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1064,
+    "output_tokens": 136,
+    "elapsed_ms": 1597.1582499914803,
+    "bot_input_tokens": 645,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "Ok cool pour le 30, disons 14h ? Après, \"fraîche\" je veux bien, mais t'as quoi comme preuve que c'est pas celle de l'état des lieux ? Je te file le rapport ce soir, on compare les photos et on verra. Franchement si elle est déjà notée dedans, t'as pas de raison de retenir quoi que ce soit, la caution je veux la récupérer en entier 🙏",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Oké, prima voor de 30e, zullen we zeggen om 14.00 uur? Wat betreft \"vers\": dat wil ik best aannemen, maar welk bewijs heb je dat het niet dezelfde vlek is als die in de plaatsbeschrijving? Ik stuur je vanavond het rapport, dan kunnen we de foto's vergelijken en zien we wel. Als de vlek er eerlijk gezegd al in vermeld staat, heb je geen reden om iets in te houden. Ik zou de borg graag volledig terugkrijgen 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1302,
+    "output_tokens": 197,
+    "elapsed_ms": 2799.532916978933,
+    "bot_input_tokens": 698,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "14.00 uur is goed dan ben ik er. ik heb zelf ook foto's van toen je erin kwam dus ik vergelijk het wel met jouw rapport. als het dezelfde vlek blijkt te zijn dan reken ik er niks voor maar is ie groter geworden dan houd ik daar wel een deel voor in",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "OK pour 14h, j'y serai. J'ai aussi des photos de quand t'es arrivé, donc je compare avec ton rapport. Si c'est la même tache, je te retiens rien, mais si elle a grossi, je garde une partie de la caution pour ça.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1321,
+    "output_tokens": 93,
+    "elapsed_ms": 2051.8621249939315,
+    "bot_input_tokens": 965,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Ça marche, c'est carré comme ça 👍 Envoie-moi tes photos aussi, je les compare avec mon rapport ce soir. Et si elle a \"grossi\" comme tu dis, on regarde ensemble le jour J, mais faut que ça reste proportionné, pas la caution entière pour un coup de nettoyage. Du coup deal : clés le 30 à 14h, et tu me vires la caution dans la semaine si tout est ok ?",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Prima, dan doen we het zo 👍 Zou je mij je foto's ook willen sturen? Dan vergelijk ik ze vanavond met mijn rapport. En als de vlek inderdaad groter is geworden, zoals je zegt, kijken we er op de dag zelf samen naar, maar het moet wel in verhouding blijven: ik hoop niet dat je de hele borg inhoudt voor wat schoonmaakwerk. Dus afgesproken: sleutels op de 30e om 14.00 uur, en zou je de borg binnen een week willen overmaken als alles in orde is?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1570,
+    "output_tokens": 206,
+    "elapsed_ms": 2895.936792017892,
+    "bot_input_tokens": 937,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "afgesproken 30e om 14.00 uur. foto's stuur ik vanavond door en we kijken er die dag samen naar. de hele borg hou ik zeker niet in alleen een redelijk deel als het echt groter is geworden. binnen een week overmaken kan als alles verder in orde is",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Ok, c'est calé pour le 30 à 14h. Je t'envoie les photos ce soir et on regarde ça ensemble le jour J. Je ne garderai surtout pas toute la caution, juste une part raisonnable si la tache a vraiment grossi. Pour le virement, dans la semaine c'est possible si tout le reste est ok.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1482,
+    "output_tokens": 120,
+    "elapsed_ms": 2460.8729999745265,
+    "bot_input_tokens": 1286,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Nickel, merci pour les photos et pour le deal 👌 Juste un truc : \"si tout le reste est ok\", ça veut dire quoi précisément ? Moi je laisse l'appart nickel, donc pour moi y'a que la tache à checker, et si elle est dans l'état des lieux, je récupère la totalité de la caution. On est bien d'accord ?",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Top, bedankt voor de foto's en voor de afspraak 👌 Mag ik nog één ding vragen: wat bedoel je precies met \"als alles verder in orde is\"? Ik laat het appartement keurig achter, dus wat mij betreft hoeft alleen de vlek nog gecontroleerd te worden, en als die al in de plaatsbeschrijving staat, krijg ik de volledige borg terug. Zijn we het daarover eens?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1545,
+    "output_tokens": 156,
+    "elapsed_ms": 2414.9597079958767,
+    "bot_input_tokens": 1214,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "ja klopt, als de vlek al in de plaatsbeschrijving staat en niet groter is geworden dan krijg je alles terug. met \"verder in orde\" bedoel ik gewoon dat de rest netjes en schoon is en er geen andere schade is, meer niet. dan maak ik het binnen een week over na de 30e",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "Ouais c'est ça, si la tache est déjà dans l'état des lieux et qu'elle a pas grossi, tu récupères tout. Par « le reste est ok », je veux juste dire que le reste est propre et nickel et qu'il y a pas d'autres dégâts, rien de plus. Je te vire la caution dans la semaine qui suit le 30.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1441,
+    "output_tokens": 124,
+    "elapsed_ms": 2128.3070410136133,
+    "bot_input_tokens": 1544,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Parfait, c'est clair, merci 🙏 Alors c'est carré : clés le 30 à 14h, je te laisse l'appart nickel, et si la tache est la même, je récupère toute la caution dans la semaine qui suit. À ce soir pour les photos, et à bientôt !",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Perfect, dat is duidelijk, hartelijk dank 🙏 Dan is het afgesproken: sleutels op de 30e om 14.00 uur, ik laat het appartement brandschoon achter, en als de vlek dezelfde is, krijg ik de hele borg in de week erna terug. Ik stuur je vanavond de foto's, tot dan en tot snel!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1484,
+    "output_tokens": 130,
+    "elapsed_ms": 2546.877708984539,
+    "bot_input_tokens": 1464,
+    "bot_output_tokens": 104
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "er staat zelfs een vermelding over in het inventarisrapport bij de ingang",
+       "explanation": "«État des lieux d'entrée» означає акт огляду житла при заселенні, а не «звіт біля входу». Переклад зрозумів «entrée» як вхідні двері.",
+       "better": "er staat zelfs een vermelding over in de plaatsbeschrijving bij het intrekken"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Je ne suis pas sûr que ce soit la même tache",
+       "explanation": "Повне заперечення з «ne» звучить трохи книжно для розмовного стилю, хоча решта повідомлення невимушена.",
+       "better": "Je suis pas sûr que ce soit la même tache"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "quand t'es arrivé",
+       "explanation": "Стать орендаря невідома, а переклад обрав чоловічий рід; можна було уникнути цього нейтральним формулюванням.",
+       "better": "de ton entrée dans l'appart"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Je ne garderai surtout pas toute la caution",
+       "explanation": "«Surtout pas» тут звучить дивно. Природніше сказати «точно не» — «certainement pas».",
+       "better": "Je vais certainement pas garder toute la caution"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Ik stuur je vanavond de foto's, tot dan en tot snel!",
+       "explanation": "В оригіналі «до вечора, чекаю фото» — фото мав надіслати орендодавець. Переклад перевернув це так, ніби фото надсилає орендар.",
+       "better": "Tot vanavond voor de foto's, en tot snel!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом передає суть домовленостей: дата, час і умови повернення застави збережені, а стилі «gentle» і «casual» витримані переважно добре. Проте є дві змістові помилки: «état des lieux d'entrée» перекладено як звіт «біля входу», а в останньому повідомленні переплутано, хто надсилає фото. Дрібні недоліки стосуються незграбних конструкцій і подекуди надто книжного тону у розмовному стилі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6374,
+  "output_tokens": 2136,
+  "unconfirmed": [
+   {
+    "line": 4,
+    "issue": {
+     "criterion": "naturalness",
+     "severity": "minor",
+     "quote": "Als de vlek eerlijk gezegd al in vermeld staat",
+     "explanation": "«Eerlijk gezegd» вставлено посеред підрядного речення, звучить незграбно.",
+     "better": "Eerlijk gezegd, als de vlek er al in vermeld staat"
+    },
+    "reason": "not_shown"
+   }
+  ],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

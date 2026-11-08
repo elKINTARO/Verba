@@ -1,0 +1,244 @@
+{
+ "key": "20261015-de-nl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hey! Zeg, je spreekt met de receptie van de kliniek. Waar kan ik je mee helpen, wil je een afspraak inplannen? Zeg maar wat er speelt en sinds wanneer, dan kijk ik even wanneer er plek is 👍",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Hey! Hier ist die Anmeldung von der Klinik. Wie kann ich dir helfen, willst du einen Termin machen? Sag einfach, was los ist und seit wann, dann schau ich mal, wann was frei ist 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1122,
+    "output_tokens": 85,
+    "elapsed_ms": 3072.830792007153,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "a",
+    "original": "Hey, ja genau! Ich hab seit paar Wochen immer wieder so krasse Schmerzen im unteren Rücken, mal weg, dann kommt's wieder. Voll nervig. Gibt's irgendwie noch was diese Woche? 🙏",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Hallo, ja, graag! Ik heb sinds een paar weken steeds hevige pijn in mijn onderrug, soms is het weg en dan komt het weer terug. Het is erg vervelend. Zou er nog iets vrij zijn deze week? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1416,
+    "output_tokens": 93,
+    "elapsed_ms": 1659.3156250019092,
+    "bot_input_tokens": 391,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Oef, dat klinkt echt balen man, zo'n pijn die steeds terugkomt. Even checken hoor, ik heb donderdag om 10:00 of vrijdag om 14:30 nog open. Welke past jou het beste? 👍",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Oje, das klingt echt blöd, so ein Schmerz, der immer wieder kommt. Ich schau kurz nach: Ich hab am Donnerstag um 10:00 oder am Freitag um 14:30 noch was frei. Was passt dir besser? 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1472,
+    "output_tokens": 95,
+    "elapsed_ms": 1681.5929580043303,
+    "bot_input_tokens": 533,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "Donnerstag um 10 passt mega, nehm ich! 👍 Muss ich irgendwas mitbringen, so Versichertenkarte oder so?",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Donderdag om 10:00 komt mij heel goed uit, dat neem ik graag! 👍 Moet ik iets meenemen, bijvoorbeeld mijn verzekeringskaart of zo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1673,
+    "output_tokens": 73,
+    "elapsed_ms": 1421.563124997192,
+    "bot_input_tokens": 579,
+    "bot_output_tokens": 56
+   },
+   {
+    "side": "b",
+    "original": "Top, dan zet ik je donderdag om 10:00 erin 👍 Ja, neem je ID en je verzekeringspas mee, dan is het zo geregeld. Als je al scans of een lijstje met medicijnen hebt, mag dat ook mee. Trouwens, op welke naam mag ik de afspraak zetten?",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Top, dann trag ich dich Donnerstag um 10:00 ein 👍 Ja, bring bitte deinen Ausweis und deine Versichertenkarte mit, dann ist das schnell erledigt. Falls du schon Scans oder eine Liste mit deinen Medikamenten hast, kannst du die auch mitbringen. Übrigens, auf welchen Namen darf ich den Termin eintragen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1756,
+    "output_tokens": 145,
+    "elapsed_ms": 1775.6718750024447,
+    "bot_input_tokens": 692,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Alles klar, mach ich! Ich bin der Jonas Keller. 😊 Soll ich irgendwie früher da sein, wegen Anmeldung und so?",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Prima, dat doe ik! Ik ben Jonas Keller. 😊 Zou ik er misschien wat eerder moeten zijn, vanwege de aanmelding en zo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1932,
+    "output_tokens": 65,
+    "elapsed_ms": 1157.5649579899618,
+    "bot_input_tokens": 780,
+    "bot_output_tokens": 59
+   },
+   {
+    "side": "b",
+    "original": "Komt goed Jonas, staat erin! 👍 Ja, kom maar tien minuutjes eerder, dan kun je rustig inchecken en hoef je niet te stressen. Als de pijn erger wordt of je krijgt gevoelloosheid in je benen, bel dan gewoon meteen even, dan kijken we of je eerder kan komen. Tot donderdag man!",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Alles klar Jonas, bist eingetragen! 👍 Ja, komm am besten zehn Minuten früher, dann kannst du in Ruhe einchecken und musst nicht hetzen. Wenn die Schmerzen schlimmer werden oder du ein Taubheitsgefühl in den Beinen kriegst, ruf einfach gleich an, dann schauen wir, ob du früher kommen kannst. Bis Donnerstag, Mann!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1913,
+    "output_tokens": 159,
+    "elapsed_ms": 2409.0395420062123,
+    "bot_input_tokens": 872,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, danke dir! Dann bin ich Donnerstag um kurz vor 10 da. Falls es schlimmer wird, meld ich mich sofort. Bis dann, machs gut! 🙌",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Perfect, hartelijk dank! Dan ben ik donderdag vlak voor 10:00 uur aanwezig. Mocht het erger worden, dan neem ik direct contact met u op. Tot donderdag en een fijne dag verder! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1930,
+    "output_tokens": 89,
+    "elapsed_ms": 2244.4960419961717,
+    "bot_input_tokens": 998,
+    "bot_output_tokens": 78
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "verzekeringskaart",
+       "explanation": "Нідерландською так кажуть рідше; звичніше «verzekeringspas» або «zorgpas». Проте зрозуміло, і співрозмовник не заплутався.",
+       "better": "verzekeringspas"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Mocht het erger worden, dan neem ik direct contact met u op.",
+       "explanation": "Переклад раптом переходить на офіційне «u» і канцелярські звороти, хоча вся розмова йшла на «je». Стиль «gentle» означає теплий і ввічливий тон, а не діловий лист.",
+       "better": "Als het erger wordt, laat ik het je meteen weten."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Dan ben ik donderdag vlak voor 10:00 uur aanwezig.",
+       "explanation": "Слово «aanwezig» звучить офіційно, як у протоколі, і не пасує до теплого, дружнього тону.",
+       "better": "Dan ben ik donderdag net voor tienen daar."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: час, дати, ім'я та медичні подробиці передано без помилок, а розмовний стиль у німецьку звучить природно. Пом'якшення в нідерландських репліках здебільшого вдале, але в останньому повідомленні переклад раптово переходить на офіційне «u» і діловий тон, що не відповідає ні стилю «gentle», ні попередній розмові."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5091,
+  "output_tokens": 1443,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

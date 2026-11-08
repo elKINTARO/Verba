@@ -1,0 +1,313 @@
+{
+ "key": "20261009-pl-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Cześć, ty! Słuchaj no, na weekend mom pomysł: jedziemy nad morze, co ty na to? Pogoda ma być ekstra, a ja już się czuję jak ta flądra, co jej kwiatka brakuje. 😄 Nie rób tej miny, bo i tak cię zagadam, żebyś pojechała!",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Selam, sen! Dinle bir, hafta sonu için bir fikrim var: denize gidiyoruz, ne dersin? Hava harika olacakmış, ben de şimdiden denizden çıkmış balık gibi çırpınıyorum. 😄 O yüzünü ekşitme, nasılsa seni ikna edip götüreceğim!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 830,
+    "output_tokens": 123,
+    "elapsed_ms": 2016.804625003715,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Ooo selam, çırpınma da önce planı anlat bakalım 😄 Dnize gidince ne yiyeceğiz ama, yoksa yine sdece güneşte kavrulup kum yutacak mıyız? Balık ekmek falan varsa konuşuruz.",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dzień dobry. Proszę, nie denerwuj się, tylko najpierw przedstaw mi plan. Co będziemy jeść nad morzem? Mam nadzieję, że nie skończy się to jedynie na smażeniu się na słońcu i połykaniu piasku. Jeśli w planie jest ryba w bułce lub coś podobnego, możemy o tym porozmawiać. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1140,
+    "output_tokens": 141,
+    "elapsed_ms": 2233.4354580016225,
+    "bot_input_tokens": 497,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "a",
+    "original": "Ha, ryba w bułce to jest u mnie pewniak, jeszcze świyżo smażono flądra i gofry z bitom śmietanom! 😄 Niy bydymy ino leżeć jak te foki, pójdymy na spacer po mole i na lody. Jak się zgodzisz, to ja już szukom, o której godzinie jedziemy, coby my zdążyły na obiod. No, godoj, jedziesz?",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Ha, balık ekmek bende kesin var, üstelik taze kızartılmış pisi balığı ve krem şantili waffle da cabası! 😄 Foklar gibi boş boş yatmayacağız, iskelede yürüyüş yapıp dondurma yiyeceğiz. Kabul edersen hemen bakıyorum, öğle yemeğine yetişelim diye saat kaçta yola çıkacağız. Hadi söyle bakalım, geliyor musun?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1140,
+    "output_tokens": 168,
+    "elapsed_ms": 2531.6010829992592,
+    "bot_input_tokens": 603,
+    "bot_output_tokens": 344
+   },
+   {
+    "side": "b",
+    "original": "Tmam ikna oldum, pisi balığı dedin mi dayanamam 😄 Ama waffle ve dondurma sözü verdin, yooksa denizin ortasında bırakırım seni! Saati bak, ben yeter ki aç kalmayayım.",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Przekonałaś mnie. Gdy wspomniałaś o rybie w bułce, nie mogłem się oprzeć. Obiecałaś jednak gofry i lody, w przeciwnym razie zostawię Cię na pastwę losu nad morzem. Proszę, sprawdź godzinę odjazdu; dla mnie najważniejsze jest, abym nie był głodny.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1383,
+    "output_tokens": 135,
+    "elapsed_ms": 2181.589333995362,
+    "bot_input_tokens": 763,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "a",
+    "original": "Haha, no to się umowa liczy, gofry i lody majom być, słowo! 😄 A jo cię nie zostawia, bo kto by mi niós torbe z jedzeniem? Już szukom pociągu, chyba coś koło ósmej rano by było dobre, coby my zdążyły na ta rybe. Pasuje ci?",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Haha, tamam o zaman, anlaştık; waffle ve dondurma olacak, söz! 😄 Ben de seni yüzüstü bırakmam, yoksa yemek çantamı kim taşır? Şimdi tren bakıyorum, sanırım sabah sekiz civarı iyi olur, o balığa yetişelim diye. Sana uyar mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1349,
+    "output_tokens": 130,
+    "elapsed_ms": 2541.1033749987837,
+    "bot_input_tokens": 888,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "Sekiz biraz erken ama blık için fedakarlık yaparım 😄 Uyar tmam, yeter ki trende uyuyup kalmayayım, sen beni dürtersin. Yemek çantasını da taşırım, içinden gizlice waffle çalmak şartıyla!",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Ósma jest nieco wcześnie, ale dla ryby chętnie podejmę to poświęcenie 😄 Ta godzina mi odpowiada, pod warunkiem, że nie zasnę w pociągu i mnie obudzisz. Torbę z jedzeniem również poniosę, o ile będę mógł po cichu podkradać z niej gofry!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1597,
+    "output_tokens": 127,
+    "elapsed_ms": 2234.0935410029488,
+    "bot_input_tokens": 986,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Haha, no to się dogadali! 😄 Ale z tymi goframi to mi tu nie kombinuj, bo jak cię przyłapia na podkradaniu, to cię zostawia na mole z gołymi rynkami! Obudza cię, niy bój się, ino mi nie chrap na cołki wagon. Ósma rano, dworzec, i ryba na nos! 😄",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Haha, anlaştık o zaman! 😄 Ama waffle işinde bana kurnazlık yapma, çünkü seni waffle çalarken yakalarsam iskelede bomboş elle bırakır giderim! Seni uyandırırım, korkma, yeter ki bütün vagonu inleten horultularınla uyuma. Sabah sekiz, tren garı ve balık ekmek hedefte! 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1457,
+    "output_tokens": 146,
+    "elapsed_ms": 2641.388875003031,
+    "bot_input_tokens": 1133,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "Hahaha horultu mu, ben meleğim melek 😄 Tamam anlaştık, sekizde gaarda görüşürüz. Sen sadece pisi blığını ve waffle'ı unutma, yoksa trenden inmem!",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Haha, chrapanie? Przecież jestem aniołem, prawdziwym aniołem. 😄 Dobrze, umowa stoi, spotykamy się o ósmej na dworcu. Proszę tylko nie zapomnieć o rybie w bułce i goframi, bo w przeciwnym razie nie wysiądę z pociągu!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1599,
+    "output_tokens": 121,
+    "elapsed_ms": 2144.162458003848,
+    "bot_input_tokens": 1234,
+    "bot_output_tokens": 89
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Selam, sen!",
+       "explanation": "Дослівне «Cześć, ty!» турецькою звучить дивно. Природніше було б дружнє звертання.",
+       "better": "Selam canım!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Proszę, nie denerwuj się",
+       "explanation": "«Çırpınma» підхоплює жарт А про рибу, що б'ється без води, а не означає «не нервуй». Відсилка до жарту загубилася.",
+       "better": "Proszę się nie miotać jak ta ryba"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Kabul edersen hemen bakıyorum, öğle yemeğine yetişelim diye saat kaçta yola çıkacağız.",
+       "explanation": "Граматично незграбне речення: непряме питання не узгоджене з дієсловом «bakıyorum».",
+       "better": "Kabul edersen, öğle yemeğine yetişmek için saat kaçta yola çıkacağımıza hemen bakıyorum."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Gdy wspomniałaś o rybie w bułce, nie mogłem się oprzeć.",
+       "explanation": "Б писав про камбалу (pisi balığı), а не про рибу в булці. Деталь, яка його переконала, підмінена.",
+       "better": "Gdy wspomniałaś o flądrze, nie mogłem się oprzeć."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Obiecałaś jednak gofry i lody, w przeciwnym razie zostawię Cię na pastwę losu nad morzem.",
+       "explanation": "Логічний зв'язок «обіцяла, інакше залишу» звучить незграбно. Крім того, «посеред моря» пом'якшено до «nad morzem».",
+       "better": "Pamiętaj jednak, że obiecałaś gofry i lody — w przeciwnym razie zostawię Cię na środku morza."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Şimdi tren bakıyorum",
+       "explanation": "Бракує відмінкового закінчення, природніше «trene bakıyorum».",
+       "better": "Şimdi trene bakıyorum"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "pod warunkiem, że nie zasnę w pociągu i mnie obudzisz",
+       "explanation": "Вийшла нелогічна умова «за умови, що я не засну і ти мене розбудиш». В оригіналі сказано: якщо засну, ти мене штовхнеш.",
+       "better": "Jeśli zasnę w pociągu, proszę mnie obudzić."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "chętnie podejmę to poświęcenie",
+       "explanation": "Це калька, польською так не кажуть.",
+       "better": "chętnie się poświęcę"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bütün vagonu inleten horultularınla uyuma",
+       "explanation": "Зворот перевантажений і звучить штучно. Простіше сказати «не хропи на весь вагон».",
+       "better": "yeter ki bütün vagonu horlamanla inletme"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "iskelede bomboş elle bırakır giderim",
+       "explanation": "«Bomboş elle» звучить незграбно, природніше «eli boş».",
+       "better": "iskelede eli boş bırakır giderim"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "o rybie w bułce i goframi",
+       "explanation": "Граматична помилка: після «o» потрібен місцевий відмінок («gofrach»).",
+       "better": "o flądrze i goframach"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "o rybie w bułce",
+       "explanation": "В оригіналі йдеться про камбалу (pisi balığı), а не про рибу в булці.",
+       "better": "o flądrze"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом передає жартівливий тон і зміст розмови, а сілезький діалект у турецьких версіях зрозумілий правильно. Ділова стилізація польською витримана, рід мовців переданий правильно. Водночас камбала двічі підмінена «рибою в булці», в одному місці логіка речення зламана, а в останньому повідомленні є граматична помилка."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5579,
+  "output_tokens": 3614,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

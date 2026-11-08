@@ -1,0 +1,298 @@
+{
+ "key": "20261008-uk-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut ! 👋 Alors, je voulais te prévenir pour le rapport 📊 : je n'ai pas encore reçu tous les chiffres du service compta 😓💸 Ils m'ont envoyé des données incomplètes hier soir, donc j'ai dû tout revérifier ! 🔍 Est-ce que je pourrais avoir un jour de plus, s'il te plaît ? 🙏✨ Je te promets de te l'envoyer demain avant midi ! ⏰😊",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Привіт! 👋 Хотів(-ла) попередити тебе щодо звіту 📊: я ще не отримав(-ла) усі цифри від бухгалтерії 😓💸 Вчора ввечері вони надіслали мені неповні дані, тож мені довелося все перевіряти заново! 🔍 Чи не могла б ти (могли б ви) дати мені ще один день, будь ласка? 🙏✨ Обіцяю, що надішлю його завтра до полудня! ⏰😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 838,
+    "output_tokens": 175,
+    "elapsed_ms": 2182.194332999643,
+    "bot_input_tokens": 307,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "a",
+    "original": "Привіт! Та я б дала, але звіт треба здати завтра до 9 ранку, тому дня в нас нема 😕 Можеш скинути мені ті цифри, які вже маєш, сьогодні? Я б хочаб почала зводити, а решту дошлеш пізніше.",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Salut ! Je te le donnerais volontiers, mais le rapport doit être rendu demain avant 9 h du matin, donc on n'a pas de jour de marge 😕 Tu peux m'envoyer dès aujourd'hui les chiffres que tu as déjà ? Je commencerais au moins à les compiler, et tu m'enverras le reste plus tard.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 750,
+    "output_tokens": 127,
+    "elapsed_ms": 1999.4807499970193,
+    "bot_input_tokens": 531,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Ah oui, bien sûr, bonne idée ! 🙌 Je t'envoie tout de suite les chiffres que j'ai déjà validés 📎✅ Il me manque juste les données de la compta pour le dernier trimestre 📉😅 Je les relance maintenant ☎️ et je te les envoie dès que je les ai, promis ! 🤞 Est-ce qu'on pourrait viser demain 8 h plutôt que midi, du coup ? 🌅😊 Merci de ta patience ! 💛🙏",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Ага, звісно, гарна ідея! 🙌 Зараз же надішлю тобі цифри, які я вже підтвердила 📎✅ Мені бракує лише даних від бухгалтерії за останній квартал 📉😅 Я зараз ще раз їм нагадаю ☎️ і надішлю тобі все одразу, як тільки отримаю, обіцяю! 🤞 Чи не могли б ми тоді орієнтуватися на завтра на 8-му ранку, а не на обід? 🌅😊 Дякую за терпіння! 💛🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1187,
+    "output_tokens": 198,
+    "elapsed_ms": 2386.8303329982155,
+    "bot_input_tokens": 606,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "Супер, дякую! 🙌 Тоді скидай, будь ласка, ті що вже є сьгодні, я зразу почну зводити. А на 8-му ранку ок, але тоді мені буде дуже мало часу на перевірку, тому якщо бухгалтерія відпише раніше, кидай одразу, навіть вечором.",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Super, merci ! 🙌 Alors envoie-moi, s'il te plaît, ceux que tu as déjà aujourd'hui, je commence à consolider tout de suite. Et pour 8 h demain matin, ça va, mais il ne me restera alors que très peu de temps pour les vérifications, donc si la compta te répond plus tôt, transmets-moi tout de suite, même le soir.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1054,
+    "output_tokens": 137,
+    "elapsed_ms": 1636.5299169992795,
+    "bot_input_tokens": 829,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "b",
+    "original": "Parfait, c'est noté ! 🙌 Je t'envoie les chiffres validés dans quelques minutes 📎⚡ Et dès que la compta me répond, même ce soir 🌙, je te transmets tout direct, promis ! 🤞✨ Je les relance tout de suite et j'insiste pour avoir une réponse rapide 📞💪 Merci beaucoup pour ta souplesse, ça me soulage ! 😊💛🙏",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Чудово, зрозуміла! 🙌 Надішлю тобі підтверджені цифри за кілька хвилин 📎⚡ А щойно бухгалтерія відповість, навіть якщо це буде ввечері 🌙, одразу перешлю тобі все, обіцяю! 🤞✨ Зараз же їм ще раз напишу й наполягатиму, щоб відповіли якнайшвидше 📞💪 Щиро дякую за гнучкість, мені одразу легше! 😊💛🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1464,
+    "output_tokens": 180,
+    "elapsed_ms": 2400.074332999793,
+    "bot_input_tokens": 926,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Дякую, чекаю 🙌 Як скинеш, напишу що все дійшло, і одразу сяду зводити. Якщо бухгалтерія буде тягнути, скажи мені хочаб до вечора, тоді я щось придумаю.",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Merci, j'attends 🙌 Dès que tu me les auras envoyés, je te confirmerai la réception et je m'y mets tout de suite pour la consolidation. Si la compta traîne, dis-le-moi au moins avant ce soir, comme ça je trouverai une solution.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1297,
+    "output_tokens": 99,
+    "elapsed_ms": 1732.7599589989404,
+    "bot_input_tokens": 1126,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "b",
+    "original": "Ça marche, compris ! 👍 Je te tiens au courant avant ce soir, quoi qu'il arrive 🌆📱 Si la compta traîne, je te préviens tout de suite pour qu'on trouve une solution ensemble 🤝💡 Merci encore pour ta compréhension, c'est top ! 🙏😊✨",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Добре, зрозуміла! 👍 Обов'язково дам тобі знати до вечора, що б не сталося 🌆📱 Якщо бухгалтерія затягуватиме, одразу попереджу, щоб ми разом знайшли вихід 🤝💡 Ще раз дуже дякую за розуміння, це дуже виручає! 🙏😊✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 128,
+    "elapsed_ms": 1985.8219580019068,
+    "bot_input_tokens": 1183,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "Домовились 👍 Тоді чекаю цифри в чаті, як тільки скинеш, одразу напишу що отримала. Дякую шо так швидко реагуєш!",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Marché conclu 👍 J'attends les chiffres dans le chat, dès que tu les envoies je te confirme que j'ai reçu. Merci de réagir aussi vite !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 984,
+    "output_tokens": 55,
+    "elapsed_ms": 1083.541415999207,
+    "bot_input_tokens": 1341,
+    "bot_output_tokens": 66
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Хотів(-ла) попередити тебе щодо звіту 📊: я ще не отримав(-ла) усі цифри",
+       "explanation": "Подвійні форми з дужками в живому чаті виглядають як анкета, а не як повідомлення від людини. Краще обійти рід безособовими конструкціями.",
+       "better": "Хочу попередити тебе щодо звіту 📊: я ще не маю всіх цифр"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Чи не могла б ти (могли б ви) дати мені ще один день",
+       "explanation": "Стать читача невідома, а переклад вгадує жіночий рід і ще й додає в дужках варіант на «ви», якого в оригіналі немає. Це плутає читача.",
+       "better": "Можна мені, будь ласка, ще один день?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "які я вже підтвердила",
+       "explanation": "Стать відправника невідома, а переклад без підстав обирає жіночий рід, хоча в першому повідомленні вживав подвійні форми.",
+       "better": "які вже підтверджено"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "орієнтуватися на завтра на 8-му ранку, а не на обід",
+       "explanation": "Два «на» поспіль звучать незграбно, а «обід» менш точний, ніж «полудень», який був у першому повідомленні.",
+       "better": "орієнтуватися на завтра на восьму ранку, а не на полудень"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "transmets-moi tout de suite, même le soir",
+       "explanation": "У французькому реченні бракує додатка («їх»), а «le soir» звучить загально замість «сьогодні ввечері».",
+       "better": "transmets-les-moi tout de suite, même ce soir"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Чудово, зрозуміла!",
+       "explanation": "Жіночий рід відправника вгадано: в оригіналі стать не вказана.",
+       "better": "Чудово, записую!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "je m'y mets tout de suite pour la consolidation",
+       "explanation": "Конструкція трохи громіздка, француз сказав би простіше.",
+       "better": "je commence tout de suite à consolider"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Добре, зрозуміла!",
+       "explanation": "Жіночий рід відправника знову вгадано без підстав.",
+       "better": "Добре, домовились!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ще раз дуже дякую за розуміння, це дуже виручає!",
+       "explanation": "Слово «дуже» повторюється двічі поспіль.",
+       "better": "Ще раз дякую за розуміння, це дуже виручає!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "je te confirme que j'ai reçu",
+       "explanation": "Після «reçu» бракує додатка, тому фраза звучить обірвано.",
+       "better": "je te confirme que je les ai reçus"
+      }
+     ]
+    }
+   ],
+   "summary": ""
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5802,
+  "output_tokens": 2333,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

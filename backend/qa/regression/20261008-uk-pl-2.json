@@ -1,0 +1,274 @@
+{
+ "key": "20261008-uk-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "dzien dobry tu rejestracja przychodni w czym moge pomoc, na kiedy chce pani umowic wizyte i co dolega",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добрий день. Реєстратура поліклініки. Що вам потрібно? На коли записати вас на візит і на що скаржитеся?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 785,
+    "output_tokens": 49,
+    "elapsed_ms": 1600.8171670000593,
+    "bot_input_tokens": 352,
+    "bot_output_tokens": 50
+   },
+   {
+    "side": "a",
+    "original": "Добрий день! Ой, дякую, що відповіли, бо я вже третій день збираюся вам написати, а все якось не виходило, то одне, то інше, — так от, мені б потрібно потрапити до лікаря саме цього тижня, бо в мене болить спина внизу, ну, не те щоб постійно, а так вертається, то минає на тиждень, то знову починає, і це вже вкотре, тож хотілося б хоч у четвер чи п'ятницю, якщо є можливість, а як ні, то й раніше можна, я підлаштуюся.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! Bardzo dziękuję, że Pani odpisała, bo od trzech dni zbieram się, żeby do Państwa napisać, ale jakoś nie wychodziło — a to jedno, a to drugie. Chciałabym, jeśli to możliwe, dostać się do lekarza właśnie w tym tygodniu, ponieważ boli mnie dół pleców. Nie jest to ból stały, ale wraca: raz mija na tydzień, potem znów się zaczyna, i to już nie pierwszy raz. Byłabym wdzięczna za termin choćby w czwartek lub w piątek, jeśli to możliwe, a jeśli nie, to może być i wcześniej — dostosuję się.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1100,
+    "output_tokens": 252,
+    "elapsed_ms": 3180.2230419998523,
+    "bot_input_tokens": 375,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "b",
+    "original": "ok czyli bol dolu plecow nawracajacy, mam czwartek 15:30 albo piątek 9:00 co pani pasuje, i od kiedy to sie ciagnie mniej wiecej, od kilku tyg czy miesiecy",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Зрозуміло: біль у попереку, що повторюється. Є четвер о 15:30 або п'ятниця о 9:00. Оберіть. Скажіть, відколи це триває: кілька тижнів чи місяців.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1128,
+    "output_tokens": 79,
+    "elapsed_ms": 1654.4209999992745,
+    "bot_input_tokens": 654,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "a",
+    "original": "Ой, чудово, що є вибір, тоді візьму п'ятницю на дев'яту, бо в четвер по обіді я, здається, обіцяла сестрі допомогти з переїздом, хоча, якщо чесно, з моєю спиною то взагалі сумнівна затія, — а триває це, дай подумати, десь місяців чотири, може, п'ять, бо вперше мене прихопило ще навесні, коли я на дачі гралася з грядками, а потім то відпускало, то знову, і востаннє було два тижні тому.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ach, wspaniale, że jest wybór, w takim razie poproszę piątek na dziewiątą, bo w czwartek po południu obiecałam siostrze, że pomogę jej przy przeprowadzce, choć szczerze mówiąc, z moimi plecami to w ogóle wątpliwy pomysł. A trwa to, niech się zastanowię, mniej więcej cztery, może pięć miesięcy, bo pierwszy raz złapało mnie jeszcze wiosną, kiedy bawiłam się w grządkach na działce, a potem to ustępowało, to wracało, i ostatnio było dwa tygodnie temu. Dziękuję bardzo za pomoc.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1365,
+    "output_tokens": 240,
+    "elapsed_ms": 2625.646667002002,
+    "bot_input_tokens": 646,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "b",
+    "original": "super to zapisuje piątek 9:00, bol dolu plecow nawracajacy od 4-5 mies, prosze miec ze soba dowod i jak sa jakies stare badania np rtg czy mri to tez, a przy przeprowadzce niech pani nic ciezkiego nie dzwiga",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Записую на п'ятницю, 9:00. Біль у попереку, повторюється, 4–5 місяців. Візьміть посвідчення особи. Якщо є старі обстеження, наприклад рентген чи МРТ, візьміть і їх. Під час переїзду нічого важкого не носіть.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1411,
+    "output_tokens": 105,
+    "elapsed_ms": 1923.386667000159,
+    "bot_input_tokens": 981,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам велике, обов'язково візьму і паспорт, і той старий рентген, який мені колись робили, здається, ще минулого року з приводу коліна, хоча там, може, й спину трохи зачепило, не пам'ятаю, — а щодо важкого, то я й сама не збиралася, буду просто коробочки з посудом носити, ті легенькі, ну, ви розумієте. До п'ятниці, гарного вам дня!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Bardzo pani dziękuję, na pewno zabiorę i dowód, i ten stary rentgen, który kiedyś mi robiono, chyba jeszcze w zeszłym roku z powodu kolana, choć może przy okazji objął też trochę plecy, nie pamiętam. A co do ciężkich rzeczy, to sama nie miałam tego w planach, będę nosić tylko pudełka z naczyniami, te lekkie, wie pani, o co chodzi. Do piątku, miłego dnia!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1629,
+    "output_tokens": 179,
+    "elapsed_ms": 2099.1576250016806,
+    "bot_input_tokens": 937,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "do piatku, rtg kolana raczej plecow nie obejmuje ale prosze wziac na wszelki wypadek, milego dnia",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "До п'ятниці, рентген колінка, мабуть, спину не охоплює, але візьми його на всяк випадок, гарного дня.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1293,
+    "output_tokens": 50,
+    "elapsed_ms": 1154.1753330020583,
+    "bot_input_tokens": 1265,
+    "bot_output_tokens": 53
+   },
+   {
+    "side": "a",
+    "original": "Ой, ну так, звісно, колінка то колінка, але я все одно візьму, бо мало що, може, лікар глянув би й сказав щось корисне, хоча я й сама розумію, що то різні місця, — дякую вам ще раз, і чудового вам дня, до п'ятниці!",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Oj, no tak, oczywiście, kolano to kolano, ale i tak je wezmę, bo kto wie, może lekarz by na nie spojrzał i powiedział coś pożytecznego, choć sama rozumiem, że to zupełnie inne miejsca. Jeszcze raz bardzo dziękuję i życzę miłego dnia, do piątku!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1540,
+    "output_tokens": 127,
+    "elapsed_ms": 2000.8457500007353,
+    "bot_input_tokens": 1139,
+    "bot_output_tokens": 106
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "На коли записати вас на візит",
+       "explanation": "Українською про лікаря зазвичай кажуть «записати на прийом», а не «на візит». Слово «візит» тут звучить як калька з польської.",
+       "better": "На коли вас записати на прийом"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Dziękuję bardzo za pomoc.",
+       "explanation": "В оригіналі цього речення немає, перекладач дописав власну подяку. М'який стиль не дозволяє додавати нові речення.",
+       "better": "(прибрати речення)"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "bo w czwartek po południu obiecałam siostrze",
+       "explanation": "Загубилося «здається»: жінка не була впевнена, що обіцяла сестрі, а в перекладі це звучить як твердий факт.",
+       "better": "bo w czwartek po południu chyba obiecałam siostrze"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bawiłam się w grządkach",
+       "explanation": "Польською так про роботу на городі не кажуть. Природніше сказати «порпалася в грядках».",
+       "better": "grzebałam w grządkach"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "na pewno zabiorę i dowód",
+       "explanation": "У жінки був «паспорт», а в перекладі стоїть «dowód» (посвідчення особи). Це підлаштування під слова реєстраторки, а не точний переклад, хоча плутанини воно не створює.",
+       "better": "na pewno zabiorę i paszport"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "візьми його на всяк випадок",
+       "explanation": "Реєстраторка звертається ввічливо на «ви» (proszę wziąć), а переклад раптом переходить на «ти». Для пацієнтки це звучить фамільярно і грубо. Прямий стиль не означає тикання.",
+       "better": "візьміть його на всяк випадок"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "рентген колінка, мабуть, спину не охоплює",
+       "explanation": "Пестливе «колінка» недоречне в репліці реєстраторки, тут має бути просто «коліна». До того ж «raczej nie» точніше передає «навряд чи».",
+       "better": "рентген коліна навряд чи охоплює спину"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час, терміни й медичні деталі передано правильно, а м'який і прямий стилі здебільшого витримано. Найпомітніша вада — раптовий перехід на «ти» в репліці реєстраторки, через що вона звучить фамільярно. Крім того, в одному повідомленні дописано зайву подяку, а подекуди трапляються дрібні кальки й неточності на кшталт «колінка» і «візит»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5587,
+  "output_tokens": 2013,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

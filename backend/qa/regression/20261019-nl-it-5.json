@@ -1,0 +1,260 @@
+{
+ "key": "20261019-nl-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Goedemiddag, ik wilde eigenlijk vragen of ik deze week nog langs kan komen, want ik heb al een tijdje last van een pijn die steeds terugkomt, in mijn onderrug of eigenlijk meer aan de zijkant, al weet ik niet precies, en nou ja, ik dacht dat het wel vanzelf zou overgaan maar dat doet het dus niet.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buongiorno. Voglio sapere se posso passare questa settimana. Ho un dolore che torna di continuo da un po' di tempo, nella parte bassa della schiena, o meglio sul fianco, ma non so dire con precisione dove. Pensavo che sarebbe passato da solo. Non è passato.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1223,
+    "output_tokens": 108,
+    "elapsed_ms": 1694.8923339950852,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Buongiorno! Certo, vediamo di trovarti un buco questa settimana. Ti va meglio mattina o pomeriggio? Intanto dimmi: da quanto ti dà 'sto dolore, più o meno? E è fisso o va e viene?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Goedemorgen! Natuurlijk, ik kijk graag of ik deze week een plekje voor je kan vinden. Komt het je beter uit in de ochtend of in de middag? Zou je me intussen willen vertellen hoe lang je ongeveer last hebt van die pijn? En is hij constant aanwezig, of komt en gaat hij?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1445,
+    "output_tokens": 122,
+    "elapsed_ms": 5249.534082977334,
+    "bot_input_tokens": 439,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "a",
+    "original": "Oh ja, goedemorgen, sorry, het is bij mij al middag dus ik zei goedemiddag, maar goed, ochtend is eigenlijk fijner, al hangt het ervan af want donderdag heb ik 's ochtends iets met mijn zus, dus dan liever niet. De pijn heb ik nu denk ik een weken of drie, misschien vier, en hij komt en gaat, vooral als ik lang zit of me omdraai in bed, en dan is hij weer een dag weg en denk ik dat het over is.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Buongiorno. Da me è già pomeriggio, per questo ho scritto buonasera. Meglio la mattina, ma giovedì mattina ho un impegno con mia sorella: quel giorno no. Il dolore ce l'ho da tre settimane, forse quattro. Va e viene, soprattutto quando sto seduto a lungo o mi giro nel letto. Poi sparisce per un giorno e penso che sia finita.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1697,
+    "output_tokens": 149,
+    "elapsed_ms": 3250.241375004407,
+    "bot_input_tokens": 577,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "b",
+    "original": "Ahah guarda che hai scritto buongiorno, comunque tranqui! 😄 Ok, 3-4 settimane che va e viene, ho capito. Giovedì mattina è out, quindi ti butto lì mercoledì alle 10 o venerdì alle 9:30. Quale ti va meglio?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Haha, je had trouwens goedemorgen geschreven, maar geen zorgen! 😄 Oké, dus al 3 tot 4 weken dat het komt en gaat, begrepen. Donderdagochtend valt af, dus ik kan je woensdag om 10:00 uur of vrijdag om 9:30 uur voorstellen. Welke van de twee komt je het beste uit?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1863,
+    "output_tokens": 135,
+    "elapsed_ms": 2413.5532090149354,
+    "bot_input_tokens": 678,
+    "bot_output_tokens": 254
+   },
+   {
+    "side": "a",
+    "original": "Oh haha, nee wacht, dan heb ik het zelf door elkaar gehaald, jij schreef goedemorgen en ik dacht dat ik dat ook al had gedaan, maar goed, laat maar. Woensdag om 10:00 lijkt me eigenlijk prima, want vrijdag is dan wel weer later in de week en als de pijn erger wordt wil ik liever niet nog twee dagen extra wachten, al weet ik niet of ik dan iets moet meenemen of zo?",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ho fatto confusione io. Sei stata tu a scrivere buongiorno. Lascia stare. Mercoledì alle 10:00 va bene. Venerdì è più avanti nella settimana e se il dolore peggiora non voglio aspettare altri due giorni. Dimmi se devo portare qualcosa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2140,
+    "output_tokens": 111,
+    "elapsed_ms": 1730.4255409981124,
+    "bot_input_tokens": 896,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "Ahah ok, nessun problema, capita! 😄 Allora ti segno mercoledì alle 10:00. Porta la tessera sanitaria e, se hai esami o referti vecchi per la schiena (radiografie, risonanze, analisi), portali pure. Se prendi qualche antidolorifico, scrivimi quale, così lo segno. E dimmi nome e cognome per la prenotazione!",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Haha oké, helemaal geen probleem, dat kan gebeuren! 😄 Dan noteer ik je voor woensdag om 10:00 uur. Zou je je zorgpas of verzekeringspas willen meenemen? En als je nog oude onderzoeken of verslagen hebt van je rug (röntgenfoto's, MRI-scans, bloedonderzoek), neem die dan gerust ook mee. Als je pijnstillers gebruikt, zou je me dan willen laten weten welke? Dan noteer ik dat. En zou je me ook je voor- en achternaam willen doorgeven voor de afspraak?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2338,
+    "output_tokens": 217,
+    "elapsed_ms": 2955.9040000021923,
+    "bot_input_tokens": 897,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "Ja hoor, mijn naam is Marloes de Vries, met een s aan het eind van Marloes en De met een hoofdletter D, want dat gaat altijd mis, en pijnstillers heb ik eigenlijk alleen af en toe een paracetamol genomen, zo'n tweetal keer denk ik, al was het misschien ook drie keer, en oude scans heb ik niet, behalve dat ik jaren geleden een keer een foto van mijn knie heb gehad, maar dat is waarschijnlijk niet relevant.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Mi chiamo Marloes de Vries. Marloes finisce con la s, De ha la D maiuscola: lo sbagliano sempre. Antidolorifici: solo qualche paracetamolo, due volte, forse tre. Esami vecchi non ne ho. Anni fa ho fatto una radiografia al ginocchio, ma non c'entra.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2329,
+    "output_tokens": 123,
+    "elapsed_ms": 1863.9813750050962,
+    "bot_input_tokens": 1287,
+    "bot_output_tokens": 185
+   },
+   {
+    "side": "b",
+    "original": "Perfetto Marloes, ti ho segnata: Marloes De Vries, mercoledì alle 10:00, con la D maiuscola, promesso! 😄 Paracetamolo 2-3 volte, preso nota. La radiografia al ginocchio lascia stare, non serve. Porta solo la tessera sanitaria. Se il dolore peggiora prima di mercoledì, tipo febbre o fitte forti, scrivimi subito che ti troviamo un buco prima, ok?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Prima, Marloes, ik heb je genoteerd: Marloes De Vries, woensdag om 10:00 uur, met een hoofdletter D, beloofd! 😄 Paracetamol 2 à 3 keer, genoteerd. De röntgenfoto van je knie hoef je niet mee te nemen, die is niet nodig. Zou je alleen je zorgpas willen meenemen? Mocht de pijn voor woensdag erger worden, bijvoorbeeld met koorts of hevige steken, laat het me dan gerust meteen weten, dan zoeken we eerder een plekje voor je, oké?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2557,
+    "output_tokens": 213,
+    "elapsed_ms": 2198.7744999933057,
+    "bot_input_tokens": 1160,
+    "bot_output_tokens": 173
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Buongiorno.",
+       "explanation": "Автор писав «добрий день» у значенні пообідньої пори (goedemiddag); цей відтінок втрачено. Пізніше на ньому будується плутанина з привітаннями.",
+       "better": "Buon pomeriggio."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "per questo ho scritto buonasera",
+       "explanation": "В оригіналі «goedemiddag» («добрий день, пообідній»), а не «добрий вечір». До того ж у рядку 1 читачка бачила «Buongiorno», тому вона відповіла, що автор написав buongiorno. Через це виникла зайва плутанина.",
+       "better": "per questo ho scritto buon pomeriggio"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "quando sto seduto a lungo",
+       "explanation": "Стать відправника не вказана, але ім'я Marloes жіноче. Чоловічий рід обрано за замовчуванням, і читачка, ймовірно, сприйняла співрозмовника як чоловіка.",
+       "better": "quando resto seduta a lungo"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "je had trouwens goedemorgen geschreven",
+       "explanation": "Пацієнтка насправді писала «goedemiddag», тож фраза «ти написала goedemorgen» її заплутала. Вона почала виправдовуватися, що сплутала сама.",
+       "better": "je had trouwens gewoon goedendag geschreven"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zou je je zorgpas of verzekeringspas willen meenemen?",
+       "explanation": "Конструкція «zou je … willen» повторюється чотири рази поспіль, і текст звучить одноманітно. Слова «of verzekeringspas» в оригіналі немає.",
+       "better": "Wil je je zorgpas meenemen?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає факти: терміни, дати, ім'я, кількість таблеток. Стилі витримано добре: різкий стиль скорочує багатослівну пацієнтку без втрати змісту, а м'який перетворює накази на ввічливі прохання. Головна вада — непослідовний переклад привітань («Buongiorno», потім «buonasera»), через що співрозмовниці марно обговорювали, хто що написав; також для пацієнтки обрано чоловічий рід."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6024,
+  "output_tokens": 2679,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

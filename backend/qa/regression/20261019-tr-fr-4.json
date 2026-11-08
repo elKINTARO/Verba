@@ -1,0 +1,237 @@
+{
+ "key": "20261019-tr-fr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut ! 👋😊 Alors, pour ton titre de séjour, voici l'essentiel ! 📄✨ Il te faut : passeport 🛂, justificatif de domicile 🏠, photos d'identité 📸, et un justificatif de ressources ou de travail 💼 (contrat, fiches de paie...). Pour les délais ⏰ : fais la demande au moins 2 à 3 mois avant l'expiration ! 🚨 Dis-moi si tu veux que je détaille la suite ! 😉👍",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Merhaba! 👋😊 Oturma izninle ilgili önemli noktalar şunlar! 📄✨ Şunlara ihtiyacın var: pasaport 🛂, ikametgâh belgesi 🏠, vesikalık fotoğraf 📸 ve gelir ya da çalışma belgesi 💼 (iş sözleşmesi, maaş bordroları vb.). Süreyle ilgili olarak ⏰: başvuruyu süre dolmadan en az 2-3 ay önce yapmanı rica ederim! 🚨 Devamını ayrıntılı anlatmamı istersen söylemen yeterli! 😉👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1345,
+    "output_tokens": 229,
+    "elapsed_ms": 3143.3769580035005,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkürler! 🙏😊 Çok işime yaradı! 🎉 Evet, devamını anlatırsan çok sevinirim! 🤩 Başvuru yaptıktan sonra sonuç kaç hafta sürüyor? ⏳ Bir de sağlık sigortası 🏥 ya da kira sözleşmesi 🏠📝 gibi ek belgeler de lazım mı? 🤔",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Je vous remercie sincèrement ! 🙏 Ces informations m'ont été très utiles. 🎉 Je serais ravi que vous m'expliquiez la suite. Combien de semaines faut-il compter pour obtenir une réponse après le dépôt de la demande ? ⏳ Faut-il également fournir des documents complémentaires, tels qu'une assurance maladie 🏥 ou un contrat de bail 🏠📝 ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1435,
+    "output_tokens": 155,
+    "elapsed_ms": 2225.0213749939576,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "b",
+    "original": "Avec plaisir ! 😊🙌 Après le dépôt, compte en général 2 à 3 mois ⏳ (ça dépend de la préfecture !). Tu reçois d'abord une attestation de dépôt 📃✅ : garde-la précieusement, elle prouve que tu es en règle pendant l'attente ! 🔒\n\nOui, l'assurance maladie 🏥 est souvent demandée, et le bail 🏠📝 peut servir de justificatif de domicile, sinon une facture d'électricité ⚡ marche aussi ! 👍\n\nEt attention ⚠️ l'erreur classique : attendre le dernier moment pour déposer ! 😱 Beaucoup de gens perdent leurs droits ❌ parce que le rendez-vous en préfecture 📅 prend des semaines à obtenir ! 🏃‍♂️💨",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Rica ederim! 😊🙌 Başvurudan sonra genellikle 2-3 ay beklemen gerekir ⏳ (bu, valiliğe göre değişiyor!). Önce sana bir başvuru belgesi verilir 📃✅: lütfen onu çok iyi sakla, çünkü bekleme süresince yasal olarak kurallara uygun olduğunu kanıtlar! 🔒\n\nEvet, sağlık sigortası 🏥 çoğunlukla isteniyor; kira sözleşmesi 🏠📝 ikametgâh belgesi yerine geçebilir, olmazsa bir elektrik faturası ⚡ da işini görür! 👍\n\nBir de dikkat etmeni rica ederim ⚠️: en sık yapılan hata, başvuruyu son ana bırakmak! 😱 Çok sayıda insan haklarını kaybediyor ❌, çünkü valilikten randevu 📅 almak haftalar sürüyor! 🏃‍♂️💨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2113,
+    "output_tokens": 354,
+    "elapsed_ms": 3284.1581249958836,
+    "bot_input_tokens": 656,
+    "bot_output_tokens": 298
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkür ederim, çok net oldu! 🙏😍 Randevu konusunda uyardığın için de sağ ol! 🚨📅 Hemen bu hafta randevuya bakacağım! 🏃‍♂️💨 Son bir şey: belgelerin fotokopisi de lazım mı yoksa asıllarını götürmek yeterli mi? 📄🤔",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Je vous remercie beaucoup, les explications étaient très claires. 🙏 Je vous remercie également de m'avoir averti au sujet du rendez-vous. 🚨📅 Je vais consulter les disponibilités dès cette semaine. 🏃‍♂️💨 Une dernière question : faut-il également fournir des photocopies des documents, ou suffit-il de présenter les originaux ? 📄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2039,
+    "output_tokens": 142,
+    "elapsed_ms": 1741.7612499848474,
+    "bot_input_tokens": 1056,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "Bonne question ! 😊📄 Ça dépend de la préfecture 🏛️, mais le plus sûr c'est d'apporter les originaux 📂✅ ET une photocopie de chaque document 🖨️👍 ! Comme ça, tu ne risques pas de te faire refuser au guichet 🚫😅. Vérifie aussi la liste exacte sur le site de ta préfecture 💻🔍, parfois on dépose tout en ligne ! 🌐✨ Bon courage pour ta démarche ! 💪🍀 À bientôt ! 👋😄",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Güzel soru! 😊📄 Bu valiliğe göre değişiyor 🏛️, ama en güvenlisi asılları 📂✅ VE her belgenin bir fotokopisini birlikte götürmen 🖨️👍! Böylece gişede geri çevrilme riskin olmaz 🚫😅. Ayrıca kesin listeyi bağlı olduğun valiliğin internet sitesinden de kontrol etmeni rica ederim 💻🔍, bazen her şey çevrimiçi teslim ediliyor! 🌐✨ Başvurunda kolaylıklar dilerim! 💪🍀 Görüşmek üzere! 👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2816,
+    "output_tokens": 236,
+    "elapsed_ms": 3023.3492919942364,
+    "bot_input_tokens": 1096,
+    "bot_output_tokens": 204
+   },
+   {
+    "side": "a",
+    "original": "Çok sağ ol, çok yardımcı oldun! 🙏😍 Asıl ve fotokopi birlikte götürürüm, valiliğin sitesine de bakarım! 💻✅ Kolay gelsin sana da, görüşürüz! 👋😄🎉",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Je vous remercie sincèrement, votre aide m'a été très précieuse. 🙏 Je me présenterai avec les originaux et leurs photocopies, et je consulterai également le site de la préfecture. 💻✅ Je vous souhaite à mon tour une bonne continuation. À bientôt. 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2503,
+    "output_tokens": 108,
+    "elapsed_ms": 1490.1513329823501,
+    "bot_input_tokens": 1429,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Avec grand plaisir ! 😊🎉 N'hésite pas à me réécrire si tu as un souci avec ton dossier 📂💬. Et surtout, pense à prendre ton rendez-vous vite ! ⏰🏃‍♂️ Bonne chance, tu vas y arriver ! 💪🍀✨ À bientôt ! 👋😄",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Çok memnuniyetle! 😊🎉 Dosyanla ilgili bir sorun yaşarsan bana tekrar yazmaktan çekinme lütfen 📂💬. Bir de randevunu en kısa sürede almayı unutmaman çok önemli, lütfen biraz acele eder misin? ⏰🏃‍♂️ Bol şans, başaracaksın! 💪🍀✨ Görüşmek üzere! 👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2868,
+    "output_tokens": 160,
+    "elapsed_ms": 2318.6109169910196,
+    "bot_input_tokens": 1404,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Tamamdır, hemen bu hafta randevuyu alacağım, söz! 🤝🏃‍♂️📅 Tekrar çok sağ ol, çok iyi oldu! 🙏😍🎉 Görüşürüz! 👋😄",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Très bien, je prendrai rendez-vous dès cette semaine, je vous en donne ma parole. 🤝🏃‍♂️📅 Je vous remercie encore, votre aide m'a été très utile. 🙏 À bientôt. 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2337,
+    "output_tokens": 88,
+    "elapsed_ms": 1911.3139160035644,
+    "bot_input_tokens": 1687,
+    "bot_output_tokens": 94
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "yasal olarak kurallara uygun olduğunu kanıtlar",
+       "explanation": "«Yasal olarak» ve «kurallara uygun» aynı anlamı tekrar ediyor; cümle biraz ağır ve dolambaçlı kalıyor.",
+       "better": "bekleme süresince yasal durumda olduğunu kanıtlar"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "randevunu en kısa sürede almayı unutmaman çok önemli, lütfen biraz acele eder misin?",
+       "explanation": "В оригіналі лише коротке нагадування «не забудь швидко записатися». Переклад додав «це дуже важливо» і окреме прохання-запитання «поквапся, будь ласка». Це додає зміст і тиск, яких відправник не вкладав.",
+       "better": "Bir de randevunu en kısa sürede almayı unutma lütfen!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: документи, строки й поради передані повністю, а діловий і м'який стилі витримані послідовно, з правильним чоловічим родом для A. Головна вада — у рядку 7 м'який стиль переріс у додане від себе прохання «поквапся», якого не було в оригіналі. Подекуди трапляються дрібні громіздкі звороти."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6250,
+  "output_tokens": 1564,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

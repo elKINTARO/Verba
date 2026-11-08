@@ -1,0 +1,290 @@
+{
+ "key": "20261019-tr-ru-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selam, nasılsın, uzun zamandır konuşamadık ya, neyse, şey diyecektim, sen o ofiste çalışıyordun ya hani göç idaresiyle ilgili işlere de bakıyorsun diye hatırlıyorum, yanlışsam düzelt tabii, ben de oturma izni için başvurmayı düşünüyorum da hangi belgeler lazım ve bu iş ne kadar sürüyor, bir fikrin var mı?",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Привет. Давно не общались. Ты работала в том офисе и, как я помню, занималась делами миграционной службы. Если я ошибаюсь, скажи. Я собираюсь подавать на вид на жительство. Какие нужны документы и сколько это занимает по времени? Что-нибудь знаешь об этом?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1139,
+    "output_tokens": 110,
+    "elapsed_ms": 2337.8781249921303,
+    "bot_input_tokens": 333,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "Привет! 👋😊 Да, всё верно, я с этим работала! 📄✨ Но скажи, пожалуйста, в какой ты стране и на каком основании подаёшься: работа, семья, учёба? 🤔 От этого зависит список документов! 🙌",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Selam. Evet, doğru, bununla çalıştım. Hangi ülkedesin ve hangi gerekçeyle başvuruyorsun: iş, aile, eğitim? Belge listesi buna bağlı.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1317,
+    "output_tokens": 78,
+    "elapsed_ms": 1480.8184999856167,
+    "bot_input_tokens": 440,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "a",
+    "original": "Ha tamam, haklısın, onu baştan söylemem lazımdı, ben Türkiye'de yaşıyorum zaten, yani şu an buradayım ama yabancı uyrukluyum tabii, ee bu yüzden soruyorum, neyse, gerekçe olarak aslında Türk bir kadınla evleniyorum önümüzdeki aylarda, yani aile izni olacak herhalde, ama bir yandan da işte çalışmayı düşünüyorum, o ayrı bir izin mi gerekiyor onu da bilmiyorum.",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ты права, это надо было сказать сразу. Я живу в Турции, сейчас нахожусь здесь, но я иностранец. Поэтому и спрашиваю. Основание такое: в ближайшие месяцы я женюсь на турчанке, так что, скорее всего, это будет семейный вид на жительство. Ещё я собираюсь работать. Нужно ли для этого отдельное разрешение, я не знаю.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1628,
+    "output_tokens": 146,
+    "elapsed_ms": 2258.2036670064554,
+    "bot_input_tokens": 577,
+    "bot_output_tokens": 197
+   },
+   {
+    "side": "b",
+    "original": "Отлично, поздравляю! 🎉💍😍 Для семейного ikamet в Турции обычно нужны: 📄\n1️⃣ паспорт + нотариальный перевод \n2️⃣ свидетельство о браке \n3️⃣ 4 биометрических фото 📸 \n4️⃣ адрес/договор аренды или тапу 🏠 \n5️⃣ медстраховка (можно оформить) 🏥 \n6️⃣ документы и ID супруги 👫 \n7️⃣ оплата пошлин 💳\n\nПодаёшь через e-ikamet онлайн, потом приходишь на приём в миграционное управление (göç idaresi) 🙌 Сам ikamet рассматривают примерно 2–3 месяца ⏳ Главное — подать до окончания легального срока пребывания! ⚠️\n\nПо работе: с семейным ikamet нужно отдельное разрешение на работу, но после брака его проще получить 💼✨ Хочешь, расскажу подробнее?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Tamam, tebrikler. Türkiye'de aile ikameti için genelde şunlar gerekir:\n1. Pasaport + noter onaylı tercüme\n2. Evlilik cüzdanı\n3. 4 biyometrik fotoğraf\n4. Adres belgesi, kira sözleşmesi veya tapu\n5. Sağlık sigortası (yaptırabilirsin)\n6. Eşinin belgeleri ve kimliği\n7. Harçların ödenmesi\n\ne-ikamet üzerinden online başvur, sonra göç idaresindeki randevuya git. İkametin kendisi yaklaşık 2-3 ayda sonuçlanır. En önemlisi, yasal kalış süren bitmeden başvur.\n\nÇalışmak için aile ikametiyle ayrı bir çalışma izni gerekir. Evlilikten sonra almak daha kolay. Ayrıntıyı anlatayım mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1947,
+    "output_tokens": 324,
+    "elapsed_ms": 3478.6470829858445,
+    "bot_input_tokens": 680,
+    "bot_output_tokens": 345
+   },
+   {
+    "side": "a",
+    "original": "Çok sağ ol, bu liste çok işime yaradı, yalnız şey, evlilik cüzdanı derken nikâhtan sonra verilen o cüzdanı kastediyorsun herhalde, yani nikâh olmadan başvuru yapamıyorum demek oluyor bu, ki bu arada vizem/turist iznim de nikâh tarihine yetişir mi emin değilim, neyse, evet lütfen çalışma izni kısmını da anlat, hem kim başvuruyor, ben mi işveren mi, hem de ne kadar sürüyor onu merak ediyorum.",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Спасибо, список очень пригодился. Под свидетельством о браке ты, видимо, имеешь в виду то, которое выдают после никаха? Значит, без никаха подать заявление я не могу. К тому же я не уверен, что моей визы или туристического разрешения хватит до даты никаха. Да, расскажи про разрешение на работу. Кто подаёт заявление: я или работодатель? И сколько это занимает?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2344,
+    "output_tokens": 146,
+    "elapsed_ms": 1988.9310829748865,
+    "bot_input_tokens": 1098,
+    "bot_output_tokens": 209
+   },
+   {
+    "side": "b",
+    "original": "Хорошо уточнил! 👍😊 Да, нужен именно официальный брак, который регистрируют в загсе (nikah в belediye) 💍📜 Религиозный никах юридической силы не имеет! ⚠️ Без него семейный ikamet не оформить 🙅‍♀️\n\nЕсли срока пребывания до свадьбы не хватает, проверь это заранее 📅 Часто оформляют краткосрочный ikamet по другому основанию или выезжают и въезжают заново 🛂 Просрочка грозит штрафом и запретом на въезд 😱🚫\n\nПо работе: обычно заявку подаёт работодатель через систему e-Devlet 💻🏢 Самому можно только в особых случаях, например через 3 года брака 👫✨ Рассматривают примерно 3–4 недели после полного пакета документов ⏳ Но лучше уточни в göç idaresi, правила часто меняются! 🙏😉",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Doğru sordun. Evet, resmî nikâh şart: belediyede kıyılan nikâh. Dinî nikâhın hukuki geçerliliği yok. Resmî nikâh olmadan aile ikameti alamazsın.\n\nKalış süren düğüne yetmiyorsa bunu şimdiden kontrol et. Çoğu kişi başka bir gerekçeyle kısa dönem ikamet alıyor ya da yurt dışına çıkıp yeniden giriyor. Süreyi aşarsan para cezası ve giriş yasağı var.\n\nÇalışma izni: başvuruyu genelde işveren e-Devlet üzerinden yapar. Kendin ancak özel durumlarda başvurabilirsin, örneğin evliliğin üçüncü yılında. Belgeler eksiksiz teslim edildikten sonra yaklaşık 3-4 hafta sürer. Yine de göç idaresine sor, kurallar sık değişiyor.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2827,
+    "output_tokens": 339,
+    "elapsed_ms": 4185.088041995186,
+    "bot_input_tokens": 1171,
+    "bot_output_tokens": 716
+   },
+   {
+    "side": "a",
+    "original": "Vay, çok net oldu bu, teşekkür ederim, yani demek ki önce belediyede nikâhı kıyıp sonra ikamete başvuracağım, ama şimdi aklıma takıldı, turist iznim nikâh tarihinden iki hafta kadar önce bitiyor galiba, bu durumda yurt dışına çıkıp tekrar girmek en mantıklısı mı yoksa kısa dönem ikamet mi, hangisi daha az dert açar sence, bir de çalışma izninde işverenin hangi belgeleri vermesi gerekiyor onu da soracaktım, uzattım yine.",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ясно, спасибо. Значит, сначала регистрирую брак в загсе, потом подаю на ikamet. Но есть проблема: туристическое разрешение заканчивается примерно за две недели до даты регистрации. Что лучше: выехать и въехать заново или оформить краткосрочный ikamet? Скажи, какой вариант создаст меньше проблем. И ещё: какие документы должен предоставить работодатель для разрешения на работу? Получилось длинно, извини.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2747,
+    "output_tokens": 167,
+    "elapsed_ms": 1971.5706669958308,
+    "bot_input_tokens": 1646,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "b",
+    "original": "Не извиняйся, всё по делу! 😊👍 Для тебя проще и надёжнее краткосрочный ikamet 🏠📄 Выезд и въезд заново работает не всегда: лимит дней по виду на жительство или безвизу могут посчитать иначе, и вопросы на границе тоже бывают 😬🛂 Но сначала проверь в göç idaresi, какой срок у тебя остаётся и подходит ли тебе такой вариант! 🙏✨\n\nВажный шаг, где часто ошибаются: подают на ikamet уже после того, как срок закончился, или тянут до последнего дня ⚠️⏰ Подавай заранее, пока разрешение действует! 📅✅\n\nОт работодателя обычно нужны: 💼\n📄 заявка в системе e-Devlet\n🏢 документы о компании: налоговая, регистрация, подпись\n👥 данные по сотрудникам (квоты)\n💰 подтверждение зарплаты не ниже минимальной\n\nСписок лучше уточнить у работодателя или в Çalışma Bakanlığı, детали меняются! 😉🙌",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Özür dileme, her şey yerinde. Senin için kısa dönem ikamet daha kolay ve güvenilir. Yurt dışına çıkıp yeniden girmek her zaman işe yaramıyor. İkamet izni ya da vizesiz giriş için günlük sınırı farklı hesaplayabilirler, sınırda da soru çıkıyor. Önce göç idaresine git. Kaç günün kaldığını ve bu seçeneğin sana uyup uymadığını öğren.\n\nBurada çok kişi hata yapıyor: ikamet başvurusunu süre bittikten sonra yapıyorlar ya da son güne bırakıyorlar. Süre geçerliyken, önceden başvur.\n\nİşverenden genelde şunlar gerekir:\n1. e-Devlet sisteminde başvuru\n2. Şirket belgeleri: vergi levhası, sicil kaydı, imza sirküleri\n3. Çalışan bilgileri (kota)\n4. Maaşın asgari ücretten düşük olmadığının belgesi\n\nListeyi işverenden ya da Çalışma Bakanlığı'ndan kesin olarak öğren. Ayrıntılar değişiyor.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3422,
+    "output_tokens": 417,
+    "elapsed_ms": 4344.8359169997275,
+    "bot_input_tokens": 1659,
+    "bot_output_tokens": 381
+   },
+   {
+    "side": "a",
+    "original": "Çok sağ ol, gerçekten, yani artık kafamda bir yol haritası oluştu sayılır, önce göç idaresine gidip kalan günlerimi soracağım, kısa dönem ikamet uygun çıkarsa onu alıp nikâhı kıyacağım, sonra da aile ikametine geçip işveren tarafını ayrıca netleştireceğim, bu arada bu sıralamayı yanlış anlamadıysam, bunca zamanını aldım, bir kahve borcum var sana artık, neyse, sağ ol bir kez daha.",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Спасибо. Теперь у меня есть план. Сначала иду в göç idaresi и узнаю, сколько дней у меня осталось. Если краткосрочный ikamet подойдёт, оформляю его и регистрирую брак. Потом перехожу на семейный ikamet и отдельно выясняю всё с работодателем. Если я не перепутал порядок, всё верно. Я отнял у тебя кучу времени, с меня кофе. Ещё раз спасибо.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3061,
+    "output_tokens": 164,
+    "elapsed_ms": 1913.9504579943605,
+    "bot_input_tokens": 2282,
+    "bot_output_tokens": 203
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "занималась делами миграционной службы",
+       "explanation": "В оригинале сказано, что она и сейчас занимается миграционными делами. В переводе это прошедшее время, будто она там больше не работает.",
+       "better": "занимаешься делами миграционной службы"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "которое выдают после никаха?",
+       "explanation": "Турецкое «nikâh» обычно означает официальную регистрацию брака. Русское «никах» означает мусульманский религиозный обряд, и смысл исказился.",
+       "better": "которое выдают после регистрации брака?"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Значит, без никаха подать заявление я не могу.",
+       "explanation": "Из-за слова «никах» собеседница решила, что речь о религиозном браке, и стала объяснять, что он не имеет юридической силы.",
+       "better": "Значит, без регистрации брака подать заявление я не могу."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "örneğin evliliğin üçüncü yılında",
+       "explanation": "В оригинале сказано «через 3 года брака», а «üçüncü yılında» значит «на третьем году», то есть раньше на год.",
+       "better": "örneğin üç yıllık evlilikten sonra"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Получилось длинно, извини.",
+       "explanation": "В оригинале извинения нет, а прямой стиль требует их убирать. Перевод добавил «извини».",
+       "better": "Получилось длинно."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Если я не перепутал порядок, всё верно.",
+       "explanation": "Фраза звучит неуклюже и по кругу. В оригинале это скорее оговорка «если я правильно понял порядок».",
+       "better": "Если я правильно понял порядок."
+      }
+     ]
+    }
+   ],
+   "summary": "Перевод точно передаёт списки документов, сроки и практические советы, а прямой стиль выдержан последовательно: смягчения и эмодзи убраны. Главная ошибка: турецкое «nikâh» передано как «никах», из-за чего собеседница ошибочно заговорила о религиозном браке. Есть и мелкие неточности со временем глаголов и сроками."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7736,
+  "output_tokens": 2289,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,282 @@
+{
+ "key": "20261015-it-pl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "salve, sono quello che ha mandato il cv per la posizione, volevo confermare il colloquio di giovedì e chiedere due cose prima, che range salariale avete in mente e se si può lavorare da remoto o solo in sede",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, jestem tym, kto wysłał CV na to stanowisko. Potwierdzam rozmowę w czwartek. Przed nią odpowiedzcie na dwa pytania: jakie widełki płacowe macie na myśli i czy można pracować zdalnie, czy tylko w biurze.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1136,
+    "output_tokens": 110,
+    "elapsed_ms": 1841.5688749955734,
+    "bot_input_tokens": 331,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "b",
+    "original": "Hejka! No spoko, że się odezwałeś/aś 😄 Ale momencik, jaką rozmowę w czwartek? Nic jeszcze nie ustalaliśmy, więc chyba coś się pomieszało. Co do widełek i zdalnej pracy, to wszystko ogarniemy na rozmowie, ale najpierw powiedz mi, co dotychczas robiłeś/aś zawodowo i ile masz doświadczenia na tym stanowisku?",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Buongiorno, la ringrazio per il Suo messaggio. Vorrei però chiarire un punto: quale colloquio giovedì? Non abbiamo ancora concordato alcuna data, quindi credo si sia verificato un malinteso. Per quanto riguarda il range salariale e la possibilità di lavorare da remoto, tratteremo entrambi gli argomenti durante il colloquio. Prima di procedere, Le chiederei però di descrivermi brevemente il Suo percorso professionale fino ad oggi e di indicarmi quanta esperienza ha maturato in questo ruolo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1367,
+    "output_tokens": 208,
+    "elapsed_ms": 2352.397959009977,
+    "bot_input_tokens": 420,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "ah scusi forse ho confuso con un altro annuncio, nessun problema allora per giovedì\n\ncomunque ho 5 anni di esperienza come sviluppatore, ultimi 3 in una software house su progetti web in react e node, prima ero in una startup piccola\n\nper salario e remoto capisco che ne parliamo al colloquio ma mi basta anche solo un'idea di massima ora, così capisco se ha senso proseguire entrambi per non perdere tempo",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Pomyliłem to z innym ogłoszeniem. Czwartek odpada.\n\nMam 5 lat doświadczenia jako programista. Ostatnie 3 lata w software housie, projekty webowe w React i Node. Wcześniej pracowałem w małym startupie.\n\nWidełki i pracę zdalną omówimy na rozmowie, rozumiem. Podajcie teraz orientacyjną wartość. Dzięki temu obaj ocenimy, czy jest sens iść dalej, i nie stracimy czasu.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1656,
+    "output_tokens": 184,
+    "elapsed_ms": 2257.661374998861,
+    "bot_input_tokens": 618,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "b",
+    "original": "No ok, bywa, luzik 😄 React i Node to dokładnie to, czego szukamy, więc brzmi spoko. Z widełkami wolę nie rzucać na ślepo w czacie, bo zależy to od seniority i tego, co ogarniasz, ale żebyś nie jechał w ciemno: powiedz, ile ty byś chciał, to zobaczymy, czy się w ogóle mijamy. To jak z terminem, bo czwartek odpada, to kiedy ci pasuje? Jakiś wtorek albo środa po południu?",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Va bene, non si preoccupi, capita. React e Node corrispondono esattamente a ciò che stiamo cercando, quindi il Suo profilo è in linea con la posizione. Preferisco non indicare un range salariale in chat senza averne definito i presupposti, perché dipende dal livello di seniority e dalle competenze specifiche; tuttavia, per evitare che si presenti senza alcuna indicazione, Le chiederei di dirmi quale retribuzione ha in mente, così potremo verificare se le nostre aspettative sono compatibili. Quanto alla data, giovedì non è possibile: quando sarebbe disponibile? Potremmo valutare un martedì oppure un mercoledì pomeriggio.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1941,
+    "output_tokens": 249,
+    "elapsed_ms": 2801.9192079955246,
+    "bot_input_tokens": 771,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "a",
+    "original": "ok capisco, io come ral penserei a una cosa tra i 35 e i 40k ma dipende anche dal pacchetto e da quanto remoto c'è\n\nper la data martedì o mercoledì pomeriggio va bene tutti e due, dopo le 15 sono libero\n\ne sul remoto almeno questo me lo può dire? anche solo se è full in sede o c'è ibrido, così mi organizzo",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Rozumiem. Jako RAL widzę 35–40 tysięcy. Zależy to też od pakietu i od tego, ile jest pracy zdalnej.\n\nTermin: wtorek i środa po południu pasują mi tak samo. Po 15 jestem wolny.\n\nPraca zdalna: powiedz chociaż to. Pełne biuro czy hybryda? Muszę się zorganizować.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2195,
+    "output_tokens": 139,
+    "elapsed_ms": 1850.2825000032317,
+    "bot_input_tokens": 1026,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "No git, 35–40 koła rocznie brzmi sensownie, nie powinno być jakiejś kosmosowej różnicy 😄 A co do pracy, mamy hybrydę, zwykle 2 dni w biurze, resztę z domu, ale szczegóły dogramy na rozmowie. To co, wtorek o 16 ci leży? Jak coś, może być też środa o tej samej porze.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Bene, un importo compreso tra i 35.000 e i 40.000 euro lordi annui mi sembra ragionevole e non dovrebbero emergere differenze rilevanti rispetto alle nostre aspettative. Per quanto riguarda la modalità di lavoro, prevediamo un modello ibrido, di norma con due giorni in ufficio e i restanti da remoto, ma i dettagli li definiremo durante il colloquio. Le andrebbe bene martedì alle 16? In alternativa, possiamo fissare il colloquio mercoledì alla stessa ora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2500,
+    "output_tokens": 200,
+    "elapsed_ms": 2265.0941250030883,
+    "bot_input_tokens": 1103,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "martedì alle 16 va benissimo, grazie\n\nibrido con 2 giorni in sede per me è ok, e sul range mi fa piacere che siamo in linea. a martedì allora",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Wtorek o 16 pasuje.\n\nHybryda z 2 dniami w biurze jest dla mnie w porządku. Widełki się zgadzają. Do wtorku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2349,
+    "output_tokens": 63,
+    "elapsed_ms": 1756.9389999989653,
+    "bot_input_tokens": 1366,
+    "bot_output_tokens": 69
+   },
+   {
+    "side": "b",
+    "original": "Super, to jesteśmy ustawieni, wtorek o 16 😄 Daj znać, jakby coś ci wypadło, to przesuniemy. Do usłyszenia i widzenia, narka!",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Perfetto, allora siamo d'accordo: martedì alle 16. Se dovesse sopraggiungere un imprevisto, La prego di avvisarmi e provvederemo a spostare l'appuntamento. Ci sentiamo e ci vediamo presto. Arrivederci.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2379,
+    "output_tokens": 100,
+    "elapsed_ms": 8753.37020799634,
+    "bot_input_tokens": 1306,
+    "bot_output_tokens": 76
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "jestem tym, kto wysłał CV na to stanowisko",
+       "explanation": "Конструкція «jestem tym, kto wysłał» звучить польською трохи штучно. Природніше сказати просто «це я надіслав».",
+       "better": "to ja wysłałem CV na to stanowisko"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Czwartek odpada.",
+       "explanation": "В оригіналі «nessun problema allora per giovedì» означає «тоді з четвергом нічого страшного», тобто кандидат просто знімає питання. Переклад стверджує, що четвер неможливий, а це інший факт.",
+       "better": "W takim razie z czwartkiem nie ma problemu."
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Czwartek odpada.",
+       "explanation": "Через цей переклад менеджер вирішив, що кандидат не може в четвер, і виключив цей день («bo czwartek odpada»).",
+       "better": "W takim razie z czwartkiem nie ma problemu."
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "obaj ocenimy",
+       "explanation": "«Obaj» вказує, що обидва співрозмовники чоловіки, хоча стать менеджера невідома.",
+       "better": "obie strony ocenią"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "quindi il Suo profilo è in linea con la posizione",
+       "explanation": "В оригіналі лише «звучить добре». Висновок, що профіль відповідає посаді, додано від себе.",
+       "better": "quindi mi sembra molto interessante"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Potremmo valutare un martedì oppure un mercoledì pomeriggio.",
+       "explanation": "Артикль «un» перед днями тижня тут звучить незграбно.",
+       "better": "Potremmo valutare martedì o mercoledì pomeriggio."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Jako RAL widzę 35–40 tysięcy.",
+       "explanation": "RAL — італійська абревіатура річної зарплати брутто, поляк її не знає. Її треба було розкрити, а не переносити без змін.",
+       "better": "Rocznie brutto widzę 35–40 tysięcy."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "tra i 35.000 e i 40.000 euro lordi annui",
+       "explanation": "В оригіналі не названо ні валюти, ні того, що сума брутто. Слова «euro lordi» додано від себе, хоча за контекстом це, найімовірніше, правильно.",
+       "better": "tra i 35.000 e i 40.000 annui"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Стилі загалом витримано добре: польська версія справді коротка й пряма, італійська — чітко ділова, факти й цифри передано точно. Найсерйозніша помилка — «Czwartek odpada» у третьому повідомленні: вона спотворила зміст і змусила менеджера виключити четвер. Також без пояснення лишилася італійська абревіатура RAL, і подекуди з'являються дрібні додавання від себе."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5826,
+  "output_tokens": 2720,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

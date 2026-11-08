@@ -1,0 +1,306 @@
+{
+ "key": "20261009-ru-ro-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut, bună ziua! Aici recepția clinicii, zi-mi pe cine pot să programez. Ce te supără, mă rog, și de cât timp ai belelele astea? Avem locuri mâine sau poimâine, deci zi tu cum te taie.",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Привет, добрый день! Это регистратура клиники, скажи, кого мне записать. Что тебя беспокоит, если не секрет, и как давно у тебя эти неприятности? Свободные места есть на завтра или послезавтра, так что говори, как тебе удобнее.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 786,
+    "output_tokens": 96,
+    "elapsed_ms": 1845.297917003336,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "Добрый день! Ну, беспокоит меня, если честно, спина, вернее поясница, хотя иногда кажется, что ниже, ближе к ноге, но это я, наверное, уже накручиваю себя, и вот эта боль то уходит на пару недель, то опять возвращается, уже, кажется, месяца четыре так тянется, а к врачу я всё не шёл, потому что то работа, то отпуск был. Вот на завтра, пожалуй, подойдёт, если есть время после обеда, а к кому записаться, я даже не знаю, к неврологу, наверное?",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Bună ziua! Mă doare spatele, mai exact zona lombară. Uneori mi se pare că durerea coboară mai jos, spre picior, dar poate doar mi-o imaginez. Durerea dispare pentru două săptămâni, apoi revine. Se întâmplă așa de vreo patru luni. La medic nu m-am dus până acum, pentru că am avut când muncă, când concediu. Mâine după-amiază îmi convine, dacă aveți loc. Nu știu la cine să mă programez. Probabil la neurolog?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1233,
+    "output_tokens": 189,
+    "elapsed_ms": 2755.3764170006616,
+    "bot_input_tokens": 417,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "b",
+    "original": "Mâine după-amiază avem loc, ai noroc! Zi-mi la ce oră te taie mai bine, să zicem între 15 și 18. Și da, neurolog ar fi ok, că dacă ți se duce durerea spre picior, aia-i treabă de nervi, deci te băgăm la el. Cum te cheamă și ce număr de telefon ai, să te trec în program?",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Завтра во второй половине дня у нас есть место, вам повезло! Скажите, на какое время вам удобнее, допустим, между 15 и 18. И да, невролог подойдёт: если боль отдаёт в ногу, это дело нервов, так что запишем вас к нему. Как вас зовут и какой у вас номер телефона, чтобы я записал вас в расписание?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1190,
+    "output_tokens": 130,
+    "elapsed_ms": 1847.035209000751,
+    "bot_input_tokens": 626,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Ой, отлично, спасибо, тогда давайте на 16:00, если можно, хотя, если там удобнее в половине пятого, я тоже успею, просто с работы надо будет отпроситься, но это моя забота. Зовут меня Андрей Сергеевич Волков, а телефон 8 912 345 67 89, и, кстати, подскажите, надо ли что-то с собой брать, вроде старых снимков, у меня где-то лежит МРТ двухлетней давности, но я не уверен, что найду её до завтра?",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "La 16:00. Mă cheamă Andrei Serghieevici Volkov, telefon 8 912 345 67 89. Spune-mi dacă trebuie să aduc ceva, de exemplu imagini mai vechi. Am pe undeva un RMN de acum doi ani, dar nu știu dacă îl găsesc până mâine.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1545,
+    "output_tokens": 118,
+    "elapsed_ms": 1967.3594999985653,
+    "bot_input_tokens": 747,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "b",
+    "original": "Perfect, te-am trecut mâine la 16:00 la neurolog, domnul Volkov. Dacă dai de RMN-ul ăla vechi, adu-l, că-i bine să-l vadă, dar dacă nu-l găsești, nu-i cine știe ce dramă, vine și așa. Ia buletinul și, dacă ai, vreo analiză sau bilet de trimitere. Ajungi cu vreo 10 minute mai devreme, să te scriem la recepție, ok?",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Отлично, я записал вас на завтра на 16:00 к неврологу, господин Волков. Если найдёте ту старую МРТ, возьмите её с собой, врачу хорошо бы её посмотреть, но если не найдёте, ничего страшного, приходите и так. Возьмите паспорт и, если есть, какие-нибудь анализы или направление. Приходите минут за 10 до приёма, чтобы мы успели вас зарегистрировать на ресепшене, хорошо?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1542,
+    "output_tokens": 168,
+    "elapsed_ms": 2153.4037919991533,
+    "bot_input_tokens": 878,
+    "bot_output_tokens": 176
+   },
+   {
+    "side": "a",
+    "original": "Да, конечно, хорошо, за десять минут буду, а может, даже и пораньше, если с работы удастся вырваться вовремя, хотя там у нас вечно что-то случается в последний момент. Паспорт возьму, полис тоже, и МРТ поищу сегодня вечером, она где-то в шкафу с документами должна быть, если жена не переложила. Спасибо вам большое, что так быстро всё устроили!",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Da, bine. Ajung cu zece minute mai devreme, poate și mai repede, dacă scap la timp de la serviciu. La noi se întâmplă mereu ceva în ultima clipă. Iau buletinul și polița. Caut RMN-ul diseară. E undeva în dulapul cu acte, dacă nu l-a mutat nevastă-mea. Mulțumesc că ați rezolvat totul atât de repede.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1854,
+    "output_tokens": 150,
+    "elapsed_ms": 2492.9385840005125,
+    "bot_input_tokens": 1097,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "b",
+    "original": "Cu plăcere, domnule Volkov! Dacă nevastă-ta l-a mutat, mai dai un semn de viață acasă, că de obicei ele știu unde-i tot. Te așteptăm mâine la 16:00, și dacă se schimbă ceva pe la serviciu, dă-ne un buzz să mutăm ora. Numai bine!",
+    "source_lang": "ro",
+    "target_lang": "ru",
+    "translation": "Пожалуйста, господин Волков! Если жена его переложила, позвоните домой, они обычно знают, где что лежит. Ждём вас завтра в 16:00, а если на работе что-то изменится, дайте нам знать, перенесём время. Всего доброго!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1721,
+    "output_tokens": 93,
+    "elapsed_ms": 1891.5862499998184,
+    "bot_input_tokens": 1200,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "a",
+    "original": "Спасибо, обязательно позвоню, если что-то изменится, хотя надеюсь, что всё получится, а жена, думаю, и правда подскажет, где эта МРТ лежит, она у меня вообще по части бумаг главная. До свидания, до завтра!",
+    "source_lang": "ru",
+    "target_lang": "ro",
+    "translation": "Mulțumesc, sun negreșit dacă se schimbă ceva. Sper să iasă totul bine. Nevasta îmi spune sigur unde e RMN-ul, ea se ocupă de acte. La revedere, pe mâine!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1782,
+    "output_tokens": 85,
+    "elapsed_ms": 1875.4745830010506,
+    "bot_input_tokens": 1337,
+    "bot_output_tokens": 97
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "если не секрет",
+       "explanation": "«Mă rog» тут просто розмовна вставка («скажи-но»). «Если не секрет» додає відтінок делікатності, якого в оригіналі немає.",
+       "better": "Что тебя беспокоит-то"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Durerea dispare pentru două săptămâni, apoi revine.",
+       "explanation": "В оригіналі «на пару тижнів», тобто приблизно. Переклад робить із цього точний термін у два тижні.",
+       "better": "Durerea dispare vreo două săptămâni, apoi revine."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Скажите, на какое время вам удобнее",
+       "explanation": "Оригінал написано розмовно, на «ти» і зі сленгом. Переклад перейшов на ввічливе «ви», хоча в першому повідомленні було «ти». Тон змінився без причини.",
+       "better": "Скажи, во сколько тебе удобнее"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "это дело нервов",
+       "explanation": "Звучить як дослівна калька. Росіянин сказав би «это по части нервов».",
+       "better": "это по части нервов"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "La 16:00.",
+       "explanation": "Загубилася згадка, що пацієнтові підійде і 16:30. Це корисна інформація для реєстратора.",
+       "better": "La 16:00. Merge și la 16:30."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Serghieevici",
+       "explanation": "По батькові транслітеровано незвично. Румунською пишуть «Sergheevici».",
+       "better": "Sergheevici"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Если найдёте ту старую МРТ, возьмите её с собой",
+       "explanation": "Реєстратор пише по-свійськи, на «ти». Переклад зробив його офіційно-ввічливим, і невимушений тон оригіналу загубився.",
+       "better": "Если найдёшь ту старую МРТ, захвати её"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "polița",
+       "explanation": "Без уточнення «polița» може означати будь-який страховий поліс. Тут ідеться про медичний.",
+       "better": "asigurarea medicală"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ждём вас завтра в 16:00, а если на работе что-то изменится, дайте нам знать",
+       "explanation": "Оригінал розмовний, на «ти», з жартом. Переклад звучить офіційно.",
+       "better": "Ждём тебя завтра в 16:00, а если на работе что поменяется, звякни нам"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "они обычно знают, где что лежит",
+       "explanation": "Незрозуміло, хто такі «они». В оригіналі мовиться про дружин загалом.",
+       "better": "жёны обычно знают, где что лежит"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Nevasta îmi spune sigur",
+       "explanation": "Без «mea» фраза звучить трохи незграбно. Природніше сказати «nevastă-mea».",
+       "better": "Nevastă-mea îmi spune sigur"
+      }
+     ]
+    }
+   ],
+   "summary": "Повідомлення пацієнта переклад передає точно й доречно скорочує до прямого стилю, не губить фактів, імен і часу. Головна вада в тому, що розмовну, сленгову мову реєстратора після першого повідомлення перекладено офіційним «ви», тож стиль «auto» не дотримано. Є також кілька дрібних неточностей і калька."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5790,
+  "output_tokens": 2647,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

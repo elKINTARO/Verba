@@ -1,0 +1,253 @@
+{
+ "key": "20261008-uk-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привіт! 👋😊 Слухай, ти ж працюєш в офісі, де займаються документами? 📄✨ Допоможи, будь ласка, з посвідкою на проживання! 🏠🇺🇦 Які документи потрібні і скільки часу це все займає? ⏳🙏❗",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Merhaba, 👋😊 Evrak işleriyle ilgilenen bir ofiste çalıştığınızı biliyorum. 📄✨ Oturma izni konusunda bana yardımcı olabilir misiniz? 🏠🇺🇦 Hangi belgelerin gerektiğini ve sürecin ne kadar sürdüğünü öğrenmek istiyorum. ⏳🙏❗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 827,
+    "output_tokens": 146,
+    "elapsed_ms": 2596.5909589976945,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "b",
+    "original": "Merhaba, tabii ki yardımcı olurum, ama önce şunu söyleyeyim, oturma izninin türü baya şey belirliyor yani ikamet mi, çalışma mı, öğrenci mi, aile birleşimi mi diye, çünkü belgeler ona göre değişiyor, sonra da bir de sen Türkiye'de misin yoksa başvuruyu yurt dışından mı yapacaksın onu bilmem lazım, bu arada bayrağı görünce Ukrayna'dan geldiğini tahmin ettim ama yanlışsam düzelt, çünkü o durumda geçici koruma gibi başka bir yol da çıkabiliyor karşımıza.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Привіт. Допоможу. Спершу скажи, який саме дозвіл тобі потрібен: проживання, робота, навчання чи возз'єднання сім'ї. Від цього залежить перелік документів. Ще скажи, де ти зараз: у Туреччині чи подаватимеш заяву з-за кордону. Бачила прапор, тому думаю, що ти з України. Якщо помиляюся, виправ мене. У такому разі є ще один шлях, тимчасовий захист.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1155,
+    "output_tokens": 170,
+    "elapsed_ms": 2293.723750000936,
+    "bot_input_tokens": 473,
+    "bot_output_tokens": 244
+   },
+   {
+    "side": "a",
+    "original": "Дякую, що відгукнулась! 🥰🙏 Так, ти права, я з України! 🇺🇦💛 \n\nМені потрібен дозвіл саме на проживання, короткостроковий, думаю! 🏠📄 Я зараз у Туреччині 🇹🇷✈️ вже кілька місяців! 😊 \n\nА що там з тимчасовим захистом? 🤔❓ Він теж дає право жити тут? 🙏✨ І які документи треба для нього? 📋⏳",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Yanıt verdiğiniz için teşekkür ederim. Evet, doğru tahmin ettiniz, Ukrayna'danım.\n\nİhtiyacım olan, kısa dönemli bir ikamet izni olduğunu düşünüyorum. Şu anda birkaç aydır Türkiye'deyim.\n\nGeçici korumanın durumu nedir? Bu statü de Türkiye'de ikamet etme hakkı veriyor mu? Başvuru için hangi belgelerin gerektiğini de öğrenmek isterim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1305,
+    "output_tokens": 189,
+    "elapsed_ms": 2417.4490830009745,
+    "bot_input_tokens": 617,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "Şimdi şöyle, geçici koruma aslında ayrı bir statü, yani kısa dönem ikamet iznine benzemiyor ama Türkiye'de kalma hakkını veriyor, hatta Ukraynalılar için genelde ikamet izni almak yerine bu yolu kullanıyorlar çünkü ücret yok, ama (burada bir de şunu eklemem lazım) güncel uygulamalar sık değişiyor, o yüzden en son durumu mutlaka göçidaresinin sitesinden ya da il müdürlüğünden teyit et.\n\nBelge tarafında kısaca pasaport ya da kimlik belgesi, Türkiye'ye giriş bilgisi, adres bilgisi ve biyometrik fotoğraflar lazım oluyor, kısa dönem ikamet için ise bunlara ek olarak e-ikamet formu, sağlık sigortası ve yeterli maddi imkân gösteren belge isteniyor, bir de şu var ki insanlar en çok işte sigortayı başvurudan önce yaptırmayı unutuyor ya da vize/muafiyet süresi bitmeden başvuruyu yapmıyor, bunu ayrıca konuşuruz istersen.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Тимчасовий захист — окремий статус. Це не короткостроковий дозвіл на проживання, але він дає право залишатися в Туреччині. Українці зазвичай обирають саме його замість дозволу на проживання, бо він безкоштовний. Практика часто змінюється. Актуальну інформацію перевір на сайті міграційної служби або в обласному управлінні міграції.\n\nДокументи: паспорт або посвідчення особи, відомості про в'їзд до Туреччини, адреса, біометричні фото. Для короткострокового дозволу на проживання додатково потрібні: форма е-ікамет, медичне страхування, документ про достатні кошти. Найчастіші помилки: люди забувають оформити страховку до подання заяви або подають її після завершення візового чи безвізового терміну. Про це поговоримо окремо, якщо хочеш.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1754,
+    "output_tokens": 294,
+    "elapsed_ms": 3203.0837499987683,
+    "bot_input_tokens": 906,
+    "bot_output_tokens": 429
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую, це так допомогло! 🥰🙏✨ \n\nТак, давай поговоримо про терміни! ⏳📅 Скільки часу зазвичай іде від подання заяви до отримання картки? 🪪🤔 І чи є різниця між тимчасовим захистом і ікаметом по часу? ❓😊 \n\nА ще я вже тут кілька місяців, безвізові 90 днів можуть скоро закінчитись! 😱⚠️ Що мені робити спершу: страховку чи заяву? 🏥📝🙏",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Çok teşekkür ederim, bu bilgiler gerçekten çok işime yaradı.\n\nEvet, süreleri konuşalım. Başvurunun yapılmasından kartın elinize ulaşmasına kadar genellikle ne kadar zaman geçiyor? Geçici koruma ile ikamet izni arasında süre bakımından bir fark var mı?\n\nAyrıca birkaç aydır buradayım ve vizesiz kalış süresi olan 90 gün yakında dolabilir. Bu durumda önce hangi adımı atmalıyım: sigortayı mı yaptırmalıyım, yoksa başvuruyu mu yapmalıyım?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1921,
+    "output_tokens": 233,
+    "elapsed_ms": 2691.8188329982513,
+    "bot_input_tokens": 1085,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "b",
+    "original": "Önce sigorta, kesinlikle, çünkü sigortasız e-ikamet başvurusu ya eksik kalıyor ya da randevu aşamasında takılıyor, yani sırayı şöyle düşün: önce sigortayı yaptır (en az bir yıllık ve Türkiye'de geçerli olanı seç, bunu çoğu kişi kısa tutup sonra sorun yaşıyor), sonra e-ikamet formunu doldur, randevunu al ve 90 gün dolmadan başvurunu yapmış ol, çünkü başvuru tarihi senin için önemli, kart sonradan da gelse olur.\n\nSüre konusunda kesin rakam veremem, çünkü il il değişiyor, ama kart genelde birkaç hafta ile iki-üç ay arasında bir yerde geliyor, geçici korumada ise kayıt için sıra ve il durumuna göre değişiyor, o yüzden en doğrusu bulunduğun ilin göç idaresine sormak, ayrıca bu arada bir de şunu unutma: 90 günü geçirirsen ihlal sayılıp para cezası ya da giriş yasağı çıkabiliyor.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Спочатку страховка. Без неї заява на е-ікамет залишається неповною або застрягає на етапі запису. Порядок такий. Оформи страховку: мінімум на рік, чинну в Туреччині. Багато хто бере коротшу і потім має проблеми. Заповни форму е-ікамет. Запишись на прийом. Подай заяву до закінчення 90 днів. Важлива дата подання, а картка може прийти й пізніше.\n\nТочних термінів не назву. Вони різняться залежно від провінції. Картка зазвичай приходить за кілька тижнів або за два-три місяці. З тимчасовим захистом реєстрація залежить від черги та ситуації в провінції. Запитай у міграційної служби своєї провінції. І пам'ятай: якщо перебудеш понад 90 днів, це порушення. За нього можуть виписати штраф або накласти заборону на в'їзд.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2353,
+    "output_tokens": 313,
+    "elapsed_ms": 3393.6178330004623,
+    "bot_input_tokens": 1568,
+    "bot_output_tokens": 412
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую, ти мене просто врятувала! 🥰🙏✨ Тепер усе зрозуміло: страховка 🏥, потім е-ікамет 📝, запис 📅 і подача до кінця 90 днів! ⏳❗\n\nЗавтра ж піду оформлювати страховку, а потім перевірю терміни в міграційній службі своєї провінції! 🏃‍♀️💨 Ще раз величезне дякую! 💛🇺🇦😘",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Çok teşekkür ederim, bana gerçekten büyük bir yardımınız dokundu. Artık süreç net: önce sigorta, ardından e-ikamet formu, randevu ve 90 günlük sürenin bitiminden önce başvurunun yapılması.\n\nYarın sigorta işlemlerini başlatacağım, ardından da bulunduğum ilin göç idaresinden süreleri teyit edeceğim. Tekrar çok teşekkür ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2392,
+    "output_tokens": 166,
+    "elapsed_ms": 2307.629208997241,
+    "bot_input_tokens": 1589,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "b",
+    "original": "Rica ederim, ne demek, çok güzel özetlemişsin zaten, yalnız bir şeyi ekleyeyim de aklında kalsın: sigorta poliçeni ve başvuru evraklarını çıkarırken hem orijinallerini hem de birer fotokopisini yanında bulundur, randevu günü eksik çıkınca insanlar boşuna ikinci kez gidiyor, ben de bunu birkaç kez gördüm (neyse, uzatmayayım), takıldığın bir yer olursa yaz bana.\n\nKolay gelsin, umarım her şey sorunsuz geçer! 🍀",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Нема за що. Ти все добре підсумувала. Запам'ятай ще одне: на прийом бери оригінали страхового полісу та всіх документів для заяви і по одній копії кожного. Коли чогось бракує, люди їдуть вдруге, і даремно. Я таке бачила не раз. Не буду розтягувати. Якщо щось не вийде, пиши.\n\nУспіхів, нехай усе мине без проблем! 🍀",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2394,
+    "output_tokens": 153,
+    "elapsed_ms": 2532.370875000197,
+    "bot_input_tokens": 2146,
+    "bot_output_tokens": 223
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Merhaba, 👋😊",
+       "explanation": "У діловому стилі такий рядок емодзі (👋😊, 📄✨, ⏳🙏❗) виглядає недоречно. До того ж у наступних повідомленнях перекладач емодзі прибирав, тож стиль непослідовний.",
+       "better": "Merhaba,"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Якщо помиляюся, виправ мене. У такому разі є ще один шлях, тимчасовий захист.",
+       "explanation": "В оригіналі тимчасовий захист можливий саме тому, що співрозмовниця з України. Через порядок речень у перекладі виходить, що цей шлях з'являється, якщо авторка помиляється.",
+       "better": "Якщо помиляюся, виправ мене. Якщо ти з України, є ще один шлях — тимчасовий захист."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Картка зазвичай приходить за кілька тижнів або за два-три місяці.",
+       "explanation": "В оригіналі йдеться про проміжок від кількох тижнів до двох-трьох місяців. Слово «або» робить з цього два окремі варіанти.",
+       "better": "Картка зазвичай приходить за строк від кількох тижнів до двох-трьох місяців."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "нехай усе мине без проблем",
+       "explanation": "«Мине» тут звучить невдало, бо означає «закінчиться, відійде». Природніше сказати «пройде».",
+       "better": "нехай усе пройде без проблем"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: правильно передані документи, строки, порядок дій і граматичний рід, а різні стилі витримані. Головна вада — у другому повідомленні змінився логічний зв'язок щодо тимчасового захисту. Також є дрібні неточності: емодзі в діловому стилі першого рядка і «або» замість діапазону строків."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7140,
+  "output_tokens": 1866,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

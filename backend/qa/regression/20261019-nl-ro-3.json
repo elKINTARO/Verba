@@ -1,0 +1,282 @@
+{
+ "key": "20261019-nl-ro-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hé, zeg, ben je dit weekend eigenlijk al druk bezig, want ik zat net naar het weerbericht te kijken (zonnig, wat eigenlijk nooit klopt maar goed) en dacht ineens: zullen we gewoon naar zee gaan, naar Zandvoort of misschien iets rustigers zoals Bergen aan Zee, als je tenminste niet weer een of ander verjaardagsdingetje hebt waar je me niet over verteld hebt?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bună, spune-mi, ai cumva deja planuri în weekendul acesta? Mă uitam adineauri la prognoza meteo (zice că va fi senin, deși de obicei nu se adeverește, dar fie) și mi-a venit brusc o idee: ce-ar fi să mergem pur și simplu la mare, la Zandvoort sau poate într-un loc mai liniștit, cum ar fi Bergen aan Zee, dacă nu cumva ai din nou vreo zi de naștere de care nu mi-ai spus nimic? Ți-aș fi recunoscător dacă mi-ai da de veste când poți.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1337,
+    "output_tokens": 218,
+    "elapsed_ms": 3285.113874997478,
+    "bot_input_tokens": 312,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "b",
+    "original": "Bună! Ei bine, ce să zic, în mod surprinzător, weekendul meu este deocamdată liber ca o pagină de caiet nou, iar zilele de naștere pe care ți le-am ascuns se pare că au fost toate consumate, deci poți răsufla ușurat. 😄\n\nIdeea cu marea îmi surâde, chiar dacă prognoza meteo are o reputație îndoielnică, de mincinos înrăit. Dar spune-mi, înainte de orice: se mănâncă bine acolo? Pentru că, dacă planul se reduce la nisip în pantofi și vânt în păr, fără un pește proaspăt sau măcar o porție de cartofi prăjiți demni de acest nume, voi avea serioase rezerve.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Hoi! Nou ja, wat zal ik zeggen, tot mijn eigen verbazing is mijn weekend voorlopig nog zo leeg als een gloednieuw schrift, en de verjaardagen die ik voor je verborgen hield zijn blijkbaar allemaal al geweest, dus je kunt opgelucht ademhalen. 😄\n\nHet idee van de zee spreekt me wel aan, ook al heeft het weerbericht een dubieuze reputatie, die van een verstokte leugenaar. Maar zeg eens, voordat we iets afspreken: kun je daar lekker eten? Want als het plan neerkomt op zand in je schoenen en wind door je haar, zonder verse vis of op zijn minst een portie friet die die naam waardig is, heb ik serieuze bedenkingen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1407,
+    "output_tokens": 282,
+    "elapsed_ms": 3478.0288339825347,
+    "bot_input_tokens": 542,
+    "bot_output_tokens": 263
+   },
+   {
+    "side": "a",
+    "original": "Haha, nou, als het om friet gaat ben je bij mij aan het juiste adres, want in Bergen aan Zee zit er volgens mij zo'n tent vlak bij de boulevard (ik weet de naam even niet meer, iets met een vis of een meeuw, in elk geval iets met een dier) waar ze kibbeling bakken die echt nergens op lijkt, zo goed, en anders pakken we gewoon een strandpaviljoen en doen we heel deftig met een biertje en een broodje gamba, wat ook prima is, toch?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Haha, ei bine, dacă e vorba de cartofi prăjiți, ai nimerit exact unde trebuie, pentru că în Bergen aan Zee există, din câte știu, un local chiar lângă faleză (momentan nu-mi amintesc numele, ceva cu un pește sau cu un pescăruș, în orice caz ceva cu o vietate) unde fac kibbeling, bucăți de pește pane prăjite, atât de bune încât nu seamănă cu nimic altceva. Iar dacă nu, mergem pur și simplu la un pavilion de pe plajă și facem pe distinșii, cu o bere și un sandviș cu creveți, ceea ce ar fi tot foarte bine, nu crezi?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2086,
+    "output_tokens": 253,
+    "elapsed_ms": 3372.9244580026716,
+    "bot_input_tokens": 764,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "Kibbeling, creveți, bere rece și briza mării: iată, în sfârșit, un program pe care îl pot privi cu respect! Mărturisesc că localul cu „ceva cu o vietate\" în nume mă lasă puțin perplexă, dar sunt dispusă să îți acord încredere, cu condiția ca, în caz de eșec, sandvișul cu creveți să fie onorat întocmai.\n\nDeci, cu această promisiune solemnă pe masă, mă declar de acord. Sâmbătă sau duminică, ce preferi?",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Kibbeling, garnalen, koud bier en een zeebriesje: eindelijk een programma waar ik met respect naar kan kijken! Ik beken dat die tent met \"iets met een dier\" in de naam me een beetje perplex laat staan, maar ik ben bereid je te vertrouwen, op voorwaarde dat bij een mislukking het broodje gamba zonder mankeren wordt nagekomen.\n\nDus, met die plechtige belofte op tafel ga ik akkoord. Zaterdag of zondag, wat heeft jouw voorkeur?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2086,
+    "output_tokens": 195,
+    "elapsed_ms": 3032.917667005677,
+    "bot_input_tokens": 1058,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "a",
+    "original": "Gedeald, het broodje gamba is dan een heilige plicht, ik zweer het op mijn eigen kibbeling! Zaterdag lijkt me eigenlijk het beste, want het weerbericht zei zaterdag zon en zondag \"misschien wat bewolking\", wat in mijn ervaring betekent dat het gaat regenen precies wanneer jij je handdoek hebt uitgespreid, dus laten we vroeg gaan, zeg tien uur bij jou voor de deur, of is dat voor jou nog midden in de nacht?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Perfect, atunci sandvișul cu creveți devine o datorie sfântă, îți jur pe propriul meu kibbeling! Sâmbătă mi se pare, de fapt, cea mai potrivită, pentru că prognoza zice că sâmbătă va fi soare, iar duminică „poate niște nori\", ceea ce, din experiența mea, înseamnă că va ploua exact când îți vei fi întins prosopul. Așa că hai să plecăm devreme, să zicem la zece, la ușa ta, dacă nu ți se pare cumva prea devreme. Ți-aș fi recunoscător dacă mi-ai spune dacă ți se potrivește ora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2744,
+    "output_tokens": 235,
+    "elapsed_ms": 3687.303750019055,
+    "bot_input_tokens": 1149,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "Sâmbătă este, așadar, aleasă, iar jurământul pe kibbeling îl consemnez cu toată solemnitatea cuvenită. 😄\n\nOra zece mi se pare onorabilă, deși, drept să-ți spun, o fac cu o ușoară strângere de inimă, căci sâmbăta dimineața e momentul în care adorm cel mai frumos. Totuși, pentru un kibbeling demn de legendă, sunt gata să mă smulg din brațele așternuturilor. Vino la ușa mea la zece fix, iar eu voi fi pregătită, cu pălăria pe cap și cu stomacul în stare de alertă!",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Zaterdag is dus gekozen, en de eed op de kibbeling noteer ik met alle plechtigheid die daarbij hoort. 😄\n\nTien uur lijkt me een eerbare tijd, hoewel ik, eerlijk gezegd, met een lichte krop in de keel instem, want zaterdagochtend is precies het moment waarop ik het heerlijkst slaap. Maar voor een kibbeling die de geschiedenisboeken in gaat ben ik bereid mezelf uit de armen van mijn dekbed te rukken. Sta om stipt tien uur voor mijn deur, dan ben ik klaar, met een hoed op mijn hoofd en mijn maag in de alarmfase!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2725,
+    "output_tokens": 246,
+    "elapsed_ms": 3033.950499986531,
+    "bot_input_tokens": 1484,
+    "bot_output_tokens": 234
+   },
+   {
+    "side": "a",
+    "original": "Perfect, dan zie ik je zaterdag om tien uur voor je deur, met de auto vol tanken en een tas met handdoeken en zonnebrand (en een extra trui, want de wind daar is altijd onbetrouwbaar, zelfs als de zon doet alsof er niks aan de hand is), en als ik te laat ben is dat alleen omdat ik nog even die kibbeling-tent moet googelen zodat ik niet ga bluffen.",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Perfect, atunci ne vedem sâmbătă la zece, la ușa ta, cu mașina cu rezervorul plin și cu o geantă cu prosoape și cremă de plajă (și cu un pulover în plus, pentru că vântul de acolo nu e niciodată de încredere, chiar și când soarele se preface că totul e în regulă). Iar dacă întârzii, ar fi doar pentru că trebuie să caut pe Google localul acela cu kibbeling, ca să nu mă apuc să te păcălesc cu povești.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2986,
+    "output_tokens": 188,
+    "elapsed_ms": 3062.0352079859003,
+    "bot_input_tokens": 1585,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "Atunci totul este stabilit, iar eu mă înclin în fața atâtor precauții: mașina cu rezervorul plin, puloverul de rezervă și, mai ales, căutarea pe Google, care dovedește o sinceritate demnă de laudă. 😄\n\nTe rog doar să nu te sperii dacă mă vei găsi sâmbătă la zece cu ochii încă somnoroși, dar cu un zâmbet larg, anticipând kibbelingul. Ne vedem, așadar, la ușa mea, iar de acolo drumul spre mare să ne fie ușor!",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Dan is alles geregeld, en ik buig het hoofd voor zoveel voorzorgsmaatregelen: de auto met een volle tank, de extra trui en vooral het googelen, wat getuigt van een lovenswaardige oprechtheid. 😄\n\nSchrik alleen niet als je me zaterdag om tien uur nog met slaperige ogen aantreft, maar met een brede glimlach, in blijde afwachting van de kibbeling. Tot dan dus, bij mijn deur, en moge de weg naar zee ons licht vallen!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2608,
+    "output_tokens": 190,
+    "elapsed_ms": 2514.623291994212,
+    "bot_input_tokens": 1902,
+    "bot_output_tokens": 208
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ți-aș fi recunoscător dacă mi-ai da de veste când poți.",
+       "explanation": "Perekladach dodav tsile rechennia-prokhannia, yakoho v oryhinali ne bulo. Styl «gentle» ne dozvoliaie dodavaty vlasni prokhannia.",
+       "better": "(vydalyty rechennia)"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "recunoscător",
+       "explanation": "Stat vidpravnyka nevidomyi, a forma cholovichoho rodu tse prypushchaie. Do toho zh vona stoit u dodanomu rechenni.",
+       "better": "(vydalyty rechennia)"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "het broodje gamba zonder mankeren wordt nagekomen",
+       "explanation": "Pro sendvich ne kazhut, shcho yoho «vykonuiut» (nakomen); nidersklandskoiu tse zvuchyt dyvno.",
+       "better": "ik dat broodje gamba zonder mankeren krijg"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Ți-aș fi recunoscător dacă mi-ai spune dacă ți se potrivește ora.",
+       "explanation": "Dodano zaive rechennia-prokhannia, yakoho v oryhinali nemaie.",
+       "better": "(vydalyty rechennia)"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "dacă nu ți se pare cumva prea devreme",
+       "explanation": "Vtrachenyi zhart: v oryhinali pytaiut, chy desiata ranku dlia neyi shche «seredyna nochi».",
+       "better": "sau pentru tine e încă miezul nopții?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Tien uur lijkt me een eerbare tijd",
+       "explanation": "«Eerbaar» – doslivna kalka z rumunskoi; pro chas nidersklandskoiu tak ne kazhut.",
+       "better": "Tien uur lijkt me een fatsoenlijk tijdstip"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "met een lichte krop in de keel",
+       "explanation": "«Krop in de keel» oznachaie zvorushennia do sliz, a ne lehkyi zhal. Tut dorechnishe «z vazhkym sertsem».",
+       "better": "met een licht bezwaard hart"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "moge de weg naar zee ons licht vallen",
+       "explanation": "Doslivna kalka rumunskoho pobazhannia; nidersklandskoiu pro dorohu tak ne kazhut.",
+       "better": "en dan op naar zee, goede reis!"
+      }
+     ]
+    }
+   ],
+   "summary": "Perekladach dobre peredaie zmist, zharty y literaturnyi styl B. Mistsevi realii na zrazok kibbeling chy faleza tezh peredano vdalo. Holovna vada v napriamku A→B: perekladach dvichi dodaie vlasne vvichlyve prokhannia, yakoho ne bulo, i do toho zh u cholovichomu rodi. V nidersklandskykh perekladakh trapliaiutsia pooodynoki kalky z rumunskoi."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7082,
+  "output_tokens": 2653,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,275 @@
+{
+ "key": "20261008-uk-ro-3",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привіт! Слухайте, мені б на цьому тижні до лікаря вмоститись, бо в мене щось болить і болить, вже задовбало, постійно вертається. Є якісь вільні віконця?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Bună! Ascultați, aș vrea să mă încadrez și eu la un consult în săptămâna asta, pentru că mă tot doare ceva și nu mai scap de durere, m-am săturat, mereu revine. Aveți ceva ferestre libere?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 649,
+    "output_tokens": 91,
+    "elapsed_ms": 2181.9570419975207,
+    "bot_input_tokens": 326,
+    "bot_output_tokens": 73
+   },
+   {
+    "side": "b",
+    "original": "Bună ziua! Da, avem, cum să nu. Stați să mă uit în programări... Am joi la 10 și vineri la 14, care v-ar veni mai bine? Și spuneți-mi, vă rog, ce anume vă doare și de când tot vă chinuie așa?",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Добрий день! Так, є. Зараз гляну в записах. Є четвер на 10:00 і п'ятниця на 14:00. Обирайте. Скажіть, що саме болить і відколи це триває.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 979,
+    "output_tokens": 73,
+    "elapsed_ms": 1478.3510830020532,
+    "bot_input_tokens": 419,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "a",
+    "original": "Оо, супер! Тоді четвер на 10:00 мені ок, цей час забивайте. Болить в попереку, десь тижнів зо три вже, то трохи попустить, то знов вигинає, особливо як довго посиджу за компом.",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Ooo, super! Atunci joi la 10:00 mi se potrivește, rezervați-mi ora asta. Mă doare în zona lombară, de vreo trei săptămâni, când mai slăbește puțin, când mă prinde iar, mai ales dacă stau mult la calculator.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 904,
+    "output_tokens": 101,
+    "elapsed_ms": 2061.9518750027055,
+    "bot_input_tokens": 472,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Bun, v-am notat joi la 10:00, atunci. Durerea de șale, de trei săptămâni, mă rog, nu-i de colea, vă înțeleg, că stat la calculator toată ziua nu-i pentru spinare. Spuneți-mi numele dumneavoastră întreg și un număr de telefon, să vă trec în programare. Și să aveți la dumneavoastră, dacă aveți, vreo analiză sau o radiografie mai veche.",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Добре, четвер, 10:00, записано. Біль у попереку три тижні — це серйозно, я розумію. Сидіти весь день за комп'ютером для спини шкідливо. Назвіть повне ім'я та номер телефону. Візьміть із собою старі аналізи чи рентген, якщо вони є.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1218,
+    "output_tokens": 110,
+    "elapsed_ms": 1921.2648329994408,
+    "bot_input_tokens": 618,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Дякую! Мене звати Андрій Коваленко, телефон 0967345218. Старих аналізів нема, рентгену теж не робив, тільки МРТ колись давно, але де воно зараз, хз 😅 Шукатиму вдома. А до якого лікаря я записаний, до невролога чи ще до когось?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Mulțumesc! Mă numesc Andrii Kovalenko, telefon 0967345218. Analize vechi nu am, radiografie nu am făcut, doar un RMN cândva, demult, dar unde e acum, habar n-am 😅 O să-l caut acasă. Și la ce medic sunt programat, la neurolog sau la altcineva?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1162,
+    "output_tokens": 123,
+    "elapsed_ms": 2020.7589999990887,
+    "bot_input_tokens": 667,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Domnu' Kovalenko, v-am trecut: joi la 10:00, număr 0967345218. Păi, pentru șale, de obicei vă vede mai întâi ortopedul, că el se uită la coloană, și dacă e nevoie, vă trimite mai departe la neurolog. Dacă găsiți RMN-ul, e bine să-l aduceți, da' dacă nu, nu-i dramă, vedem noi ce și cum. Vă mai doare și în picior sau vă amorțește ceva, ori e numai în spate?",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Пане Коваленко, я вас записала: четвер, 10:00, номер 0967345218. З попереком спочатку йдуть до ортопеда. Він дивиться хребет і, якщо треба, направляє до невролога. МРТ знайдете — принесіть. Не знайдете — нічого страшного, розберемося. Біль віддає в ногу, німіє щось? Чи болить тільки спина?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1522,
+    "output_tokens": 139,
+    "elapsed_ms": 2193.3686249976745,
+    "bot_input_tokens": 903,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "a",
+    "original": "Та ні, в ногу нібито не віддає і не німіє, слава богу. Тільки в попереку тягне, а як різко нахилюсь чи встану після компа, то аж стрільне. Ну то ортопед так ортопед, норм. Це ж на цей четвер, так? Не на наступний?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Nu, în picior parcă nu iradiază și nici nu amorțește, slavă Domnului. Doar în zona lombară trage, iar când mă aplec brusc sau mă ridic după ce am stat la calculator, simt o înțepătură ca un fulger. Dar ortoped, deci ortoped, e în regulă. Este pentru joia asta, da? Nu pentru cea viitoare?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1378,
+    "output_tokens": 138,
+    "elapsed_ms": 2452.009332999296,
+    "bot_input_tokens": 918,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "Da, da, pentru joia asta, la 10:00, să nu vă fac încurcătură! Veniți cu zece minute mai devreme, să vă fac fișa. Și dacă găsiți RMN-ul, luați-l cu dumneavoastră. Până atunci, nu vă forțați la ridicat greu, că vă mai prinde fulgerul ăla. Și dacă vi se face rău de tot ori vă amorțește piciorul, sunați-ne repede, nu mai așteptați până joi. Ne vedem joi, domnu' Kovalenko!",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Так, цей четвер, 10:00. Не наступний. Прийдіть на десять хвилин раніше, я заведу картку. Знайдете МРТ, візьміть із собою. До четверга не піднімайте нічого важкого, інакше знову вистрелить. Якщо стане зовсім зле або заніміє нога, телефонуйте одразу. Не чекайте до четверга. До четверга, пане Коваленку!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1640,
+    "output_tokens": 146,
+    "elapsed_ms": 2322.092334001354,
+    "bot_input_tokens": 1227,
+    "bot_output_tokens": 199
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "aș vrea să mă încadrez și eu la un consult",
+       "explanation": "В оригіналі розмовне «вмоститись до лікаря», а переклад звучить рівно й офіційно. Невимушений, сленговий тон пацієнта трохи згладжено.",
+       "better": "aș vrea să prind și eu o programare la doctor"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Aveți ceva ferestre libere?",
+       "explanation": "«Ferestre» для вільного часу на прийом звучить як калька з українського «віконця». Румуни частіше кажуть «locuri libere».",
+       "better": "Mai aveți ceva locuri libere?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Mă doare în zona lombară",
+       "explanation": "Розмовне «в попереку» перекладено медичним терміном, тож тон пацієнта став офіційнішим.",
+       "better": "Mă doare la șale"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Пане Коваленко",
+       "explanation": "У звертанні прізвище має стояти в кличному відмінку. У рядку 8 перекладач це зробив правильно.",
+       "better": "Пане Коваленку"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Dar ortoped, deci ortoped, e în regulă.",
+       "explanation": "Український зворот «ортопед так ортопед» перекладено дослівно, і румунською він звучить незграбно.",
+       "better": "Bine, atunci la ortoped, e ok."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Este pentru joia asta, da?",
+       "explanation": "Повна форма «Este» робить репліку книжною, хоча пацієнт пише невимушено.",
+       "better": "E pentru joia asta, da?"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Не чекайте до четверга. До четверга, пане Коваленку!",
+       "explanation": "«До четверга» повторюється підряд, і текст звучить незграбно.",
+       "better": "Не чекайте четверга. Чекаємо вас, пане Коваленку!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади точно передають зміст: дати, час, телефон, ім'я, симптоми, а також граматичний рід обох співрозмовників. Різкий стиль для реплік адміністраторки витримано добре. Слабше вийшло зі сленговим тоном пацієнта: румунською він часто звучить нейтрально або книжно, а місцями з'являються кальки на кшталт «ortoped, deci ortoped»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5555,
+  "output_tokens": 2050,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

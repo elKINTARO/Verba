@@ -1,0 +1,273 @@
+{
+ "key": "20261009-pl-ro-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hej! 👋😊 Słuchaj, raport jest na jutro na 9:00 ⏰😱 a ja wciąż czekam na Twoje liczby 📊🙏 Dałbyś radę mi je podesłać jeszcze dzisiaj? 🙌 Bardzo proszę! 💪✨",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Bună ziua! Raportul trebuie predat mâine la ora 9:00, iar eu încă aștept cifrele dumneavoastră. Ați putea să mi le trimiteți astăzi? Vă rog frumos.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1036,
+    "output_tokens": 79,
+    "elapsed_ms": 2144.561708002584,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Bună! Of, știu, mă scuz, sunt în urmă rău de tot. Au întârziat cei de la vânzări cu datele și nu pot să închid cifrele fără ele, că ies aiurea. Se poate să ți le dau mâine dimineață pe la 8, cu o zi de grație? Promit că le trimit imediat ce le primesc, fără ghinion, jur 🙏",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Cześć! Wiem, przepraszam, jestem strasznie spóźniona. Dział sprzedaży opóźnił się z danymi, a bez nich nie mogę zamknąć liczb, bo wyjdą bez sensu. Czy mogłabym przesłać Ci je jutro rano około 8:00, z dniem łaski? Obiecuję, że wyślę je od razu, gdy tylko je dostanę, bez żadnego pecha, przysięgam 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1290,
+    "output_tokens": 166,
+    "elapsed_ms": 3403.6286670016125,
+    "bot_input_tokens": 403,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Ojej, 8:00 rano to dla mnie za późno! 😅😬 Raport muszę złożyć na 9:00, a przecież muszę jeszcze wszystko wkleić i sprawdzić 📋🔍 Może podeślesz mi chociaż wstępne liczby na dziś? 📊✨ Choćby z zaznaczeniem, że to szacunki 🙏 A finalne poprawimy jak dział sprzedaży odda dane! 💪😊",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Ora 8:00 dimineața este prea târziu pentru mine. Raportul trebuie depus până la ora 9:00, iar eu trebuie încă să introduc toate datele și să le verific. Ați putea să-mi trimiteți astăzi măcar cifrele preliminare, chiar și cu mențiunea că sunt estimări? Versiunea finală o vom corecta imediat ce departamentul de vânzări va furniza datele.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1402,
+    "output_tokens": 152,
+    "elapsed_ms": 2246.8874999976833,
+    "bot_input_tokens": 593,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "Mda, ai dreptate, la 8 e prea pe muchie, te înțeleg. Hai să facem așa: azi pe seară îți dau cifrele preliminare, marcate clar ca estimări, ca să ai ce băga în raport. Iar ce se schimbă după ce îmi dau ăștia de la vânzări, ți le corectez mâine dimineața devreme, să nu te las în aer. Merge așa? 🙏",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Tak, masz rację, ósma to za późno, rozumiem. Może zrobimy tak: dziś wieczorem prześlę Ci wstępne liczby, wyraźnie oznaczone jako szacunki, żebyś miała co wstawić do raportu. A co się zmieni po tym, jak dział sprzedaży przekaże mi dane, poprawię jutro rano, żeby nie zostawiać Cię na lodzie. Czy tak będzie dobrze? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1611,
+    "output_tokens": 168,
+    "elapsed_ms": 2302.3913750002976,
+    "bot_input_tokens": 692,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "a",
+    "original": "Super, tak będzie świetnie! 🙌😍 Dziękuję Ci bardzo! 💖 Tylko powiedz, o której mniej więcej wieczorem się ich spodziewać? ⏰👀 Żebym mogła sobie zaplanować wklejanie i sprawdzanie 📊✅ Będę czekać! 🙏✨",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Perfect, această variantă este foarte convenabilă. Vă mulțumesc mult! Vă rog să-mi spuneți aproximativ la ce oră mă pot aștepta la cifre în cursul serii, pentru a-mi putea planifica inserarea lor în raport și verificarea. Aștept cu interes.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1673,
+    "output_tokens": 111,
+    "elapsed_ms": 1971.903541998472,
+    "bot_input_tokens": 926,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "Sigur, pe la 18:00 ți le trimit, maxim 18:30. Dacă mă prinde ceva pe la ședință, te anunț din timp, să nu stai degeaba cu ochii pe telefon. Mersi mult de înțelegere, chiar apreciez, ești om de treabă 😊",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Oczywiście, prześlę je około 18:00, najpóźniej o 18:30. Gdyby coś mnie zatrzymało na spotkaniu, dam Ci znać z wyprzedzeniem, żebyś nie siedział bez sensu z oczami wlepionymi w telefon. Bardzo dziękuję za wyrozumiałość, naprawdę to doceniam, jesteś naprawdę w porządku 😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1844,
+    "output_tokens": 150,
+    "elapsed_ms": 2678.7402920017485,
+    "bot_input_tokens": 953,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "Idealnie, 18:00–18:30 mi pasuje! 🙌⏰ Dziękuję Ci bardzo, uratowałaś mi dzień! 😍🎉 Dam znać, jak tylko je dostanę i wkleję do raportu 📊✅ Do usłyszenia wieczorem! 👋😊",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Perfect, intervalul 18:00–18:30 îmi convine. Vă mulțumesc foarte mult, mi-ați salvat ziua. Vă voi anunța imediat ce le primesc și le includ în raport. Ne auzim seara.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1786,
+    "output_tokens": 87,
+    "elapsed_ms": 1832.6658330042847,
+    "bot_input_tokens": 1201,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "b",
+    "original": "Gata, deal! Ne auzim pe seară, țin legătura dacă apare vreo schimbare. Mersi încă o dată, ești de nota 10 😄",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Umowa stoi! Słyszymy się wieczorem, dam znać, jeśli coś się zmieni. Jeszcze raz dziękuję, jest Pan/Pani wzorem 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1769,
+    "output_tokens": 70,
+    "elapsed_ms": 1392.054541996913,
+    "bot_input_tokens": 1148,
+    "bot_output_tokens": 62
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "z dniem łaski",
+       "explanation": "Rumuńskie «zi de grație» przetłumaczono dosłownie. Po polsku «dzień łaski» brzmi dziwnie i nikt tak nie mówi o dodatkowym dniu na zadanie.",
+       "better": "z jednym dodatkowym dniem"
+      },
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "bez żadnego pecha",
+       "explanation": "Potoczne «fără ghinion» oznacza «na pewno, bez wpadki», a nie dosłownie «bez pecha». Polski czytelnik nie zrozumie tego zwrotu.",
+       "better": "na sto procent"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "żebyś nie siedział bez sensu",
+       "explanation": "W poprzedniej wiadomości A napisała o sobie w rodzaju żeńskim («żebym mogła»), a tłumaczenie zwraca się do niej w rodzaju męskim.",
+       "better": "żebyś nie siedziała bez sensu"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "naprawdę to doceniam, jesteś naprawdę w porządku",
+       "explanation": "Słowo «naprawdę» powtarza się dwa razy w jednym zdaniu, co brzmi niezręcznie.",
+       "better": "naprawdę to doceniam, jesteś w porządku"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "jest Pan/Pani wzorem",
+       "explanation": "Czytelnik dostał techniczny zapis «Pan/Pani» z ukośnikiem. Do tego nagle pojawia się forma grzecznościowa, choć wcześniej rozmówczynie mówiły sobie «Ty».",
+       "better": "jesteś super"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "jest Pan/Pani wzorem",
+       "explanation": "Już wiadomo, że A jest kobietą, a tłumaczenie nie wybrało rodzaju i zostawiło obie formy.",
+       "better": "jesteś najlepsza"
+      },
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "wzorem",
+       "explanation": "«Ești de nota 10» to luźna pochwała w stylu «jesteś na szóstkę». «Wzór» brzmi sztywno i poważnie.",
+       "better": "jesteś na szóstkę"
+      }
+     ]
+    }
+   ],
+   "summary": "Тексти польською мовою румунською перекладено бездоганно: діловий стиль витримано послідовно, сенс і цифри збережено точно. Переклади румунською мовою польською загалом передають зміст і делікатний тон, але трапляються дослівні кальки сленгу («dzień łaski», «bez pecha»). Є також помилки роду щодо співрозмовниці та технічна заглушка «Pan/Pani» в останньому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5500,
+  "output_tokens": 2180,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

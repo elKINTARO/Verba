@@ -1,0 +1,267 @@
+{
+ "key": "20261009-en-it-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "en",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ehi, che si fa questo weekend? Spero non il solito divabo sul divano, anche se ormai il mio divano mi ha già dato per perso hahah",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Hey, what are we doing this weekend? Not the usual couch rot, I hope. My couch has already written me off anyway, haha",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1071,
+    "output_tokens": 44,
+    "elapsed_ms": 1963.0626250000205,
+    "bot_input_tokens": 366,
+    "bot_output_tokens": 56
+   },
+   {
+    "side": "a",
+    "original": "Haha your couch deserves a break too 😂🛋️ So I have a genius plan: let's hit the SEA this weekend!! 🌊☀️🏖️ Sun, waves, ice cream 🍦 and zero couch!! Whaddya say?! 🙌🔥",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Haha pure il tuo divano si merita una pausa 😂🛋️ Allora, ho un piano geniale: questo weekend andiamo AL MARE!! 🌊☀️🏖️ Sole, onde, gelato 🍦 e zero divano!! Che ne dici?! 🙌🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1220,
+    "output_tokens": 106,
+    "elapsed_ms": 1700.2463749959134,
+    "bot_input_tokens": 364,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Haha il mare mi piace, ma il gelato non basta eh 😂 Io vivo di cibo seri, non di coni! Se a pranzo ci facciamo uno spaghetto alle vongole o una frittura di pesce sul lungomare ci sto, sennò resto col mio divnao a farmi compatire hahah",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Haha, I like the sea, but ice cream isn't enough 😂 I live on serious food, not cones! Spaghetti with clams or fried fish on the seafront for lunch, I'm in. Otherwise I'm staying with my couch to feel sorry for myself haha",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1403,
+    "output_tokens": 91,
+    "elapsed_ms": 1405.234957994253,
+    "bot_input_tokens": 528,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "a",
+    "original": "Deal!! 🍝🦪 Spaghetti with clams AND fried fish 🐟🔥 on the seafront, I'm already drooling 🤤 Lunch is on the table, the couch can cry alone 😂🛋️💔 So we're going, right?! 🚗🌊☀️",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Affare fatto!! 🍝🦪 Spaghetti alle vongole E frittura di pesce 🐟🔥 sul lungomare, già mi viene l'acquolina 🤤 Il pranzo è assicurato, il divano può piangere da solo 😂🛋️💔 Allora si va, giusto?! 🚗🌊☀️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1562,
+    "output_tokens": 121,
+    "elapsed_ms": 2828.273375002027,
+    "bot_input_tokens": 550,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Vabbè dai, mi hai convinto con le vongole 😂 Ci sto! Però il pranzo lo scelgo io il posot, che l'ultima volta mi hai portato in un postaccio con le patatine surgelate hahah Sabato alle 10 parto o dormiamo ancroa?",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Fine, the clams won. I'm in. I pick the place for lunch, though. Last time you took me to a dump with frozen fries. Saturday, I leave at 10. Are you up, or still sleeping?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1721,
+    "output_tokens": 69,
+    "elapsed_ms": 1687.1097090042895,
+    "bot_input_tokens": 760,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "a",
+    "original": "YESSS!! 🎉🙌 Deal, you pick the place, I solemnly swear no more frozen fries 🍟🚫😂 Saturday at 10, I'll be up, ready and waiting with sunglasses on 😎🚗🌊 Don't leave without me!! ⏰🔥",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "SIIII!! 🎉🙌 Affare fatto, il posto lo scegli tu, giuro solennemente: basta patatine surgelate 🍟🚫😂 Sabato alle 10 io sarò sveglio, pronto e ad aspettarti con gli occhiali da sole 😎🚗🌊 Non partire senza di me!! ⏰🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1896,
+    "output_tokens": 127,
+    "elapsed_ms": 1880.4909160026,
+    "bot_input_tokens": 720,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, allora sabato alle 10 sotto casa tua, e guai a te se ti trovo in pigiama hahah 😂 Porto io la lista dei postio buoni, tu porta l'appetito e la crema solre, che l'altra volta ti sei fatto un gambero! Ci vediamo sabato 🦐🌊",
+    "source_lang": "it",
+    "target_lang": "en",
+    "translation": "Saturday, 10, outside your place. Be dressed. If I find you in pajamas, there's trouble. I'm bringing the list of good spots. You bring the appetite and the sunscreen. Last time you went red as a lobster. See you Saturday 🦐🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1904,
+    "output_tokens": 90,
+    "elapsed_ms": 1530.4663749993779,
+    "bot_input_tokens": 991,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Haha deal!! 😂 Dressed, shoes on, NO pajamas, scout's honor 🫡👕 And sunscreen packed, I refuse to be a lobster again 🦞🧴🚫 Appetite loaded too 🍝🐟🤤 See you Saturday at 10, can't wait!! 🚗🌊☀️🎉",
+    "source_lang": "en",
+    "target_lang": "it",
+    "translation": "Haha affare fatto!! 😂 Vestito, scarpe ai piedi, NIENTE pigiama, parola di scout 🫡👕 E la crema solare è in borsa, non faccio più l'aragosta, giuro 🦞🧴🚫 Anche l'appetito è carico 🍝🐟🤤 Ci vediamo sabato alle 10, non vedo l'ora!! 🚗🌊☀️🎉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2005,
+    "output_tokens": 151,
+    "elapsed_ms": 2044.2693750010221,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 125
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Saturday, I leave at 10. Are you up, or still sleeping?",
+       "explanation": "В оригіналі B питає, чи виїжджати в суботу о 10, чи ще поспати довше. Переклад робить із цього тверде рішення «я виїжджаю о 10» і питання, чи A вже прокинеться.",
+       "better": "Saturday, we leave at 10, or do we sleep in?"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Last time you took me to a dump with frozen fries.",
+       "explanation": "Пропали «hahah» і 😂, тож жартівливий докір звучить як серйозна претензія. Прямий стиль не вимагає прибирати сміх.",
+       "better": "Last time you took me to a dump with frozen fries, haha"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "pronto e ad aspettarti",
+       "explanation": "Перелік «sveglio, pronto e ad aspettarti» граматично нерівний: прикметники змішано з дієслівною конструкцією. Звучить трохи незграбно.",
+       "better": "pronto che ti aspetto"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Be dressed.",
+       "explanation": "Окремого наказу «будь одягнений» в оригіналі немає, він лише випливає з погрози щодо піжами. Крім того, пропали «hahah 😂», через що жарт звучить суворіше.",
+       "better": "If I find you in pajamas, there's trouble, haha 😂"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Anche l'appetito è carico",
+       "explanation": "«Апетит заряджений» — це калька з англійської, італієць так не скаже.",
+       "better": "E l'appetito non manca"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "non faccio più l'aragosta",
+       "explanation": "Італійською про обгорілу на сонці людину зазвичай кажуть «gambero», як і написав сам B. «Aragosta» звучить менш природно.",
+       "better": "non mi trasformo più in un gambero"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий: емодзі, жарти й розмовний тон A передано добре, а стиль B справді прямий. Головна вада — у рядку 5 питання «виїжджаємо о 10 чи ще поспимо?» перетворилося на тверде рішення. Також подекуди зникає сміх B, а в італійських рядках трапляються дрібні кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5176,
+  "output_tokens": 1845,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

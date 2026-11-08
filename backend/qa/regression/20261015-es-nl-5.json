@@ -1,0 +1,268 @@
+{
+ "key": "20261015-es-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "es",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ey, que haces este finde? Yo toy pensando en escapar al mar, haec un caloe brutal y me muero en la ciudda",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Hé, wat doe je dit weekend? Ik denk erover om naar de zee te ontsnappen, het is een verschrikkelijke hitte en ik smelt hier in de stad.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 868,
+    "output_tokens": 65,
+    "elapsed_ms": 1173.0965419992572,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 48
+   },
+   {
+    "side": "b",
+    "original": "Amai, ik smelt hier ook half weg, hoor! 😅 De zee klinkt wel zalig, maar ge gaat toch niet alleen gaan, hè? Ik ben mee als er ergens een portie verse garnaalkroketten en een frisse pint op het menu staat. Anders blijf ik lekker thuis bij mijn ventilator, die snapt mij tenminste. 😄",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Joder, yo aquí también me estoy derritiendo. 😅 El mar suena genial, pero no irás solo, ¿no? Me apunto si hay una ración de croquetas de gambas recién hechas y una cerveza fría en el menú. Si no, me quedo en casa con mi ventilador, que por lo menos me entiende. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1238,
+    "output_tokens": 118,
+    "elapsed_ms": 1876.4551250060322,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Jajaja pues claro que hay croquetas, hay un chiringuito al lado de la paya q las hacen buenisimas. Y cerveza heladaa, no me seas ventialdor ya jaja. Veng, apuntate y salimos el sabado tmprano pa evitar el tarfico",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Hahaha ja natuurlijk zijn er kroketten, er is een strandtent naast het strand die ze heerlijk maakt. En ijskoud bier, doe niet zo'n ventilator, hè haha. Kom op, schrijf je in en dan vertrekken we zaterdag vroeg om de files te vermijden.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1256,
+    "output_tokens": 113,
+    "elapsed_ms": 2459.609209006885,
+    "bot_input_tokens": 556,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Allez, dan zijt ge overtuigd, ik ga mee! 😄 Garnaalkroketten én ijskoud bier, daar zeg ik geen nee tegen. Maar \"vroeg\" moet ge wel wat specifiek maken, want voor mij is dat al snel acht uur, niet zes. 😅 Zeg maar hoe laat ge mij komt oppikken, dan zorg ik dat ik klaarstaan met mijn zonnecrème en een fatsoenlijke strandzak.",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Vale, me has convencido, voy. 😄 Croquetas de gambas y cerveza helada, no digo que no. Pero define \"temprano\", porque para mí son las ocho, no las seis. 😅 Dime a qué hora me recoges. Yo estaré lista con la crema solar y una bolsa de playa en condiciones.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 113,
+    "elapsed_ms": 9577.657707995968,
+    "bot_input_tokens": 641,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "a",
+    "original": "Jajaja las ocho me parece humano, ni loco te saco a las seis. Paso a recogerte a las 8:15 y llegamos antes del atasco gordo. Y llevo yo la sombrilal y una nevera con hileo, tu solo traete la crema y las ganas d ecomer croquetas 😄",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Hahaha, acht uur lijkt me menselijk, voor geen geld haal ik je om zes uur op. Ik kom je om kwart over acht ophalen en dan zijn we er voor de grote file. En ik neem de parasol en een koelbox met ijs mee, jij hoeft alleen maar je zonnecrème en je trek in kroketten mee te brengen 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1667,
+    "output_tokens": 130,
+    "elapsed_ms": 2410.414750003838,
+    "bot_input_tokens": 770,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Perfect, kwart over acht, afgesproken! 😄 Mijn trek in kroketten is alvast gegarandeerd, die heb ik al sinds gisteren. Ik zal ook nog een paar frisse drankjes en wat fruit meenemen voor in de koelbox, zo hebben we een beetje variatie. Tot zaterdag, ge zijt een schat! 🌞",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Perfecto, a las ocho y cuarto, hecho. 😄 Las ganas de croquetas las tengo aseguradas, las tengo desde ayer. Llevo también unas bebidas frías y algo de fruta para la nevera, así tenemos variedad. Nos vemos el sábado, eres un tesoro. 🌞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2021,
+    "output_tokens": 115,
+    "elapsed_ms": 1761.87841698993,
+    "bot_input_tokens": 947,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "Trato hecho, entonces! Fruta y bebidas suena genial, así la nevera va completita. El sabado a las 8:15 estoy bajo tu portal, no me falles eh jaja. Va a ser un dian epico 🌞",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Afgesproken dan! Fruit en drankjes klinkt top, dan zit de koelbox mooi vol. Zaterdag om kwart over acht sta ik onder je flat, laat me niet in de steek, hè haha. Het wordt een episch dagje 🌞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1902,
+    "output_tokens": 94,
+    "elapsed_ms": 2299.768666998716,
+    "bot_input_tokens": 993,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "b",
+    "original": "Haha, ik zal er staan, beloofd! Ge moogt mij gerust bellen als ik er om tien na acht nog niet ben. 😄 En vergeet die kroketten niet, hè, anders keer ik onderweg om! Tot zaterdag, schat! 🌞",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Jaja, estaré allí, lo prometo. Si a las ocho y diez no he llegado, me llamas. 😄 Y no te olvides de las croquetas, o doy media vuelta por el camino. Hasta el sábado, cariño. 🌞",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2016,
+    "output_tokens": 88,
+    "elapsed_ms": 2120.50150000141,
+    "bot_input_tokens": 1176,
+    "bot_output_tokens": 102
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "het is een verschrikkelijke hitte",
+       "explanation": "Так нідерландською зазвичай не кажуть про спеку; звучить книжно й незграбно.",
+       "better": "het is bloedheet"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Joder",
+       "explanation": "Фламандське «Amai» — це м'який вигук здивування, а не лайка. Переклад додав лайливе слово, якого в оригіналі немає.",
+       "better": "Uf"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "schrijf je in",
+       "explanation": "Дослівна калька з «apúntate»: «inschrijven» означає офіційно реєструватися, а не «приєднуйся до нас».",
+       "better": "ga mee"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "er is een strandtent naast het strand",
+       "explanation": "«Пляжний бар біля пляжу» звучить як тавтологія: strandtent і так стоїть на пляжі.",
+       "better": "er is een strandtent aan het strand"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sta ik onder je flat",
+       "explanation": "«Bajo tu portal» означає «біля твого під'їзду». Нідерландською «onder je flat» звучить дивно і буквально.",
+       "better": "sta ik voor je deur"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Si a las ocho y diez no he llegado, me llamas.",
+       "explanation": "Вона чекатиме вдома, а не кудись їхатиме. «No he llegado» («я не приїхала») трохи зміщує зміст; краще «якщо мене ще не буде внизу».",
+       "better": "Si a las ocho y diez no estoy abajo, me llamas."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний, жарти й деталі плану (час, крокети, пиво, холодильник) передано правильно, а різкий стиль для B витримано без втрати змісту. Слабкі місця — кальки в нідерландському перекладі («schrijf je in», «onder je flat») та додана лайка «Joder» замість м'якого фламандського вигуку."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5392,
+  "output_tokens": 2082,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

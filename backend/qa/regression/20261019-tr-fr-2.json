@@ -1,0 +1,251 @@
+{
+ "key": "20261019-tr-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "bonjour cabinet médical j'écoute, vous souhaitez un rdv ? c'est pour quoi et depuis quand svp",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Merhaba, tıp merkezi burada, dinliyorum. Randevu mu almak istiyorsunuz? Ne için ve ne zamandan beri böyle hissediyorsunuz, onu söyleyebilir misiniz lütfen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1125,
+    "output_tokens": 87,
+    "elapsed_ms": 4635.166249994654,
+    "bot_input_tokens": 326,
+    "bot_output_tokens": 47
+   },
+   {
+    "side": "a",
+    "original": "Merhaba, evet, bu hafta içinde bir randevu almak istiyorum. Yaklaşık üç aydır belimin alt kısmında ağrı var; bir geçiyor, bir yeniden başlıyor ve son günlerde sıklığı belirgin biçimde arttı. Bu hafta uygun bir saat bulabilmeniz mümkün olur mu?",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Bonjour. Oui, je veux un rendez-vous cette semaine. J'ai mal au bas du dos depuis environ trois mois. La douleur passe, puis revient, et ces derniers jours elle est nettement plus fréquente. Trouvez-moi un créneau cette semaine.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1293,
+    "output_tokens": 101,
+    "elapsed_ms": 1319.5234579907265,
+    "bot_input_tokens": 415,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "ok mal au bas du dos depuis 3 mois qui revient et plus fréquent ces derniers jours noté. j'ai jeudi 15h ou vendredi 9h30 ça vous irait lequel ? vous avez de la fièvre ou des fourmillements dans les jambes svp",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, 3 aydır bel ağrısı var, geçip geri geliyor, son günlerde de sıklaşmış, not aldım. Perşembe 15.00 ya da cuma 9.30 var, hangisi size uyar? Ateşiniz ya da bacaklarınızda karıncalanma var mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1524,
+    "output_tokens": 111,
+    "elapsed_ms": 1772.5640420103446,
+    "bot_input_tokens": 474,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "a",
+    "original": "Teşekkür ederim; perşembe saat 15.00 bana çok uygun, lütfen o saati ayırabilir misiniz? Ateşim yok, bacaklarımda da karıncalanma ya da uyuşukluk hissetmiyorum; yalnızca belimde, zaman zaman da kalçama doğru yayılan bir sızı oluyor.",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Merci. Jeudi 15h me convient. Réservez ce créneau. Je n'ai pas de fièvre. Je n'ai ni fourmillements ni engourdissement dans les jambes. J'ai seulement une douleur sourde dans le bas du dos, qui irradie par moments vers la hanche.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1641,
+    "output_tokens": 107,
+    "elapsed_ms": 2101.5214580111206,
+    "bot_input_tokens": 658,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "b",
+    "original": "c'est noté jeudi 15h pour vous, douleur qui irradie parfois vers la hanche je transmets au docteur. c'est à quel nom svp et un numéro de tel au cas où on doit décaler. si ça empire d'ici là (faiblesse dans une jambe, problème pour uriner) vous appelez le 15 direct",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamamdır, perşembe 15.00'e yazdım seni. Ağrı ara sıra kalçaya doğru yayılıyormuş, doktora iletiyorum. Hangi isimle kaydedeyim, bir de telefon numaranı alayım, randevuyu kaydırmamız gerekirse diye. Bu arada durum kötüleşirse (bacakta güçsüzlük, idrar yapmada sorun gibi) hiç beklemeden 15'i ara, yani acil yardım hattını.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1894,
+    "output_tokens": 179,
+    "elapsed_ms": 2423.6115840030834,
+    "bot_input_tokens": 681,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkür ederim, uyarınız için de ayrıca minnettarım; böyle bir durum olursa beklemeden acil hattı arayacağım. Adım Elif Yıldırım, telefon numaram ise 0532 481 27 90. Perşembe saat 15.00 için randevumun kesinleştiğini teyit edebilir misiniz?",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Merci. J'appellerai le 15 sans attendre si ça arrive. Je m'appelle Elif Yıldırım. Mon numéro : 0532 481 27 90. Confirmez-moi le rendez-vous de jeudi 15h.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2002,
+    "output_tokens": 86,
+    "elapsed_ms": 1257.65420802054,
+    "bot_input_tokens": 964,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "c'est confirmé mme yıldırım jeudi 15h au cabinet, j'ai noté votre num 0532 481 27 90. pensez à votre carte vitale et à vos anciens examens si vous en avez (radio, irm). bonne journée et à jeudi",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, kesinleşti Elif Hanım, perşembe 15.00'te muayenehanede. Numaranı da not ettim: 0532 481 27 90. Sağlık kartını (carte vitale) ve varsa eski tetkiklerini (röntgen, MR) getirmeyi unutma. İyi günler, perşembe görüşürüz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2158,
+    "output_tokens": 124,
+    "elapsed_ms": 1980.508499982534,
+    "bot_input_tokens": 883,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkür ederim, sağlık kartımı ve elimdeki tüm tetkikleri yanımda getireceğim. Size de iyi günler dilerim, perşembe görüşmek üzere.",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Merci. J'apporte ma carte vitale et tous mes examens. Bonne journée. À jeudi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1982,
+    "output_tokens": 39,
+    "elapsed_ms": 1239.8121250153054,
+    "bot_input_tokens": 1214,
+    "bot_output_tokens": 78
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ne için ve ne zamandan beri böyle hissediyorsunuz, onu söyleyebilir misiniz lütfen?",
+       "explanation": "Seçilen üslup samimi ve rahat, ama çeviri uzun ve oldukça resmî bir rica cümlesine dönüşmüş. Kaynaktaki kısa, gündelik soru kaybolmuş.",
+       "better": "Ne için, ne zamandır var?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "böyle hissediyorsunuz",
+       "explanation": "Kaynakta yalnızca \"ne zamandan beri\" deniyor, \"böyle hissetmek\" ifadesi çeviriye eklenmiş.",
+       "better": "ne zamandır var"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tıp merkezi burada, dinliyorum",
+       "explanation": "Fransızcadan birebir aktarılmış gibi duruyor. Türkçede telefona daha doğal bir açılışla cevap verilir.",
+       "better": "Merhaba, muayenehane, buyurun"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Tamam, kesinleşti Elif Hanım",
+       "explanation": "\"Elif Hanım\" saygılı bir hitap, ama mesajın devamında \"sen\" kullanılıyor (\"Numaranı\", \"unutma\"). Bu ikisi birlikte kulağa tuhaf geliyor. Ayrıca önceki mesajlarda \"siz\" diye hitap edilmişti.",
+       "better": "Tamam, kesinleşti Elif Hanım, perşembe 15.00'te muayenehanedeyiz. Numaranızı da not ettim: 0532 481 27 90. Sağlık kartınızı ve varsa eski tetkiklerinizi (röntgen, MR) getirmeyi unutmayın."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Tarihler, saatler, telefon numarası ve tıbbi ayrıntılar her satırda doğru aktarılmış. Hastanın Fransızcaya çevrilen mesajları \"blunt\" üslubunu başarıyla yansıtıyor. Zayıf yanları şunlar: ilk mesaj samimi olması gerekirken fazla resmî çıkmış, resepsiyonistin mesajlarında da hitap \"siz\" ile \"sen\" arasında tutarsız gidip geliyor."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5227,
+  "output_tokens": 1931,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

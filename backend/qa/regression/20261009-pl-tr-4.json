@@ -1,0 +1,313 @@
+{
+ "key": "20261009-pl-tr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba, ben Elif, işe alım tarafında bakıyorum. Başvurunuzu gördüm, teşekkürler. Önce kısaca sormak isterim, daha önce satış alanında ne kadar süre çalıştınız?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, tutaj Elif, zajmuję się rekrutacją. Widziałam Pana aplikację, dziękuję. Na początek chciałabym krótko zapytać, jak długo wcześniej pracował Pan w sprzedaży?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1023,
+    "output_tokens": 90,
+    "elapsed_ms": 1628.11791599961,
+    "bot_input_tokens": 397,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "dzień dobry pani elif, dzięki za odpowiedź. w sprzedaży pracuję ok 5 lat, ostatnie 3 w b2b. a mogę od razu zapytać o widełki płacowe na to stanowisko i czy jest opcja pracy zdalnej bo to dla mnie ważne",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Merhaba Elif Hanım, cevap için teşekkürler. Yaklaşık 5 yıldır satışta çalışıyorum, son 3 yılım B2B'de geçti. Hemen şunu da sorabilir miyim: bu pozisyon için maaş aralığı nedir, bir de uzaktan çalışma seçeneği var mı? Benim için önemli de.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1117,
+    "output_tokens": 133,
+    "elapsed_ms": 2006.505791003292,
+    "bot_input_tokens": 428,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Tşekkürler, güzel bir deneyim. Maaş aralığı konusunda rakam vermeye yetkim yok maalesef, onu mülakatta yönetici ile konuşuruz. Uzaktan çalışma haftada 2 gün hibrit şeklinde, tam uzktan değil. Bu sizin için uygun mu?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dziękuję, to naprawdę cenne doświadczenie. Niestety nie mam uprawnień, żeby podawać konkretne kwoty w kwestii widełek płacowych, porozmawia Pan o tym podczas rozmowy kwalifikacyjnej z przełożonym. Praca zdalna jest możliwa w systemie hybrydowym, dwa dni w tygodniu, nie w pełni zdalnie. Czy takie rozwiązanie byłoby dla Pana odpowiednie?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1319,
+    "output_tokens": 178,
+    "elapsed_ms": 2366.3704580030753,
+    "bot_input_tokens": 616,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "hybryda 2 dni w tygodniu mi pasuje ok. a nie da rady chociaż orientacyjnie powiedzieć czy mieści się w przedziale np 8-10 tys brutto? wolę wiedzieć przed rozmową żeby nie tracić czasu ani pani ani przełożonego",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Haftada 2 gün hibrit bana uyar, sorun değil. Maaş için de rakam vermeniz mümkün değilse bile, kabaca 8-10 bin brüt aralığına girip girmediğini söyleyemez misiniz? Görüşmeden önce bilmek istiyorum, hem sizin hem yöneticinizin vaktini boşa harcamayalım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1336,
+    "output_tokens": 134,
+    "elapsed_ms": 2375.2764589953586,
+    "bot_input_tokens": 716,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Anlıyorum, vaktimizi boşa harcamak istemem ama kesin bir şey söylemem doğru olmaz, çünkü bütçe onayı yöneticide. Mülakatta bunu ilk konuya alırız, söz veriyorum. Peki bu hafta perşembe ya da cuma öğleden sonra müsait misiniz?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Rozumiem Pana obawy i również nie chciałabym tracić naszego czasu, ale nie byłoby właściwe, gdybym podawała cokolwiek wiążącego, ponieważ zatwierdzenie budżetu leży po stronie menedżera. Poruszymy ten temat na rozmowie jako pierwszy, obiecuję. Czy byłby Pan dostępny w tym tygodniu w czwartek lub w piątek po południu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1546,
+    "output_tokens": 159,
+    "elapsed_ms": 2384.963374999643,
+    "bot_input_tokens": 870,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "a",
+    "original": "okej rozumiem że nie może pani podać kwot ważne że hybryda wchodzi w grę\nczwartek po 15 mi pasuje, piątek też ale wolałbym czwartek\na mogę prosić o info kto będzie na rozmowie i ile ma trwać",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Tamam, rakam veremeyeceğinizi anlıyorum, hibritin olması da önemli. Perşembe 15'ten sonra bana uyar, cuma da olur ama perşembeyi tercih ederim. Görüşmede kimlerin olacağını ve ne kadar süreceğini de öğrenebilir miyim?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1568,
+    "output_tokens": 117,
+    "elapsed_ms": 1968.3322080018115,
+    "bot_input_tokens": 984,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "b",
+    "original": "Perşembe 15.30 olsun o zaman, sizi öyle yazıyorum. Görüşme yaklaşık 45 dakika sürer, ben ve satış müdürü katılacak. Online mi yüz yüze mi tercih edersiniz, ofis İstnbul'da?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "W takim razie ustalmy czwartek na 15:30, wpiszę Pana na ten termin. Rozmowa potrwa około 45 minut, wezmę w niej udział ja oraz dyrektor sprzedaży. Czy wolałby Pan rozmowę online, czy na miejscu? Biuro mamy w Stambule.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1656,
+    "output_tokens": 117,
+    "elapsed_ms": 2145.39700000023,
+    "bot_input_tokens": 1111,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "a",
+    "original": "czwartek 15:30 pasuje\nstambuł? nie wiedziałem że biuro jest w turcji, ogłoszenie nie mówiło o lokalizacji. to stanowisko jest na miejscu w stambule czy da się pracować z polski, bo hybryda 2 dni w biurze to wtedy inna sprawa\nna rozmowę wolałbym online",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Perşembe 15.30 uygun.\nİstanbul mu? Ofisin Türkiye'de olduğunu bilmiyordum, ilanda lokasyon yazmıyordu. Bu pozisyon İstanbul'da yerinde mi, yoksa Polonya'dan da çalışılabiliyor mu? Çünkü haftada 2 gün ofiste hibrit olunca iş değişiyor.\nGörüşme için online tercih ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1599,
+    "output_tokens": 160,
+    "elapsed_ms": 2193.446249999397,
+    "bot_input_tokens": 1197,
+    "bot_output_tokens": 261
+   },
+   {
+    "side": "b",
+    "original": "Haklısınız, bunu başta söylemeliydim kusura bakmayın. Pozisyon İstanbul ofisine bağlı, hibritin 2 günü de ofiste olması gerekiyor. Polonya'dan çalışma şu an mümkün değil mi yani yani bilmiyorum, açıkçası net değil, onu yöneticiye sorup perşembeden önce size yazayım.",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Ma Pan rację, powinnam była powiedzieć o tym na początku, bardzo przepraszam. To stanowisko podlega biuru w Stambule, a dwa dni hybrydy trzeba spędzać w biurze. Czy praca z Polski jest obecnie możliwa, tego akurat nie wiem, szczerze mówiąc nie jest to jasne. Zapytam o to przełożonego i dam Panu znać przed czwartkiem, dobrze?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1690,
+    "output_tokens": 164,
+    "elapsed_ms": 3526.9630000038887,
+    "bot_input_tokens": 1372,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "dobrze, proszę dać znać przed czwartkiem bo od tego zależy czy w ogóle ma sens żebyśmy się spotykali\njak się okaże że trzeba być w stambule to raczej odpadam bo nie planuję przeprowadzki\ndzięki za szczerość i do usłyszenia",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Tamam, perşembeden önce haber verirseniz sevinirim, çünkü görüşüp görüşmememiz buna bağlı.\nİstanbul'da olmam gerekiyorsa muhtemelen olmaz, taşınmayı düşünmüyorum.\nDürüst olduğun için sağ ol, görüşürüz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1623,
+    "output_tokens": 119,
+    "elapsed_ms": 2026.748125004815,
+    "bot_input_tokens": 1489,
+    "bot_output_tokens": 113
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Benim için önemli de.",
+       "explanation": "Частка «de» в кінці окремого речення звучить незграбно; природніше пов'язати це з питанням через «çünkü».",
+       "better": "Çünkü bu benim için önemli."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "to naprawdę cenne doświadczenie",
+       "explanation": "В оригіналі просто «хороший досвід»; «naprawdę cenne» трохи посилює похвалу, якої в джерелі менше.",
+       "better": "to dobre doświadczenie"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Rozumiem Pana obawy",
+       "explanation": "Додано «Ваші побоювання», яких в оригіналі немає; там просто «Розумію».",
+       "better": "Rozumiem"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "hibritin olması da önemli",
+       "explanation": "В оригіналі «головне, що гібрид можливий», а в перекладі «гібрид теж важливий» — акцент трохи зміщено.",
+       "better": "önemli olan hibritin mümkün olması"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "dam Panu znać przed czwartkiem, dobrze?",
+       "explanation": "Додано запитання «dobrze?», якого в оригіналі немає; м'який стиль не повинен додавати власних питань.",
+       "better": "dam Panu znać przed czwartkiem."
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dürüst olduğun için sağ ol, görüşürüz.",
+       "explanation": "Переклад раптом переходить на «ти», хоча відправник і весь діалог звертаються на «Ви» (pani); це звучить фамільярно й непослідовно.",
+       "better": "Dürüstlüğünüz için teşekkürler, görüşmek üzere."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дати, час і ключові умови (гібрид, Стамбул, зарплата) передано без помилок, польська м'яка ввічливість звучить природно. Слабкі місця — дрібні додавання (похвала, «побоювання», зайве «dobrze?») і раптовий перехід на «ти» в останньому повідомленні турецькою."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6287,
+  "output_tokens": 2048,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

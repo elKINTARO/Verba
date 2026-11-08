@@ -1,0 +1,289 @@
+{
+ "key": "20261019-nl-ru-4",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Привет, сосед! 👋 Я знаю, что вчера было шумновато 🎉🎶 Но у меня был день рождения! 🎂🥳 Один раз в году можно же! 🙏😊 А вы, кстати, тоже иногда шумите по вечерам! 🔨📢😉",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Hoi buurman! 👋 Ik weet dat het gisteren lawaaiig was 🎉🎶 Ik was jarig. 🎂🥳 Eén keer per jaar mag dat. 🙏😊 Trouwens, jij maakt 's avonds ook weleens herrie. 🔨📢😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1177,
+    "output_tokens": 111,
+    "elapsed_ms": 1877.28824999067,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Haha gefeliciteerd man! 🎂 Respect dat je dat zo chill zegt, dat waardeer ik echt. Eén keertje feesten is totaal prima, daar zeur ik ook niet over. Maar je hebt wel een punt dat ik ook weleens klus, dat ga ik checken. Kunnen we gewoon afspreken dat we er na 22:00 allebei een beetje op letten? Dan blijft het gezellig tussen ons 👍",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, с днём рождения, дружище! 🎂 Уважаю, что ты так спокойно об этом сказал, правда ценю. Один раз погулять — совершенно нормально, я из-за этого не парюсь. Но ты прав, я тоже иногда что-то мастерю и шумлю, это надо будет проверить. Давай просто договоримся, что после 22:00 мы оба будем следить за шумом? Тогда между нами всё будет по-доброму 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1258,
+    "output_tokens": 165,
+    "elapsed_ms": 1974.756834009895,
+    "bot_input_tokens": 417,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "b",
+    "original": "Спасибо за поздравление! 🥰🎂 Давай, договорились! 🤝 После 22:00 буду делать потише! 🔇😊 Только и ты, пожалуйста, с ремонтом после десяти не стучи! 🔨🙅 Тогда всё будет по-доброму! 💖🏡 Хорошего вечера, сосед! 🌙✨",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Bedankt voor de felicitaties. 🥰🎂 Afgesproken. 🤝 Na 22:00 houd ik het stiller. 🔇😊 Jij klust na tienen niet meer. 🔨🙅 Dan blijft het goed tussen ons. 💖🏡 Fijne avond, buurman. 🌙✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1661,
+    "output_tokens": 120,
+    "elapsed_ms": 1694.3954579764977,
+    "bot_input_tokens": 607,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Top man, deal! 🤝 Ik hou me eraan, na tienen geen hamer meer van mij. Fijne avond ook en nogmaals gefeliciteerd met je verjaardag! 🎂🌙",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Отлично, договорились! 🤝 Буду соблюдать: после десяти от меня больше ни одного удара молотком. Хорошего вечера и ещё раз с днём рождения! 🎂🌙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1651,
+    "output_tokens": 72,
+    "elapsed_ms": 1391.9215839996468,
+    "bot_input_tokens": 700,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "b",
+    "original": "Ура, спасибо! 🥳💖 Рада, что мы всё решили по-хорошему! 🤗🤝 Если что, пиши, не стесняйся! 📱😊 Спокойной ночи! 🌙😴✨",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Hoera, bedankt! 🥳💖 Fijn dat we het op een goede manier geregeld hebben! 🤗🤝 Als er iets is, stuur maar een bericht. 📱😊 Welterusten! 🌙😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1961,
+    "output_tokens": 86,
+    "elapsed_ms": 1132.6809159945697,
+    "bot_input_tokens": 809,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "Lekker man, echt chill zo! 🙌 Als er iets is app ik je gewoon, zelfde voor jou. Slaap lekker, tot snel! 😴🌙",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Круто, братан, реально спокойно! 🙌 Если что-то будет, я тебе просто напишу, то же самое и от тебя жду. Спокойной ночи, до скорого! 😴🌙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1884,
+    "output_tokens": 71,
+    "elapsed_ms": 1667.2944159945473,
+    "bot_input_tokens": 862,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Конечно, обязательно напишу! 📱😊 Спокойной ночи, сосед! 🌙😴✨ Всего доброго! 👋💖",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Natuurlijk stuur ik een bericht! 📱😊 Welterusten, buurman! 🌙😴✨ Tot ziens! 👋💖",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1957,
+    "output_tokens": 56,
+    "elapsed_ms": 907.9773330013268,
+    "bot_input_tokens": 962,
+    "bot_output_tokens": 59
+   },
+   {
+    "side": "a",
+    "original": "Haha top, tot ziens buurman! 👋 Fijne nacht!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, отлично, до встречи, сосед! 👋 Спокойной ночи!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1600,
+    "output_tokens": 35,
+    "elapsed_ms": 1770.8028340130113,
+    "bot_input_tokens": 981,
+    "bot_output_tokens": 32
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ik weet dat het gisteren lawaaiig was 🎉🎶 Ik was jarig.",
+       "explanation": "Зникло протиставлення «але»: у оригіналі день народження подано як виправдання шуму, а в перекладі це просто два окремі факти.",
+       "better": "Ik weet dat het gisteren lawaaiig was 🎉🎶 Maar ik was jarig."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "дружище",
+       "explanation": "Читачка — жінка, а звертання «дружище» чоловіче. Нідерландське «man» тут лише нейтральне розмовне слівце.",
+       "better": "соседка"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "ты так спокойно об этом сказал",
+       "explanation": "Дієслово стоїть у чоловічому роді, хоча звертаються до жінки.",
+       "better": "ты так спокойно об этом сказала"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "ты прав",
+       "explanation": "Прикметник у чоловічому роді, а співрозмовниця — жінка.",
+       "better": "ты права"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "это надо будет проверить",
+       "explanation": "«Dat ga ik checken» означає «я за цим простежу», а не якусь абстрактну перевірку. Звучить трохи незграбно.",
+       "better": "я за этим послежу"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Jij klust na tienen niet meer.",
+       "explanation": "Пропало «і ти теж»: у оригіналі підкреслено, що правило взаємне.",
+       "better": "Jij klust na tienen ook niet meer."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Буду соблюдать",
+       "explanation": "Без додатка фраза звучить канцелярсько й обірвано, а оригінал легкий і сленговий.",
+       "better": "Держу слово"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "братан",
+       "explanation": "Звертання «братан» чоловіче, а читачка — жінка.",
+       "better": "соседка"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "реально спокойно",
+       "explanation": "Це дослівна калька з «echt chill»: по-російськи так не кажуть.",
+       "better": "реально кайф, что так"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і зберігає емодзі. Різкий стиль для B витримано без втрати ввічливих фактів, а сленг A здебільшого переданий живою мовою. Головна вада — чоловічий рід у звертаннях і дієсловах до B («дружище», «братан», «сказал», «прав»), хоча вона жінка; трапляються й дрібні кальки та пропущені сполучники."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4974,
+  "output_tokens": 2120,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

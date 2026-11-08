@@ -1,0 +1,289 @@
+{
+ "key": "20261015-de-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Moin! Hier ist Jonas aus der Wohnung im 3. Stock. Ich zieh zum 31.03. aus, passt das für dich? Können wir direkt auch die Übergabe und die Kaution klarmachen? Hätte die gern komplett zurück, Wohnung is eigentlich picobello 👍",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Merhaba, ben 3. kattaki daireden Jonas. 31 Mart tarihinde taşınacağım; bu tarih sizin için uygun mudur? Daire teslimini ve depozito konusunu da hemen netleştirebilir miyiz? Depozitonun tamamının iade edilmesini rica ederim; daire aslında tertemiz durumda 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1170,
+    "output_tokens": 130,
+    "elapsed_ms": 2873.8349589984864,
+    "bot_input_tokens": 322,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Merhaba Jonas Bey, 31 Mart tarihi benim için gayet uygundur; o gün dairenin tesliminde birlikte bulunabiliriz. Depozito konusuna gelince, salondaki halıda gözle görülür bir leke olduğunu fark ettim; bu nedenle halı temizliği veya onarım bedeli kadar bir kesinti yapmak zorunda kalacağım. Dilerseniz teslim günü lekeyi birlikte inceleyelim, ardından tutarı netleştirelim.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Hallo Herr Jonas, der 31. März passt mir gut; an dem Tag können wir die Wohnungsübergabe gern gemeinsam machen. Zur Kaution: Mir ist im Wohnzimmer ein deutlich sichtbarer Fleck auf dem Teppich aufgefallen, weshalb ich leider einen Abzug in Höhe der Reinigungs- bzw. Reparaturkosten für den Teppich vornehmen müsste. Wenn Sie möchten, könnten wir uns den Fleck am Übergabetag gemeinsam ansehen und anschließend den Betrag festlegen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1479,
+    "output_tokens": 219,
+    "elapsed_ms": 2336.360457993578,
+    "bot_input_tokens": 435,
+    "bot_output_tokens": 187
+   },
+   {
+    "side": "a",
+    "original": "Alles klar, 31.03. is dann fix, mega 👍 Mit dem Fleck hm, welcher genau? Ich hab den Teppich eh noch nich professionell reinigen lassen, mach ich aber vor der Übergabe, dann sollte der weg sein. Dann gucken wir am 31. zusammen drauf und wenn er weg is, gibts auch keinen Abzug, oder? 😄",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Anlaşıldı, 31 Mart tarihi kesinleşmiş oldu, teşekkür ederim 👍 Leke konusuna gelince, tam olarak hangi lekeden söz ettiğinizi öğrenebilir miyim? Halıyı henüz profesyonel olarak temizletmedim; ancak teslimden önce temizleteceğim, bu durumda lekenin çıkmış olması gerekir. 31 Mart günü lekeye birlikte bakabiliriz; leke çıkmışsa herhangi bir kesinti yapılmayacaktır, değil mi? 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1718,
+    "output_tokens": 210,
+    "elapsed_ms": 2656.3783750025323,
+    "bot_input_tokens": 653,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "b",
+    "original": "Elbette, Jonas Bey, hangi lekeden söz ettiğimi açıklayayım: salonun pencere tarafındaki köşede, koltuğun hemen yanında koyu renkli, yaklaşık bir avuç içi büyüklüğünde bir leke var. Profesyonel temizlik yaptırmanız çok yerinde bir fikir; leke tamamen çıkarsa kesinti yapmam için elbette bir neden kalmaz. Yalnız, temizlik faturasını teslim günü bana göstermenizi rica ederim; böylece her şey şeffaf kalır. Leke geçmezse, halı temizliği veya değişim maliyeti kadar bir tutarı depozitodan düşmem gerekecek.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Sehr gern, Herr Jonas, ich erkläre Ihnen gern, welchen Fleck ich meine: Im Wohnzimmer, in der Ecke auf der Fensterseite, direkt neben dem Sessel, befindet sich ein dunkler Fleck von etwa der Größe einer Handfläche. Dass Sie den Teppich professionell reinigen lassen, ist eine sehr gute Idee; wenn der Fleck vollständig verschwindet, gibt es natürlich keinen Grund mehr für einen Abzug. Dürfte ich Sie allerdings bitten, mir am Übergabetag die Rechnung für die Reinigung zu zeigen? Dann bleibt alles transparent. Sollte der Fleck nicht herausgehen, müsste ich leider einen Betrag in Höhe der Teppichreinigungs- bzw. Ersatzkosten von der Kaution abziehen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2133,
+    "output_tokens": 321,
+    "elapsed_ms": 2906.7756659933366,
+    "bot_input_tokens": 832,
+    "bot_output_tokens": 258
+   },
+   {
+    "side": "a",
+    "original": "Jo, passt, Rechnung zeig ich dir dann am 31. 👍 Nur bei \"Ersatzkosten\" bin ich raus, wenn der Fleck nach der Reinigung noch n bisschen zu sehen is, kannste ja nich gleich nen neuen Teppich auf meine Kosten kaufen, der is ja eh nich neu gewesen. Sollte was bleiben, zahl ich anteilig nach Alter, ok? Sonst alles gut, Kaution komplett zurück, wenn der Fleck weg is?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Tamam, uygundur; faturayı 31 Mart günü size göstereceğim 👍 Yalnızca \"değişim bedeli\" konusunda mutabık değilim: temizlikten sonra leke hâlâ biraz görünürse, yeni bir halının bedelinin tarafımdan karşılanmasını beklemeniz uygun olmaz, zira halı zaten yeni değildi. Bir iz kalması hâlinde, halının yaşına göre orantılı bir tutar ödemeyi öneriyorum, olur mu? Bunun dışında bir sorun yok; leke çıkarsa depozitonun tamamı iade edilecektir, değil mi?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2384,
+    "output_tokens": 232,
+    "elapsed_ms": 2727.1265409945045,
+    "bot_input_tokens": 1117,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "Haklısınız Jonas Bey, halının yaşını hesaba katmak adil bir yaklaşımdır; yeni bir halı bedelini sizden istemeyi düşünmüyorum. Leke tamamen çıkarsa depozitonun tamamını iade edeceğim, bu konuda söz veriyorum. İz kalması hâlinde ise halının yaşına ve kalan lekenin durumuna göre makul bir tutarı birlikte belirleriz; tutarı teslim günü, halıyı birlikte inceledikten sonra konuşmayı öneririm. Halı yaklaşık beş yıllıktır, bunu da değerlendirmede göz önünde bulundururum.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Sie haben recht, Herr Jonas, das Alter des Teppichs zu berücksichtigen ist ein faires Vorgehen; ich möchte Ihnen auch gar nicht den Preis für einen neuen Teppich in Rechnung stellen. Wenn der Fleck vollständig herausgeht, erstatte ich Ihnen die Kaution in voller Höhe zurück, das sage ich Ihnen gern zu. Sollte eine Spur zurückbleiben, könnten wir gemeinsam einen angemessenen Betrag festlegen, der sich nach dem Alter des Teppichs und dem Zustand des verbliebenen Flecks richtet. Ich würde Ihnen gern vorschlagen, den Betrag am Übergabetag zu besprechen, nachdem wir uns den Teppich gemeinsam angesehen haben. Der Teppich ist etwa fünf Jahre alt, auch das würde ich bei der Bewertung gern berücksichtigen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2897,
+    "output_tokens": 344,
+    "elapsed_ms": 2786.245958006475,
+    "bot_input_tokens": 1322,
+    "bot_output_tokens": 241
+   },
+   {
+    "side": "a",
+    "original": "Mega, dann sind wir uns einig 👍 31.03. Übergabe, Teppich lass ich vorher reinigen und bring die Rechnung mit. Wenn der Fleck weg is, gibts die volle Kaution, und falls was bleibt, schnacken wir am Tag drüber, anteilig nach den 5 Jahren. Wann wollen wir uns denn treffen, so gegen 11 oder eher nachmittags? Und bis wann kommt dann die Kohle aufs Konto? 😄",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Harika, bu durumda mutabıkız 👍 Teslim 31 Mart'ta yapılacak; halıyı öncesinde temizleteceğim ve faturayı yanımda getireceğim. Leke çıkarsa depozitonun tamamı iade edilecek; bir iz kalırsa o gün, beş yıllık kullanım süresine göre orantılı bir tutarı görüşürüz. Hangi saatte buluşmak istersiniz, saat 11 civarı mı yoksa öğleden sonra mı uygun olur? Depozito ise en geç ne zamana kadar hesabıma yatırılmış olacak? 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2798,
+    "output_tokens": 224,
+    "elapsed_ms": 3278.3411249984056,
+    "bot_input_tokens": 1651,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "b",
+    "original": "Saat 11 civarı bana çok uygun, Jonas Bey; o hâlde 31 Mart günü saat 11.00'de dairede buluşalım. Teslim tutanağını da hazır bulunduracağım, böylece halının durumu dahil her şey yazılı olarak kayıt altına alınmış olur. Depozitoyu, her şey yolunda giderse teslimden itibaren en geç yedi gün içinde hesabınıza yatıracağım; bir kesinti gerekirse tutarı ve gerekçesini de aynı gün size yazılı olarak bildiririm.",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Gegen 11 Uhr passt mir sehr gut, Herr Jonas; dann treffen wir uns am 31. März um 11:00 Uhr in der Wohnung, wenn es Ihnen recht ist. Das Übergabeprotokoll bringe ich gern bereit mit, damit alles, auch der Zustand des Teppichs, schriftlich festgehalten ist. Die Kaution würde ich, sofern alles in Ordnung ist, spätestens innerhalb von sieben Tagen nach der Übergabe auf Ihr Konto überweisen; sollte ein Abzug nötig sein, würde ich Ihnen den Betrag und die Begründung am selben Tag schriftlich mitteilen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3104,
+    "output_tokens": 250,
+    "elapsed_ms": 2674.465666990727,
+    "bot_input_tokens": 1787,
+    "bot_output_tokens": 205
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, dann 31.03. um 11 in der Wohnung, Protokoll bringst du mit 👍 Und die 7 Tage für die Kohle sind auch safe für mich. Schick dir dann noch meine IBAN, damit das nich hängt. Bis dann, danke dir! 🙌",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Mükemmel, o hâlde 31 Mart'ta saat 11.00'de dairede buluşuyoruz; teslim tutanağını sizin getireceğinizi not ettim 👍 Depozitonun yedi gün içinde yatırılması da benim için uygundur. Ödemenin gecikmemesi için IBAN bilgilerimi ayrıca size ileteceğim. Görüşmek üzere, teşekkür ederim! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2792,
+    "output_tokens": 158,
+    "elapsed_ms": 2465.2299999870593,
+    "bot_input_tokens": 2079,
+    "bot_output_tokens": 111
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Hallo Herr Jonas",
+       "explanation": "Турецьке «Jonas Bey» (ім'я + ввічливе звертання) — норма, але німецьке «Herr Jonas» звучить так, ніби Jonas — прізвище, і виглядає дивно.",
+       "better": "Hallo Jonas"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "weshalb ich leider einen Abzug in Höhe der Reinigungs- bzw. Reparaturkosten für den Teppich vornehmen müsste",
+       "explanation": "В оригіналі «буду змушений» — тверде рішення, а «müsste» робить його умовним, тобто пом'якшує сам факт, а не лише формулювання.",
+       "better": "weshalb ich leider einen Abzug in Höhe der Reinigungs- bzw. Reparaturkosten für den Teppich vornehmen muss"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "teşekkür ederim",
+       "explanation": "«mega» означає «супер», а не подяку; переклад додав «дякую», якого не було.",
+       "better": "bu çok iyi"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Sehr gern, Herr Jonas, ich erkläre Ihnen gern",
+       "explanation": "«gern» повторюється двічі поспіль, що звучить незграбно.",
+       "better": "Natürlich, Jonas, ich erkläre Ihnen gern"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Das Übergabeprotokoll bringe ich gern bereit mit",
+       "explanation": "«bringe ... bereit mit» — граматично зламане поєднання двох виразів («bereithalten» і «mitbringen»); носій так не скаже.",
+       "better": "Das Übergabeprotokoll bringe ich gern mit"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Die Kaution würde ich, sofern alles in Ordnung ist, spätestens innerhalb von sieben Tagen nach der Übergabe auf Ihr Konto überweisen",
+       "explanation": "Оригінал дає тверду обіцянку («перекажу»), а умовний спосіб «würde» послаблює зобов'язання.",
+       "better": "Die Kaution überweise ich Ihnen, sofern alles in Ordnung ist, spätestens sieben Tage nach der Übergabe auf Ihr Konto"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з німецької на турецьку добре переписують сленг орендаря у діловий стиль, точно зберігаючи дати, суми й умови. У перекладах на німецьку ввічливий тон витримано, але трапляються незграбності («Herr Jonas», «bringe ich gern bereit mit») та зайві умовні форми, які послаблюють тверді обіцянки орендодавця."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7371,
+  "output_tokens": 2682,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

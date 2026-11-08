@@ -1,0 +1,290 @@
+{
+ "key": "20261008-uk-nl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Yo bro, wat gaan we dit weekend doen? Ik zit al de hele week te creperen op kantoor, dus ik heb echt iets nodig 😂 Maar als het plan geen lekker eten bevat, ben ik direct out hoor, ik ben geen wandelende vuilnisbak 🤣",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Йоу, бро, що робимо на вихідних? Я цілий тиждень у конторі дохну, тож мені реально треба якось розслабитись 😂 Але якщо в плані не буде нормальної їжі, я одразу пас, я ж не якийсь смітник на ніжках 🤣",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 831,
+    "output_tokens": 102,
+    "elapsed_ms": 1976.2599169989699,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Йоу! Слухай, маю ідею: їдемо на море! 🌊 Просто уяви: сонечко, шум хвиль і свіжа рибка на грилі, та ще й холодне пиво чи лимонад. Нормальна їжа гарантована, я тоб не дам зголодніти 😂 Ну шо, го?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hoi! Ik heb een idee, als je het leuk vindt: zullen we naar zee gaan? 🌊 Stel je even voor: zonnetje, het geluid van de golven en verse vis van de grill, en daarbij een koud biertje of limonade. Goed eten is gegarandeerd, ik laat je echt niet verhongeren 😂 Wat denk je, zin om mee te gaan?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1083,
+    "output_tokens": 140,
+    "elapsed_ms": 2153.741332997015,
+    "bot_input_tokens": 481,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "Haha oké, verse vis van de grill, nu praat je mijn taal bro 🔥 Maar ik ga er wel op letten hè, als ik straks met een droge broodje kroket sta te kijken ben ik echt boos 😂 Welke vis dan, kibbeling of een echte dorade? Als het kibbeling is, ben ik dr ook niet rouwig om hoor, mits ze het goed frituren 🤣 Ik ben erbij, wanneer vertrekken we?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ха-ха, окей, свіжа рибка з грилю — оце вже моя мова, бро 🔥 Але я за цим простежу, чуєш, бо якщо я потім стоятиму з сухою булкою з крокетом і дивитимусь на неї, то реально розізлюсь 😂 А яка саме риба, кібелінг чи справжня дорадо? Якщо кібелінг, то я теж не проти, головне, щоб нормально засмажили 🤣 Я з вами, коли виїжджаємо?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1168,
+    "output_tokens": 179,
+    "elapsed_ms": 3231.41191600007,
+    "bot_input_tokens": 591,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "a",
+    "original": "Та ну, яка булка з крокетом, ти шо 😂 Дорадо точно візьмемо, а кібелінг як закуска до пива, щоб ти не нив. Виїжджаємо в суботу рано, десь о сьомій, бо потім на трасі пробка і всі нерви на нахер. Заберу тебе під домом, ок?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Haha, een broodje kroket? Dat meen je toch niet 😂 We nemen zeker dorade, en de kibbeling kun je als hapje bij het biertje krijgen, dan hoef je niet te zeuren. Als je het goedvindt, vertrekken we zaterdag vroeg, rond zeven uur, want anders zitten we later in de file en worden we er hartstikke gestrest van. Zal ik je bij je huis ophalen, is dat goed?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1373,
+    "output_tokens": 161,
+    "elapsed_ms": 2733.4894170016923,
+    "bot_input_tokens": 775,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Zeven uur 's ochtends op zaterdag?? Bro, ik zit de hele week al te creperen, dat is echt mishandeling 😂 Maar goed, dorade en kibbeling erbij, dus ik laat me overhalen 🤣 Haal me maar op, maar kom wel met koffie anders ga ik gewoon slapen in je auto 😴",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "О сьомій ранку в суботу?? Бро, я весь тиждень ледь живий, це ж справжні знущання 😂 Ну але ж дорадо й кібелінг будуть, тож так і бути, переконав 🤣 Заїжджай по мене, тільки з кавою, бо інакше просто завалюся спати в тебе в машині 😴",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1421,
+    "output_tokens": 122,
+    "elapsed_ms": 2275.797332997172,
+    "bot_input_tokens": 920,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "a",
+    "original": "Ахах, домовились! ☕ Каву привезу, ще й круасан тобі, щоб не завалився десь по дорозі 😂 Тіпа о сьомій буду під твоїм подьїздом, тож не засинай після будильника, окей?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Haha, afgesproken! ☕ Ik neem koffie voor je mee, en een croissantje erbij, zodat je onderweg niet ergens omvalt 😂 Rond zeven uur sta ik voor je deur, dus val na je wekker niet weer in slaap, alsjeblieft?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1583,
+    "output_tokens": 104,
+    "elapsed_ms": 1917.7171669980453,
+    "bot_input_tokens": 1017,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "b",
+    "original": "Haha deal bro, croissantje erbij is al een goeie start 🥐 Ik zet vier wekkers, en anders bel je maar gewoon even als ik niet voor de deur sta te zwaaien 😂 Zaterdag dorade, kibbeling en een biertje, lekker bezig, ik heb er echt zin in 🔥",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ахах, домовились, бро! Круасан до кави — вже добрий старт 🥐 Я поставлю чотири будильники, а як не вийду махати тобі з-під під'їзду — просто набери мене 😂 У суботу дорадо, кібелінг і пивко, кайф, я реально на це чекаю 🔥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1518,
+    "output_tokens": 113,
+    "elapsed_ms": 2217.8485829972487,
+    "bot_input_tokens": 1151,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "Ахах, чотири будильники то серйозний підхід 😂 Якщо не вийдеш, я просто будк під твоїм вікном сигналити, всі сусіди будуть в курсі 🤣 Все, суботаа, сьома ранку, море нас чекає! 🌊",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Haha, vier wekkers, dat is wel een serieuze aanpak 😂 Als je niet naar buiten komt, ga ik gewoon onder je raam toeteren, dan weten alle buren het ook 🤣 Dus: zaterdag, zeven uur 's ochtends, de zee wacht op ons! 🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1575,
+    "output_tokens": 114,
+    "elapsed_ms": 1767.1110420014884,
+    "bot_input_tokens": 1217,
+    "bot_output_tokens": 102
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ik heb een idee, als je het leuk vindt:",
+       "explanation": "Пом'якшення «якщо тобі подобається» прив'язане до слова «ідея» і звучить трохи незграбно. Природніше поставити його біля самої пропозиції.",
+       "better": "Ik heb een idee: zullen we, als je zin hebt, naar zee gaan?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "оце вже моя мова, бро",
+       "explanation": "Нідерландський вислів «nu praat je mijn taal» перекладено дослівно, тож українською він звучить як калька. По-українськи так кажуть: «оце розмова».",
+       "better": "оце вже розмова, бро"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "стоятиму з сухою булкою з крокетом і дивитимусь на неї",
+       "explanation": "«Sta te kijken» тут означає «залишитися розчарованим», а не буквально дивитися на булку. Дослівний переклад звучить незграбно.",
+       "better": "залишуся з сухою булкою з крокетом"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Я з вами",
+       "explanation": "Друзів двоє, тож множина «з вами» звучить дивно.",
+       "better": "Я в ділі"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Als je het goedvindt, vertrekken we zaterdag vroeg",
+       "explanation": "В оригіналі це твердження про план, а переклад перетворив його на умову з дозволом. Стиль «gentle» не повинен робити з констатації прохання.",
+       "better": "We vertrekken zaterdag vroeg"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zal ik je bij je huis ophalen, is dat goed?",
+       "explanation": "Тут два питання поспіль про одне й те саме, тому фраза звучить надлишково.",
+       "better": "Ik haal je bij je huis op, is dat goed?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "переконав",
+       "explanation": "Співрозмовниця — жінка, тож дієслово має бути в жіночому роді.",
+       "better": "переконала"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "val na je wekker niet weer in slaap, alsjeblieft?",
+       "explanation": "Наказ із «alsjeblieft» і знаком питання поєднується незграбно. Природніше або питання, або прохання з крапкою.",
+       "better": "val je na je wekker niet weer in slaap, oké?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "махати тобі з-під під'їзду",
+       "explanation": "Вираз «з-під під'їзду» звучить неприродно. Кажуть «біля під'їзду».",
+       "better": "махати тобі біля під'їзду"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом живий: сленг нідерландця добре переданий українською, а повідомлення жінки м'яко й тепло звучать нідерландською. Головні вади — помилка роду («переконав» замість «переконала») і калька «оце моя мова». Подекуди трапляються зайві пом'якшення, які роблять із твердження умову."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5541,
+  "output_tokens": 2660,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,269 @@
+{
+ "key": "20261015-it-es-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ehi, ma tu questo weekend che fai? Perché io stavo pensando, e lo so che è una cosa che dico ogni volta e poi finisce che restiamo in città a lamentarci del caldo, ma stavolta giuro che dovremmo proprio andare al mare, anche solo per una giornata, tipo partire presto sabato (ok, presto per i nostri standard, diciamo le dieci) e tornare con la sabbia ovunque e la faccia da gamberi!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Este fin de semana, ¿qué haces? Voy al grano: vamos al mar. Siempre digo lo mismo y siempre acabamos en la ciudad quejándonos del calor. Esta vez va en serio. Aunque sea un día. Salimos el sábado temprano, temprano para lo que es nuestro estándar: a las diez. Volvemos con arena por todas partes y la cara roja como gambas.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1152,
+    "output_tokens": 142,
+    "elapsed_ms": 2466.4573750051204,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "¡Qué elocuencia la tuya, y qué manera tan poética de describir una insolación! «La cara roja como gambas»: sólo falta que me ofrezcas también un buen chorrito de limón y una pizca de sal. Y, por cierto, las diez de la mañana ya son para nosotras una hora casi heroica, así que te concedo el mérito. Pero antes de darte una respuesta definitiva, necesito saber lo esencial: ¿habrá comida decente? Porque, si el plan consiste en sándwiches tibios y arena en los dientes, tendrás que ir sola a la batalla.",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Che eloquenza, la tua, e che modo poetico di descrivere un'insolazione! «La faccia da gamberi»: manca solo che mi offri anche un bel goccio di limone e un pizzico di sale, se non ti dispiace. E, a proposito, le dieci del mattino per noi sono già un orario quasi eroico, quindi ti do volentieri il merito. Prima di darti una risposta definitiva, però, avrei bisogno di sapere l'essenziale, se puoi dirmelo: si mangerà decentemente? Perché, se il piano prevede panini tiepidi e sabbia tra i denti, temo che dovrai affrontare la battaglia da sola.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1494,
+    "output_tokens": 233,
+    "elapsed_ms": 2609.878208997543,
+    "bot_input_tokens": 466,
+    "bot_output_tokens": 207
+   },
+   {
+    "side": "a",
+    "original": "Ma guarda che sul cibo sono serissima, tipo che avevo già in mente quel posticino dopo il lungomare, quello con il fritto di paranza che ci aveva consigliato mia cugina (o era la cugina di Marta? comunque qualcuno con un parere affidabile), dove si mangia con i piedi quasi dentro l'acqua, e se proprio vuoi i panini tiepidi li lasciamo a casa, anzi li diamo ai gabbiani, che tanto sono più disperati di noi!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Sobre la comida hablo en serio. Ya tengo elegido el sitio: está pasando el paseo marítimo, sirven fritura de pescado y se come con los pies casi dentro del agua. Me lo recomendó mi prima, o la prima de Marta, da igual: alguien con una opinión fiable. Los bocadillos tibios se quedan en casa. Se los damos a las gaviotas, que están más desesperadas que nosotras.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1769,
+    "output_tokens": 152,
+    "elapsed_ms": 3185.435499995947,
+    "bot_input_tokens": 733,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "b",
+    "original": "¡Fritura de pescado con los pies casi dentro del agua! Eso ya no es un plan, es una promesa solemne. Y la procedencia de la recomendación, «mi prima, o la prima de Marta», me convence por su misteriosa fiabilidad: las mejores tabernas siempre las descubre alguien cuyo nombre nadie recuerda. Acepto, pues, con una única condición: que pidamos también unos calamares y algo frío para brindar. Las gaviotas que se conformen con los bocadillos; nosotras seremos las señoras del banquete.",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Fritto di pesce con i piedi quasi nell'acqua! Questo non è più un semplice programma, è una promessa solenne. E la provenienza del consiglio, «mia cugina, o la cugina di Marta», mi convince per la sua misteriosa affidabilità: le migliori trattorie le scopre sempre qualcuno il cui nome nessuno ricorda. Accetto, dunque, con un'unica condizione, se non ti dispiace: che ordiniamo anche dei calamari e qualcosa di fresco per brindare. I gabbiani si accontentino dei panini; noi saremo le signore del banchetto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2118,
+    "output_tokens": 215,
+    "elapsed_ms": 2134.0785829961533,
+    "bot_input_tokens": 825,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "Affare fatto, calamari e brindisi compresi, anzi io direi pure un bel vino bianco ghiacciato, di quelli che ti fanno dimenticare che dobbiamo guidare al ritorno (e infatti guido io all'andata e tu al ritorno, così ci dividiamo la colpa e il sonno)! Allora sabato alle dieci sotto casa tua, che se faccio tardi di dieci minuti non mi ammazzi, ok?",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Trato hecho: calamares y brindis incluidos. Y pido también un vino blanco helado, de esos que te hacen olvidar que hay que conducir a la vuelta. Yo conduzco a la ida y tú a la vuelta. Así nos repartimos la culpa y el sueño. Sábado a las diez, bajo tu casa. Si llego diez minutos tarde, no me mates.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2289,
+    "output_tokens": 135,
+    "elapsed_ms": 1832.4779169925023,
+    "bot_input_tokens": 1127,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "b",
+    "original": "Trato cerrado, entonces, y que conste en acta: yo conduzco a la vuelta, por lo que mi brindis será de una sobriedad ejemplar, casi monacal. Tú, en cambio, disfruta de ese vino helado por las dos. En cuanto al retraso, te concedo diez minutos de gracia; ni uno más, porque la fritura no espera a nadie. Bajaré con el sombrero, la crema solar y un hambre digna de una expedición. ¡Hasta el sábado, capitana!",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Affare fatto, allora, e che resti agli atti: io guido al ritorno, quindi il mio brindisi sarà di una sobrietà esemplare, quasi monacale. Tu, invece, goditi quel vino ghiacciato anche per me, se ti va. Quanto al ritardo, ti concedo dieci minuti di tolleranza, se non ti dispiace; non uno di più, perché il fritto non aspetta nessuno. Scenderò con il cappello, la crema solare e una fame degna di una spedizione. A sabato, capitana!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2687,
+    "output_tokens": 189,
+    "elapsed_ms": 2110.2378749928903,
+    "bot_input_tokens": 1155,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, capitana accetta il titolo con onore, e ricordati pure l'asciugamano grande, che l'ultima volta ne avevamo uno solo e ce lo siamo contese come due naufraghe (tra l'altro io poi avevo anche dimenticato gli occhiali da sole, quindi stavolta controllo tre volte la borsa)! A sabato allora, e se alle dieci e undici non sono sotto casa tua mandami pure un gabbiano a cercarmi!",
+    "source_lang": "it",
+    "target_lang": "es",
+    "translation": "Perfecto, la capitana acepta el título con honor. Trae la toalla grande. La última vez teníamos una sola y nos la disputamos como dos náufragas. Además, yo me olvidé las gafas de sol. Esta vez reviso el bolso tres veces. Hasta el sábado, entonces. Si a las diez y once no estoy bajo tu casa, mándame una gaviota a buscarme.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2478,
+    "output_tokens": 140,
+    "elapsed_ms": 1637.0678340026643,
+    "bot_input_tokens": 1476,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "b",
+    "original": "¡Descuida, capitana! Llevaré la toalla grande, y hasta una segunda de refuerzo, para que no haya más disputas de náufragas. Y si a las diez y once no has aparecido, te enviaré a la gaviota más hambrienta con instrucciones precisas; aunque temo que, con tanta fritura en el horizonte, se quede con mi ración. Revisa ese bolso tres veces, que las gafas también merecen su día de playa. ¡Hasta el sábado!",
+    "source_lang": "es",
+    "target_lang": "it",
+    "translation": "Tranquilla, capitana! Porterò l'asciugamano grande, e anche un secondo di rinforzo, così non ci saranno più contese da naufraghe. E se alle dieci e undici non sei ancora arrivata, ti manderò il gabbiano più affamato con istruzioni precise; anche se temo che, con tutto quel fritto all'orizzonte, finirà per mangiarsi la mia porzione. Controlla la borsa tre volte, per favore, che anche gli occhiali meritano la loro giornata di mare. A sabato!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2614,
+    "output_tokens": 188,
+    "elapsed_ms": 2727.4613750050776,
+    "bot_input_tokens": 1474,
+    "bot_output_tokens": 173
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "temprano para lo que es nuestro estándar: a las diez",
+       "explanation": "Зворот «para lo que es nuestro estándar» звучить по-іспанськи громіздко, як калька.",
+       "better": "temprano para nosotras: a las diez"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "un pizzico di sale, se non ti dispiace",
+       "explanation": "Ввічливе «якщо ти не проти» додано до жарту про лимон і сіль. Через це іронія ламається: виходить, ніби вона справді просить їй це запропонувати.",
+       "better": "manca solo che mi offra anche un bel goccio di limone e un pizzico di sale"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Me lo recomendó mi prima",
+       "explanation": "В оригіналі місце порадили «нам» обом, а не лише авторці.",
+       "better": "Nos lo recomendó mi prima"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bajo tu casa",
+       "explanation": "Це дослівна калька італійського «sotto casa». Іспанською так не кажуть.",
+       "better": "en tu portal"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ti concedo dieci minuti di tolleranza, se non ti dispiace",
+       "explanation": "Коли людина сама дає поблажку, «якщо ти не проти» звучить недоречно і механічно.",
+       "better": "ti concedo volentieri dieci minuti di tolleranza"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bajo tu casa",
+       "explanation": "Знову калька з італійської, природніше сказати «біля під'їзду».",
+       "better": "en tu portal"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає зміст, жарти та образи. Прямий стиль для італійки витримано добре: короткі речення без зайвих пом'якшень. Водночас у ніжному стилі механічно вставлено «se non ti dispiace» навіть там, де це ламає іронію, а в іспанських репліках повторюється калька «bajo tu casa»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6299,
+  "output_tokens": 1888,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

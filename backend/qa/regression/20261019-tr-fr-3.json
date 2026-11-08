@@ -1,0 +1,267 @@
+{
+ "key": "20261019-tr-fr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "tr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Aga bu hafta sonu ne yapıyoruz? Denize kaçalım lan, sıcaktan beynim eridi resmen 😂",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Alors, qu'est-ce qu'on fait ce week-end ? On file à la mer, mec ! La chaleur m'a complètement grillé le cerveau 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 927,
+    "output_tokens": 59,
+    "elapsed_ms": 915.2190839813557,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 52
+   },
+   {
+    "side": "b",
+    "original": "Haha la mer, ouais pourquoi pas, mais attends, ton cerveau il était déjà un peu grillé avant la chaleur si tu veux mon avis, genre la dernière fois que t'as organisé un truc on a fini sur un parking à Fos-sur-Mer à manger des chips tièdes, donc bon, je dis pas non mais faut qu'on parle bouffe avant de parler plage, parce que moi si y a pas un bon resto de poisson ou au moins des sardines grillées quelque part, je reste chez moi avec mon ventilateur 😂 t'as prévu quoi côté manger, sérieux ?",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Haha denize mi, olur valla, ama dur bir dakika, bence senin beynin sıcaktan önce de biraz yanıktı, geçen sefer bir şey ayarlamıştın da Fos-sur-Mer'de bir otoparkta ılık cips yiyerek bitirmiştik günü, yani yok demiyorum ama plajdan önce yemeği konuşmamız lazım, çünkü ben iyi bir balık restoranı ya da en azından bir yerlerde ızgara sardalya yoksa evde vantilatörümle kalırım 😂 yemek tarafında ne planladın, ciddiyim?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1415,
+    "output_tokens": 218,
+    "elapsed_ms": 3494.1199169843458,
+    "bot_input_tokens": 352,
+    "bot_output_tokens": 217
+   },
+   {
+    "side": "a",
+    "original": "Lan tamam tamam, o Fos olayını kapatalım artık 😂 Ama bu sefer ciddiyim, adam akıllı bir yer bakarım, ızgara sardalya da balık da olur. Sen sadece \"evet\" de, gerisini ben hallederim kanka.",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Allez, ça va, ça va, on arrête avec l'histoire de Fos 😂 Mais là, je suis sérieux, je te trouve un endroit correct, y aura des sardines grillées et du poisson. Toi, tu dis juste « oui », et je m'occupe du reste, mon pote.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1392,
+    "output_tokens": 104,
+    "elapsed_ms": 1887.8477919788565,
+    "bot_input_tokens": 613,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Bon, ok, si tu me promets des vraies sardines grillées, genre pas surgelées réchauffées au micro-ondes derrière un camping comme cette fois à Palavas dont on ne parle plus mais que moi j'ai pas oubliée, alors c'est oui, mais un oui sous surveillance hein 😂 Envoie-moi le nom du resto avant samedi, que je puisse stalker les avis Google comme un inspecteur des impôts.",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, oldu, bana gerçek ızgara sardalya sözü verirsen, yani Palavas'taki gibi kampingin arkasında mikrodalgada ısıtılmış donmuş şeyler olmasın, o olaydan artık bahsetmiyoruz ama ben unutmadım, o zaman evet, ama gözetim altında bir evet bu 😂 Cumartesiden önce restoranın adını at bana, Google yorumlarını vergi müfettişi gibi didik didik edeyim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1910,
+    "output_tokens": 179,
+    "elapsed_ms": 2437.504917004844,
+    "bot_input_tokens": 673,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "Hahaha vergi müfettişi diyorsun, tamam kanka, cumartesiden önce restoranın adını da yorumlarını da önüne koyarım, mikrodalga yok söz 😂 Bu arada Palavas olayı beni de yaraladı ama kabul, sardalyayı bu sefer ciddiye alıyorum. O zaman cumartesi sabah erkenden yola çıkıyoruz, ayar mı? 🤙",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Hahaha, l'inspecteur des impôts, rien que ça ! Ok mon pote, avant samedi je te mets sous les yeux le nom du resto et les avis, et pas de micro-ondes, promis 😂 Au fait, l'histoire de Palavas, ça m'a laissé des traces à moi aussi, mais je l'avoue, cette fois je prends les sardines au sérieux. Alors on part samedi matin de bonne heure, ça marche ? 🤙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1825,
+    "output_tokens": 165,
+    "elapsed_ms": 2137.994999997318,
+    "bot_input_tokens": 893,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "Ça marche pour samedi matin, mais \"de bonne heure\" chez toi ça veut dire quoi exactement, parce que la dernière fois c'était 7h dans ta bouche et 9h40 dans la vraie vie, avec moi qui attendais en bas comme un con avec ma serviette sous le bras, donc disons 8h30 et on se retrouve à midi devant les sardines, là je signe 😂 Allez, c'est oui, mais si le resto est nul je me venge en te faisant payer le glacier après.",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, cumartesi sabahı olur, ama senin \"erkenden\" dediğin tam olarak ne demek, çünkü geçen sefer senin ağzında saat 7'ydi, gerçek hayatta 9:40, ben de aşağıda havlum koltuğumun altında enayi gibi bekleyip durdum, o yüzden diyelim 8:30, öğlen de sardalyaların önünde buluşalım, buna imzamı atarım 😂 Hadi, oldu, ama restoran rezil çıkarsa intikamımı dondurmacıda faturayı sana ödeterek alırım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2434,
+    "output_tokens": 212,
+    "elapsed_ms": 3283.338459004881,
+    "bot_input_tokens": 996,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "a",
+    "original": "Lan tamam, 8:30 kesin, imza da bende, geç kalırsam dondurma de benden olsun 😂 Restoranı akşama atarım sana, sen sadece havluyu unutma da kapıda enayi gibi beklemeyelim. Cumartesi denizdeyiz kanka, anlaştık! 🤙🌊",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Allez, c'est bon, 8h30 pile, je signe moi aussi, et si j'arrive en retard, la glace est pour moi 😂 Je t'envoie le resto ce soir, toi tu oublies juste pas la serviette, qu'on ne reste pas planté devant la porte comme des cons. Samedi, on est à la mer, mon pote, c'est réglé ! 🤙🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2186,
+    "output_tokens": 138,
+    "elapsed_ms": 1819.6955829916988,
+    "bot_input_tokens": 1262,
+    "bot_output_tokens": 124
+   },
+   {
+    "side": "b",
+    "original": "Réglé alors, 8h30 pile, la glace pour toi si t'es en retard, et comme je te connais je prépare déjà mon portefeuille à ne pas bouger, mais la serviette je l'emporte, promis, même si la dernière fois c'était toi qui l'avais oubliée et qui as fini assis sur ma veste comme un pacha 😂 Envoie-moi le resto ce soir, que je commence l'enquête, et à samedi mon pote 🤙🌊",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam o zaman, 8:30 tam, geç kalırsan dondurma senden, seni bildiğim için cüzdanımı şimdiden yerinde kalacak şekilde hazırlıyorum 😂 Havluyu ben alırım, söz, ama geçen sefer havluyu unutan sendin, ceketimin üstüne paşa gibi oturup kalmıştın 😂 Restoranı bu akşam at bana, araştırmaya başlayayım, cumartesi görüşürüz kanka 🤙🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2443,
+    "output_tokens": 185,
+    "elapsed_ms": 2301.5470420068596,
+    "bot_input_tokens": 1312,
+    "bot_output_tokens": 170
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "yemek tarafında ne planladın, ciddiyim?",
+       "explanation": "У французькому «sérieux ?» означає «серйозно, кажи», а «ciddiyim?» буквально «я серйозний?» — звучить дивно.",
+       "better": "yemek tarafında ne planladın, cidden?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "intikamımı dondurmacıda faturayı sana ödeterek alırım",
+       "explanation": "Фраза громіздка і звучить книжно для дружньої переписки.",
+       "better": "intikamımı alırım, dondurmaları sen ısmarlarsın"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "öğlen de sardalyaların önünde buluşalım",
+       "explanation": "В оригіналі «опівдні ми вже сидимо перед сардинами», а не домовляємося там зустрітися.",
+       "better": "öğlene de sardalyaların başındayız"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "toi tu oublies juste pas la serviette",
+       "explanation": "Неприродний порядок слів; французи сказали б інакше.",
+       "better": "toi, oublie pas la serviette"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "cüzdanımı şimdiden yerinde kalacak şekilde hazırlıyorum",
+       "explanation": "Дослівна калька з французької; турок так не скаже, жарт про те, що платити не доведеться, губиться.",
+       "better": "cüzdanım şimdiden cebimde rahat rahat yatıyor"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "8:30 tam",
+       "explanation": "Природніше ставити «tam» перед часом.",
+       "better": "tam 8:30"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст, жарти й сленг обох співрозмовників, розмовний тон витримано. Є кілька незграбних кальок у турецьких версіях (особливо про гаманець) і дрібні шорсткості у французькій."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5932,
+  "output_tokens": 2271,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

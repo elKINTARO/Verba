@@ -1,0 +1,281 @@
+{
+ "key": "20261019-nl-ar-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Yo man, wat doe jij dit weekend? Zullen we lekker naar zee knallen, zon, strand, patatje erbij? Ik ben echt klaar met die stad, gast 😂",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "مرحباً، ماذا ستفعلين في عطلة نهاية الأسبوع؟ هل نذهب إلى البحر؟ شمس وشاطئ ومعهما طبق من البطاطس المقلية. لقد سئمتُ حقاً من هذه المدينة.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1348,
+    "output_tokens": 101,
+    "elapsed_ms": 1711.8992079922464,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 68
+   },
+   {
+    "side": "b",
+    "original": "هههههه يا سلام! 😂🏖️ شمس وشاطئ وبطاطس مقلية؟ 🍟 طيب هذا يسمى حلم مو خطة! 😜 بس قولي لي، البطاطس هذي هي الوجبة كلها؟! 🙄 أنا لا أسافر ساعتين عشان صحن بطاطس واحد! 😂🍟 أريد سمك مشوي 🐟🔥 وسلطات 🥗 وعصير ليمون بالنعناع 🍹، وإذا في حلويات بعدها فأنا معك! 😍✨ ما رأيك؟ 😎",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hahaha, wat een feest! 😂🏖️ Zon, strand en patat? 🍟 Nou, dat noem ik een droom, geen plan! 😜 Maar zeg eens, is die patat dan het hele eten?! 🙄 Ik reis geen twee uur voor één bakje patat hoor! 😂🍟 Ik wil gegrilde vis 🐟🔥, salades 🥗 en limonade met munt 🍹, en als er daarna nog een toetje is, ben ik erbij! 😍✨ Wat vind jij? 😎",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1188,
+    "output_tokens": 195,
+    "elapsed_ms": 2336.0851669858675,
+    "bot_input_tokens": 425,
+    "bot_output_tokens": 225
+   },
+   {
+    "side": "a",
+    "original": "Haha lekker chill, jij wilt gewoon een heel driegangendiner op het strand, tering wat een diva 😂 Maar prima man, gegrilde vis kan, er zijn genoeg tentjes aan de boulevard. Dan zeg ik: toetje is voor mij, jij betaalt 😏 Dus we gaan? Zaterdag lekker vroeg erheen, ik rij wel!",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "أرى أنكِ تريدين وجبة كاملة من ثلاثة أطباق على الشاطئ، وهذا يدل على ذوق رفيع جداً. لا بأس بذلك، فالسمك المشوي متوفر، وتوجد مطاعم كثيرة على الكورنيش. أقترح أن تكون الحلوى من نصيبي وأن تتولي أنتِ دفع الحساب. فهل نتفق؟ نذهب صباح السبت باكراً، وأنا من سيتولى القيادة.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1900,
+    "output_tokens": 188,
+    "elapsed_ms": 3248.6580420227256,
+    "bot_input_tokens": 606,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "هههههههه!! 😂😂 يا شيخ شو هالصفقة؟! 🤨💸 أنت تاخذ الحلوى 🍰 وأنا أدفع الحساب كله؟! 😱 هذا مو اتفاق، هذا نصب! 🕵️‍♀️😂 بس طيب... السمك المشوي 🐟🔥 على الكورنيش 🌊 والسلطات 🥗 وعصير الليمون بالنعناع 🍹 كلهم موجودين؟ 😍 إذا كذا، أنا أدفع ثمن السمك والعصير 💰 وأنت الحلوى والقيادة 🚗✨ وعلى الأقل اختر حلوى تستاهل! 🍮😜 اتفقنا؟ 🤝😎",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hahahahaha!! 😂😂 Nou zeg, wat is dat nou voor deal?! 🤨💸 Jij pakt het toetje 🍰 en ik betaal de hele rekening?! 😱 Dat is geen afspraak, dat is oplichterij! 🕵️‍♀️😂 Maar goed... gegrilde vis 🐟🔥 aan de boulevard 🌊, salades 🥗 en limonade met munt 🍹, is dat allemaal te krijgen? 😍 Zo ja, dan betaal ik de vis en de limonade 💰 en neem jij het toetje en het rijden 🚗✨ En kies dan in elk geval een toetje dat het waard is! 🍮😜 Afgesproken? 🤝😎",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1812,
+    "output_tokens": 266,
+    "elapsed_ms": 3256.360332976328,
+    "bot_input_tokens": 838,
+    "bot_output_tokens": 279
+   },
+   {
+    "side": "a",
+    "original": "Haha oké oké, eerlijke deal, jij de vis en limonade, ik rij en pak het toetje 🤝 En gast, geloof me, ik kies echt een mega toetje, een dikke wafel met ijs of zo 😂 Alles is daar te krijgen, die tentjes hebben echt alles. Dus zaterdag, ik pik je om 9 uur op? Niet weer te laat komen hè 😏",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "حسناً، اتفقنا، هذا اتفاق عادل: تتولين أنتِ دفع ثمن السمك والعصير الليموني، وأتولى أنا القيادة وأختار الحلوى 🤝 وثقي بي، سأختار حلوى ضخمة بالفعل، كوفل كبيرة مع المثلجات أو ما شابه ذلك 😂 كل شيء متوفر هناك، فهذه المطاعم الصغيرة تقدّم كل ما يخطر على البال. إذن يوم السبت، هل أمرّ لاصطحابكِ في الساعة التاسعة؟ أرجو ألا تتأخري مرة أخرى 😏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2525,
+    "output_tokens": 243,
+    "elapsed_ms": 2710.167042008834,
+    "bot_input_tokens": 1014,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "يا سلام على الذوق! 😍🍨 وافقت وافقت! 🤝🎉 بس \"لا تتأخري مرة أخرى\"؟! 😤 أنا؟! أنا أصلاً أسبق الشمس! 😂☀️ الساعة تسعة تمام، بس لا تنسى الحلوى الضخمة 🍰🍨 وإلا أنزّلك في نص الطريق! 🚗😜 نشوفك السبت يا سائق! 🏖️🐟✨",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Wat een smaak, zeg! 😍🍨 Akkoord, akkoord! 🤝🎉 Maar \"kom niet weer te laat\"?! 😤 Ik?! Ik ben altijd eerder op dan de zon! 😂☀️ Negen uur precies, maar vergeet die enorme wafel niet 🍰🍨 anders zet ik je halverwege de weg eruit! 🚗😜 Tot zaterdag, chauffeur! 🏖️🐟✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2429,
+    "output_tokens": 171,
+    "elapsed_ms": 1841.4102499955334,
+    "bot_input_tokens": 1360,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "Haha ja ja, \"eerder op dan de zon\", ik geloof er geen reet van 😂 Maar deal, die wafel komt eraan, anders mag je me echt uit de auto flikkeren. Tot zaterdag, 9 uur, zonnebrand niet vergeten hè 😎🌊",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "هاها، نعم نعم، «أسبق الشمس»، لا أصدق ذلك إطلاقاً 😂 لكن اتفقنا، الكوفل في الطريق، وإلا فلكِ أن تنزليني من السيارة. إلى اللقاء يوم السبت في الساعة التاسعة، ولا تنسي واقي الشمس 😎🌊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2885,
+    "output_tokens": 133,
+    "elapsed_ms": 2796.168208005838,
+    "bot_input_tokens": 1331,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "هههههه طيب طيب! 😂🙄 واقي الشمس جاهز 🧴☀️ وأنت جهّز الكوفل والمثلجات 🍨🍰 وإلا الحساب يصير عليك! 😜💸 السبت الساعة تسعة، وأنا أسبق الشمس غصب عنك! 😎🏖️ نشوفك يا سائق! 🚗🐟✨",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hahahaha oké oké! 😂🙄 De zonnebrand ligt klaar 🧴☀️ en jij zorgt voor de wafel en het ijs 🍨🍰 anders mag jij de rekening betalen! 😜💸 Zaterdag om negen uur, en ik ben eerder op dan de zon, of je het nou leuk vindt of niet! 😎🏖️ Tot dan, chauffeur! 🚗🐟✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2360,
+    "output_tokens": 158,
+    "elapsed_ms": 1952.3984999977984,
+    "bot_input_tokens": 1672,
+    "bot_output_tokens": 150
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "وهذا يدل على ذوق رفيع جداً",
+       "explanation": "В оригіналі дружнє підколювання («ну ти й примхлива діва»), а в перекладі воно стало компліментом про вишуканий смак. Це спотворює зміст, а лестощі ще й суперечать діловому стилю.",
+       "better": "وهذا مطلب يليق بنجمة مدللة حقاً"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "كوفل كبيرة",
+       "explanation": "Слово «كوفل» в арабській не вживається. Вафлю зазвичай називають «وافل», тож читачка може не зрозуміти, про що йдеться.",
+       "better": "وافل كبير"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "العصير الليموني",
+       "explanation": "Звучить штучно. Природніше сказати «лимонад» або «сік лимона».",
+       "better": "عصير الليمون"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "وأختار الحلوى 🤝",
+       "explanation": "Для ділового стилю смайлики зайві, вони роблять текст неформальним.",
+       "better": "وأختار الحلوى."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Negen uur precies",
+       "explanation": "«تمام» тут означає «гаразд, домовились», а не «рівно о дев'ятій». Відтінок дещо змінено.",
+       "better": "Negen uur is prima"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "halverwege de weg eruit",
+       "explanation": "Нідерландською так кажуть рідко. Природніше просто «halverwege eruit».",
+       "better": "halverwege eruit"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "الكوفل في الطريق",
+       "explanation": "Знову вжито неіснуюче слово «كوفل» замість звичного «وافل».",
+       "better": "الوافل في الطريق"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "هاها، نعم نعم",
+       "explanation": "Сміх і смайлики не відповідають діловому стилю, який обрав відправник.",
+       "better": "نعم،"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з арабської на нідерландську живі й точні: вони зберігають жарти, емодзі та розмовний тон. У перекладах на арабську діловий стиль витримано загалом добре, а рід адресатки передано правильно. Водночас у рядку 3 підколювання перетворилося на комплімент, вафлю названо неіснуючим словом «كوفل», і подекуди в діловому стилі лишилися смайлики та сміх."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6294,
+  "output_tokens": 2621,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

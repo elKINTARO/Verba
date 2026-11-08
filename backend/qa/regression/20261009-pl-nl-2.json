@@ -1,0 +1,261 @@
+{
+ "key": "20261009-pl-nl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hoi buur, ik zie dat je gisteren geklaagd hebt over het lawaai. Maar allee, het was mijn verjaardag hè, da's maar één keer per jaar! En eerlijk gezegd, ge maakt zelf ook geregeld herrie hoor, met uw muziek en uw gestamp op den trap.",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Cześć, sąsiedzie. Widzę, że wczoraj narzekałeś na hałas. To były moje urodziny, a te są raz w roku. Ty też regularnie robisz hałas: puszczasz muzykę i tupiesz po schodach.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 969,
+    "output_tokens": 90,
+    "elapsed_ms": 1782.716875000915,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "a",
+    "original": "Cześć, no właśnie, wiesz, nie chciałem od razu robić z tego jakiejś afery, bo urodziny to urodziny i życzę ci wszystkiego dobrego, spóźnione sto lat, tyle że ta muzyka leciała chyba do wpół do pierwszej, a ja rano wstaję o szóstej, no i tak sobie leżałem i myślałem, że może jakoś się dogadamy, bo skoro mówisz, że ja też tupię po schodach, to szczerze, nie miałem pojęcia i chętnie na to uważniej popatrzę, tylko może ustalmy po prostu, że po 22 jest u nas oboje ciszej, co ty na to?",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Hoi, ja, weet je, ik wilde er niet meteen een heel gedoe van maken, want verjaardag is verjaardag en ik wens je het allerbeste, een beetje laat gefeliciteerd. Alleen duurde die muziek volgens mij tot half één, en ik sta 's ochtends om zes uur op. Ik lag daar dus wat te piekeren en dacht dat we er misschien samen wel uit zouden kunnen komen. Als je zegt dat ik ook op de trap stamp, dan had ik daar eerlijk gezegd geen idee van, en ik zal er graag wat meer op letten. Zouden we gewoon kunnen afspreken dat we het na tien uur 's avonds allebei wat rustiger houden? Wat denk je ervan?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1365,
+    "output_tokens": 269,
+    "elapsed_ms": 3626.1920830002055,
+    "bot_input_tokens": 386,
+    "bot_output_tokens": 243
+   },
+   {
+    "side": "b",
+    "original": "Ah, merci voor de felicitaties, da's vriendelijk van u! Ja allee, half één was misschien wat laat, da's waar, en ik ga er volgende keer op letten dat de muziek wat zachter staat. Maar zeg, als we dat afspreken, dan hoop ik wel dat ge zelf ook wat rustiger doet met uw muziek in de week, want ik hoor die soms ook hoor. Na tienen allebei wat kalmer, da's prima voor mij!",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dzięki za życzenia. Wpół do pierwszej to faktycznie było za późno. Następnym razem ściszę muzykę. Ale jeśli się umawiamy, ty też masz przyciszyć swoją w tygodniu. Ja ją czasem słyszę. Po dziesiątej oboje ciszej. Pasuje mi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1455,
+    "output_tokens": 121,
+    "elapsed_ms": 2061.401582999679,
+    "bot_input_tokens": 701,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Super, to pasuje mi też, serio, i dzięki, że tak spokojnie do tego podeszłeś, bo ja już się trochę bałem, że się zrobi z tego jakaś afera na całą klatkę, a nie o to mi chodziło, no i tak, swoją muzykę po dziesiątej faktycznie ściszę, a jak będzie ci jeszcze coś kiedyś przeszkadzać, to napisz śmiało, bez ceregieli, bo wolę wiedzieć niż się domyślać, i jeszcze raz wszystkiego dobrego, a kolejne urodziny możesz spokojnie świętować, tylko może uprzedź mnie wcześniej, to nawet zatyczki do uszu sobie przygotuję albo wpadnę na kawałek tortu, jak się zgodzisz.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Fijn, dat past mij ook, echt, en bedankt dat je er zo rustig mee bent omgegaan, want ik was al een beetje bang dat het een heel gedoe zou worden voor het hele trappenhuis, en dat was helemaal niet mijn bedoeling. Ik zal mijn muziek na tienen inderdaad zachter zetten, en als er je ooit nog iets stoort, laat het me dan gerust weten, zonder omwegen, want ik weet het liever dan dat ik het moet raden. Nogmaals het beste, en je kunt je volgende verjaardag gerust vieren, maar zou je me misschien van tevoren even willen waarschuwen? Dan zorg ik dat ik oordopjes klaar heb liggen, of dan kom ik graag even langs voor een stukje taart, als je dat goed vindt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1809,
+    "output_tokens": 292,
+    "elapsed_ms": 3627.8853750045528,
+    "bot_input_tokens": 750,
+    "bot_output_tokens": 291
+   },
+   {
+    "side": "b",
+    "original": "Haha, deal! Ik zal u zeker verwittigen vóór mijn volgende feestje, en een stukje taart is er dan zeker voor u, da's het minste. En moest er bij mij nog iets storen, dan zeg ik het ook rechtuit, afgesproken? Allee, tot de volgende keer buur, en slaap wel!",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Umowa stoi. Uprzedzę cię przed następną imprezą. Kawałek tortu dla ciebie będzie, to minimum. Jeśli coś mi będzie przeszkadzać, powiem wprost. Zgoda? Do następnego razu, sąsiedzie. Śpij dobrze.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1847,
+    "output_tokens": 109,
+    "elapsed_ms": 1930.4332500032615,
+    "bot_input_tokens": 1162,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "Zgoda, jak najbardziej, i dzięki za ten tort, bo już teraz mi ślinka leci, choć pewnie przyjdę dopiero jak mnie zaprosisz, żebyś nie pomyślał, że się wprasowuję, a w razie czego dam ci znać wprost, jak coś będzie nie tak, tak samo jak ty mnie, no i dobrej nocy, sąsiedzie, śpij spokojnie, ja swoje schody też spróbuję pokonywać na paluszkach.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Afgesproken, helemaal goed, en bedankt voor die taart, want ik krijg nu al water in de mond, al kom ik waarschijnlijk pas langs als u mij uitnodigt, zodat u niet denkt dat ik mezelf opdring. Mocht er iets zijn, dan laat ik het u gewoon rechtstreeks weten, net zoals u dat bij mij doet. En welterusten, buur, slaap lekker, ik zal zelf ook proberen om op mijn tenen de trap op te lopen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2114,
+    "output_tokens": 183,
+    "elapsed_ms": 2653.356625000015,
+    "bot_input_tokens": 1146,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "b",
+    "original": "Haha, op uw tenen, dat gaat nie nodig zijn hoor, wees maar gerust! Ge zijt een toffe buur, merci om het zo vlot uit te praten. Allee, slaapwel en tot gauw!",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Na palcach chodzić nie musisz. Jesteś w porządku sąsiadem, dzięki, że tak szybko się dogadaliśmy. Dobrej nocy i do zobaczenia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2000,
+    "output_tokens": 71,
+    "elapsed_ms": 1856.4078749986948,
+    "bot_input_tokens": 1464,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "a",
+    "original": "Dzięki, to miło słyszeć, ty też jesteś w porządku, i dobrze, że od razu pogadaliśmy zamiast się boczyć na siebie przez tydzień na klatce, no to do zobaczenia, dobrej nocy, a po torcie dam znać, jak smakował, żartuję oczywiście, tylko jak będzie okazja!",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Dankjewel, dat is fijn om te horen, u bent ook een prettige buur. En het is goed dat we meteen even gepraat hebben, in plaats van een week lang chagrijnig langs elkaar heen te lopen in het trappenhuis. Tot ziens dan, een fijne nacht verder. Over de taart laat ik u nog weten hoe die smaakte, maar dat was natuurlijk een grapje, alleen als er een gelegenheid voor is!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1964,
+    "output_tokens": 162,
+    "elapsed_ms": 2354.598750003788,
+    "bot_input_tokens": 1399,
+    "bot_output_tokens": 131
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "als er je ooit nog iets stoort",
+       "explanation": "Порядок слів незграбний, так нідерландською не кажуть; зайве «er» перед «je».",
+       "better": "als je ooit nog iets stoort"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Kawałek tortu dla ciebie będzie, to minimum.",
+       "explanation": "Фраза звучить кострубато; польською природніше «це найменше, що я можу зробити».",
+       "better": "Kawałek tortu dla ciebie na pewno będzie, to najmniej, co mogę zrobić."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "al kom ik waarschijnlijk pas langs als u mij uitnodigt, zodat u niet denkt dat ik mezelf opdring",
+       "explanation": "У попередніх повідомленнях перекладач звертався на «je», а тут раптом на ввічливе «u», хоча автор пише на «ти»; звертання стрибає й звучить відсторонено.",
+       "better": "al kom ik waarschijnlijk pas langs als je me uitnodigt, zodat je niet denkt dat ik mezelf opdring"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Jesteś w porządku sąsiadem",
+       "explanation": "Граматично неправильне поєднання; носій мови так не скаже.",
+       "better": "Fajny z ciebie sąsiad"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "u bent ook een prettige buur",
+       "explanation": "Знову ввічливе «u» замість «je», хоча автор звертається на «ти» і раніше переклад вживав «je».",
+       "better": "jij bent ook een prettige buur"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст, добре тримає обрані стилі: різкий стиль для сусіда B і м'який для A, вдало передає ідіоми («boczyć się», «ślinka leci»). Недоліки — непослідовне звертання «je»/«u» у нідерландських перекладах та кілька граматично незграбних польських фраз, особливо «w porządku sąsiadem»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6209,
+  "output_tokens": 2562,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

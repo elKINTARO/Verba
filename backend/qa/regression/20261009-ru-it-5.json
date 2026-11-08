@@ -1,0 +1,267 @@
+{
+ "key": "20261009-ru-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Приветик! Слушай, ты же вроде в той конторе работаешь, где по ВНЖ всякое оформляют? Подскажи плиз, какие доки нужны и за сколько это вообще делается, а то я в этом лесу уже заблудилась)",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Ciao! Senti, se non sbaglio lavori in quello studio che si occupa delle pratiche per il permesso di soggiorno, vero? Potresti dirmi, per favore, quali documenti servono e in quanto tempo di solito si sbriga tutto? È che in questa giungla di pratiche mi sono persa del tutto :)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1024,
+    "output_tokens": 117,
+    "elapsed_ms": 2033.547416998772,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Ciao! Sì sì, lavoro proprio lì, tranquilla che 'sta giungla ci sta a tutti, eh! 😊 Dipende dal tipo di permesso (lavoro, famiglia, studio?), ma di base ti servono passaporto con visto, 4 foto tessera, marca da bollo da 16 €, il kit postale che ritiri alle Poste e i documenti che provano il motivo del soggiorno. Dimmi un po', che permesso devi fare? Così ti dico bene pure i tempi, che mica sono tutti uguali!",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Привет! Да-да, я как раз там и работаю, не переживай, в этих дебрях все путаются! 😊 Всё зависит от типа разрешения (рабочее, семейное, учебное?), но в основном тебе понадобятся паспорт с визой, 4 фотографии на документы, гербовая марка на 16 €, почтовый комплект, который берут на почте, и документы, подтверждающие причину пребывания. Расскажи-ка, какое разрешение тебе нужно оформить? Тогда я точнее скажу и про сроки, потому что они у всех разные!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1054,
+    "output_tokens": 197,
+    "elapsed_ms": 2518.013625005551,
+    "bot_input_tokens": 448,
+    "bot_output_tokens": 195
+   },
+   {
+    "side": "a",
+    "original": "Ооо, спасибо, уже полегче стало)) Мне по работе надо, у меня контракт есть, типа официально устроилась. Там ещё что-то про страховку и жильё надо, да? И по срокам сколько ждать примерно, а то у меня виза скоро кончается, прям горю(",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Grazie mille, mi hai già tolto un bel peso! 😊 Mi serve per lavoro: ho un contratto, sono stata assunta regolarmente. Mi hanno detto che servono anche l'assicurazione e un documento sull'alloggio, giusto? E per i tempi, quanto bisogna aspettare più o meno? Se potessi dirmelo, te ne sarei davvero grata: il mio visto scade a breve e sono un po' in ansia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1384,
+    "output_tokens": 161,
+    "elapsed_ms": 2455.8275830058847,
+    "bot_input_tokens": 629,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Allora, l'assicurazione per il lavoro nun ce vo', quella serve per studio o motivi simili: tu poi t'iscrivi al Servizio sanitario. L'alloggio sì: contratto d'affitto o dichiarazione d'ospitalità, e a volte l'idoneità alloggiativa. Ti servono pure il contratto di lavoro e le ultime buste paga. 😊\n\nI tempi sulla carta so' 60 giorni, ma ar sodo spesso ce vogliono mesi. Er kit però va spedito entro 8 giorni lavorativi dall'ingresso, e se il visto scade a breve, daje, muoviti subito! Lo sbaglio che fanno quasi tutti è buttà via la ricevuta delle Poste: quella te protegge finché nun arriva il permesso, quindi tienila da conto e fanne una copia.",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Так, страховка для работы не нужна, она требуется для учёбы или похожих случаев: ты потом просто встанешь на учёт в Национальной службе здравоохранения. А вот жильё нужно: договор аренды или заявление о предоставлении жилья (его пишет тот, кто тебя принимает), а иногда ещё и справка о пригодности жилья. Ещё понадобятся трудовой договор и последние расчётные листки. 😊\n\nПо бумагам срок 60 дней, но на деле часто уходят месяцы. Зато комплект документов надо отправить в течение 8 рабочих дней после въезда, а если виза скоро заканчивается, давай, не тяни и займись этим прямо сейчас! Ошибка, которую делают почти все: выкидывают квитанцию с почты. А она защищает тебя, пока не придёт сам вид на жительство, так что береги её как зеницу ока и сделай копию.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1450,
+    "output_tokens": 315,
+    "elapsed_ms": 3677.3936660028994,
+    "bot_input_tokens": 804,
+    "bot_output_tokens": 739
+   },
+   {
+    "side": "a",
+    "original": "Блин, спасибище, прям выручила!) Квитанцию с почты точно не выкину, ещё и скрин сделаю на всякий))\n\nТолько один момент: ты сказала 8 рабочих дней после въезда, а у меня я уже давно в стране, виза просто скоро кончается. Это мне как-то мешает или всё равно можно подавать?",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Grazie mille, mi hai davvero tolto d'impaccio! La ricevuta delle Poste non la butto di sicuro, e per sicurezza ne faccio anche uno screenshot.\n\nSolo una cosa, se non ti dispiace: hai detto 8 giorni lavorativi dall'ingresso, ma io sono nel Paese da un bel po', è solo che il visto scade presto. Questo mi crea dei problemi, oppure posso presentare comunque la domanda?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1808,
+    "output_tokens": 166,
+    "elapsed_ms": 2547.5003750034375,
+    "bot_input_tokens": 1047,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Ah ecco, allora nun te preoccupà: quegli 8 giorni valgono solo pe' chi è appena entrato con visto d'ingresso per lavoro, quello è er primo permesso. Se sei qui da un po' e hai già un permesso o un visto ancora valido, il kit lo puoi presentà finché nun scade, anzi, daje, meglio se ce stai dentro con un po' de margine! 😊\n\nPerò attenta: nun è che la ricevuta te copre sempre in tutto, se il visto è già scaduto è un casino. Quindi, appena c'hai i documenti pronti, vai alle Poste e nun aspettà l'ultimo giorno.",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "А, ну тогда не переживай: эти 8 дней действуют только для тех, кто только что въехал по рабочей въездной визе, — это первый вид на жительство. Если ты здесь уже какое-то время и у тебя уже есть разрешение или виза, которая ещё действительна, то набор документов можно подать, пока она не истекла. Даже лучше, если успеешь с небольшим запасом по времени! 😊\n\nНо будь осторожна: квитанция не всегда защищает тебя во всём, а если виза уже просрочена, то это полный завал. Так что, как только документы будут готовы, иди на почту и не тяни до последнего дня.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1802,
+    "output_tokens": 220,
+    "elapsed_ms": 2701.3923750055255,
+    "bot_input_tokens": 1269,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "a",
+    "original": "Поняла, спасибо!) Тогда на этой неделе всё соберу и побегу на почту, не буду тянуть до последнего. Ты реально очень выручила, с меня кофе ☕😄",
+    "source_lang": "ru",
+    "target_lang": "it",
+    "translation": "Ho capito, grazie mille! 🙂 Allora questa settimana raccolgo tutti i documenti e corro alle Poste, senza aspettare l'ultimo momento. Mi sei stata davvero di grande aiuto, il caffè lo offro io! ☕😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2007,
+    "output_tokens": 96,
+    "elapsed_ms": 1748.211333004292,
+    "bot_input_tokens": 1388,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Ahah, il caffè lo accetto volentieri, eh! ☕😄 Vedrai che se parti subito nun hai problemi. Se te serve na mano a controllà i documenti prima de annà alle Poste, damme na voce, daje! In bocca al lupo!",
+    "source_lang": "it",
+    "target_lang": "ru",
+    "translation": "Ахах, от кофе не откажусь, конечно! ☕😄 Вот увидишь, если начнёшь прямо сейчас, проблем не будет. Если понадобится помощь проверить документы перед тем, как идти на почту, дай знать, давай! Ни пуха ни пера!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1674,
+    "output_tokens": 101,
+    "elapsed_ms": 1840.5593749994296,
+    "bot_input_tokens": 1596,
+    "bot_output_tokens": 98
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "потому что они у всех разные",
+       "explanation": "В оригинале сказано, что сроки разные для разных типов разрешений, а перевод звучит так, будто они разные у каждого человека.",
+       "better": "потому что для разных разрешений они совсем не одинаковые"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Mi hanno detto che servono anche l'assicurazione",
+       "explanation": "Добавлено «мне сказали», хотя автор лишь неуверенно спрашивает и не ссылается ни на кого.",
+       "better": "C'è anche qualcosa sull'assicurazione e sull'alloggio, giusto?"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Se potessi dirmelo, te ne sarei davvero grata:",
+       "explanation": "Мягкий стиль не должен добавлять новых фраз и просьб, а здесь появилось целое предложение с благодарностью, которого в оригинале нет.",
+       "better": "il mio visto scade a breve e sono proprio in ansia."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Зато комплект документов надо отправить",
+       "explanation": "«Зато» означает положительный противовес, а тут нужно предостерегающее «но/однако», поэтому связка звучит нелогично.",
+       "better": "Но вот комплект документов надо отправить"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Так, страховка для работы не нужна, она требуется для учёбы или похожих случаев",
+       "explanation": "Оригинал написан очень разговорно, с римским говором, а перевод местами звучит суховато и официально.",
+       "better": "Короче, страховка для работы не нужна, она для учёбы и всякого такого"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Если понадобится помощь проверить документы перед тем, как идти на почту, дай знать, давай!",
+       "explanation": "«Помощь проверить» и «давай» в конце звучат по-русски неуклюже, это дословный перенос итальянского «daje».",
+       "better": "Если надо будет помочь проверить документы перед почтой — пиши, не стесняйся!"
+      }
+     ]
+    }
+   ],
+   "summary": "Перевод в целом точный: документы, суммы, сроки и главное предупреждение о квитанции переданы без потерь, идиомы вроде «in bocca al lupo» → «Ни пуха ни пера» найдены удачно. Слабые места — добавленные от себя фразы в мягком стиле (строка 3) и несколько неловких связок в русском; региональный колорит итальянской собеседницы передан лишь частично."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6217,
+  "output_tokens": 1980,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

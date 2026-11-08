@@ -1,0 +1,261 @@
+{
+ "key": "20261019-nl-fr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut mon grand! Alors ce weekend, on fait koi? Si c'est encore une radndonnée sous la pluie je te prébviens, je viens pas sans sandwich décent haha",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Hé maat! Wat doen we dit weekend? Als het weer een wandeling in de regen wordt, dan waarschuw ik je alvast: zonder fatsoenlijke boterham ga ik niet mee, haha",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1028,
+    "output_tokens": 77,
+    "elapsed_ms": 1743.4872919984628,
+    "bot_input_tokens": 386,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "a",
+    "original": "haha deal boterham komt er gewoon bij maar wat dacht je van de zee zaterdag? weer ziet er goed uit en ik trakteer op patat aan het strand",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "haha marché conclu, le sandwich est de la partie, mais que dirais-tu de la mer samedi ? La météo a l'air bonne et je t'offre des frites sur la plage",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 987,
+    "output_tokens": 63,
+    "elapsed_ms": 1354.7905000159517,
+    "bot_input_tokens": 411,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "b",
+    "original": "Ohh la mer ça me tente bien! Des frites c'est un debut mais faut qu'on se fasse un vrai resto de poisson aussi, sinon j'ai l'impreesion de me faire avoir haha. Tu connais un bon spot la bas?",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Ohh, de zee lijkt me wel wat! Patat is een goed begin, maar we moeten ook echt een keer naar een visrestaurant, anders heb ik het gevoel dat ik erin geluisd word, haha. Ken jij daar een goeie tent?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1344,
+    "output_tokens": 93,
+    "elapsed_ms": 2639.3209579982795,
+    "bot_input_tokens": 515,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "a",
+    "original": "haha geen geluis hoor, visrestaurant is prima ik ken wel een tentje in scheveningen of zandvoort of we zoeken ter plekke wat uit dan eten we eerst patat als voorgerecht haha dus zaterdag ok? ik rij wel",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "haha pas de souci, un restaurant de poisson, ça marche, je connais une petite adresse à Scheveningen ou à Zandvoort, ou alors on en choisit une sur place, et on mange d'abord des frites en guise d'entrée haha alors samedi, ça marche ? C'est moi qui conduis",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1254,
+    "output_tokens": 108,
+    "elapsed_ms": 2427.3863330017775,
+    "bot_input_tokens": 565,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Haha des frites en entrée, tu me connais trop bien! Bon ok samedi ça marche, et c'est toi qui conduis donc je peux prendre un verre de vin au resto, c'est tout bénef. Par contre Scheveningen pour moi, j'ai envie d'un bon plat de harengs ou de poisson grillé, tu me rédigeras ça en priorité hha",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Haha, patat als voorgerecht, je kent me veel te goed! Oké, zaterdag werkt, en jij rijdt dus ik kan lekker een wijntje nemen bij het restaurant, helemaal top. Maar voor mij wel Scheveningen, ik heb zin in een lekker bordje haring of gegrilde vis, dat zet je maar bovenaan de lijst haha",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1677,
+    "output_tokens": 136,
+    "elapsed_ms": 2015.602041996317,
+    "bot_input_tokens": 713,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "top scheveningen dan haring en gegrilde vis staat bovenaan de lijst haha ik haal je zaterdag om 11 uur op ok? dan zijn we er rond de middag en kunnen we eerst even over de boulevard waggelen voor die patat",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "top, alors Scheveningen, le hareng et le poisson grillé sont en tête de liste haha je passe te prendre samedi à 11 h, ça marche ? On y sera vers midi et on pourra d'abord flâner un peu sur le front de mer pour ces frites",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1600,
+    "output_tokens": 93,
+    "elapsed_ms": 1481.9627920223866,
+    "bot_input_tokens": 795,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "b",
+    "original": "Parfait 11h ça me va! Je serai prêt, et à jeun pour faire honneur au hareng haha. Par contre si tu me fais attendre devant la porte je commande le dessert sans toi, ceci dit à samedi mon grand!",
+    "source_lang": "fr",
+    "target_lang": "nl",
+    "translation": "Perfect, 11 uur komt me prima uit! Ik sta klaar, en met een lege maag om de haring eer aan te doen haha. Maar als je me voor de deur laat wachten, bestel ik het toetje zonder jou, maar goed, tot zaterdag maat!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1844,
+    "output_tokens": 97,
+    "elapsed_ms": 2515.4524160025176,
+    "bot_input_tokens": 938,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "a",
+    "original": "haha ik ben er op tijd beloofd anders mag je mijn toetje ook op eten tot zaterdag maat",
+    "source_lang": "nl",
+    "target_lang": "fr",
+    "translation": "haha je serai à l'heure promis, sinon tu peux aussi garder mon dessert jusqu'à samedi mon pote",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1626,
+    "output_tokens": 45,
+    "elapsed_ms": 780.9016249957494,
+    "bot_input_tokens": 982,
+    "bot_output_tokens": 46
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "we moeten ook echt een keer naar een visrestaurant",
+       "explanation": "«Een keer» звучить як «колись», хоча в оригіналі йдеться саме про цю поїздку.",
+       "better": "we moeten ook echt even naar een goed visrestaurant"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "alors samedi, ça marche ?",
+       "explanation": "«Ça marche» повторюється двічі в одному повідомленні, і це трохи незграбно.",
+       "better": "alors samedi, ok ?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "dat zet je maar bovenaan de lijst",
+       "explanation": "«Rédigeras» — це, ймовірно, друкарська помилка замість «réserveras» («забронюєш»). Тоді прохання забронювати столик перетворилося на «постав на перше місце в списку».",
+       "better": "dat reserveer je maar met voorrang"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "flâner un peu sur le front de mer",
+       "explanation": "Жартівливе «waggelen» (перевалюватися, як качка) замінено нейтральним «прогулятися», тож жарт зник.",
+       "better": "se dandiner un peu sur le front de mer"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "sinon tu peux aussi garder mon dessert jusqu'à samedi mon pote",
+       "explanation": "В оригіналі «можеш з'їсти й мій десерт», а прощання «до суботи» стоїть окремо. У перекладі вийшло безглузде «можеш зберігати мій десерт до суботи».",
+       "better": "sinon tu peux manger mon dessert aussi. À samedi mon pote"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий і невимушений, добре передає жарти та розмовний тон обох співрозмовників. Головна вада — останнє повідомлення: прощання «до суботи» злилося з реченням про десерт, і сенс спотворився. Кілька дрібних втрат стосуються гри слів і, можливо, неправильно прочитаної друкарської помилки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5115,
+  "output_tokens": 1804,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

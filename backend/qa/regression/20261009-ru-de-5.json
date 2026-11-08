@@ -1,0 +1,388 @@
+{
+ "key": "20261009-ru-de-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привет! Это Настя, из квартиры на Ленина. Короче, я собираюсь съезжать, хочу обсудить дату и депозит. Мне норм 30-е число, тебе удобно? Квартиру сдам чистую, всё в шоколаде, так что депозит жду целиком)",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Hallo! Hier ist Nastja, aus der Wohnung in der Leninstraße. Also, ich ziehe demnächst aus und würde gern den Termin und die Kaution besprechen. Mir passt der 30. gut, und dir? Ich übergebe die Wohnung sauber, alles in bester Ordnung, deshalb erwarte ich die Kaution in voller Höhe zurück 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 786,
+    "output_tokens": 142,
+    "elapsed_ms": 1928.3695420017466,
+    "bot_input_tokens": 348,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "b",
+    "original": "Hallo Nastja! 👋😊 Der 30. passt mir super! 👍📅 Wir machen dann gleich eine Übergabe mit Protokoll, ja? 📝🏠 Wegen der Kaution: Der Teppich im Wohnzimmer hat leider einen großen Fleck! 😕🧽❗ Dafür muss ich einen Teil der Kaution einbehalten, das ist leider nötig! 💶🙏",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Здравствуйте, Настя! 👋😊 Тридцатое мне вполне подходит! 👍📅 Давайте тогда сразу проведём передачу квартиры с актом, хорошо? 📝🏠 Что касается депозита: на ковре в гостиной, к сожалению, большое пятно! 😕🧽❗ Поэтому мне придётся удержать часть депозита, к сожалению, это необходимо! 💶🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1258,
+    "output_tokens": 153,
+    "elapsed_ms": 2084.696833000635,
+    "bot_input_tokens": 466,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "a",
+    "original": "Эмм, подожди, какое пятно? 😅 Я вообще не помню, чтобы там что-то было. Можешь фотку скинуть? И если оно было ещё до меня, то это не мой косяк, по-моему. Давай на передаче вместе глянем и в акте зафиксируем, а если что, я ковёр могу почистить сама, не вопрос. Депозит хочу вернуть целиком)",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Äh, warte mal, was für ein Fleck? 😅 Ich kann mich überhaupt nicht erinnern, dass da etwas war. Kannst du mir ein Foto schicken? Und falls er schon vor mir da war, dann ist das meiner Meinung nach nicht mein Verschulden. Lass uns das bei der Übergabe zusammen anschauen und im Protokoll festhalten, und notfalls kann ich den Teppich auch selbst reinigen, kein Problem. Ich möchte die Kaution komplett zurückbekommen)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1137,
+    "output_tokens": 193,
+    "elapsed_ms": 2358.204875003139,
+    "bot_input_tokens": 603,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Klar, schauen wir uns den Fleck bei der Übergabe zusammen an! 👀📝👍 Ein Foto schicke ich dir gern! 📸😊 Der Fleck ist ziemlich groß und tief drin, ich glaube, mit Selbstreinigen wird das schwierig! 😕🧽❗ Eine professionelle Reinigung kostet leider etwa 80 Euro! 💶🙏 Die würde ich dann von der Kaution abziehen! 🤝✨",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Конечно, давай посмотрим на пятно вместе при передаче квартиры! 👀📝👍 Фото с удовольствием пришлю! 📸😊 Пятно довольно большое и глубоко въевшееся, поэтому, боюсь, самой его почистить будет непросто! 😕🧽❗ Профессиональная чистка, к сожалению, обойдётся примерно в 80 евро! 💶🙏 Если ты не против, я вычту эту сумму из депозита! 🤝✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1577,
+    "output_tokens": 174,
+    "elapsed_ms": 2326.026750000892,
+    "bot_input_tokens": 814,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "a",
+    "original": "Слушай, 80 евро сразу вычитать я пока не готова 😅 Сначала фотку скинь, пожалуйста, и глянем, было ли это пятно при заселении. В договоре или акте приёма-передачи что-нибудь про ковёр есть? Если оно было до меня, то я не должна платить. Если моё, то давай я сама закажу чистку, найду подешевле, и скинешь чек. Но депозит целиком хочу вернуть, без вычетов вслепую)",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Hör mal, 80 Euro direkt abzuziehen, dazu bin ich im Moment noch nicht bereit 😅 Schick bitte zuerst das Foto, dann schauen wir, ob der Fleck schon beim Einzug da war. Steht im Mietvertrag oder im Übergabeprotokoll etwas zum Teppich? Wenn er schon vor mir da war, muss ich nicht dafür zahlen. Wenn er von mir ist, bestelle ich die Reinigung lieber selbst und suche einen günstigeren Anbieter, und du schickst mir dann die Rechnung. Aber ich möchte die Kaution komplett zurückbekommen, ohne Abzüge ins Blaue hinein)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1490,
+    "output_tokens": 254,
+    "elapsed_ms": 2515.804750000825,
+    "bot_input_tokens": 917,
+    "bot_output_tokens": 168
+   },
+   {
+    "side": "b",
+    "original": "Das Foto schicke ich dir gleich! 📸😊 Ins Protokoll vom Einzug schaue ich heute Abend noch mal rein! 📝👀 Wenn der Fleck dort nicht steht, ist er leider von deiner Zeit! 😕❗ Eine eigene Reinigung ist für mich okay, aber bitte mit einer Rechnung von einer Fachfirma! 🧾✅ Sonst behalte ich die 80 Euro ein! 💶🙏 Passt das so? 🤝😊",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Фото сейчас пришлю! 📸😊 Сегодня вечером ещё раз загляну в протокол при заселении! 📝👀 Если там этого пятна нет, то, к сожалению, оно появилось за время твоего проживания! 😕❗ Если ты сама закажешь чистку, меня это устраивает, но, пожалуйста, пусть будет чек от специализированной фирмы! 🧾✅ Иначе я, к сожалению, удержу эти 80 евро! 💶🙏 Тебя это устраивает? 🤝😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1917,
+    "output_tokens": 191,
+    "elapsed_ms": 2349.1650829964783,
+    "bot_input_tokens": 1243,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "a",
+    "original": "Окей, давай так: сначала смотрим фотку и протокол при заселении 👌 Если пятна там не было и оно реально моё, закажу чистку в нормальной фирме и скину тебе чек. Но тогда после чистки без всяких вычетов отдаёшь депозит полностью, договорились? И давай это сразу запишем в акт, чтоб потом не было непоняток)",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Okay, machen wir es so: Zuerst schauen wir uns das Foto und das Einzugsprotokoll an 👌 Wenn der Fleck dort nicht verzeichnet ist und wirklich von mir stammt, beauftrage ich eine Reinigung bei einer ordentlichen Firma und schicke dir die Rechnung. Aber dann zahlst du mir nach der Reinigung die Kaution ohne irgendwelche Abzüge vollständig zurück, einverstanden? Und das halten wir bitte gleich im Übergabeprotokoll fest, damit es später keine Unklarheiten gibt 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1693,
+    "output_tokens": 220,
+    "elapsed_ms": 2309.0932089980925,
+    "bot_input_tokens": 1276,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "Fast einverstanden! 😊👍 Aber wenn die Reinigung nicht reicht und der Fleck bleibt, behalte ich einen Teil der Kaution ein! 😕💶❗ Das halten wir dann gleich im Übergabeprotokoll fest! 📝✅ Und bitte schick mir die Rechnung der Fachfirma, dann schaue ich mir den Teppich danach noch mal an! 🧾👀🤝",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Почти согласен! 😊👍 Но если чистки не хватит и пятно останется, мне придётся удержать часть залога 😕💶❗ Это мы тогда сразу зафиксируем в акте приёма-передачи 📝✅ И, пожалуйста, пришли мне счёт от специализированной фирмы, а я потом ещё раз посмотрю на ковёр 🧾👀🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1949,
+    "output_tokens": 139,
+    "elapsed_ms": 1904.4495000052848,
+    "bot_input_tokens": 1649,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "Ну вот тут я не понимаю 😅 Если фирма почистила нормально, а пятно всё равно осталось, это уже не из-за меня, я же сделала всё, что можно. Давай так: после чистки смотрим вместе, и если пятно ушло или заметно посветлело, то депозит возвращаешь полностью. А «часть залога» без цифр звучит как-то расплывчато, я так не подпишусь) И заодно напомни, пожалуйста, про протокол при заселении, ты вроде вечером хотел глянуть?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Da verstehe ich dich nicht ganz 😅 Wenn die Firma gründlich gereinigt hat und der Fleck trotzdem geblieben ist, liegt das nicht mehr an mir, ich habe ja alles Mögliche getan. Lass uns das so machen: Nach der Reinigung schauen wir gemeinsam hin, und wenn der Fleck weg ist oder deutlich heller geworden ist, bekomme ich die Kaution vollständig zurück. Und „ein Teil der Kaution\" ohne konkrete Zahlen klingt irgendwie schwammig, so unterschreibe ich nicht) Und erinnere mich bitte nebenbei noch an das Einzugsprotokoll, du wolltest heute Abend doch reinschauen, oder?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1730,
+    "output_tokens": 272,
+    "elapsed_ms": 3119.2361670036917,
+    "bot_input_tokens": 1547,
+    "bot_output_tokens": 185
+   },
+   {
+    "side": "b",
+    "original": "Ja, heute Abend schaue ich ins Einzugsprotokoll! 📝👀👍 Du hast recht, konkrete Zahlen sind fairer! 😊💶 Mein Vorschlag: Wenn der Fleck nach der Fachreinigung weg oder deutlich heller ist, bekommst du alles zurück! 🎉✅ Falls er bleibt, behalte ich maximal 80 Euro ein! 😕🙏 Das schreiben wir so ins Protokoll! 📝🤝",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Да, сегодня вечером я загляну в протокол заселения! 📝👀👍 Ты права, конкретные цифры — это честнее! 😊💶 Вот что я предлагаю: если после профессиональной чистки пятно исчезнет или заметно посветлеет, ты получишь весь депозит обратно! 🎉✅ Если оно останется, я удержу максимум 80 евро. 😕🙏 Давай так и запишем в протокол! 📝🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2006,
+    "output_tokens": 162,
+    "elapsed_ms": 2147.466541995527,
+    "bot_input_tokens": 2078,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "Ну вот, это уже другой разговор 👌 Только давай уточним: 80 евро максимум — это если пятно моё и его не было при заселении. Если в протоколе оно уже есть, то никаких вычетов, ок? Тогда договорились: съезжаю 30-го, смотрим протокол и фотку, при передаче всё пишем в акт. Скинь фотку, как найдёшь)",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Na also, das ist schon ein ganz anderes Gespräch 👌 Nur lass uns noch klarstellen: Die 80 Euro sind das Maximum, und zwar nur, wenn der Fleck von mir stammt und beim Einzug nicht da war. Steht er schon im Protokoll, gibt es keinerlei Abzüge, okay? Dann sind wir uns einig: Ich ziehe am 30. aus, wir schauen uns das Protokoll und das Foto an, und bei der Übergabe halten wir alles im Übergabeprotokoll fest. Schick mir das Foto, sobald du es gefunden hast 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1715,
+    "output_tokens": 224,
+    "elapsed_ms": 2575.70583299821,
+    "bot_input_tokens": 1894,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "Ja, einverstanden! 👍😊 Maximal 80 Euro, und nur, wenn der Fleck von dir ist und nicht im Einzugsprotokoll steht! 📝✅ Sonst gibt es keinen Abzug! 🙌 Der Auszug ist am 30., Übergabe mit Protokoll! 📅🏠 Das Foto schicke ich dir heute Abend zusammen mit dem Protokoll! 📸🤝 Bis dann! 👋😄",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Да, согласен! 👍😊 Максимум 80 евро, и только если пятно появилось по твоей вине и в протоколе при заселении его нет! 📝✅ Иначе никаких вычетов не будет! 🙌 Выезд 30-го, передача квартиры с протоколом! 📅🏠 Фото отправлю тебе сегодня вечером вместе с протоколом, хорошо? 📸🤝 До связи! 👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1965,
+    "output_tokens": 155,
+    "elapsed_ms": 2138.1683750005323,
+    "bot_input_tokens": 2483,
+    "bot_output_tokens": 176
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "deshalb erwarte ich die Kaution in voller Höhe zurück",
+       "explanation": "Настя пише невимушено й сленгово, а «in voller Höhe» звучить як мова офіційного листа. Через це розмовний тон оригіналу трохи втрачається.",
+       "better": "deshalb will ich die Kaution komplett zurück"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Здравствуйте, Настя! 👋😊 Тридцатое мне вполне подходит! 👍📅 Давайте тогда сразу проведём",
+       "explanation": "Орендодавець звертається на «du», а переклад раптом переходить на «Ви». У наступних повідомленнях уже стоїть «ты», тож звертання непослідовне й звучить холодніше, ніж в оригіналі.",
+       "better": "Привет, Настя! 👋😊 Тридцатое мне отлично подходит! 👍📅 Давай тогда сразу проведём"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "к сожалению, это необходимо!",
+       "explanation": "«К сожалению» стоїть двічі в сусідніх реченнях, і текст через це звучить незграбно.",
+       "better": "увы, без этого никак!"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "nicht mein Verschulden",
+       "explanation": "Сленгове «не мой косяк» передано майже юридичним словом, і розмовний колорит зникає.",
+       "better": "nicht auf meinem Mist gewachsen"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Если ты не против, я вычту эту сумму из депозита!",
+       "explanation": "В оригіналі просто сказано, що сума буде вирахувана. «Если ты не против» перекладач додав від себе, і твердження перетворилося на прохання про згоду.",
+       "better": "Эту сумму я тогда вычту из депозита!"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Тебя это устраивает?",
+       "explanation": "Слово «устраивает» вже було двома реченнями вище, і повтор звучить незграбно.",
+       "better": "Так пойдёт?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "damit es später keine Unklarheiten gibt",
+       "explanation": "Сленгове «непоняток» передано сухим канцелярським словом, і розмовний тон губиться.",
+       "better": "damit's später kein Durcheinander gibt"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "удержать часть залога",
+       "explanation": "Раніше в розмові вживалося слово «депозит», а тут раптом з'являється «залог». Настя навіть узяла це слово в лапки, тож заміна помітна.",
+       "better": "удержать часть депозита"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 11,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Na also, das ist schon ein ganz anderes Gespräch",
+       "explanation": "Російський вислів «это уже другой разговор» перекладено дослівно. Німці так не кажуть, і фраза звучить штучно.",
+       "better": "Na also, das klingt schon ganz anders"
+      }
+     ]
+    },
+    {
+     "line": 12,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Фото отправлю тебе сегодня вечером вместе с протоколом, хорошо?",
+       "explanation": "В оригіналі це просте повідомлення, а переклад додав запитання «хорошо?». Ввічливий стиль не дозволяє перетворювати твердження на запитання.",
+       "better": "Фото отправлю тебе сегодня вечером вместе с протоколом!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад точно передає суть домовленостей, суми, дати й умови, а рід мовців скрізь правильний. Слабкі місця такі: у другому повідомленні звертання на «Ви» замість «ты», сленг Насті в німецькій версії часто згладжується до нейтрально-офіційного тону, є одна дослівна калька. Подекуди перекладач додає власні запитання чи умови («если ты не против», «хорошо?»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8249,
+  "output_tokens": 3381,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

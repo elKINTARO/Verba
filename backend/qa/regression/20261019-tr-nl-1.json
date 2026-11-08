@@ -1,0 +1,313 @@
+{
+ "key": "20261019-tr-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba, ben dairedeki kiracınız. Ayın 30unda taşınmayı düşünüyorum, deposito iadesini de o gün anahtarı teslim ederken konuşsak olurmu?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Goedendag, ik ben uw huurster van het appartement. Ik ben van plan op de 30e te verhuizen. Zou u het goed vinden als we de terugbetaling van de borg op die dag bespreken, wanneer ik de sleutel kom overhandigen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1128,
+    "output_tokens": 94,
+    "elapsed_ms": 2297.058250027476,
+    "bot_input_tokens": 396,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Hoi! Ja, 30e is prima, dat past wel voor mij. Alleen even heads-up: ik heb die vlek in het tapijt gezien, dus ik ga daar waarschijnlijk een stukje van de borg voor inhouden. Maar laten we dat gewoon die dag samen checken, oké?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Merhaba! Evet, 30'u çok uygun, bana da uyar. Sadece önceden haber vermek isterim: halıdaki o lekeyi gördüm, bu yüzden depozitodan muhtemelen bir miktar keseceğim. Ama o gün birlikte bir bakalım, olur mu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1071,
+    "output_tokens": 111,
+    "elapsed_ms": 2109.2505409906153,
+    "bot_input_tokens": 428,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Tamam 30unda görüşelim ama lekeyle ilgili kesinti kısmına pek katılmıyorum. O leke ben taşınmadan önce de vardı galiba, ayrıca normal kullanımdan kaynaklı bişey. Depozitonun tamamını almak istiyorum açıkçası.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Prima, dan zien we elkaar op de 30e. Met de inhouding voor de vlek ben ik het alleen niet helemaal eens. Volgens mij zat die vlek er al voordat ik introk, en het lijkt me bovendien gewoon slijtage door normaal gebruik. Ik zou eerlijk gezegd graag de volledige borg terugkrijgen, als dat zou kunnen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1519,
+    "output_tokens": 141,
+    "elapsed_ms": 2227.5174589885864,
+    "bot_input_tokens": 582,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Ja ik snap je punt, maar volgens mij zat die vlek er echt niet toen je introk, dat staat ook niet in het inventarisrapport. En zo'n grote vlek is geen normale slijtage hoor, dat is gewoon schade. Ik ga niet de hele borg inhouden, alleen een deel voor de reiniging of vervanging. Laten we er op de 30e samen naar kijken, dan zie je zelf hoe erg het is.",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Evet, ne demek istediğini anlıyorum ama bence o leke sen taşındığında kesinlikle yoktu, envanter raporunda da yazmıyor. Üstelik bu kadar büyük bir leke normal kullanımdan kaynaklanan bir aşınma değil, doğrudan hasar. Depozitonun tamamını kesmeyeceğim, sadece temizlik ya da değiştirme için bir kısmını keseceğim. 30'unda birlikte bakalım, ne kadar kötü olduğunu kendin görürsün.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1475,
+    "output_tokens": 193,
+    "elapsed_ms": 2225.444083014736,
+    "bot_input_tokens": 679,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "Peki 30unda birlikte bakalım ama önce lekenin bi fotosunu atabilirmisin? Ben temizletmeyi deneyebilirim, profesyonel halı yıkama yaptırıp faturasını sana gösteririm. Leke çıkarsa depozitonun tamamını iade edersin değil mi?",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Goed, dan kijken we er op de 30e samen naar. Zou je me van tevoren een foto van de vlek kunnen sturen? Ik kan proberen het professioneel te laten reinigen. Dan laat ik het tapijt door een professioneel bedrijf wassen en laat ik je de factuur zien. Als de vlek eruit gaat, krijg ik dan de volledige borg terug, toch?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1965,
+    "output_tokens": 141,
+    "elapsed_ms": 2098.657499998808,
+    "bot_input_tokens": 886,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "Ja, ik stuur je zo even een foto, dan zie je hoe het eruitziet. Prima als je het professioneel laat reinigen, doe maar! Als de vlek er echt helemaal uit is en ik zie de factuur, dan hou ik er niks voor in, deal. Maar als er toch nog wat te zien is, dan hou ik alsnog een deel in, ok?",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Evet, birazdan sana bir fotoğraf gönderirim, nasıl göründüğünü sen de görürsün. Profesyonel olarak temizletmen çok iyi olur, tabii yaptır! Leke gerçekten tamamen çıkarsa ve faturayı görürsem, depozitodan hiçbir şey kesmem, anlaştık. Ama yine de biraz iz kalırsa, yine de bir kısmını keseceğim, tamam mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1931,
+    "output_tokens": 164,
+    "elapsed_ms": 2242.8156250098255,
+    "bot_input_tokens": 978,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Tamam anlaştık, leke tamamen çıkarsa tam iade. Ama \"biraz iz\" kısmı biraz muğlak, ya o zaman da kesinti tutarını yazılı olarak konuşalım, yoksa keyfi olur. Fotoyu bekliyorum, hemen yıkamacıdan radevu alırım.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Prima, dan hebben we een deal: als de vlek er helemaal uit gaat, krijg ik de volledige borg terug. Alleen vind ik dat stukje over \"nog wat te zien\" wat vaag. Zouden we in dat geval het bedrag van de inhouding dan van tevoren schriftelijk kunnen vastleggen? Anders wordt het een kwestie van willekeur. Ik wacht op de foto, en dan maak ik meteen een afspraak bij de tapijtreiniger.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2189,
+    "output_tokens": 175,
+    "elapsed_ms": 2416.99612501543,
+    "bot_input_tokens": 1165,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Ja, kan ik wel doen, is eerlijk. Als er na de reiniging nog wat te zien is, hou ik max 100 euro in. Dat zet ik zo even in een appje of mailtje, dan hebben we het zwart op wit. Foto komt eraan, check straks even je berichtjes!",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Evet, olur, bu adil. Temizlikten sonra hâlâ bir şey görünürse en fazla 100 euro keserim. Bunu birazdan bir mesajla ya da e-postayla yazılı olarak da göndereyim, böylece her şey siyah beyaz olur. Fotoğraf geliyor, birazdan mesajlarına bir göz at!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2028,
+    "output_tokens": 129,
+    "elapsed_ms": 2086.1932080006227,
+    "bot_input_tokens": 1285,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Tamam, yazılı olarak atarsan süper olur, teşekkürler. Yıkamacıdan randevu alıp faturayı sana ileteceğim. Leke tamamen çıkarsa 30unda anahtarı teslim ederken depozitonun tamamını alıyorum, değil mi? Son olarak onu da mesajına yaz lütfen.",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Goed, als je het schriftelijk kunt sturen, is dat fijn, dank je wel. Ik maak een afspraak bij de tapijtreiniger en stuur je de factuur door. Als de vlek er helemaal uit gaat, krijg ik op de 30e bij het inleveren van de sleutel de volledige borg terug, toch? Zou je dat er ten slotte ook in willen zetten, alsjeblieft?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2234,
+    "output_tokens": 148,
+    "elapsed_ms": 1881.400666985428,
+    "bot_input_tokens": 1415,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "Ja hoor, dat zet ik er gewoon in: vlek helemaal weg en factuur gezien, dan krijg je op de 30e bij de sleutelinlevering je volle borg terug. Anders max 100 euro eraf. Ik stuur het zo, check je mail even, top!",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Tabii, onu da yazarım: leke tamamen çıkarsa ve faturayı görürsem, 30'unda anahtarı teslim ederken depozitonun tamamını geri alırsın. Çıkmazsa en fazla 100 euro kesilir. Birazdan gönderiyorum, e-postana bir göz at, süper!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1923,
+    "output_tokens": 118,
+    "elapsed_ms": 1533.0111669900361,
+    "bot_input_tokens": 1539,
+    "bot_output_tokens": 104
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Sadece önceden haber vermek isterim",
+       "explanation": "У джерелі легке сленгове «heads-up», а переклад звучить трохи офіційно для невимушеного тону відправниці.",
+       "better": "Bu arada haberin olsun"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "doğrudan hasar",
+       "explanation": "«Doğrudan» тут звучить штучно. Розмовне «gewoon schade» природніше передати як «просто пошкодження».",
+       "better": "düpedüz hasar"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ik kan proberen het professioneel te laten reinigen. Dan laat ik het tapijt door een professioneel bedrijf wassen",
+       "explanation": "Одна думка розбита на два речення з повтором «professioneel», тому текст звучить незграбно.",
+       "better": "Ik kan proberen het tapijt professioneel te laten reinigen en je daarna de factuur laten zien."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ama yine de biraz iz kalırsa, yine de bir kısmını keseceğim",
+       "explanation": "«Yine de» повторено двічі в одному реченні, звучить незграбно.",
+       "better": "Ama yine de biraz iz kalırsa, bir kısmını keseceğim"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "böylece her şey siyah beyaz olur",
+       "explanation": "Нідерландську ідіому «zwart op wit» («письмово зафіксовано») перекладено дослівно. Турецькою «siyah beyaz» означає лише «чорно-білий» і тут звучить безглуздо.",
+       "better": "böylece kayıt altına alınmış olur"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Çıkmazsa en fazla 100 euro kesilir.",
+       "explanation": "«Anders» означає «інакше», тобто і випадок без рахунку, а переклад звужує умову лише до плями, що не вивелася.",
+       "better": "Aksi halde en fazla 100 euro kesilir."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, суми й умови угоди передано правильно, а м'який стиль орендарки нідерландською витримано добре. Недоліки: дослівна калька ідіоми «zwart op wit» турецькою, кілька незграбних повторів і місцями надто нейтральний тон замість розмовного сленгу орендодавиці."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6526,
+  "output_tokens": 2355,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

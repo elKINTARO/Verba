@@ -1,0 +1,268 @@
+{
+ "key": "20261008-uk-tr-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Merhaba, dün geceki gürültü için yazmışsınız galiba ama doğum günüydü yaw, yılda bir kez oluyor. Ayrıca siz de bazen saat ikiye kadar müzik açıyosunuz, ben hiç sesimi çıkarmıyorm.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Добрий день! Ви, здається, писали щодо вчорашнього шуму, але в нас був день народження, він буває лише раз на рік. До того ж ви й самі іноді вмикаєте музику до другої години ночі, а я ніколи не скаржуся. Дякую за розуміння.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 926,
+    "output_tokens": 101,
+    "elapsed_ms": 2141.5502079980797,
+    "bot_input_tokens": 367,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "добрий день) з днем народження вас привітаю запізно але щиро) я розумію що раз на рік і не хочу псувати свято\n\nщодо моєї музики до другої якщо так було то вибачте не знала що чути і так далеко, зараз буду уважніша) просто прошу після 22 робити тихіше бо вранці рано на роботу і я майже не спала\n\nдавайте так якщо буде якась подія то просто попередьте мене заздалегідь і я буду готова, а в звичайні дні після 22 тихо, домовились?",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "İyi günler) Doğum gününüzü geç de olsa içtenlikle kutlarım) Yılda bir kez olduğunu anlıyorum, kimsenin eğlencesini bozmak istemem.\n\nBenim müziğime gelince, saat ikiye kadar açtığım olduysa kusura bakmayın, bu kadar uzaktan bile duyulduğunu bilmiyordum, bundan sonra daha dikkatli olacağım) Sadece sizden de rica ediyorum, saat 22'den sonra biraz daha sessiz olalım, çünkü sabah erkenden işe gidiyorum ve neredeyse hiç uyuyamadım.\n\nŞöyle yapalım: Özel bir durum olursa bana önceden haber verin, ben de hazırlıklı olurum; sıradan günlerde ise saat 22'den sonra sessiz olalım, anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 908,
+    "output_tokens": 312,
+    "elapsed_ms": 3669.282958002441,
+    "bot_input_tokens": 439,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "b",
+    "original": "Tamam, teşekkür ederim kutlamanız için. Haklısınız aslında, sabah işe gidince uykusuz kalmak zor. Bundan sonra özel bi gün olursa önceden haber veririm, sıradan günlerde de 22'den sonra sesi kısarım. Siz de müziği erken kapatırsanız anlaşmış oluruz bence.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Добре, дякую вам за привітання. Ви, власне, маєте рацію: коли зранку на роботу, важко бути невиспаною. Відтепер, якщо буде якась особлива подія, я попереджатиму вас заздалегідь, а в звичайні дні після 22:00 буду робити тихіше. Якщо ви теж зможете вимикати музику раніше, то, гадаю, ми домовимося.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1296,
+    "output_tokens": 143,
+    "elapsed_ms": 2300.715749999654,
+    "bot_input_tokens": 783,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "домовились) я теж після 22 буду вмикати тихіше або в навушниках, обіцяю\nдякую що почули і що без сварки) гарного вам вечора і ще раз з днем народження",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Anlaştık) Ben de saat 22'den sonra sesi kısık açacağım ya da kulaklıkla dinleyeceğim, söz veriyorum.\nBeni anladığınız ve kavga etmeden hallettiğimiz için teşekkür ederim) İyi akşamlar, bir kez daha doğum gününüz kutlu olsun.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1100,
+    "output_tokens": 125,
+    "elapsed_ms": 2255.0571669999044,
+    "bot_input_tokens": 761,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "Ben de teşekkür ederim, anlayışınız için sağolun. İyi akşamlar size, kolay gelsin yarın işte.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "І вам дякую, що ви такі розумні. Гарного вам вечора, а завтра легко на роботі.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1128,
+    "output_tokens": 40,
+    "elapsed_ms": 1067.119040999387,
+    "bot_input_tokens": 1039,
+    "bot_output_tokens": 54
+   },
+   {
+    "side": "a",
+    "original": "дякую) і вам легкого тижня, якщо щось то пишіть, будемо на зв'язку",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Teşekkür ederim) sizin de hafif bir haftanız olsun, bir şey olursa yazın, iletişimde kalırız.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 982,
+    "output_tokens": 45,
+    "elapsed_ms": 1038.0426250012533,
+    "bot_input_tokens": 867,
+    "bot_output_tokens": 40
+   },
+   {
+    "side": "b",
+    "original": "Tşk ederim, size de iyi haftalar. Bi şey olursa ben de yazarm, görüşürüz.",
+    "source_lang": "tr",
+    "target_lang": "uk",
+    "translation": "Дякую, і вам гарного тижня. Якщо щось буде, то й я напишу, будемо на зв'язку.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1111,
+    "output_tokens": 44,
+    "elapsed_ms": 932.7379159985867,
+    "bot_input_tokens": 1139,
+    "bot_output_tokens": 47
+   },
+   {
+    "side": "a",
+    "original": "дякую) гарного вам вечора, бувайте)",
+    "source_lang": "uk",
+    "target_lang": "tr",
+    "translation": "Teşekkür ederim, size de iyi akşamlar, hoşça kalın.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 761,
+    "output_tokens": 28,
+    "elapsed_ms": 813.0894579990127,
+    "bot_input_tokens": 946,
+    "bot_output_tokens": 24
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Дякую за розуміння.",
+       "explanation": "В оригіналі цього речення немає. Перекладач сам додав подяку, а стиль «gentle» прямо забороняє додавати нові речення.",
+       "better": "(речення слід прибрати)"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Sadece sizden de rica ediyorum, saat 22'den sonra biraz daha sessiz olalım",
+       "explanation": "Авторка просить сусіда робити тихіше. У перекладі прохання стало спільним («давайте будемо тихіше»), а частка «de» («і вас теж») додана від себе.",
+       "better": "Sadece sizden rica ediyorum, saat 22'den sonra sesi biraz kısın"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "І вам дякую, що ви такі розумні.",
+       "explanation": "«Anlayışınız için» означає «за ваше розуміння», а не «за те, що ви розумні». Така фраза може прозвучати іронічно чи зверхньо.",
+       "better": "І вам дякую, спасибі за розуміння."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "а завтра легко на роботі",
+       "explanation": "Це дослівна калька турецького побажання «kolay gelsin». Українською так не кажуть.",
+       "better": "і легкого вам завтра робочого дня"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sizin de hafif bir haftanız olsun",
+       "explanation": "«Hafif hafta» — дослівна калька з «легкого тижня». Турок сказав би «iyi haftalar» або «kolay bir hafta».",
+       "better": "size de iyi haftalar"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Teşekkür ederim, size de iyi akşamlar, hoşça kalın.",
+       "explanation": "Зникли смайлики, тому теплий неформальний тон авторки трохи вивітрився.",
+       "better": "Teşekkür ederim) Size de iyi akşamlar, hoşça kalın)"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і ввічливий, передає дружній тон розмови та правильно розуміє друкарські помилки й скорочення в оригіналах. Найсерйозніша вада — у рядку 5: «за розуміння» перетворилося на «що ви такі розумні», що може прозвучати іронічно. Трапляються також додані від себе фрази та дослівні кальки побажань."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5084,
+  "output_tokens": 2131,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,296 @@
+{
+ "key": "20261009-en-pl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "en",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "hej tu agnieszka z obsługi sklepu widzę ze dostałeś nie ten produkt co zamawiałeś bardzo przepraszam za kłopot napisz mi proszę co dokładnie przyszło i co było w zamówieniu to wyślemy ci właściwy na wymianę",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Hi, this is Agnieszka from the store's customer service team. I can see you received a different product from the one you ordered, and I'm very sorry for the trouble. Could you please let me know exactly what arrived and what was in your order? We'll then send you the correct one as a replacement.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1175,
+    "output_tokens": 90,
+    "elapsed_ms": 1908.2524160039611,
+    "bot_input_tokens": 352,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Hi Agnieszka! 👋😊 Thanks so much for getting back to me! 🙏✨\n\nSmall thing though: I actually got the right jacket 🧥👍, but it's the wrong SIZE 😅📏! I ordered a Medium (M) but a Large (L) arrived 😬\n\nCould I get a refund 💸 or an exchange for the M 🔄? Whichever is easier for you! 😊🙌",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Agnieszka, dostałam dobrą kurtkę 🧥, ale w złym rozmiarze 📏. Zamówiłam M, a przyszło L. Chcę zwrot pieniędzy 💸 albo wymianę na M 🔄. Wybierz to, co jest dla was prostsze.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1343,
+    "output_tokens": 107,
+    "elapsed_ms": 1964.085375002469,
+    "bot_input_tokens": 395,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "ok przepraszam ze wzięłam cię za faceta 🙂 w takim razie proponuję wymianę na m bo to chyba najszybsze rozwiązanie wyślemy ci właściwy rozmiar a l odeślesz nam na nasz koszt pasuje ci tak",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "I'm so sorry for assuming you were a man 🙂 In that case, I'd suggest an exchange for the M, as that's probably the quickest solution. We'll send you the right size, and you can return the L to us at our expense. Would that work for you?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1589,
+    "output_tokens": 81,
+    "elapsed_ms": 1696.2864579982124,
+    "bot_input_tokens": 563,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "a",
+    "original": "Haha 😄 no worries, but I'm a little confused 🤔 I never mentioned my gender, so no idea where that came from! 🤷‍♀️😅\n\nThe exchange for the M sounds perfect though! 🙌🔄✨ Return at your expense is great 👍📦 Could you tell me how to send the L back, and roughly when the M will ship? 🚚💨 Thank you! 🙏😊",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Haha 😄 nic się nie stało, ale jestem zdziwiona 🤔 Nigdy nie podałam swojej płci, nie wiem, skąd to się wzięło. 🤷‍♀️😅\n\nWymiana na M jest w porządku. 🙌🔄✨ Zwrot na wasz koszt też. 👍📦 Napisz, jak odesłać L i mniej więcej kiedy wyślecie M. 🚚💨 Dzięki. 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1708,
+    "output_tokens": 170,
+    "elapsed_ms": 2249.496584001463,
+    "bot_input_tokens": 618,
+    "bot_output_tokens": 202
+   },
+   {
+    "side": "b",
+    "original": "jejku no fakt nie podawałaś pewnie źle spojrzałam na imię w zamówieniu sorry za to 🙂 L odsyłasz paczką kurierem wyślę ci na maila etykietę zwrotną wydrukujesz albo pokażesz w punkcie nadania a m wysyłamy jak tylko kurier odbierze paczkę zwykle idzie 2-3 dni robocze ok",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Oh dear, you're right, you never mentioned it. I must have misread the name on the order, so I'm sorry about that 🙂 You can send the L back by courier. I'll email you a return label, which you can either print or show at the drop-off point. We'll send the M as soon as the courier collects the parcel, and delivery usually takes 2-3 working days. Does that work for you?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1973,
+    "output_tokens": 122,
+    "elapsed_ms": 1869.4108330018935,
+    "bot_input_tokens": 833,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "That all works for me! 🙌😊 Thanks for sorting it out so quickly! 🙏✨\n\nJust to double check: the label comes by email 📧, I drop the L at the courier point 📦🏃‍♀️, and once they collect it the M ships 🚚💨 and arrives in 2-3 working days 📅👍\n\nCould you please send the label to the email on my order? 😊 Thank you so much, Agnieszka! 💖🧥",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Pasuje mi. 🙌 Dzięki za szybkie załatwienie sprawy. 🙏\n\nPotwierdzam: etykieta przyjdzie mailem 📧, L zanoszę do punktu kurierskiego 📦🏃‍♀️, a po odbiorze paczki wysyłacie M 🚚💨, które dojdzie w 2-3 dni robocze 📅\n\nWyślij etykietę na mail z zamówienia. Dzięki, Agnieszka. 💖🧥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2193,
+    "output_tokens": 176,
+    "elapsed_ms": 2244.8494589989423,
+    "bot_input_tokens": 878,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "b",
+    "original": "super zgadza sie etykieta pójdzie na mail z zamówienia jeszcze dziś jakby coś nie dotarło to daj znać i dzięki za cierpliwość miłego dnia 🙂",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "That's right, thank you for checking. I'll send the label to the email on your order later today. If it doesn't arrive, please let me know, and thank you so much for your patience. Have a lovely day 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2123,
+    "output_tokens": 65,
+    "elapsed_ms": 1666.1865830028546,
+    "bot_input_tokens": 1154,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "a",
+    "original": "Perfect, thank you so much Agnieszka! 🙏😊 I'll keep an eye out for the email 📧👀 and let you know if it doesn't show up! 💖\n\nHave a lovely day too! 🌞🧥✨",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dobrze, dzięki, Agnieszka. 🙏 Sprawdzę maila 📧 i dam znać, jeśli nie przyjdzie. 💖\n\nWzajemnie. 🌞🧥",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2164,
+    "output_tokens": 76,
+    "elapsed_ms": 1697.8914589999476,
+    "bot_input_tokens": 1091,
+    "bot_output_tokens": 83
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "critical",
+       "quote": "dostałam dobrą kurtkę 🧥, ale w złym rozmiarze 📏. Zamówiłam M",
+       "explanation": "Відправник не вказав свою стать, а переклад вжив жіночі форми дієслів. Через це Аґнєшка вирішила, що раніше помилилася, і почала вибачатися.",
+       "better": "Przyszła właściwa kurtka 🧥, ale w złym rozmiarze 📏. Zamówienie było na M"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "Zamówiłam M, a przyszło L.",
+       "explanation": "Через жіночі форми продавчиня вибачилася за те, що «прийняла за чоловіка». Клієнт розгубився, бо стать ніде не називав.",
+       "better": "Zamówienie było na M, a przyszło L."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "dobrą kurtkę",
+       "explanation": "«Dobrą» звучить як «хорошу куртку», а не «ту саму, яку замовляли».",
+       "better": "właściwą kurtkę"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "jestem zdziwiona 🤔 Nigdy nie podałam swojej płci",
+       "explanation": "У реченні про те, що стать ніде не вказувалася, переклад знову вживає жіночі форми. Це звучить суперечливо.",
+       "better": "trochę tego nie rozumiem 🤔 Nigdzie nie było mowy o mojej płci"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "jestem zdziwiona",
+       "explanation": "В оригіналі «трохи розгублений», а не «здивований».",
+       "better": "trochę mnie to zmyliło"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "so I'm sorry about that",
+       "explanation": "Слово «so» додає зайвий причиновий зв'язок, і вибачення звучить незграбно.",
+       "better": "I'm sorry about that"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Potwierdzam:",
+       "explanation": "В оригіналі це прохання перевірити, чи все правильно, а переклад подає це як ствердження.",
+       "better": "Sprawdzam, czy dobrze rozumiem:"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "L zanoszę do punktu kurierskiego",
+       "explanation": "Тут форма нейтральна, проблеми зі статтю немає. Але речення поряд звучить трохи сухо.",
+       "better": "L zanoszę do punktu kurierskiego"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "That's right, thank you for checking.",
+       "explanation": "Подяки за перевірку в оригіналі немає, її додав переклад. Натомість загубилося схвальне «super».",
+       "better": "Great, that's right."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "thank you so much for your patience",
+       "explanation": "«So much» посилює подяку понад оригінал, а м'який стиль не повинен додавати емоцій.",
+       "better": "thank you for your patience"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з польської на англійську точні й природні, м'який стиль витримано, лише подекуди додано зайві слова. Головна вада — переклад англійських повідомлень польською з жіночими формами, хоча клієнт стать не вказував. Через це продавчиня вибачилася за «помилку», а клієнт розгубився. Прямий стиль загалом витримано добре."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5296,
+  "output_tokens": 2744,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

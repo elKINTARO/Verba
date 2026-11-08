@@ -1,0 +1,283 @@
+{
+ "key": "20261009-ru-en-1",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрый день! Прошу прощения за беспокойство: я слышал, что вы работаете в организации, где занимаются вопросами вида на жительство. Не могли бы вы подсказать, какие документы необходимы для его оформления и сколько времени обычно занимает рассмотрение заявления?",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Good afternoon! I apologize for the bother: I heard that you work at an organization that handles residence permit matters. Could you tell me which documents are needed to apply for one, and how long it usually takes for an application to be processed?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 840,
+    "output_tokens": 72,
+    "elapsed_ms": 1425.3238750025048,
+    "bot_input_tokens": 314,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "hi no bother at all. depends on the country and type of permit tho, which one are you applying for, work, family, study? meanwhile basics are usually passport + valid visa or entry stamp, passport photos, proof of address, proof of income or job contract, health insurance and the application form + fee. processing is often 1-3 months but can drag longer. one thing people always get wrong is applying too late, you need to submit BEFORE your current visa or stay expires, not after",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! Нисколько не побеспокоили. Многое зависит от страны и вида разрешения, поэтому не могли бы вы уточнить, на какое именно вы подаёте: рабочее, семейное или учебное? А пока скажу, что обычно требуются следующие основные документы: паспорт и действующая виза или отметка о въезде, фотографии на паспорт, подтверждение адреса проживания, подтверждение дохода или трудовой договор, медицинская страховка, а также заполненное заявление и оплаченный сбор. Рассмотрение обычно занимает от одного до трёх месяцев, но иногда может затянуться дольше. И ещё одно: люди очень часто допускают одну и ту же ошибку, подают документы слишком поздно, а подать их нужно ДО того, как закончится срок действия текущей визы или разрешённого пребывания, а не после.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1291,
+    "output_tokens": 303,
+    "elapsed_ms": 3403.1220420001773,
+    "bot_input_tokens": 409,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Благодарю вас, это очень полезные сведения, особенно предостережение о сроках. Я собираюсь подавать на рабочее разрешение: у меня уже есть трудовой договор с компанией. Скажите, пожалуйста, нужны ли в таком случае дополнительные бумаги от работодателя и должны ли документы быть переведены и заверены?",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Thank you, that's very helpful information, especially the warning about the deadlines. I'm planning to apply for a work permit: I already have an employment contract with a company. Could you tell me, please, whether in that case I'll need any additional paperwork from my employer, and whether the documents have to be translated and certified?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1167,
+    "output_tokens": 98,
+    "elapsed_ms": 1681.0940420036786,
+    "bot_input_tokens": 718,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "nice so work permit with a contract is the easy route. from the employer you usually need the signed contract, a letter confirming the job and salary, company registration docs, and sometimes the employer has to file part of the application themselves or get a quota approval first so ask hr whos doing what. also check if your diploma needs to be recognized for your profession\n\ntranslations yes almost always, anything not in the local language like diploma, birth cert, marriage cert, police clearance needs a certified translation by a sworn translator. and often an apostille or legalization on the original first, thats the step people mess up, they translate first and then the translation gets rejected cause the apostille was missing or done in wrong order. so apostille first then translate, and ask the office if they want the apostille translated too",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Рад, что у вас уже есть трудовой договор: с ним получить рабочее разрешение проще всего. От работодателя обычно требуются подписанный договор, письмо с подтверждением должности и размера зарплаты и регистрационные документы компании. Иногда часть заявления должен подать сам работодатель или сначала получить одобрение квоты, поэтому было бы хорошо уточнить у отдела кадров, кто за что отвечает. Также проверьте, пожалуйста, нужно ли признание вашего диплома для вашей профессии.\n\nЧто касается переводов, то да, почти всегда они нужны. Всё, что не на местном языке, например диплом, свидетельства о рождении и о браке, справка об отсутствии судимости, нужно переводить у присяжного переводчика с заверением. К тому же на оригинале часто сначала требуется апостиль или легализация. Именно на этом шаге чаще всего ошибаются: сначала делают перевод, а потом его не принимают, потому что апостиля нет или он поставлен в неправильном порядке. Поэтому сначала апостиль, а затем перевод. И, пожалуйста, уточните в ведомстве, нужно ли переводить и сам апостиль.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1653,
+    "output_tokens": 415,
+    "elapsed_ms": 3769.906582994736,
+    "bot_input_tokens": 653,
+    "bot_output_tokens": 235
+   },
+   {
+    "side": "a",
+    "original": "Благодарю вас, теперь порядок действий мне ясен: сначала апостиль, затем перевод, и обязательно уточнить у отдела кадров, кто из нас что подаёт. Позвольте задать последний вопрос: если документы поданы своевременно, но решение задерживается и срок текущей визы истекает, могу ли я продолжать работать и legally находиться в стране в ожидании ответа?",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Thank you, the order of steps is clear to me now: apostille first, then translation, and I must be sure to check with HR who files what. Allow me to ask one last question: if the documents are submitted on time but the decision is delayed and my current visa expires, may I keep working and stay in the country legally while I wait for a response?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1541,
+    "output_tokens": 101,
+    "elapsed_ms": 1779.2830410035094,
+    "bot_input_tokens": 1256,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "good q and it depends on the country so dont assume. in a lot of places if you filed on time you get a receipt or proof of submission that lets you stay while pending, but working during that time is not always allowed, some need a specific stamp or a bridging permit for that. so keep the receipt safe and ask the office in writing if you can work while waiting, dont just start cause the employer says its fine. if you tell me the country i can be more exact",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Хороший вопрос, и ответ зависит от страны, поэтому, пожалуйста, не стоит ничего предполагать заранее. Во многих странах, если документы поданы вовремя, вам выдают квитанцию или иное подтверждение подачи, которое позволяет оставаться в стране на время рассмотрения. А вот работать в этот период разрешено не всегда: где-то для этого нужен специальный штамп или временное разрешение. Поэтому, пожалуйста, храните квитанцию в надёжном месте и, когда будет возможность, уточните в ведомстве письменно, можно ли работать в ожидании решения. Прошу вас, не приступайте к работе только потому, что работодатель говорит, что всё в порядке. Если назовёте страну, я с радостью отвечу точнее.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1922,
+    "output_tokens": 274,
+    "elapsed_ms": 3061.6229999941424,
+    "bot_input_tokens": 989,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Большое спасибо, вы очень помогли. Страну я пока не называю, так как сначала хочу выяснить всё у отдела кадров, но ваши советы я непременно учту: сохраню квитанцию и запрошу письменное подтверждение относительно права на работу. Если возникнут уточняющие вопросы, позволю себе обратиться к вам снова. Всего доброго!",
+    "source_lang": "ru",
+    "target_lang": "en",
+    "translation": "Thank you very much, you've been a great help. I'm not naming the country just yet, since I want to sort everything out with HR first, but I'll definitely take your advice on board: I'll keep the receipt and ask for written confirmation regarding the right to work. If I have any follow-up questions, I'll allow myself to get back to you. All the best!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1714,
+    "output_tokens": 110,
+    "elapsed_ms": 1830.8537499979138,
+    "bot_input_tokens": 1669,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "b",
+    "original": "sounds like a plan, sort it with hr first and ping me when you know the country. good luck with the move",
+    "source_lang": "en",
+    "target_lang": "ru",
+    "translation": "Звучит разумно, решите всё с отделом кадров и напишите мне, когда узнаете страну. Удачи с переездом!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1837,
+    "output_tokens": 46,
+    "elapsed_ms": 796.4618340047309,
+    "bot_input_tokens": 1233,
+    "bot_output_tokens": 37
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "I apologize for the bother",
+       "explanation": "Англійською так кажуть рідко, звучить як дослівний переклад. Природніше сказати інакше.",
+       "better": "Sorry to bother you"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "может затянуться дольше",
+       "explanation": "«Затянуться дольше» — зайве повторення, бо «затягнутися» вже означає «тривати довше».",
+       "better": "может затянуться"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "или он поставлен в неправильном порядке",
+       "explanation": "Про апостиль не кажуть, що його «поставлено в неправильному порядку». Йдеться про те, що кроки виконали в неправильній послідовності.",
+       "better": "или всё сделали не в том порядке"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "поэтому, пожалуйста, не стоит ничего предполагать заранее",
+       "explanation": "Поєднання «пожалуйста» і «не стоит» звучить незграбно, так російською не говорять.",
+       "better": "поэтому лучше ничего не предполагать заранее"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "я с радостью отвечу точнее",
+       "explanation": "Слова «с радостью» відправник не писав. М'який стиль не повинен додавати теплих емоцій від себе.",
+       "better": "я смогу ответить точнее"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "I'll allow myself to get back to you",
+       "explanation": "Це дослівна калька з російського «позволю себе обратиться», англійською так не кажуть.",
+       "better": "I hope you won't mind if I get in touch again"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "решите всё с отделом кадров и напишите мне, когда узнаете страну",
+       "explanation": "Для м'якого стилю накази варто було перетворити на прохання, наприклад додати «пожалуйста». Тут вони залишилися прямими наказами.",
+       "better": "сначала, пожалуйста, разберитесь всё с отделом кадров, а когда будет известна страна, напишите мне"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "решите всё с отделом кадров",
+       "explanation": "Загубилося слово «спочатку» (first), тобто що справу з відділом кадрів треба вирішити першою.",
+       "better": "сначала решите всё с отделом кадров"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: документи, строки та порядок «спочатку апостиль, потім переклад» передано без втрат. Формальний тон співрозмовника A збережено, а відповіді B здебільшого правильно пом'якшено. Недоліки дрібні: кілька кальок і незграбних зворотів, а останнє повідомлення залишилося не пом'якшеним."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5930,
+  "output_tokens": 2064,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

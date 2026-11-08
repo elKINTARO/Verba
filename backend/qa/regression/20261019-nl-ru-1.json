@@ -1,0 +1,275 @@
+{
+ "key": "20261019-nl-ru-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ey, zeg, ben je dit weekend al iets van plan, want ik zat net naar het weerbericht te kijken (ja ja, ik ben officieel een oud mannetje geworden) en het schijnt zaterdag echt prachtig te worden, dus ik dacht, laten we gewoon naar zee gaan, Zandvoort of misschien iets verder als jij zin hebt in een rit, al weet ik dat jij het soort mens bent dat al moe wordt van het woord \"file\"!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Слушай, у тебя на эти выходные уже есть планы? Я тут как раз смотрел прогноз погоды (да-да, я официально превратился в старикана), и в субботу, говорят, будет просто шикарно, так что я подумал: давай махнём к морю, в Зандворт или, может, куда-нибудь подальше, если ты не против прокатиться, хотя я знаю, что ты из тех, кто устаёт уже от одного слова «пробка»!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 979,
+    "output_tokens": 159,
+    "elapsed_ms": 2233.604874985758,
+    "bot_input_tokens": 334,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "b",
+    "original": "Ха, старикан, поздравляю с прогнозом погоды, следущий шаг — тапочки и кефир на ночь))) А я не устаю от пробок, я просто прниципиально с ними не дружу.\n\nНо к морю звучит неплохо. Только скажи сразу: рыба с жаренной картошкой на набережной будет? Если да, то я почти в деле.",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ha, ouwe knar, gefeliciteerd met je weerbericht, de volgende stap is pantoffels en 's avonds een glas karnemelk))) En ik word niet moe van files, ik ga er gewoon uit principe niet mee om.\n\nMaar naar zee klinkt best goed. Zou je me meteen even willen laten weten: komt er vis met gebakken aardappelen op de boulevard? Zo ja, dan ben ik bijna om.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1422,
+    "output_tokens": 158,
+    "elapsed_ms": 2573.1265829817858,
+    "bot_input_tokens": 532,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "a",
+    "original": "Haha, karnemelk is voor volgende maand, eerst nog even die pantoffels inlopen! En ja, vis met patat komt er zeker, ik ken in Zandvoort zo'n tentje bij de boulevard (of eigenlijk iets ernaast, ergens bij de strandopgang, ik weet de naam niet meer maar je ruikt het van honderd meter) waar je kibbeling kunt krijgen die zo vers is dat hij bijna nog protesteert, dus zeg maar ja, dan rijd ik jou zaterdagochtend zelfs op bezemsteel-tempo, dus zonder file-stress!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, кефир — это уже в следующем месяце, сначала надо тапочки разносить! И да, рыба с картошкой будет обязательно: я знаю в Зандворте одну забегаловку у набережной (точнее, чуть в стороне, где-то у выхода на пляж, названия не помню, но запах чувствуется за сто метров), где подают кибблинг такой свежий, что он чуть ли не протестует. Так что говори «да», и я повезу тебя в субботу утром хоть со скоростью ведьмы на метле, то есть без всякого стресса из-за пробок!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1564,
+    "output_tokens": 203,
+    "elapsed_ms": 2594.8458339844365,
+    "bot_input_tokens": 662,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "b",
+    "original": "Ха, ведьма на метле без пробок — это уже продажа мечты))) Ладно, кибблинг, который протестует, звучит убедительно, я в деле. Тлько чур заедем туад сразу как приедем, а не после трёх часов гуляния по пляжу на голодный желудок!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ha, een heks op een bezem zonder files, daar word ik wel enthousiast van))) Nou goed, kibbeling die protesteert klinkt overtuigend, ik doe mee. Zou je er alleen mee akkoord willen gaan dat we er meteen na aankomst heen gaan, en niet pas na drie uur over het strand lopen met een lege maag?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1919,
+    "output_tokens": 128,
+    "elapsed_ms": 2516.041082999436,
+    "bot_input_tokens": 862,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Deal, meteen kibbeling na aankomst, ik beloof het plechtig, al moet ik eerlijk zeggen dat ik zelf ook zo'n type ben dat na tien minuten rijden al over eten begint te zeuren (en dan heb ik het nog niet eens over de drop die ik altijd in de auto heb liggen), dus dat komt wel goed! Zullen we zaterdag rond negen uur vertrekken, of is dat voor jou nog midden in de nacht?",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Договорились, сразу кибблинг по приезде, торжественно обещаю! Хотя, честно говоря, я и сам из тех, кто уже через десять минут в дороге начинает ныть про еду (а я ещё молчу про лакрицу, которая у меня вечно валяется в машине), так что с этим проблем не будет! Давай в субботу выезжать около девяти, или для тебя это ещё глубокая ночь?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2052,
+    "output_tokens": 146,
+    "elapsed_ms": 2081.4575839904137,
+    "bot_input_tokens": 1009,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "b",
+    "original": "Девять — это нормально, я вполне живой человек, а не вампир))) Но лакрицу в машине я не трогаю, она как будто из аптеки, так что дорожных снекоф у меня будут свои. Тогда в субботу в девять жду тебя у подъзда, кибблинг не подведи!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Negen uur is prima, hoor, ik ben echt een levend mens en geen vampier))) Maar van drop in de auto blijf ik af, het smaakt alsof het uit de apotheek komt, dus ik neem mijn eigen snacks voor onderweg mee. Dan sta ik zaterdag om negen uur klaar bij de voordeur, zou je de kibbeling alsjeblieft niet willen laten mislukken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2340,
+    "output_tokens": 149,
+    "elapsed_ms": 2304.381875001127,
+    "bot_input_tokens": 1110,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "a",
+    "original": "Haha, afgesproken, zaterdag negen uur bij de voordeur, en voor de kibbeling sta ik persoonlijk garant (al kan ik de zee zelf natuurlijk niet bestellen, maar de tent ken ik, dus dat zit wel snor)! Die drop blijft dan lekker in het handschoenenvak liggen voor mijzelf, want mensen met smaak waarderen dat toch niet, zoals ik net hoor, maar neem gerust iets lekkers mee, dan ruilen we halverwege een handje chips tegen een zakje van mij, als je durft!",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Ха-ха, договорились: в субботу в девять у входной двери, а за кибблинг я ручаюсь лично (море заказать, конечно, не смогу, но заведение это я знаю, так что всё будет в лучшем виде)! Лакрица тогда спокойно полежит в бардачке для меня одного, ведь люди со вкусом её, как я только что услышал, не ценят. Но ты смело бери с собой что-нибудь вкусное: на полпути обменяем горсть чипсов на мой пакетик, если рискнёшь!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2192,
+    "output_tokens": 186,
+    "elapsed_ms": 2678.2618330034893,
+    "bot_input_tokens": 1327,
+    "bot_output_tokens": 210
+   },
+   {
+    "side": "b",
+    "original": "Ха, обмен чипсов на лакрицу — это не сделка, это грабёж средь бела дня))) Но ладно, так и быть, чипсы возьму, а лакрицу ты ешь сам, как честный человек. Значит, суббота, девять, подъезд, кибблинг — всё, записал в голове, не подведи!",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Ha, chips ruilen tegen drop is geen ruil, dat is daglichtroof))) Maar goed, ik neem de chips mee, en de drop eet jij lekker zelf op, zoals het hoort. Dus zaterdag, negen uur, voordeur, kibbeling, ik heb het in mijn hoofd opgeslagen, zou je me alsjeblieft niet willen teleurstellen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2348,
+    "output_tokens": 142,
+    "elapsed_ms": 2316.6112499893643,
+    "bot_input_tokens": 1400,
+    "bot_output_tokens": 118
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "vis met gebakken aardappelen",
+       "explanation": "Нідерландською так про рибу з картоплею фрі на набережній не кажуть; звичніше «vis met patat».",
+       "better": "vis met patat"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "кибблинг",
+       "explanation": "Незвична транслітерація без пояснення; росіянин може не знати, що це смажена риба, і «кибелинг» читався б природніше.",
+       "better": "кибелинг (жареная рыба)"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "daar word ik wel enthousiast van",
+       "explanation": "В оригіналі жартівливий закид «це вже продаж мрії», тобто «звучить надто добре, щоб бути правдою». Переклад перетворив його на просте «мене це надихає».",
+       "better": "dat is pure dromenverkoop"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zou je er alleen mee akkoord willen gaan dat we",
+       "explanation": "Надто громіздко для дружнього «тільки чур». Звучить як офіційний лист.",
+       "better": "Maar dan wel graag meteen na aankomst erheen, oké?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "zou je de kibbeling alsjeblieft niet willen laten mislukken?",
+       "explanation": "Дивна, незграбна фраза: кібелінг не «провалюють». Жартівливе «не підведи з кібелінгом» загубилося в канцелярській ввічливості.",
+       "better": "en laat me met die kibbeling niet in de steek, hè?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "zou je me alsjeblieft niet willen teleurstellen?",
+       "explanation": "Для дружнього жарту звучить штучно й надто церемонно, ніби серйозне прохання.",
+       "better": "laat me niet in de steek, hè?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "daglichtroof",
+       "explanation": "Нідерландською звичніше казати «roof op klaarlichte dag».",
+       "better": "roof op klaarlichte dag"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з нідерландської на російську живі й точні, ідіоми та жарти передано вдало. Слабше вийшли переклади Б нідерландською у стилі «gentle»: прохання часто стають громіздкими канцелярськими конструкціями на кшталт «zou je … willen», а в одному місці втрачено іронію («продаж мрії»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6105,
+  "output_tokens": 2293,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

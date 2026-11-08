@@ -1,0 +1,291 @@
+{
+ "key": "20261009-ru-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привет, сосед! 👋😊 Это Андрей из квартиры снизу 🏠 Хотел по-доброму попросить тебя 🙏 после 22:00 делать потише 🔇🌙 Слышно музыку и шаги 🎵👣 а мне рано вставать ⏰😴 Давай договоримся? 🤝✨ Буду очень благодарен! 🙌",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Cześć, sąsiedzie! 👋😊 Tu Andrzej z mieszkania pod tobą 🏠 Chciałem cię grzecznie poprosić 🙏 żebyś po 22:00 był trochę ciszej 🔇🌙 Słychać muzykę i kroki 🎵👣 a ja muszę wcześnie wstawać ⏰😴 Dogadamy się? 🤝✨ Będę ci bardzo wdzięczny! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 982,
+    "output_tokens": 168,
+    "elapsed_ms": 2378.511916998832,
+    "bot_input_tokens": 337,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "b",
+    "original": "cześć andrzej no spoko rozumiem ale wczoraj miałem urodziny i to jednorazowa sprawa raczej, normalnie jestem cichy. a ty też czasem robisz hałas, wiertarka w niedzielę rano albo tv na full, ja nic nie mówiłem. ale ok postaram się przyciszyć jak będę coś robił",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Привет, Андрей! Хорошо, я понимаю. Но вчера у меня был день рождения, так что это скорее разовый случай, обычно я веду себя тихо. Вообще-то ты тоже иногда шумишь: то дрелью в воскресенье утром, то телевизором на полную громкость, а я ни слова тебе не сказал. Но ладно, я постараюсь потише, когда буду чем-то заниматься.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1262,
+    "output_tokens": 148,
+    "elapsed_ms": 1843.4547500000917,
+    "bot_input_tokens": 500,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "a",
+    "original": "Ого, с прошедшим днём рождения! 🎂🎉 Тогда всё понятно, с кем не бывает! 😄 Спасибо, что услышал меня 🙏✨ И за замечание про дрель и телевизор отдельное спасибо 😅 Постараюсь тоже следить за этим! 📺🔇 Если вдруг что-то буду шуметь, пиши сразу, не стесняйся! 💬👍 Давай так: после 22:00 у нас обоим тишина 🌙🤫 Договорились? 🤝😊",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Ooo, wszystkiego najlepszego z okazji urodzin! 🎂🎉 No to wszystko jasne, każdemu się zdarza! 😄 Dzięki, że mnie wysłuchałeś 🙏✨ I za uwagę o wiertarce i telewizorze też dzięki 😅 Ja też postaram się na to uważać! 📺🔇 Jakbym kiedyś hałasował, pisz od razu, nie krępuj się! 💬👍 Zróbmy tak: po 22:00 u nas obu cisza 🌙🤫 Stoi? 🤝😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1365,
+    "output_tokens": 210,
+    "elapsed_ms": 2520.699417000287,
+    "bot_input_tokens": 620,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "stoi, po 22 cisza u obu stron 👍 dzięki za życzenia i sorki że ci przeszkadzałem. jak coś to pisz śmiało, ja też napiszę jak wiertarka za wcześnie ruszy haha",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Договорились, после 22:00 тишина с обеих сторон 👍 Спасибо за поздравления, и прошу прощения, что побеспокоил тебя. Если что, пиши, пожалуйста, не стесняйся, и я тоже напишу, если дрель начнёт слишком рано, ха-ха",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1532,
+    "output_tokens": 107,
+    "elapsed_ms": 1850.6601670014788,
+    "bot_input_tokens": 837,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "a",
+    "original": "Ха-ха, отлично, так и сделаем! 😄🤝 И никаких извинений, всё нормально! 🙌 Дрель по воскресеньям обещаю сдвинуть на попозже ⏰🔧😉 Хорошего вечера, сосед! 🌙✨ Спокойной ночи заранее! 😴💤",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Haha, super, tak zrobimy! 😄🤝 I nie przepraszaj, wszystko gra! 🙌 Wiertarkę w niedziele obiecuję przesunąć na później ⏰🔧😉 Miłego wieczoru, sąsiedzie! 🌙✨ I dobrej nocy już teraz! 😴💤",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1561,
+    "output_tokens": 122,
+    "elapsed_ms": 1973.7122919977992,
+    "bot_input_tokens": 917,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "dzięki wzajemnie, dobrej nocy andrzej 👋 do usłyszenia, a raczej do nieusłyszenia haha",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Спасибо, взаимно! Спокойной ночи, Андрей 👋 До встречи, ну или, точнее, до того, как мы друг друга не услышим, ха-ха 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1705,
+    "output_tokens": 66,
+    "elapsed_ms": 921.5955409963499,
+    "bot_input_tokens": 1045,
+    "bot_output_tokens": 55
+   },
+   {
+    "side": "a",
+    "original": "Ха-ха, отличная шутка! 😄👏 Вот именно, чтобы друг друга не слышали! 🔇🤣 Всего доброго, сосед! 🙌🌙 Приятных снов! 😴✨",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Haha, dobry żart! 😄👏 Właśnie, żeby się nawzajem nie słyszeć! 🔇🤣 Miłego dnia, sąsiedzie! 🙌🌙 Słodkich snów! 😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1556,
+    "output_tokens": 86,
+    "elapsed_ms": 1035.0530829964555,
+    "bot_input_tokens": 1101,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "słodkich snów też, pa 👋",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Сладких снов тоже, пока 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1528,
+    "output_tokens": 17,
+    "elapsed_ms": 757.2496249995311,
+    "bot_input_tokens": 1182,
+    "bot_output_tokens": 19
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Tu Andrzej",
+       "explanation": "Ім'я «Андрей» замінено польським відповідником «Andrzej». Ім'я має лишатися таким, як є.",
+       "better": "Tu Andriej"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "żebyś po 22:00 był trochę ciszej",
+       "explanation": "Зворот «był ciszej» звучить незграбно. Природніше сказати, щоб було тихіше.",
+       "better": "żeby po 22:00 było u ciebie trochę ciszej"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Вообще-то ты тоже иногда шумишь",
+       "explanation": "Додане «Вообще-то» робить докір різкішим, а стиль «gentle» мав би його пом'якшити.",
+       "better": "Кстати, ты тоже иногда шумишь"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ooo, wszystkiego najlepszego z okazji urodzin!",
+       "explanation": "Загубилося, що це привітання із вже минулим днем народження.",
+       "better": "Ooo, spóźnione najlepsze życzenia z okazji urodzin!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "если дрель начнёт слишком рано",
+       "explanation": "«Дрель начнёт» без доповнення звучить неприродно. Краще сказати «заработает».",
+       "better": "если дрель заработает слишком рано"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "До встречи, ну или, точнее, до того, как мы друг друга не услышим, ха-ха",
+       "explanation": "Гра слів «do usłyszenia / do nieusłyszenia» перекладена дослівно й громіздко. Жарт майже втрачено, а фраза звучить плутано.",
+       "better": "До связи, а вернее, до неслышимости, ха-ха"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ха-ха 😄",
+       "explanation": "Додано емодзі, якого немає в оригіналі.",
+       "better": "ха-ха"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Miłego dnia, sąsiedzie!",
+       "explanation": "«Всего доброго» перекладено як «гарного дня», хоча розмова відбувається вночі, тож побажання звучить дивно.",
+       "better": "Wszystkiego dobrego, sąsiedzie!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Сладких снов тоже, пока",
+       "explanation": "Дослівна калька. Російською кажуть «И тебе сладких снов».",
+       "better": "И тебе сладких снов, пока"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає дружній тон. Емодзі та розмовні звороти (наприклад, «Stoi?») збережені вдало. Слабкі місця: втрачена гра слів у 6-му рядку, недоречне «Miłego dnia» вночі, дрібні кальки й заміна імені Андрей на Andrzej."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5309,
+  "output_tokens": 2520,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

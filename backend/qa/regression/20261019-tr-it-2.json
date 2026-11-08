@@ -1,0 +1,292 @@
+{
+ "key": "20261019-tr-it-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao, senti, ho visto che ieri sera hai bussato al muro verso mezzanotte e mezza, e capisco eh, davvero, però era il compleanno di mia sorella, che poi non lo fa mai una festa, di solito sta sempre per conto suo, e comunque non eravamo mica in cinquanta, saremo stati in otto, e tra l'altro anche tu ogni tanto con quella tv a volume alto o il trapano di domenica mattina... insomma, non voglio litigare, però mi sembrava giusto dirtelo.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Merhaba, şey, dün gece yarıya doğru, saat gece yarısından sonra yarım civarında duvara vurduğunu fark ettim ve anlıyorum, gerçekten, ama kız kardeşimin doğum günüydü, hem o hiç parti yapmaz, genelde hep kendi halinde olur, zaten elli kişi falan da değildik, sekiz kişiydik herhalde, ayrıca sen de ara sıra televizyonu yüksek sesle açıyorsun ya da pazar sabahları matkap kullanıyorsun... Kısacası, tartışmak istemiyorum, ama sana söylemenin doğru olacağını düşündüm.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1325,
+    "output_tokens": 237,
+    "elapsed_ms": 3491.5740830183495,
+    "bot_input_tokens": 310,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Selam, yok yok tartışmak istemiyorum ben de, mesaj attığın iyi oldu valla. Doğum günüymüş, tamam anladım, hak veriyorum, hayatta bir kere olur öyle şeyler. Ama gece yarıyı geçince ses direkt duvardan geliyor abi, ben de sabah erken kalkıyorum, o yüzden vurmak zorunda kaldım. Televizyon ve matkap konusunda haklısın, ben de dikkat edeceğim, söz. Sen de 22:00'den sonra sesi biraz kısarsan çok rahat ederim, kafa kafaya gidelim yani, olur mu?",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno, anche io non desidero polemizzare e ho apprezzato il suo messaggio. Capisco che si trattasse di un compleanno e la comprendo: sono occasioni che capitano una volta nella vita. Tuttavia, dopo mezzanotte il rumore si sente direttamente attraverso la parete e io mi alzo presto la mattina, per questo mi sono visto costretto a bussare. Per quanto riguarda la televisione e il trapano, ha ragione e farò attenzione, glielo prometto. Le sarei molto grato se anche lei potesse abbassare un po' il volume dopo le 22:00: in questo modo potremmo andare d'accordo. Che ne dice?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1553,
+    "output_tokens": 242,
+    "elapsed_ms": 2989.788667007815,
+    "bot_input_tokens": 543,
+    "bot_output_tokens": 234
+   },
+   {
+    "side": "b",
+    "original": "Ma sì, guarda, hai ragione anche tu, non è che voglio fare la parte di quello che ha sempre ragione, e comunque grazie per aver risposto con calma, che di solito in condominio finisce a urla e biglietti sotto la porta... allora sì, dopo le 22 abbasso, o almeno ci provo, perché sai com'è, quando ci sono amici e qualcuno si mette a cantare poi è difficile, però ti avviso prima se capita un'altra occasione, così almeno sai e magari ti porto anche un pezzo di torta, che ne era avanzata un sacco!",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Yok canım, bak, sen de haklısın, her zaman haklı olan taraf gibi davranmak istemiyorum; üstelik sakin bir şekilde cevap verdiğin için teşekkür ederim, çünkü apartmanlarda genelde iş bağırıp çağırmaya ve kapının altına bırakılan notlara varıyor... O zaman tamam, saat 22'den sonra sesi kısarım, ya da en azından deneyeceğim, çünkü bilirsin işte, arkadaşlar olunca ve biri şarkı söylemeye başlayınca sonra zor oluyor, ama bir daha böyle bir durum olursa önceden haber veririm, en azından bilirsin, hatta belki sana bir dilim pasta da getiririm, çünkü bir sürü artmıştı!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2095,
+    "output_tokens": 282,
+    "elapsed_ms": 3309.472666995134,
+    "bot_input_tokens": 741,
+    "bot_output_tokens": 207
+   },
+   {
+    "side": "a",
+    "original": "Valla çok makbule geçer abi, pasta lafı da hoşuma gitti 😄 Önceden haber verirsen hiç sorun etmem, ben de kulaklık takar ya da idare ederim. Yeter ki 22:00'den sonra ses kısık olsun, gerisi tamam. Kardeşine de doğum günü kutlu olsun benden, eline sağlık!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "La ringrazio, la sua proposta è molto gradita, e anche l'offerta della torta mi fa piacere 😄. Se mi avvisa in anticipo non ci sono problemi: userò le cuffie oppure mi organizzerò in qualche modo. L'importante è che dopo le 22:00 il volume resti basso; per il resto non ho alcuna obiezione. Voglia inoltre porgere a sua sorella i miei migliori auguri di buon compleanno. La ringrazio ancora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2143,
+    "output_tokens": 173,
+    "elapsed_ms": 2870.210916007636,
+    "bot_input_tokens": 1059,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "Ma che gentile, grazie, glielo dico di sicuro a mia sorella, le farà un piacere enorme, che poi lei è timidissima e non si aspetta mai che qualcuno si ricordi di lei, e comunque passo io a portarti la torta domani sera, se ti va, così ci conosciamo meglio, che in fondo abitiamo parete contro parete da un anno e non ci siamo mai nemmeno presentati come si deve! Allora siamo a posto così, buona giornata!",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Ne kadar nazik bir söz, çok teşekkür ederim, kız kardeşime kesinlikle iletirim, çok sevinecektir; kendisi aşırı utangaçtır ve kimsenin onu hatırlamasını hiç beklemez. Uygun olursa pastayı yarın akşam ben getireyim, böylece birbirimizi daha iyi tanırız; sonuçta bir yıldır duvar duvara oturuyoruz ve birbirimize düzgünce tanışmak bile nasip olmadı! O zaman anlaştık, iyi günler dilerim!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2693,
+    "output_tokens": 206,
+    "elapsed_ms": 3241.1156660236884,
+    "bot_input_tokens": 1121,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "a",
+    "original": "Anlaştık abi, yarın akşam bekliyorum o zaman, çay da benden 😄 Valla haklısın, bir yıldır duvar komşusuyuz ama selamdan öteye geçemedik, iyi olur tanışmak. İyi akşamlar, kolay gelsin!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "D'accordo, allora la aspetto domani sera; il tè lo offro io 😄 Ha ragione: siamo vicini di parete da un anno, ma non siamo mai andati oltre il saluto, e conoscerci farà senz'altro piacere. Buona serata e buon lavoro!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2603,
+    "output_tokens": 101,
+    "elapsed_ms": 2149.7482919949107,
+    "bot_input_tokens": 1400,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, allora a domani sera, porto la torta e magari anche due biscotti che mi sono rimasti, che tanto da solo non li finisco mai, e ti dico subito che se arrivo con qualche minuto di ritardo non è perché ho cambiato idea, è che io il tempo lo perdo sempre per strada... comunque grazie per il tè, buona serata anche a te!",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Harika, o zaman yarın akşam görüşürüz; pastayı getiririm, belki bir de elimde kalan birkaç bisküvi getiririm, zaten tek başıma hiçbir zaman bitiremiyorum. Şunu da baştan söyleyeyim, birkaç dakika geç kalırsam fikrimi değiştirdiğimden değil, benim zamanım hep yolda kayboluyor... Her neyse, çay için teşekkür ederim, size de iyi akşamlar!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2711,
+    "output_tokens": 176,
+    "elapsed_ms": 2933.8956249994226,
+    "bot_input_tokens": 1393,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Valla sorun değil abi, acelemiz yok, ne zaman gelirsen kapı açık 😄 Bisküvi de iyi olur, çayın yanına yakışır. Görüşürüz o zaman, kolay gelsin!",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Non c'è alcun problema, non abbiamo fretta: venga pure quando preferisce, la porta è aperta 😄 Anche i biscotti saranno graditi, si abbinano bene al tè. Ci vediamo domani, allora, e buon lavoro!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2268,
+    "output_tokens": 92,
+    "elapsed_ms": 1973.773625009926,
+    "bot_input_tokens": 1680,
+    "bot_output_tokens": 88
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "dün gece yarıya doğru, saat gece yarısından sonra yarım civarında",
+       "explanation": "Tekrar eden ve çelişen iki zaman ifadesi var: «yarıya doğru» gece yarısından önce demek, ardından «gece yarısından sonra yarım» geliyor. Okuyucu saatin tam olarak ne olduğunu anlayamaz, üstelik ifade oldukça hantal.",
+       "better": "dün gece saat yarım civarında"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "mi sono visto costretto a bussare",
+       "explanation": "Gönderenin cinsiyeti bilinmiyor, ama çeviri eril formu kullanıyor. Cinsiyetten bağımsız bir ifade seçmek daha doğru olurdu.",
+       "better": "ho dovuto bussare"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "Yok canım, bak, sen de haklısın",
+       "explanation": "İtalyanca «Ma sì» onaylama bildirir. Türkçede «Yok canım» ise itiraz gibi başlıyor ve onaylayan cümleyle biraz çelişiyor.",
+       "better": "Evet ya, bak, sen de haklısın"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "La ringrazio ancora.",
+       "explanation": "«Eline sağlık» pasta yapan kişiye, yani kız kardeşe yönelik bir övgüdür. Çeviride bu anlam kaybolmuş ve genel bir teşekküre dönmüş.",
+       "better": "Faccia anche i miei complimenti per la torta."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "birbirimize düzgünce tanışmak bile nasip olmadı",
+       "explanation": "«Tanışmak» fiili «-e» haliyle değil, «-le» ile kullanılır. Bu yüzden cümlede dilbilgisi hatası var.",
+       "better": "doğru dürüst tanışamadık bile"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "Buona serata e buon lavoro!",
+       "explanation": "«Kolay gelsin» kalıplaşmış bir iyi dilektir. Akşam saatinde çalışmayan bir komşuya «buon lavoro» demek İtalyanca garip duruyor.",
+       "better": "Buona serata!"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "benim zamanım hep yolda kayboluyor",
+       "explanation": "İtalyanca deyim kelimesi kelimesine çevrilmiş. Türkçede bu söz doğal durmuyor.",
+       "better": "ben yolda hep oyalanırım"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "size de iyi akşamlar!",
+       "explanation": "Mesaj baştan sona «sen» diye hitap ediyor, sonda birden resmi «siz» hitabına geçiyor. Bu tutarsızlık göze batıyor.",
+       "better": "sana da iyi akşamlar!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "e buon lavoro!",
+       "explanation": "«Kolay gelsin» yine harfiyen «iyi çalışmalar» olarak çevrilmiş. Bu bağlamda yersiz kalıyor.",
+       "better": "Ci vediamo domani, allora. Buona serata!"
+      }
+     ]
+    }
+   ],
+   "summary": "Çeviriler genel olarak anlamı doğru aktarıyor. İş üslubu (İtalyanca) ve nazik üslup (Türkçe) tutarlı biçimde uygulanmış. Zayıf yanlar şunlar: ilk mesajdaki karışık saat ifadesi, bilinmeyen cinsiyet için eril form, «kolay gelsin» ve «eline sağlık» gibi kalıpların harfiyen ya da eksik çevrilmesi ve Türkçede sen/siz tutarsızlığı."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6315,
+  "output_tokens": 2797,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

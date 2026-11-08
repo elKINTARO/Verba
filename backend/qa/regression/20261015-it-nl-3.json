@@ -1,0 +1,252 @@
+{
+ "key": "20261015-it-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao Marta! Scusa il disturbo, volevo chiederti una cosa visto che lavori in ufficio da qule parte. Sai quali documenti srvono per il permesso di soggiorno? E piú o meno quanto ci vuole per averlo?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hoi Marta! Ik moet je iets vragen, want jij werkt op kantoor in die buurt. Welke documenten heb je nodig voor de verblijfsvergunning? En hoe lang duurt het ongeveer voordat je hem hebt?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1163,
+    "output_tokens": 89,
+    "elapsed_ms": 1788.6656670016237,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "b",
+    "original": "Dag! Ja, da kan ik wel uitleggen, hè. Ik schrijf het in mijn Limburgs-Vlaamse tongval, dus niet schrikken. 😉\n\nAllee, ge hebt in elk geval uw paspoort nodig, uw geboorteakte (gelegaliseerd en vertaald) en een bewijs van uw adres. Dan nog uw huurcontract of werkcontract, en pasfoto's. Wat is uw situatie juist: werk, studie of gezin? Dan zeg ik u wat er precies bij moet.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ciao! Sì, te lo spiego volentieri. Scrivo con il mio accento del Limburgo fiammingo, quindi non spaventarti. 😉\n\nAllora, in ogni caso ti servono il passaporto, il certificato di nascita (legalizzato e tradotto) e un documento che attesti il tuo indirizzo. Poi il contratto d'affitto o di lavoro, e delle foto tessera. Qual è esattamente la tua situazione: lavoro, studio o famiglia? Così ti dico cosa serve precisamente.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1279,
+    "output_tokens": 189,
+    "elapsed_ms": 2548.204708000412,
+    "bot_input_tokens": 397,
+    "bot_output_tokens": 194
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille, sei gentilissima! 😊 Sarebbe per lavoro, ho un contratto a tempo detrminato da una ditta qui. Per i tempi invece sai dirmi qualcosa? Tipo qunato aspetto di solito dopo aver presentato tutto?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Bedankt. Het is voor werk. Ik heb een tijdelijk contract bij een bedrijf hier. Hoe zit het met de doorlooptijd? Hoe lang wacht ik meestal nadat ik alles heb ingediend?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1633,
+    "output_tokens": 86,
+    "elapsed_ms": 1630.6435830047121,
+    "bot_input_tokens": 669,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Ah ja, voor werk dus. Ge moogt rekenen op zo'n 3 tot 4 maanden, soms iets sneller, soms trager als er iets ontbreekt. Het hangt ook af van uw gemeente en hoe druk het is.\n\nLet wel: uw werkgever moet meestal eerst de arbeidskaart of werkvergunning aanvragen, en pas daarna kunt ge uw verblijfsaanvraag indienen. Da is de stap die de meesten fout doen: ze dienen te vroeg in of zonder dat papier, en dan loopt alles vertraging op. Vraag dus aan uw werkgever hoe ver die staat.\n\nOok belangrijk: kijk uw deadlines na. Uw huidige verblijf of visum mag niet verlopen vóór ge ingediend hebt, anders zit ge illegaal. Laat ge liefst een maand of twee op voorhand beginnen.",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ah, sì, quindi per lavoro. Puoi contare su circa 3-4 mesi, a volte un po' meno, a volte di più se manca qualcosa. Dipende anche dal tuo comune e da quanto è affollato.\n\nAttenzione: di solito è il tuo datore di lavoro a dover richiedere per prima cosa il permesso di lavoro, e solo dopo puoi presentare la domanda di soggiorno. È il passaggio che la maggior parte delle persone sbaglia: presentano la domanda troppo presto o senza quel documento, e così tutto va per le lunghe. Chiedi quindi al tuo datore di lavoro a che punto è.\n\nImportante anche controllare le scadenze: il tuo attuale permesso di soggiorno o visto non deve scadere prima che tu abbia presentato la domanda, altrimenti ti ritrovi in una situazione irregolare. Meglio iniziare con un paio di mesi di anticipo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1895,
+    "output_tokens": 331,
+    "elapsed_ms": 2915.6103339919355,
+    "bot_input_tokens": 677,
+    "bot_output_tokens": 320
+   },
+   {
+    "side": "a",
+    "original": "Perfetto, grazie davvero! 😊 Quindi prima devo sentire il mio datore per il permesso di lavoro, poi porto tutto in comune. Il mio visto scade fra circa quattro mesi, qiundi dovrei fare in tempo se mi muovo subito. Ultima cosa: le foto tessera e la taduzione del certificato vanno fatte in un posto speciale o bastano quelle normali?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Oké. Eerst vraag ik mijn werkgever naar de werkvergunning, daarna breng ik alles naar de gemeente. Mijn visum verloopt over ongeveer vier maanden. Als ik nu meteen begin, haal ik het. Laatste vraag: moeten de pasfoto's en de vertaling van de akte op een speciale plek gemaakt worden, of volstaan gewone?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2193,
+    "output_tokens": 141,
+    "elapsed_ms": 2009.427458004211,
+    "bot_input_tokens": 1101,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "Goeie vraag! Pasfoto's moeten wel aan de eisen voldoen: recent, kleur, witte achtergrond, gezicht recht van voren en zonder pet of zonnebril. Gewoon in een fotohokje of bij een fotograaf laten maken, da is genoeg, zeg maar dat het voor een verblijfsvergunning is.\n\nVoor de vertaling moet ge een beëdigd vertaler hebben, dus geen vriend of Google Translate. Die moet ook gelegaliseerd zijn, of voorzien van een apostille, afhankelijk van uw land. Vraag het voor de zekerheid nog even na bij uw gemeente, want die eisen verschillen soms.\n\nEn ja, als ge nu begint, haalt ge het ruim. Veel succes ermee! 🍀",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ottima domanda! Le foto tessera devono rispettare dei requisiti: recenti, a colori, sfondo bianco, viso di fronte e senza cappello né occhiali da sole. Basta farle in una cabina fotografica o da un fotografo, e dì semplicemente che servono per un permesso di soggiorno.\n\nPer la traduzione ti serve un traduttore giurato, quindi niente amici o Google Translate. Deve anche essere legalizzata, oppure munita di apostille, a seconda del tuo paese. Per sicurezza, chiedi conferma al tuo comune, perché a volte i requisiti cambiano.\n\nE sì, se inizi adesso ce la fai senza problemi. In bocca al lupo! 🍀",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2672,
+    "output_tokens": 254,
+    "elapsed_ms": 3122.163708001608,
+    "bot_input_tokens": 1138,
+    "bot_output_tokens": 284
+   },
+   {
+    "side": "a",
+    "original": "Grazie mille Marta, sei stata davvero preziosa! 😊 Allora domani scrivo subito al mio datore e poi chiedo al comune per la traduzoine. Ti devo un caffé!",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Bedankt Marta, je was echt waardevol. Morgen mail ik meteen mijn werkgever. Daarna vraag ik bij de gemeente naar de vertaling. Ik ben je een koffie schuldig!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2514,
+    "output_tokens": 78,
+    "elapsed_ms": 1829.8039579967735,
+    "bot_input_tokens": 1501,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "Allee, zeker doen, da zou ik graag drinken! ☕ Mail uw werkgever maar meteen en vraag ook of ze u een kopie van de aanvraag kunnen geven, zo kunt ge het zelf volgen. Veel succes, en laat maar iets weten als ge nog vastzit!",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Dai, assolutamente, lo berrei volentieri! ☕ Scrivi pure subito al tuo datore di lavoro e chiedi anche se possono darti una copia della domanda, così puoi seguirla da sola. In bocca al lupo, e fammi sapere se hai ancora qualche problema!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2640,
+    "output_tokens": 106,
+    "elapsed_ms": 1656.814582995139,
+    "bot_input_tokens": 1496,
+    "bot_output_tokens": 113
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "da quanto è affollato",
+       "explanation": "«Affollato» про комуну звучить трохи дивно; у Дамі йдеться про те, наскільки установа завантажена роботою.",
+       "better": "da quanto sono oberati di lavoro"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "perché a volte i requisiti cambiano",
+       "explanation": "В оригіналі вимоги «відрізняються» між комунами, а переклад каже, що вони «змінюються» з часом.",
+       "better": "perché a volte i requisiti variano"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "e dì semplicemente",
+       "explanation": "Наказовий спосіб від «dire» пишеться «di'», а «dì» означає «день»; поширена, але помилка.",
+       "better": "e di' semplicemente"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "je was echt waardevol",
+       "explanation": "Дослівна калька з італійського «preziosa»; нідерландською так про людину не кажуть, звучить незграбно.",
+       "better": "je hebt me echt goed geholpen"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає зміст, терміни й цифри, а стиль «blunt» для італійських повідомлень витримано добре: зайві люб'язності прибрано, суть збережено. Регіональний колорит нідерландської сторони в італійській версії майже зникає, а окремі місця мають дрібні неточності («cambiano» замість «variano») та одну помітну кальку «waardevol»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6125,
+  "output_tokens": 1703,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

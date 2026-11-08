@@ -1,0 +1,313 @@
+{
+ "key": "20261019-nl-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Dzień dobry, tu recepcja przychodni, więc jeśli chce się Pan umówić na wizytę, to już mówię, że mamy kilka wolnych terminów w tym tygodniu, choć zależy to trochę od lekarza, do którego Pan chce się dostać, a przy okazji proszę mi napisać, co Panu dolega i od kiedy to się właściwie ciągnie, żebym mógł dobrać odpowiednią specjalizację.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Goedendag, u spreekt met de receptie van de praktijk. Als u een afspraak wilt maken, kan ik u alvast zeggen dat we deze week nog een paar vrije momenten hebben, al hangt dat wel een beetje af van de arts bij wie u terechtkunt. Laat me er trouwens ook even weten waar u last van heeft en sinds wanneer dat eigenlijk al speelt, zodat ik de juiste specialisatie voor u kan uitzoeken.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 978,
+    "output_tokens": 170,
+    "elapsed_ms": 2713.3912919962313,
+    "bot_input_tokens": 335,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "hoi ja ik wil graag een afspraak deze week ik heb steeds terugkerende pijn in mn onderrug al zon 3 maanden af en aan en t wordt niet beter",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, chciałabym umówić się na wizytę w tym tygodniu. Od około trzech miesięcy odczuwam nawracający ból w dolnej części pleców, który pojawia się i ustępuje, a jego nasilenie nie maleje.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1265,
+    "output_tokens": 92,
+    "elapsed_ms": 1832.148249988677,
+    "bot_input_tokens": 509,
+    "bot_output_tokens": 65
+   },
+   {
+    "side": "b",
+    "original": "Aha, dobrze, że Pani napisała, bo z tym \"Panem\" w pierwszej wiadomości to trochę się pospieszyłem, przepraszam, ale już biorę się do rzeczy: ból w krzyżu od trzech miesięcy, nawracający, to zwykle trafia do lekarza rodzinnego albo ortopedy, a że u ortopedy mam wolne w czwartek rano i w piątek po południu, to proszę mi powiedzieć, który termin by Pani pasował, i przy okazji, czy ten ból promieniuje gdzieś do nogi albo czy towarzyszy mu drętwienie, bo to może zmienić, do kogo Panią zapiszę.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Aha, fijn dat u het zegt, want met dat \"meneer\" in mijn eerste bericht was ik wat te snel, mijn excuses. Maar ik ga nu gewoon verder: pijn in de onderrug die al drie maanden terugkomt, komt meestal terecht bij de huisarts of de orthopeed. Bij de orthopeed heb ik donderdagochtend en vrijdagmiddag nog plek, dus laat me weten welk moment u zou schikken. En vertel me meteen ook even of de pijn ergens naar uw been uitstraalt of dat er ook een doof gevoel bij komt, want dat kan veranderen bij wie ik u inplan.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1542,
+    "output_tokens": 234,
+    "elapsed_ms": 3171.7758330050856,
+    "bot_input_tokens": 588,
+    "bot_output_tokens": 243
+   },
+   {
+    "side": "a",
+    "original": "haha geen probleem hoor ik zei niks over meneer toch? maar goed donderdagochtend past mij prima  \nen nee geen uitstraling naar mn been en ook niks doofs alleen die zeurende pijn onderin",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Nic się nie stało, nie ma za co przepraszać. Termin w czwartek rano jest dla mnie odpowiedni. Ból nie promieniuje do nogi i nie towarzyszy mu drętwienie, występuje wyłącznie uporczywy, tępy ból w dolnej części pleców.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1696,
+    "output_tokens": 108,
+    "elapsed_ms": 2226.0965000023134,
+    "bot_input_tokens": 808,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "b",
+    "original": "Świetnie, to w takim razie wpisuję Panią do ortopedy na czwartek rano, a konkretnie mam jeszcze wolną godzinę 8:30 albo 10:00, choć jak się nad tym zastanowić, to o 10:00 zwykle jest mniej ludzi w poczekalni, więc proszę dać znać, która godzina Pani bardziej odpowiada, i jeszcze potrzebuję imienia i nazwiska oraz numeru PESEL, żeby założyć kartę, bo bez tego niestety system mnie nie puści dalej.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Mooi, dan schrijf ik u in bij de orthopeed voor donderdagochtend. Ik heb nog een plek om 8:30 of om 10:00, al is het om 10:00 als ik er nog even over nadenk meestal rustiger in de wachtkamer. Laat me dus weten welk tijdstip u het beste uitkomt. Daarnaast heb ik uw voor- en achternaam en uw PESEL-nummer nodig om een dossier aan te maken, want zonder die gegevens laat het systeem me helaas niet verder.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2064,
+    "output_tokens": 189,
+    "elapsed_ms": 2896.6552919882815,
+    "bot_input_tokens": 939,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "a",
+    "original": "doe maar 10:00 dan  \neen pesel nummer heb ik niet hoor dat is toch iets uit polen? ik woon hier in nl dus ik heb een bsn  kan ik daar mee verder of hoe moet dat",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Proszę zatem o wizytę o godzinie 10:00. Nie posiadam numeru PESEL, ponieważ jest to numer używany w Polsce, a ja mieszkam w Holandii, więc mam numer BSN. Czy mogę go podać w jego miejsce, a jeśli nie, to w jaki sposób należy w takiej sytuacji postąpić?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2109,
+    "output_tokens": 130,
+    "elapsed_ms": 2088.8697920017876,
+    "bot_input_tokens": 1077,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "b",
+    "original": "Dobrze, czyli czwartek, godzina 10:00, już to sobie zaznaczam, a co do tego PESEL-u, to wcale nie jest tak, że system mnie zablokuje, bo przy cudzoziemcach albo osobach mieszkających za granicą zwykle wpisuje się numer paszportu albo dowodu osobistego, a jeśli Pani ma ten BSN i woli go podać, to też spróbuję go wpisać w polu na dokument, tylko proszę mi jeszcze napisać imię i nazwisko oraz datę urodzenia, a na wizycie lepiej, żeby miała Pani przy sobie jakiś dokument ze zdjęciem, bo na miejscu mogą o niego poprosić.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Goed, dus donderdag om 10:00, dat noteer ik meteen. En wat dat PESEL-nummer betreft: het is helemaal niet zo dat het systeem me blokkeert, want bij buitenlanders of mensen die in het buitenland wonen vult men meestal een paspoort- of identiteitsbewijsnummer in. Als u dat BSN hebt en dat liever opgeeft, probeer ik het ook in het veld voor het identiteitsdocument in te voeren. Stuurt u me dan nog wel uw voor- en achternaam en uw geboortedatum? En neemt u bij het bezoek het beste een identiteitsbewijs met foto mee, want ter plekke kunnen ze daarom vragen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2268,
+    "output_tokens": 253,
+    "elapsed_ms": 2723.577166994801,
+    "bot_input_tokens": 1269,
+    "bot_output_tokens": 258
+   },
+   {
+    "side": "a",
+    "original": "ja prima dan geef ik mn bsn wel door, maar eerst even checken, is het veilig om die hier in de chat te sturen? kan ik die niet beter aan de balie geven of bellen  \nen naam is lieke de vries geboren 14 maart 1988",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "W takim razie podam swój numer BSN, ale najpierw chciałabym się upewnić, czy bezpiecznie jest przesyłać go tutaj w czacie. Czy nie byłoby lepiej podać go w recepcji albo telefonicznie?\n\nNazywam się Lieke de Vries, urodziłam się 14 marca 1988 roku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2260,
+    "output_tokens": 124,
+    "elapsed_ms": 1875.895874982234,
+    "bot_input_tokens": 1411,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "Ma Pani rację, że o to zapytała, bo faktycznie lepiej nie wysyłać takich numerów w czacie, więc proszę go tutaj nie podawać, a ja zapiszę Panią na czwartek na 10:00 na razie tylko z imieniem, nazwiskiem i datą urodzenia, i dopiszę uwagę, że numer BSN poda Pani osobiście w recepcji przy rejestracji, razem z dokumentem ze zdjęciem, bo to i tak będzie potrzebne, a jakby się Pani wcześniej rozmyśliła, to można zadzwonić do nas telefonicznie.\n\nWizyta jest zatem zarezerwowana: pani Lieke de Vries, czwartek, 10:00, ortopeda, ból dolnej części pleców od trzech miesięcy.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "U hebt gelijk dat u dat vraagt, want het is inderdaad beter om zulke nummers niet via de chat te versturen. Geeft u het hier dus liever niet door. Ik schrijf u voorlopig alleen met uw voor- en achternaam en uw geboortedatum in voor donderdag om 10:00, en ik zet erbij dat u uw BSN zelf aan de balie doorgeeft bij de inschrijving, samen met een identiteitsbewijs met foto, want dat hebt u toch nodig. Mocht u zich eerder bedenken, dan kunt u ons ook gewoon bellen.\n\nDe afspraak is dus geboekt: mevrouw Lieke de Vries, donderdag, 10:00, orthopeed, pijn onderin de rug sinds drie maanden.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2363,
+    "output_tokens": 277,
+    "elapsed_ms": 3076.073208008893,
+    "bot_input_tokens": 1651,
+    "bot_output_tokens": 293
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Laat me er trouwens ook even weten",
+       "explanation": "Слово «er» тут зайве й робить речення трохи незграбним.",
+       "better": "Laat me trouwens ook even weten"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "de arts bij wie u terechtkunt",
+       "explanation": "В оригіналі йдеться про лікаря, до якого пацієнт хоче потрапити. У перекладі це звучить як лікар, до якого пацієнт може потрапити.",
+       "better": "de arts bij wie u terecht wilt"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "die al drie maanden terugkomt, komt meestal terecht",
+       "explanation": "Дієслово «komt» повторюється двічі поспіль, і речення звучить незграбно.",
+       "better": "die al drie maanden terugkeert, hoort meestal bij"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "welk moment u zou schikken",
+       "explanation": "Вислів звучить застаріло й трохи книжно. Нідерландці зазвичай кажуть «uitkomt».",
+       "better": "welk moment u het beste uitkomt"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Nic się nie stało, nie ma za co przepraszać.",
+       "explanation": "Пропущено запитання пацієнтки «я ж нічого не казала про „пана“, правда?». Через це адміністратор не дізнається, що вона не зрозуміла його вибачення.",
+       "better": "Nic się nie stało. Nie wspominałam jednak nic o „panu”, prawda?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Czy mogę go podać w jego miejsce",
+       "explanation": "Займенники «go» та «jego» стоять поруч, і фраза звучить незграбно.",
+       "better": "Czy mogę podać go zamiast numeru PESEL"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "bij het bezoek",
+       "explanation": "Про візит до лікаря нідерландською природніше сказати «naar de afspraak».",
+       "better": "naar de afspraak"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tutaj w czacie",
+       "explanation": "Польською усталений вислів «na czacie», а не «w czacie».",
+       "better": "tutaj na czacie"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "pijn onderin de rug sinds drie maanden",
+       "explanation": "Нідерландською про тривалість природніше сказати «al drie maanden». Конструкція «sinds drie maanden» звучить як калька.",
+       "better": "al drie maanden pijn onderin de rug"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Діловий стиль пацієнтки польською витримано добре, а розлогий тон адміністратора збережено. Головна вада: у рядку 4 пропущено запитання пацієнтки про «пана», тож адміністратор не дізнався про її здивування. Решта зауважень дрібні й стосуються природності окремих фраз."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6650,
+  "output_tokens": 2764,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

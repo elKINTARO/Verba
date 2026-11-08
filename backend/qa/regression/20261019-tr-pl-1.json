@@ -1,0 +1,276 @@
+{
+ "key": "20261019-tr-pl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba, nasılsın? Seni rahatsız ediyorum diye endişeleniyorum ama ikamet izni konusunda bilgi sahibi olduğunu duymuştum. Başvuru için hangi belgelerin gerekli olduğunu ve sürecin yaklaşık ne kadar sürdüğünü öğrenebilir miyim?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Cześć, jak się masz? Obawiam się, że ci przeszkadzam, ale słyszałem, że znasz się na sprawach pozwolenia na pobyt. Czy mógłbym się dowiedzieć, jakie dokumenty są potrzebne do złożenia wniosku i ile mniej więcej trwa cały proces?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 935,
+    "output_tokens": 118,
+    "elapsed_ms": 1663.3467920182738,
+    "bot_input_tokens": 337,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "Cześć, spoko, wcale nie przeszkadzasz, akurat siedzę w pracy i przeglądam jakieś papiery, które i tak mogą poczekać, więc chętnie pogadam, tylko zaznaczę od razu, że nie jestem prawnikiem, po prostu na co dzień widzę, jak to wygląda w urzędzie, no i trochę się nasłuchałem. Z dokumentami jest tak, że podstawą jest wypełniony wniosek, paszport (albo inny ważny dokument podróży), cztery zdjęcia biometryczne, a potem zależy już od tego, na jakiej podstawie ubiegasz się o pobyt, bo praca, studia i rodzina to trzy różne historie, więc napisz mi lepiej, o co dokładnie chodzi, to powiem ci konkretniej.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Merhaba, rica ederim, hiç rahatsız etmiyorsun. Şu an işteyim, zaten bekleyebilecek birkaç evrağa göz atıyordum, o yüzden seninle memnuniyetle konuşurum. Yalnız hemen belirteyim, avukat değilim; sadece her gün dairede işlerin nasıl yürüdüğünü görüyorum, bir de çevremden epey bir şey duydum. Belgelere gelince, temel olarak doldurulmuş bir başvuru formu, pasaport (ya da geçerli başka bir seyahat belgesi) ve dört adet biyometrik fotoğraf gerekiyor. Sonrası ise ikamet için hangi gerekçeyle başvurduğuna bağlı, çünkü çalışma, öğrenim ve aile üç ayrı süreç. Dilersen tam olarak neyle ilgili olduğunu yazar mısın? O zaman sana daha somut bilgi verebilirim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1543,
+    "output_tokens": 346,
+    "elapsed_ms": 3888.057458010735,
+    "bot_input_tokens": 442,
+    "bot_output_tokens": 292
+   },
+   {
+    "side": "a",
+    "original": "Bilgilendirmen için çok teşekkür ederim, gerçekten çok nazik davrandın. Benim durumum çalışma gerekçesine dayanıyor; bir şirketle iş sözleşmesi imzaladım ve önümüzdeki ay göreve başlayacağım. Bu durumda pasaport, form ve fotoğrafların dışında hangi belgelere ihtiyaç duyacağımı, ayrıca başvurudan sonuca kadar yaklaşık kaç hafta beklemem gerektiğini söyleyebilir misin?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Bardzo dziękuję za informacje, naprawdę byłeś bardzo miły. Mój wniosek opiera się na podstawie pracy: podpisałem umowę o pracę z jedną firmą i w przyszłym miesiącu zaczynam pracę. Czy mógłbyś mi powiedzieć, jakich dokumentów będę potrzebował w tej sytuacji poza paszportem, formularzem i zdjęciami, a także ile mniej więcej tygodni muszę czekać od złożenia wniosku do uzyskania decyzji?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1629,
+    "output_tokens": 193,
+    "elapsed_ms": 2029.1224170068745,
+    "bot_input_tokens": 809,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "b",
+    "original": "No to przy pracy, o ile to jest typowy pobyt czasowy i zatrudnienie w Polsce, dojdzie ci zezwolenie na pracę albo oświadczenie, zależy od tego, kim jesteś i skąd, ale zakładam, że firma ci to ogarnia, w każdym razie potrzebna będzie umowa o pracę, zaświadczenie od pracodawcy o zarobkach i zatrudnieniu, potwierdzenie ubezpieczenia zdrowotnego, no i dokument pokazujący, że masz gdzie mieszkać, czyli umowa najmu albo coś w tym stylu, a do tego jeszcze dowód opłaty skarbowej, którą się płaci przed złożeniem, bo bez tego wniosek się nawet nie ruszy.\n\nA z czasem to oficjalnie urzędy mają mówić o kilku miesiącach, ale w praktyce, zwłaszcza w dużych miastach, potrafi to się ciągnąć dłużej, więc nie planuj niczego na ostatnią chwilę, a najważniejsze: wniosek trzeba złożyć jeszcze w trakcie legalnego pobytu, najlepiej dobrze przed jego końcem, i to jest właśnie ten moment, w którym ludzie najczęściej robią błąd, bo czekają do ostatnich dni i potem są w kropce.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Çalışma gerekçesine gelince, eğer Polonya'da bildiğimiz türden geçici ikamet ve istihdam söz konusuysa, buna bir de çalışma izni ya da beyan eklenecek; bu senin kim olduğuna ve nereden geldiğine bağlı, ama şirketin bunu senin için hallettiğini varsayıyorum. Her halükârda bir iş sözleşmesi, işverenden maaş ve istihdam durumunu gösteren bir yazı, sağlık sigortası belgesi, bir de barınacak yerin olduğunu gösteren bir belge gerekecek; yani kira sözleşmesi ya da buna benzer bir şey. Bunlara ek olarak, başvuru yapılmadan önce ödenen damga vergisinin makbuzu da gerekli, çünkü onsuz başvuru hiç ilerlemiyor.\n\nSüreye gelince, resmî olarak dairelerin birkaç aydan söz etmesi gerekiyor, ama pratikte, özellikle büyük şehirlerde, bu süre daha da uzayabiliyor. O yüzden lütfen hiçbir şeyi son ana bırakma. En önemlisi de şu: başvurunun hâlâ yasal ikamet süren devam ederken, mümkünse bitiminden epey önce yapılması gerekiyor. İnsanların en sık hata yaptığı an tam da bu, çünkü son günlere kadar bekleyip sonra çıkmaza giriyorlar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2577,
+    "output_tokens": 528,
+    "elapsed_ms": 5335.3164170111995,
+    "bot_input_tokens": 927,
+    "bot_output_tokens": 482
+   },
+   {
+    "side": "a",
+    "original": "Bu ayrıntılı açıklaman için çok teşekkür ederim; özellikle sürenin uzayabileceği ve başvurunun son ana bırakılmaması gerektiği konusundaki uyarın benim için çok değerli oldu. Yalnız bir noktayı netleştirmek istiyorum: Polonya'dan söz ettiğini varsayıyorsun, ancak ben henüz hangi ülkede başvuru yapacağımı belirtmemiştim. Bu bilgiyi nereden çıkardığını öğrenebilir miyim? Çünkü ülkeye göre belgeler ve süreler epeyce değişebileceği için, yanlış bir yönlendirmeyle zaman kaybetmek istemem.",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Bardzo dziękuję za to szczegółowe wyjaśnienie; szczególnie cenne było dla mnie twoje ostrzeżenie, że czas oczekiwania może się wydłużyć i że nie wolno zostawiać składania wniosku na ostatnią chwilę. Chciałbym jednak wyjaśnić jedną kwestię: zakładasz, że chodzi o Polskę, a ja nie wspominałem jeszcze, w jakim kraju zamierzam złożyć wniosek. Czy mogę wiedzieć, skąd wziąłeś tę informację? Dokumenty i terminy mogą się bowiem dość znacznie różnić w zależności od kraju, a nie chciałbym stracić czasu przez błędne wskazówki.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2571,
+    "output_tokens": 267,
+    "elapsed_ms": 2741.511167027056,
+    "bot_input_tokens": 1533,
+    "bot_output_tokens": 257
+   },
+   {
+    "side": "b",
+    "original": "Masz absolutną rację, to był mój skrót myślowy, bo rozmawiamy po polsku i siedzę w polskim urzędzie, więc automatycznie założyłem, że chodzi o Polskę, a przecież nigdzie tego nie napisałeś, no i trochę mnie to zawstydza, bo sam przed chwilą mówiłem, że wszystko zależy od podstawy pobytu. Wszystko, co napisałem, dotyczy więc wyłącznie Polski (opłata skarbowa, zezwolenie na pracę, cztery zdjęcia), a jeśli planujesz inny kraj, to potraktuj to jako orientacyjny przykład, nie jako instrukcję, i sprawdź na stronie tamtejszego urzędu migracyjnego, jak to wygląda u nich. Napisz, o jaki kraj chodzi, to najwyżej powiem, co wiem, ale uczciwie uprzedzam, że poza Polską moja wiedza jest mocno z drugiej ręki.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Haklısın, bu benim kısa yoldan varsayımımdı. Polonya'da konuştuğumuz ve Polonya'daki bir dairede oturduğum için, bunu hiçbir yerde yazmamış olmana rağmen, otomatik olarak Polonya'dan söz ettiğini düşündüm. Üstelik biraz utandım, çünkü az önce her şeyin ikamet gerekçesine bağlı olduğunu kendim söylemiştim. Yani yazdığım her şey yalnızca Polonya için geçerli (damga vergisi, çalışma izni, dört fotoğraf). Başka bir ülkeyi planlıyorsan, bunları kesin bir talimat olarak değil, yol gösterici bir örnek olarak değerlendirmeni ve oradaki göç idaresinin internet sitesinden durumun nasıl işlediğine bakmanı rica ederim. Hangi ülkeden söz ettiğini yazarsan, bildiklerimi en azından aktarmaya çalışırım, ama dürüst olmak gerekirse Polonya dışında bilgim daha çok başkalarından duyduklarıma dayanıyor, bunu baştan söylemek isterim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3738,
+    "output_tokens": 422,
+    "elapsed_ms": 4833.169209014159,
+    "bot_input_tokens": 1676,
+    "bot_output_tokens": 356
+   },
+   {
+    "side": "a",
+    "original": "Bu açık sözlülüğün ve dürüst açıklaman için teşekkür ederim; böylesi gerçekten çok daha güven verici. Neyse ki aslında ben de Polonya'da başvuru yapacağım, yani söylediklerin işime tam olarak yarayacak. Yalnız bir konuda emin olmak istiyorum: Damga vergisi makbuzunu başvurudan önce nereden ve nasıl ödemem gerekiyor, bunu da bana söyleyebilir misin? Ayrıca sürecin resmî olarak kaç ay sürdüğünü az çok hatırlıyor musun?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dziękuję ci za tę szczerość i uczciwe wyjaśnienie; takie podejście naprawdę bardziej budzi zaufanie. Na szczęście ja też właśnie w Polsce zamierzam złożyć wniosek, więc to, co mówiłeś, przyda mi się dokładnie tak, jak trzeba. Chcę się tylko upewnić w jednej sprawie: gdzie i w jaki sposób powinienem zapłacić opłatę skarbową przed złożeniem wniosku, żeby mieć potwierdzenie wpłaty? Czy mógłbyś mi to też powiedzieć? Poza tym, czy pamiętasz mniej więcej, ile miesięcy oficjalnie trwa cała procedura?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 3175,
+    "output_tokens": 264,
+    "elapsed_ms": 3055.732834007358,
+    "bot_input_tokens": 2212,
+    "bot_output_tokens": 220
+   },
+   {
+    "side": "b",
+    "original": "Super, że to Polska, bo przynajmniej nie będę cię wprowadzał w błąd, a z opłatą jest tak, że płaci się ją przelewem na rachunek urzędu wojewódzkiego (tego, w którym składasz wniosek, bo numer konta jest u każdego inny i najlepiej wziąć go ze strony urzędu), a w tytule wpisujesz swoje imię i nazwisko oraz za co płacisz, no i potwierdzenie z banku drukujesz albo zapisujesz w PDF, bo to właśnie ono idzie do wniosku. Kwoty ci na pamięć nie podam, bo się zmieniały i nie chcę strzelać, więc sprawdź ją na stronie urzędu przed zapłatą.\n\nZ czasem oficjalnie jest tak, że urząd ma załatwić sprawę w ciągu około trzech miesięcy, choć przy bardziej skomplikowanych sprawach to się wydłuża, a w praktyce bywa jeszcze dłużej, więc licz raczej na kilka miesięcy niż tygodni i, jeszcze raz powtórzę, nie zwlekaj ze złożeniem wniosku do ostatniej chwili.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Polonya olması çok iyi oldu, en azından seni yanlış yönlendirmemiş olurum. Ücrete gelince, havale yoluyla valilik ofisinin (yani başvuruyu yaptığın ofisin) hesabına yatırılıyor; hesap numarası her ofiste farklı olduğu için en iyisi onu ofisin internet sitesinden almak olur. Açıklama kısmına adını ve soyadını, bir de neyin ücretini ödediğini yazıyorsun; bankadan gelen dekontu da yazdırabilir ya da PDF olarak kaydedebilirsin, çünkü başvuruya eklenecek olan tam da bu belge. Tutarı ezbere söyleyemiyorum, zaman içinde değiştiği için tahmin yürütmek istemem; lütfen ödemeden önce ofisin internet sitesinden kontrol et.\n\nSüreye gelince, resmî olarak dairenin işi yaklaşık üç ay içinde sonuçlandırması gerekiyor. Daha karmaşık dosyalarda bu uzayabiliyor, pratikte ise bazen daha da uzun sürüyor; bu yüzden haftalar yerine birkaç ay hesaba katmanı öneririm. Bir kez daha hatırlatayım, başvuruyu lütfen son ana bırakma.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 4037,
+    "output_tokens": 471,
+    "elapsed_ms": 4938.64483301877,
+    "bot_input_tokens": 2296,
+    "bot_output_tokens": 427
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "rica ederim, hiç rahatsız etmiyorsun",
+       "explanation": "«Rica ederim» означає «будь ласка, нема за що» і звучить дивно у відповідь на «боюся, що заважаю». Тут природніше «нічого страшного».",
+       "better": "hiç sorun değil, hiç rahatsız etmiyorsun"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mój wniosek opiera się na podstawie pracy: podpisałem umowę o pracę z jedną firmą",
+       "explanation": "«Opiera się na podstawie» — тавтологія, а «z jedną firmą» — калька, яка звучить як «з однією фірмою».",
+       "better": "W moim przypadku chodzi o pracę: podpisałem umowę o pracę z pewną firmą"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "resmî olarak dairelerin birkaç aydan söz etmesi gerekiyor",
+       "explanation": "Польське «mają mówić» тут означає «кажуть, нібито говорять», а переклад передає «мусять говорити», що звучить дивно.",
+       "better": "resmî olarak dairelerin birkaç ay dediği söyleniyor"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Polonya'da konuştuğumuz",
+       "explanation": "В оригіналі сказано «ми розмовляємо польською», а переклад каже «ми розмовляємо в Польщі». Це хибний факт, який спотворює пояснення помилки.",
+       "better": "Lehçe konuştuğumuz"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Haklısın",
+       "explanation": "«Masz absolutną rację» — «ти абсолютно правий». Підсилення загубилося, хоча м’який стиль його не забороняє.",
+       "better": "Kesinlikle haklısın"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "przyda mi się dokładnie tak, jak trzeba",
+       "explanation": "Дослівна калька, яка звучить незграбно польською.",
+       "better": "bardzo mi się przyda"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "valilik ofisinin (yani başvuruyu yaptığın ofisin) hesabına",
+       "explanation": "«Valilik ofisi» — зайва калька: турецькою кажуть просто «valilik».",
+       "better": "valiliğin (yani başvuruyu yaptığın valiliğin) hesabına"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і плавний, м’який стиль у польсько-турецькому напрямку витримано без додавання змісту, а літературний регістр турецьких повідомлень добре переданий польською. Головна вада — у рядку 6, де «розмовляємо польською» перетворилося на «розмовляємо в Польщі». Решта зауважень дрібні: кальки та неточність у передачі «mają mówić»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8600,
+  "output_tokens": 2396,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

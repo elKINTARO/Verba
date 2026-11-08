@@ -1,0 +1,588 @@
+{
+ "key": "20261002-ar-en-4",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "ar",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hi there, thanks for getting in touch with us, and I'm so sorry to hear that the wrong item showed up at your door, which I imagine is pretty annoying when you were probably looking forward to it for days (or weeks, depending on our shipping, which I know can be slow sometimes), so what I'd love to do first is get you an exchange for the right item, but could you tell me what you ordered and what actually arrived?",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "أهلاً، تسلم على تواصلك معنا، وآسف جداً إنه وصلك الغرض الغلط، وأكيد هالشي مزعج خصوصاً إنك غالباً كنت متحمس وتنتظره من كم يوم (أو أسابيع، على حسب الشحن عندنا، وأعرف إنه أحياناً بطيء شوي)، فأول شي حابب أساعدك فيه إني أرتبلك استبدال للغرض الصح، بس ممكن تقولي إيش طلبت وإيش وصلك بالفعل؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 704,
+    "output_tokens": 202,
+    "elapsed_ms": 3374.4539999752305,
+    "bot_input_tokens": 311,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "أهلين، الله يسلمك. طلبت جاكيت مقاس M، بس اللي وصلني مقاس XL، يعني كبير عليّ كتير وما بينلبس 😅 بدي أستبدله بالمقاس الصح أو أسترجع فلوسي، أيهم أسهل عندكم؟",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Hello, thank you. I ordered a jacket in size M, but what arrived was size XL, which is much too large for me and cannot be worn. I would like to exchange it for the correct size or receive a refund, whichever is easier on your end.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 894,
+    "output_tokens": 77,
+    "elapsed_ms": 1638.0293340189382,
+    "bot_input_tokens": 515,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "Oh no, an XL when you ordered an M, that's quite a jump, you'd practically be able to wear it as a tent (and I'm sorry, I'm sure that's not the look you were after), so let's go with the exchange first since that's the quickest way to get the right jacket to you, and I can have an M sent out as soon as you confirm your order number and the address you'd like it delivered to, which I'd guess is the same as before but I'd rather check than send it off to the wrong place twice!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "يا خرابي، XL بدل M؟ هاي فرق كبير كتير، كنت رح تلبسه متل الخيمة 😂 وأكيد مش هاي الستايل اللي كنت دايخ عليه. خلينا نبدأ بالاستبدال لأنه أسرع طريقة توصلك الجاكيت الصح، وبرسلّك مقاس M فور ما تأكدلي رقم طلبك والعنوان اللي بدك التوصيل عليه. بتوقع نفس العنوان السابق، بس حابب أتأكد منك قبل ما نغلط مرتين وترسل عالعنوان الغلط!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1044,
+    "output_tokens": 227,
+    "elapsed_ms": 4025.6397090270184,
+    "bot_input_tokens": 522,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "a",
+    "original": "تمام حبيبي، بس لحظة، أنا ما عطيتك رقم الطلب لسا 😅 هلأ برجع للإيميل وببعتلك إياه. والعنوان نفسه الأول، ما تغير شي. بس قلي، المقاس M متوفر عندكم أكيد؟ مابدي يوصلني غلط تاني 😂",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Sure thing, but hold on, I haven't given you the order number yet. Let me check my email and send it over to you. And the address is the same as before, nothing's changed. But tell me, is size M definitely available? I don't want to get the wrong item again.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1175,
+    "output_tokens": 80,
+    "elapsed_ms": 1745.375333004631,
+    "bot_input_tokens": 856,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "Absolutely, take your time with the email, there's no rush on my end (I'm not going anywhere, and honestly the order number is always hiding in some confirmation message you'd swear you deleted), and as for the M, I'll check our stock as soon as I have the number in front of me, because I'd hate to promise it and then have us both stuck in the same mess again, but if it turns out we're out of M for some reason, we can talk about what works best for you, whether that's waiting for a restock or something else.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "أكيد، خذ وقتك بالإيميل، ما في أي استعجال من طرفي (مش رايح ع وين، وبصراحة رقم الطلب دايمًا مختبي بإيميل تأكيد بتحلف إنك مسحته 😂)، وبالنسبة للمقاس M، رح أتأكد من المخزون فور ما يوصلني الرقم، لأني مابدي وعدك وبعدين نرجع نعلق بنفس المشكلة. بس إذا صار وما في M متوفر لأي سبب، منحكي شو الأنسب إلك، سواء تنتظر لحد ما يرجع يتوفر أو في حل تاني.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1329,
+    "output_tokens": 237,
+    "elapsed_ms": 4093.3299580356106,
+    "bot_input_tokens": 758,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "a",
+    "original": "تمام، ماشي حبيبي 👌 لقيت الإيميل، رقم الطلب #48215. وإذا M مش متوفر، بدي استرجاع فلوسي أحسن، ما بدي أستنى كتير.",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Great, I found the email — the order number is #48215. And if the M is not available, I would prefer a refund instead; I do not want to wait too long.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1404,
+    "output_tokens": 47,
+    "elapsed_ms": 1644.7837079758756,
+    "bot_input_tokens": 1222,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "b",
+    "original": "Thank you so much for finding that, #48215 is perfect, and I'm just pulling up the order now (our system can be a little sluggish, bless it, so bear with me for a moment), but I can already tell you that if the M turns out to be out of stock, a refund is absolutely fine and I'll sort it out for you without any fuss, so you won't be left waiting around for a restock you didn't ask for in the first place.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "يسلمو إنك لقيتها بسرعة، #48215 تمام. هلأ عم أفتح الطلب (النظام عنا شوي بطيء بصراحة، اصبر عليّ لحظة)، بس أكيد بقدر قلك إذا طلع M مش متوفر، الاسترجاع ما في مشكلة أبداً وبظبطلك ياها على طول، منيح ما تضل تستنى عالفاضي استعادة مخزون أصلاً ما طلبتها.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1406,
+    "output_tokens": 176,
+    "elapsed_ms": 7159.773957973812,
+    "bot_input_tokens": 961,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "a",
+    "original": "تمام يسلمو 👌 خدلك راحتك، أنا هون. بس آخر جملة ما فهمتها منيح، شو قصدك \"استعادة مخزون أصلاً ما طلبتها\"؟ 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Thank you, that works. Take your time, I am here. However, I did not quite understand your last sentence, could you clarify what you meant by \"a restock you did not ask for in the first place\"?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1383,
+    "output_tokens": 60,
+    "elapsed_ms": 1319.6521250065416,
+    "bot_input_tokens": 1481,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "Ah, sorry, that was me being a bit too wordy again (it happens when I'm trying to be reassuring), all I meant was that you never asked to wait for new stock, you just wanted the right jacket, so if the M isn't on the shelf I won't make you sit around hoping for a restock, and I'm still checking the order now, so hang on a little longer and I'll tell you the second I see the M in the system.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "ها، آسف، رجعت حكيت كتير بالتفصيل (بصير معي لما بحاول أطمنك 😅)، بس قصدي إنك أصلاً ما طلبت تستنى مخزون جديد، أنت بس بدك الجاكيت الصح. فإذا M مش موجود، ما رح خليك قاعد تستنى تجي كمية جديدة. وأنا هلأ لسا عم أفحص الطلب، استنى شوي وبقلك فور ما شوف إذا M موجود بالنظام.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1348,
+    "output_tokens": 189,
+    "elapsed_ms": 3475.404416967649,
+    "bot_input_tokens": 1154,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "تمام ولا يهمك، فهمت عليك هلأ 😂 ماشي حبيبي، بستنى لتشوف إذا M موجود. وإذا مش موجود، بس رجّعلي فلوسي ع طول.",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Got it, no worries, understood now 😂 Okay, I will wait for you to check if the M is available. And if it is not, please just refund my money right away.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1307,
+    "output_tokens": 50,
+    "elapsed_ms": 1258.8740409701131,
+    "bot_input_tokens": 1752,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "b",
+    "original": "Ha, no worries at all, and thanks for being so patient with me (honestly most people would have given up on my rambling ages ago), so I'm looking at order #48215 right now and good news, there's an M in stock, which means I can get it shipped out to the same address as before, though if you'd still rather skip the exchange and go straight to the refund, just say so and I'll sort that instead, no hard feelings either way!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "هههه ولا يهمك أبداً، ويسلمو على صبرك معي (بصراحة أكتر الناس كانوا بيملوا من حكيي الطويل بدري 😅). طيب أنا هلأ عم بتطلع ع الطلب #48215 وعندي خبر منيح، في M موجود بالمخزون، يعني فيني بعتهولك ع نفس العنوان يلي قبل. بس إذا لسا بدك تتخطى موضوع الاستبدال وتاخد استرجاع الفلوس ع طول، قلي وبظبطلك ياها، مافي أي مشكلة أي ما كان قرارك!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1275,
+    "output_tokens": 227,
+    "elapsed_ms": 4338.640709000174,
+    "bot_input_tokens": 1336,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "يا سلام، خبر حلو 👌 خلص ابعتلي الـM ع نفس العنوان. بس كيف برجّع الـXL؟ بدي مندوب ييجي ياخده ولا لازم أودّيه أنا؟ 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "That is good news. Please go ahead and send the M to the same address. However, could you let me know how I should return the XL? Will a courier come to collect it, or do I need to send it myself?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1292,
+    "output_tokens": 58,
+    "elapsed_ms": 1502.8417500434443,
+    "bot_input_tokens": 2062,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "Wonderful, I'll get that M packed up and sent to the same address right away, and as for the XL, I'd love to tell you a courier will swing by and pick it up (and in some cases we do arrange that, which is nice), but I don't want to promise something before I've checked how it works for your order, so give me a moment to look at the return options on #48215 and I'll tell you exactly what to do, whether it's a pickup or a prepaid label you'd print and drop off yourself.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "حلو كتير 🙌 رح جهزلك الـM وأبعتو ع نفس العنوان ع طول. بالنسبة للـXL، بحب قلك إنو في مندوب رح ييجي ياخده (وأحياناً هيك منعمل فعلاً)، بس ما بدي وعدك بشي قبل ما أتأكد كيف الوضع بالنسبة لطلبك. عطيني ثانية أتأكد من خيارات الإرجاع ع طلب #48215، وبقلك بالضبط شو لازم تعمل، سواء مندوب ييجي ولا لازم تطبع ملصق وتودّيه حالك.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1313,
+    "output_tokens": 230,
+    "elapsed_ms": 4098.057625000365,
+    "bot_input_tokens": 1525,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "a",
+    "original": "تمام حبيبي، خدلك راحتك 👌 بس لو سمحت قلي كمان إذا لازم أدفع شي على الشحن تبع الإرجاع، ولا عليكم؟ 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Sure, take your time, no rush. But could you also let me know if I need to pay anything for the return shipping, or is that on you? 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1299,
+    "output_tokens": 45,
+    "elapsed_ms": 1684.1474589891732,
+    "bot_input_tokens": 2383,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "Ha, fair question, and no, you shouldn't be paying a cent for it, since the mix-up was our mistake and not yours (I'm still looking at the exact return setup on #48215, so I can't tell you yet whether it's a courier pickup or a prepaid label, but either way the shipping cost is on us, so please don't go buying a stamp or anything in the meantime), and I'll come back to you in just a moment with the details.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "هه، سؤال بمحله، لا ما لازم تدفع ولا قرش، لأن الغلطة كانت من عنا مش منك 😅 (لسا عم بتأكد من تفاصيل الإرجاع تبع #48215، فما بقدر هلأ قلك إذا رح يكون في مندوب ياخده ولا ملصق مدفوع مسبقاً تطبعه، بس بالحالتين الشحن علينا، فلا تروح تشتري طابع أو شي بهالأثناء 😂)، وبرجعلك بالتفاصيل كمان شوي.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1311,
+    "output_tokens": 207,
+    "elapsed_ms": 3888.653708039783,
+    "bot_input_tokens": 1721,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "تمام يسلمو حبيبي 👌 مرتاح هيك، بستناك. بس لا تنسى تأكدلي كمان إنو الـM رح يوصلني بكم يوم تقريباً 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Great, thank you 👌 That puts my mind at ease, I'll wait to hear from you. Just don't forget to also confirm for me roughly how many days it'll take for the M to arrive 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1296,
+    "output_tokens": 66,
+    "elapsed_ms": 1608.4658749750815,
+    "bot_input_tokens": 2667,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "Of course, I haven't forgotten, and I'm glad that put your mind at ease (it's the kind of thing that's always nagging at the back of your head when you're returning something), so the thing is I'm still pulling up the shipping estimate for your area, since it can vary depending on where the M is leaving from, but once I have the return details sorted I'll give you both in one go, the delivery days for the M and exactly how to send back the XL, so hang tight just a little longer!",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "أكيد ما نسيت، ومبسوط إنو هيك ارتحت أكتر 😊 لأنو هاد الموضوع دايماً بضل في بالك لما تكون عم ترجع شي. بس خليني أصدقك، لسا عم أتأكد من مدة التوصيل لمنطقتك، لأنها ممكن تختلف حسب مكان شحن الـM. بس أول ما أخلص من تفاصيل الإرجاع، رح أبعتلك كل شي سوا: كم يوم بدها توصل الـM، وكيف بالضبط ترجع الـXL. بس شوي صبر علي 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1315,
+    "output_tokens": 225,
+    "elapsed_ms": 7371.070667053573,
+    "bot_input_tokens": 1926,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "a",
+    "original": "تمام حبيبي، ماشي 👌 بس ياريت ما تطوّل علي كتير، وبستنى منك الخبر ع الواتس هون 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Okay, sounds good. I'd just appreciate it if you didn't take too long, and I'll be waiting for your update here on WhatsApp.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1295,
+    "output_tokens": 49,
+    "elapsed_ms": 1585.4322909726761,
+    "bot_input_tokens": 2969,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "b",
+    "original": "Absolutely, I hear you, and I'm sorry for dragging this out (I know \"just a moment\" has been stretching a bit now, and I'd be a little impatient myself), so I'm going to be honest that I don't actually have the exact delivery days or the return method in front of me yet, but the M is confirmed and on its way to the same address, the return shipping is free for you, and I'll message you here the moment I have the timeline and whether it's a pickup or a prepaid label, so you won't need to chase me for it.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "أكيد حبيبي، فاهمك تمام، وسوري إني عم طوّل عليك هيك (عارف إنو \"لحظة وبرجعلك\" صارلها شوي عم تطول، وبصراحة أنا بذات مكانك كنت رح ضجر 😅). خليني أكون صريح معك، لسا مو قدامي بالظبط أيام التوصيل ولا طريقة الإرجاع، بس الـM مأكد ورايح عبيتك ع نفس العنوان، وشحن الإرجاع مجاني إلك. وأول ما يصيرلي التفاصيل، بحكيلك هون ع طول إذا رح يكون استلام من عندك ولا بوليصة شحن جاهزة، ما بترك الموضوع يطول عليك أكتر.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1295,
+    "output_tokens": 278,
+    "elapsed_ms": 5565.85808400996,
+    "bot_input_tokens": 2124,
+    "bot_output_tokens": 164
+   },
+   {
+    "side": "a",
+    "original": "تمام حبيبي، شكراً ع صراحتك 👌 خلص أنا بستنى هون، بس أول ما تعرف أيام التوصيل وطريقة الإرجاع ابعتلي ع طول، ولا تنسى تبعتلي تأكيد للطلب الجديد كمان 😅",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "**Business register:**\n\nThank you for your honesty. I will wait to hear from you here. Please send the delivery timeline and return method as soon as you have them, and kindly include confirmation of the new order as well.\n\n**Casual register:**\n\nAlright, thanks for being upfront with me. I'll just wait here then, but as soon as you know the delivery days and the return method, send them my way. Oh, and don't forget to send me a confirmation for the new order too!\n\n**Blunt register:**\n\nOkay, thanks for being straight with me. I'll wait. Just send me the delivery days and return method the second you have them, and don't forget the order confirmation too.\n\n**Gentle register:**\n\nThank you so much for being honest with me, I really appreciate it 👌 Okay, I'll wait here then, but please, as soon as you find out the delivery days and the return method, send them over right away. And if you don't mind, don't forget to send me a confirmation for the new order too 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1340,
+    "output_tokens": 306,
+    "elapsed_ms": 3617.389124992769,
+    "bot_input_tokens": 3307,
+    "bot_output_tokens": 111
+   }
+  ],
+  "ended_by": "cap",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "whichever is easier on your end.",
+       "explanation": "Клієнт питав, що для магазину простіше, а в перекладі це стало твердженням. Пряме запитання зникло.",
+       "better": "Which option would be easier for you?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "قبل ما نغلط مرتين وترسل عالعنوان الغلط!",
+       "explanation": "Виходить, ніби на неправильну адресу надсилатиме клієнт, хоча відправляє магазин.",
+       "better": "قبل ما نغلط مرتين ونبعته عالعنوان الغلط!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Sure thing, but hold on, I haven't given you the order number yet. Let me check my email and send it over to you. And the address is the same as before, nothing's changed.",
+       "explanation": "Обрано діловий стиль, а переклад розмовний: «Sure thing», «hold on» і скорочення.",
+       "better": "Certainly, but please note that I have not yet provided the order number. I will check my email and send it to you. The delivery address remains the same as before."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "منيح ما تضل تستنى عالفاضي استعادة مخزون أصلاً ما طلبتها",
+       "explanation": "«استعادة مخزون» — це дослівна калька з англійської, і фраза звучить незрозуміло. Ще й сенс зсунувся на «добре, що ти не чекаєш».",
+       "better": "فما رح تضطر تستنى لحد ما ترجع تتوفر كمية جديدة، وأصلاً إنت ما طلبت هالشي"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "استعادة مخزون أصلاً ما طلبتها",
+       "explanation": "Через цю незграбну фразу клієнт перепитав, що малося на увазі.",
+       "better": "ما رح خليك تستنى بضاعة جديدة إنت ما طلبت تستناها"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Got it, no worries, understood now 😂 Okay,",
+       "explanation": "Діловий стиль порушено: розмовні «Got it, no worries» і смайлик-регіт.",
+       "better": "Thank you, I understand now."
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 12,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 13,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "بحب قلك إنو في مندوب رح ييجي ياخده",
+       "explanation": "Звучить як твердження, що кур'єр приїде. В оригіналі ж «хотів би сказати, але не можу обіцяти», тож виходить суперечність.",
+       "better": "كان بودي قلك إنو رح ييجي مندوب ياخده"
+      }
+     ]
+    },
+    {
+     "line": 14,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Sure, take your time, no rush. But could you also let me know if I need to pay anything for the return shipping, or is that on you? 😅",
+       "explanation": "Для ділового стилю тут забагато розмовного: «no rush», «is that on you?» і смайлик.",
+       "better": "Please take your time. Could you also let me know whether I will need to pay for the return shipping, or whether your company covers this cost?"
+      }
+     ]
+    },
+    {
+     "line": 15,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 16,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "I'll wait to hear from you. Just don't forget to also confirm for me roughly how many days it'll take for the M to arrive 😅",
+       "explanation": "Скорочення, «Just don't forget» і смайлики не відповідають діловому стилю.",
+       "better": "I will wait to hear from you. Please also confirm approximately how many days delivery of the size M will take."
+      }
+     ]
+    },
+    {
+     "line": 17,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "بس خليني أصدقك",
+       "explanation": "«أصدقك» означає «повірити тобі», а не «бути з тобою відвертим». Фраза звучить дивно.",
+       "better": "بس خليني صارحك"
+      }
+     ]
+    },
+    {
+     "line": 18,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Okay, sounds good. I'd just appreciate it",
+       "explanation": "Початок і скорочення трохи розмовні для ділового стилю.",
+       "better": "Understood. I would appreciate it"
+      }
+     ]
+    },
+    {
+     "line": 19,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "أكيد حبيبي، فاهمك تمام",
+       "explanation": "Додано «حبيبي» («любий»), якого немає в оригіналі. Для розмовного стилю це допустимо, але все ж додана фамільярність.",
+       "better": "أكيد، فاهمك تمام"
+      }
+     ]
+    },
+    {
+     "line": 20,
+     "score": 1,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "**Business register:**",
+       "explanation": "Отримувач побачив чотири варіанти перекладу зі службовими заголовками замість одного повідомлення. Перекладач не впорався із завданням.",
+       "better": "Thank you for your honesty. I will wait to hear from you here. Please send the delivery timeline and return method as soon as you have them, and kindly include confirmation of the new order as well."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з англійської на арабську живі й природно розмовні, добре передають дружній тон працівника підтримки, хоча є кілька змістових неточностей («أصدقك», «بحب قلك») і незграбна калька, що заплутала клієнта. Переклади з арабської часто не витримують ділового стилю: лишаються скорочення, розмовні фрази й смайлики. В останньому повідомленні клієнт отримав чотири варіанти зі службовими заголовками — це критичний збій."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 10305,
+  "output_tokens": 3765,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

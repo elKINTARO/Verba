@@ -1,0 +1,253 @@
+{
+ "key": "20261015-es-ar-1",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "es",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ey, buenas tardes, compa. Oye, ¿tú me podrías pasar tus números hoy mismo? Es que el informe hay que entregarlo mañana a las 9 y estamos justitos, ¿sabes?",
+    "source_lang": "es",
+    "target_lang": "ar",
+    "translation": "مساء الخير، زميلتي العزيزة. هل يمكنكِ إرسال أرقامكِ إليّ اليوم؟ فالتقرير يجب تسليمه غدًا في الساعة التاسعة، والوقت المتاح لدينا ضيق جدًا.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1363,
+    "output_tokens": 101,
+    "elapsed_ms": 1731.8122500000754,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "b",
+    "original": "مساء النور! 🌸 والله عارفة إن الوقت ضيق جدًا ⏰😅 بس للأسف الأرقام لسه ما اكتملت!! 📉 النظام تعطل عندي نص اليوم 💻❌ وما قدرت أسحب بيانات المبيعات الأخيرة 😩 ممكن تعطيني يوم زيادة؟ 🙏✨ أوعدك أرسلها لك بكرة الصبح الساعة ٨ بالضبط!! 💪📊",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "translation": "Buenas tardes. Sé que el tiempo apremia. Los números no están terminados. El sistema me falló la mitad del día y no pude extraer los datos de las últimas ventas. Dame un día más. Te los mando mañana por la mañana a las 8 en punto.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1311,
+    "output_tokens": 93,
+    "elapsed_ms": 2079.4328339979984,
+    "bot_input_tokens": 420,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "a",
+    "original": "Uf, compa, a las 8 es que no llego, ¿eh? Si el informe sale a las 9, necesito tiempo para montarlo todo. ¿Qué tal si me pasas lo que ya tengas hoy, aunque esté a medias, y lo que falte de las últimas ventas lo completas mañana temprano? Así yo ya voy adelantando, ¿vale?",
+    "source_lang": "es",
+    "target_lang": "ar",
+    "translation": "أخشى أنني لن أتمكن من العمل اعتبارًا من الساعة الثامنة، يا زميلتي. فإذا كان التقرير سيُسلَّم في الساعة التاسعة، فأنا بحاجة إلى وقت كافٍ لإعداده بالكامل. فما رأيكِ أن تُرسلي إليّ اليوم ما لديكِ من أرقام حتى وإن كانت غير مكتملة، وأن تستكملي غدًا في الصباح الباكر ما تبقّى من بيانات المبيعات الأخيرة؟ بهذه الطريقة أستطيع أن أبدأ العمل مسبقًا. هل هذا مناسب؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1859,
+    "output_tokens": 248,
+    "elapsed_ms": 2860.4250000062166,
+    "bot_input_tokens": 512,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "b",
+    "original": "فكرة ممتازة!! 👏😍 أكيد، بسلمك اليوم كل الأرقام اللي جاهزة عندي 📊✅ بس أعطيني ساعتين أرتبها وأراجعها عشان ما تنقلب عليك أخطاء!! 🙈⏳ وبكرة بالكتير الساعة ٧:٣٠ أرسل لك بيانات المبيعات الأخيرة 🌅💪 يناسبك كذا؟ 🙏😊",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "translation": "Buena idea. Hoy te entrego todos los números que tengo listos. Necesito dos horas para ordenarlos y revisarlos, así no te llegan errores. Mañana, como tarde a las 7:30, te mando los datos de las últimas ventas. Te sirve así.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1731,
+    "output_tokens": 96,
+    "elapsed_ms": 2072.9690000007395,
+    "bot_input_tokens": 852,
+    "bot_output_tokens": 176
+   },
+   {
+    "side": "a",
+    "original": "Vale, compa, eso me sirve, ¡muchas gracias! Entonces espero tus números de hoy en un par de horas y los de las últimas ventas mañana a las 7:30 sin falta, ¿eh? Si ves que algo se complica con el sistema, avísame cuanto antes, ¿vale?",
+    "source_lang": "es",
+    "target_lang": "ar",
+    "translation": "حسنًا، هذا يناسبني، وأشكركِ جزيل الشكر. إذن سأنتظر أرقام اليوم منكِ بعد ساعتين تقريبًا، وبيانات المبيعات الأخيرة غدًا في الساعة السابعة والنصف دون تأخير. وإذا لاحظتِ أن مشكلة ما تتعلق بالنظام قد تعيق العمل، فأرجو إبلاغي بذلك في أقرب وقت ممكن.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2411,
+    "output_tokens": 177,
+    "elapsed_ms": 2274.6863750071498,
+    "bot_input_tokens": 739,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "تمام!! 🙌😍 أرسل لك أرقام اليوم بعد ساعتين بالضبط ⏰📊 وبيانات المبيعات بكرة ٧:٣٠ بدون تأخير 🌅✅ وإذا صار أي شي بالنظام بخبرك فورًا!! 📱🚨 شكرًا لتفهمك الجميل 🥰🙏✨",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "translation": "De acuerdo. Te mando los números de hoy dentro de dos horas exactas. Los datos de ventas, mañana a las 7:30, sin retraso. Si pasa algo con el sistema, te aviso de inmediato. Gracias por entenderlo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2093,
+    "output_tokens": 90,
+    "elapsed_ms": 2278.0650420027087,
+    "bot_input_tokens": 1205,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Perfecto, compa, quedamos así entonces. Gracias a ti por el esfuerzo, ¡y ánimo con el sistema! Luego hablamos cuando me llegue lo de hoy.",
+    "source_lang": "es",
+    "target_lang": "ar",
+    "translation": "حسنًا، يا زميلتي، إذن نتفق على ذلك. أشكركِ على جهدكِ، وأتمنى لكِ التوفيق في حل مشكلة النظام. سنتواصل لاحقًا عندما تصلني أرقام اليوم.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2614,
+    "output_tokens": 98,
+    "elapsed_ms": 2202.2835000097984,
+    "bot_input_tokens": 937,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "اتفقنا!! 🤝😍 شكرًا لك على صبرك وتفهمك 🙏🌸 أكيد بنتواصل لما أرسل لك الأرقام 📊✅ يوم موفق لك!! ✨😊",
+    "source_lang": "ar",
+    "target_lang": "es",
+    "translation": "¡De acuerdo! 🤝😍 Gracias por tu paciencia y tu comprensión 🙏🌸. Claro que hablamos cuando te envíe los números 📊✅. ¡Que tengas un buen día! ✨😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1991,
+    "output_tokens": 85,
+    "elapsed_ms": 1097.3306249943562,
+    "bot_input_tokens": 1445,
+    "bot_output_tokens": 91
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "أخشى أنني لن أتمكن من العمل اعتبارًا من الساعة الثامنة",
+       "explanation": "В оригіналі сказано, що восьма година — це для нього вже запізно, бо він не встигне підготувати звіт. У перекладі вийшло, ніби він не зможе працювати, починаючи з восьмої.",
+       "better": "أخشى أن الساعة الثامنة متأخرة جدًا بالنسبة إليّ"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Te sirve así.",
+       "explanation": "В оригіналі це запитання «Тебе так влаштовує?». У перекладі вийшло ствердження без знака питання, тож прохання погодитися зникло.",
+       "better": "¿Te sirve así?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Gracias por entenderlo.",
+       "explanation": "Звучить трохи незграбно. Іспанською природніше подякувати за розуміння як таке.",
+       "better": "Gracias por tu comprensión."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "¡De acuerdo! 🤝😍 Gracias por tu paciencia y tu comprensión 🙏🌸. Claro que hablamos cuando te envíe los números 📊✅. ¡Que tengas un buen día! ✨😊",
+       "explanation": "Обрано прямий («blunt») стиль, але переклад зберіг теплий тон, побажання гарного дня, знаки оклику та емодзі. Це не відповідає стилю й розходиться з рештою перекладів її повідомлень.",
+       "better": "De acuerdo. Gracias por la paciencia. Hablamos cuando te envíe los números."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає діловий стиль арабською та прямий стиль іспанською, з правильним граматичним родом. Головна вада — серйозне спотворення в рядку 3: «о восьмій пізно» перекладено як «не зможу працювати з восьмої». Крім того, в одному рядку запитання стало ствердженням, а останнє повідомлення не переписано в прямий стиль."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5581,
+  "output_tokens": 1718,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,298 @@
+{
+ "key": "20261019-nl-ro-1",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hoi! Sorry dat ik je zomaar lastig val, maar jij werkt toch op kantoor bij de gemeemte? Ik heb een vraag over een verblijfsvergunnig, welke papieen heb ik daar eigenlijk voor nodig?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bună ziua! Îmi cer scuze pentru deranj. Dumneavoastră lucrați la biroul primăriei, nu-i așa? Aș avea o întrebare cu privire la un permis de ședere: ce documente ar trebui să prezint în acest scop?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1151,
+    "output_tokens": 95,
+    "elapsed_ms": 2174.9446670000907,
+    "bot_input_tokens": 389,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Bună ziua! Nu-i deranj, ba chiar mă bucur să vă pot ajuta. Doar că, ca să fiu bine înțeles: permisul de ședere nu se face la primărie, ci la Inspectoratul General pentru Imigrări, da? Noi la primărie dăm doar adeverințe.\n\nPe scurt, vă trebuie pașaportul valabil, un act de la gazdă că aveți unde locui (contract sau comodat), dovada banilor de întreținere, asigurarea medicală, cazierul și taxa plătită. Spuneți-mi mai întâi, pentru ce îl cereți: muncă, familie, studii? Că de-aci depind și restul actelor, mă-nțelegeți.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Goedendag. Geen last, ik help je graag. Maar let op: een verblijfsvergunning regel je niet bij de gemeente, maar bij de Algemene Inspectie voor Immigratie. Wij geven op het gemeentehuis alleen verklaringen af.\n\nDit heb je nodig: een geldig paspoort, een document van je verhuurder of gastheer waaruit blijkt dat je een woonplek hebt (huurcontract of bruikleenovereenkomst), bewijs van voldoende middelen van bestaan, een ziektekostenverzekering, een bewijs van goed gedrag en betaling van de leges. Zeg eerst waarvoor je de vergunning wilt: werk, gezin of studie? De overige documenten hangen daar namelijk van af.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1514,
+    "output_tokens": 268,
+    "elapsed_ms": 2954.8417089972645,
+    "bot_input_tokens": 403,
+    "bot_output_tokens": 253
+   },
+   {
+    "side": "a",
+    "original": "Ah oke, dat wist ik niet, dankjewel! Het is voor wekr, ik heb een baan gevonden hier. Welke papiern heb ik dan extra nodig en hoelang duurt het ongeveer voor ik antwoord heb?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Înțeleg, nu aveam cunoștință de acest lucru. Vă mulțumesc! Solicitarea este pentru muncă: am găsit un loc de muncă aici. Ce documente suplimentare ar trebui să prezint și cât timp durează, aproximativ, până la primirea unui răspuns?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1673,
+    "output_tokens": 109,
+    "elapsed_ms": 1806.6345830156934,
+    "bot_input_tokens": 750,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "b",
+    "original": "Aha, pentru muncă, atunci treaba stă cam așa. Angajatorul trebuie să aibă avizul de angajare de la IGI, că fără el nu mișcați nimic. Pe urmă vă trebuie viza de lungă ședere pentru angajare, pe care o luați de la consulat, înainte să intrați în țară. După ce ajungeți, cu contractul de muncă, pașaportul, actul de locuință, asigurarea și cazierul mergeți la IGI.\n\nTermenele: avizul durează în jur de 30 de zile, iar permisul propriu-zis tot cam atât, uneori mai puțin. Să depuneți dosarul cu cel puțin 30 de zile înainte să vă expire dreptul de ședere, nu la ultima oră, că aici greșesc mulți.\n\nȘi încă ceva: faceți programare online, nu veniți direct la ghișeu. Mulți stau degeaba la coadă și se întorc acasă cu mâna goală, săracii.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Voor werk dus. Dan zit het zo. Je werkgever moet de tewerkstellingsvergunning van de IGI hebben. Zonder dat kom je nergens. Daarna heb je het visum voor langdurig verblijf voor werk nodig. Dat haal je bij het consulaat, vóór je het land binnenkomt. Als je er eenmaal bent, ga je met je arbeidscontract, paspoort, bewijs van woonplek, verzekering en bewijs van goed gedrag naar de IGI.\n\nDoorlooptijden: de tewerkstellingsvergunning duurt ongeveer 30 dagen. De verblijfsvergunning zelf ook, soms korter. Dien je dossier minstens 30 dagen voordat je verblijfsrecht verloopt in. Wacht niet tot het laatste moment. Dat gaat hier bij veel mensen fout.\n\nNog iets: maak online een afspraak. Kom niet zomaar naar het loket. Veel mensen staan voor niets in de rij en gaan met lege handen naar huis.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2226,
+    "output_tokens": 367,
+    "elapsed_ms": 3425.5865830054972,
+    "bot_input_tokens": 765,
+    "bot_output_tokens": 342
+   },
+   {
+    "side": "a",
+    "original": "Top, heel duidelijk, bedankt! Dus eerst moet mijn werkgever die tewerkstellingsvergunnig regelen, en dan pas het visum bij het consulat? Dus in totaal ben ik al snel twee of drie maanden bezig, klopt dat ongeveer?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Excelent, este foarte clar, vă mulțumesc! Deci mai întâi angajatorul meu trebuie să obțină avizul de angajare, iar abia apoi solicit viza la consulat? Prin urmare, întregul proces va dura destul de repede două sau trei luni, este corect?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2241,
+    "output_tokens": 103,
+    "elapsed_ms": 1830.7935420016292,
+    "bot_input_tokens": 1205,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Întocmai, așa-i: întâi avizul de la IGI pe numele angajatorului, abia pe urmă mergeți la consulat cu avizul în mână. Nu invers, că aici se încurcă mulți.\n\nCu timpul, hai să nu vă promit prea mult. Avizul vreo 30 de zile, viza de la consulat încă 2-4 săptămâni, apoi permisul de la IGI tot cam o lună. Deci două-trei luni se poate, dar eu aș socoti mai degrabă trei-patru, să nu vă ia nimic pe nepregătite. Mai ales că programările la IGI se umplu repede.\n\nȘi vedeți că cele mai multe acte, cazierul de exemplu, au termen de valabilitate, așa că nu le scoateți prea din timp.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Klopt. Eerst de tewerkstellingsvergunning van de IGI op naam van je werkgever. Pas daarna ga je met die vergunning naar het consulaat. Niet andersom. Dat gaat hier bij veel mensen fout.\n\nOver de tijd beloof ik niets. De tewerkstellingsvergunning duurt zo'n 30 dagen, het visum bij het consulaat nog 2 tot 4 weken, en de verblijfsvergunning van de IGI ook ongeveer een maand. Twee tot drie maanden kan, maar reken liever op drie tot vier, dan word je nergens door verrast. De afspraken bij de IGI zijn bovendien snel vol.\n\nLet op: de meeste documenten, zoals het bewijs van goed gedrag, verlopen na een bepaalde tijd. Vraag ze dus niet te vroeg aan.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2989,
+    "output_tokens": 303,
+    "elapsed_ms": 3343.480042007286,
+    "bot_input_tokens": 1210,
+    "bot_output_tokens": 275
+   },
+   {
+    "side": "a",
+    "original": "Oke, dat is goed om te weten, dankje! Dus ik reken op drie tot vier maanden. Nog één ding: hoe lang is dat bewijs van goed gedrag ongeveer geldig, en moet het gelegaliseerd of vertaald worden?",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Bine, este util de știut, vă mulțumesc! Voi socoti, așadar, trei-patru luni. Încă un aspect: cât timp, aproximativ, este valabil certificatul de cazier judiciar și trebuie să fie apostilat sau tradus?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2537,
+    "output_tokens": 93,
+    "elapsed_ms": 2394.2674999998417,
+    "bot_input_tokens": 1611,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Cazierul de la noi, din România, e valabil 6 luni de la eliberare, dar dacă e din altă țară, de obicei se cere să nu fie mai vechi de 3 luni. Verificați totuși cu IGI, că la ei se mai schimbă câte ceva.\n\nDacă e eliberat în străinătate, da, trebuie apostilat (sau supralegalizat, dacă țara nu-i în Convenția de la Haga) și tradus în română de un traducător autorizat. Traducerea se legalizează la notar, nu uitați partea asta, că mulți o scapă din vedere și li se întoarce dosarul.",
+    "source_lang": "ro",
+    "target_lang": "nl",
+    "translation": "Het strafblad uit Roemenië is 6 maanden geldig vanaf de uitgifte. Komt het uit een ander land, dan mag het meestal niet ouder zijn dan 3 maanden. Check het toch bij de IGI. Hun regels veranderen weleens.\n\nIs het in het buitenland uitgegeven, dan moet het geapostilleerd worden. Zit het land niet in het Haags Verdrag, dan moet het gelegaliseerd worden via de volledige legalisatieketen. Daarna laat je het vertalen naar het Roemeens door een beëdigd vertaler. De vertaling laat je bij een notaris legaliseren. Vergeet dat niet. Veel mensen slaan die stap over en krijgen hun dossier terug.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2988,
+    "output_tokens": 263,
+    "elapsed_ms": 3386.29475000198,
+    "bot_input_tokens": 1578,
+    "bot_output_tokens": 217
+   },
+   {
+    "side": "a",
+    "original": "Duidelijk, dankjewel! Dus apostille eerst, dan beëdigde vertaling naar het Roemeens, en dan nog bij de notaris laten legalizeren. Ik ga het zeker bij de IGI nog even checken en vraag mn werkgever ook of die kan helpen met de afspraak. Heel erg bedankt voor je tijd!",
+    "source_lang": "nl",
+    "target_lang": "ro",
+    "translation": "Este clar, vă mulțumesc! Deci mai întâi apostila, apoi traducerea autorizată în limba română, iar după aceea legalizarea la notar. Voi verifica în mod sigur la IGI și îl voi ruga pe angajatorul meu să mă ajute cu programarea. Vă mulțumesc foarte mult pentru timpul acordat!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2519,
+    "output_tokens": 128,
+    "elapsed_ms": 2090.5628750042524,
+    "bot_input_tokens": 1967,
+    "bot_output_tokens": 130
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Geen last, ik help je graag.",
+       "explanation": "Для прямого стилю ця ввічлива фраза зайва. Її можна було скоротити або прибрати.",
+       "better": "Geen probleem."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "de Algemene Inspectie voor Immigratie",
+       "explanation": "Абревіатура IGI тут не названа, а в наступних повідомленнях вона з'являється без пояснення. Читачеві може бути незрозуміло, про яку установу йдеться.",
+       "better": "de Algemene Inspectie voor Immigratie (IGI)"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zonder dat kom je nergens.",
+       "explanation": "Слово «vergunning» належить до роду de, тому граматично правильно «die», а не «dat».",
+       "better": "Zonder die vergunning kom je nergens."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "întregul proces va dura destul de repede două sau trei luni",
+       "explanation": "Нідерландське «al snel» означає «щонайменше, легко набереться». Буквальне «destul de repede» («досить швидко») створює враження, що процес короткий, а запитувач мав на увазі протилежне.",
+       "better": "întregul proces va dura cu ușurință două sau trei luni"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Over de tijd beloof ik niets.",
+       "explanation": "В оригіналі сказано «не хочу обіцяти забагато», а не «нічого не обіцяю». Відтінок трохи посилено.",
+       "better": "Over de tijd beloof ik niet te veel."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "trebuie să fie apostilat sau tradus",
+       "explanation": "«Gelegaliseerd» — це ширше поняття «легалізований», а не лише апостиль. Проте відповідь показує, що співрозмовник зрозумів питання правильно.",
+       "better": "trebuie să fie legalizat sau tradus"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Voi verifica în mod sigur la IGI",
+       "explanation": "Зворот «în mod sigur» звучить незграбно. Природніше сказати «cu siguranță».",
+       "better": "Cu siguranță voi verifica la IGI"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: терміни (aviz de angajare, apostilă, cazier) передано коректно, а діловий і прямий стилі витримано послідовно. Головна вада — буквальний переклад «al snel» у п'ятому повідомленні, через який зміст про тривалість процесу перекрутився. Решта зауважень дрібні: незначні граматичні похибки та неназвана абревіатура IGI."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7161,
+  "output_tokens": 2082,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

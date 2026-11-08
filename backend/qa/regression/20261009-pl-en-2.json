@@ -1,0 +1,275 @@
+{
+ "key": "20261009-pl-en-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hi there, thanks for contacting the clinic! I can hlep you book an apointment. Whats the main problem and how long has it been botherng you?",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, dziękuję za kontakt z przychodnią. Chętnie pomogę Pani umówić wizytę. Proszę wskazać, jaki jest główny problem i od jak dawna Pani dolega.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 899,
+    "output_tokens": 79,
+    "elapsed_ms": 1621.5378749984666,
+    "bot_input_tokens": 389,
+    "bot_output_tokens": 49
+   },
+   {
+    "side": "a",
+    "original": "Dzień dobry, no więc to jest taka sprawa, że mnie boli głowa, a właściwie nie tyle sama głowa, co bardziej z tyłu, przy karku, chociaż czasem przechodzi na skroń, jak się zdenerwuję w pracy, i to wraca od jakichś dwóch miesięcy, może trochę dłużej, bo pierwszy raz pamiętam, że było to jeszcze przed urlopem, i chciałabym się dostać do lekarza jeszcze w tym tygodniu, jeśli to w ogóle możliwe.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Hello, so, the thing is that I've been having a headache, or rather not so much in my head itself as more at the back, near the neck, although it sometimes moves to my temple when I get upset at work. It has been coming back for about two months, maybe a little longer, since the first time I remember it was before my vacation. I'd like to see a doctor this week if that's at all possible, please.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1238,
+    "output_tokens": 119,
+    "elapsed_ms": 1901.3587919980637,
+    "bot_input_tokens": 402,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "b",
+    "original": "Thanks for explaining, that helps. Im sorry youve been dealing with this for two months. We have openings this week on Wednesday at 10:30 am, Thursday at 2:15 pm, and Friday at 9:00 am. Whcih one works best for yuo?",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dziękuję za wyjaśnienie, to jest pomocne. Przykro mi, że zmaga się Pani z tymi dolegliwościami od dwóch miesięcy. W tym tygodniu mamy wolne terminy w środę o godzinie 10:30, w czwartek o godzinie 14:15 oraz w piątek o godzinie 9:00. Który z nich byłby dla Pani najdogodniejszy?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1264,
+    "output_tokens": 148,
+    "elapsed_ms": 2209.3077909958083,
+    "bot_input_tokens": 557,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "a",
+    "original": "No to w środę o 10:30 byłoby chyba najlepiej, chociaż muszę się zastanowić, czy zdążę wyjść z pracy, bo mam rano jeszcze spotkanie, które zwykle się przeciąga, ale w sumie mogę je jakoś przesunąć albo wyjść wcześniej, więc proszę mnie wpisać na tę środę, a jeśli coś się zmieni, to dam znać.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Wednesday at 10:30 would probably be best, although I need to check whether I can get away from work in time, as I have a meeting that morning which usually runs over. I can move it or leave early, though, so could you please put me down for that Wednesday? If anything changes, I'll let you know. Thank you.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1481,
+    "output_tokens": 96,
+    "elapsed_ms": 1940.3261249972275,
+    "bot_input_tokens": 750,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "b",
+    "original": "Perfect, Im puttng you down for Wednesday at 10:30 am. Could I get your full name and a phone nmber for the booking? And if your meetng runs over, just mesage us and we can try to shift you to Thursday or Friday.",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Doskonale, wpisuję Panią na środę na godzinę 10:30. Czy mogłabym prosić o imię i nazwisko oraz numer telefonu potrzebne do rezerwacji? Jeśli spotkanie Pani się przedłuży, proszę po prostu do nas napisać, a postaramy się przełożyć wizytę na czwartek lub piątek.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1486,
+    "output_tokens": 131,
+    "elapsed_ms": 1738.095833999978,
+    "bot_input_tokens": 742,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "a",
+    "original": "Jasne, więc nazywam się Katarzyna Wójcik, przez \"ó\" kreskowane i \"j\" w środku, bo ludzie zawsze piszą jakoś inaczej, a numer to 601 442 785, ten sam od lat, chociaż jakbym akurat była na spotkaniu i nie odbierała, to proszę po prostu zostawić wiadomość albo napisać SMS-a, bo wtedy oddzwonię, jak tylko wyjdę.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Of course. My name is Katarzyna Wójcik, spelled with an \"ó\" with an accent mark and a \"j\" in the middle, since people always seem to spell it differently. My number is 601 442 785, the same one I've had for years. If I happen to be in a meeting and don't pick up, would you mind leaving a message or sending me a text? I'll call you back as soon as I'm out. Thank you.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1712,
+    "output_tokens": 131,
+    "elapsed_ms": 2040.614290999656,
+    "bot_input_tokens": 1033,
+    "bot_output_tokens": 165
+   },
+   {
+    "side": "b",
+    "original": "Thank you, Katarzyna, youre all set for Wednesday at 10:30 am. Ive noted the headache at the back of your neck for about two months. If we cant reach you, Ill leave a mesage or send a text to 601 442 785. See you then!",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dziękuję, Pani Katarzyno, wizyta w środę o godzinie 10:30 została potwierdzona. Odnotowałem ból głowy w okolicy karku, który utrzymuje się od około dwóch miesięcy. Jeżeli nie będziemy mogli się z Panią skontaktować, zostawię wiadomość lub wyślę SMS-a na numer 601 442 785. Do zobaczenia w środę!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1684,
+    "output_tokens": 152,
+    "elapsed_ms": 2122.126957998262,
+    "bot_input_tokens": 953,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję bardzo, to w takim razie do środy, chociaż jeszcze tylko zapytam, bo zawsze o tym zapominam, czy mam coś ze sobą zabrać, jakieś wyniki badań albo skierowanie, bo ostatnio robiłam badania krwi, ale to było chyba w zeszłym roku, więc nie wiem, czy to się w ogóle przyda?",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Thank you so much, then I'll see you on Wednesday. I just wanted to ask one more thing, since I always forget: is there anything I should bring with me, such as test results or a referral? I had some blood work done recently, but I think that was last year, so I'm not sure whether it would even be useful. Would you mind letting me know?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1696,
+    "output_tokens": 105,
+    "elapsed_ms": 1862.4413329962408,
+    "bot_input_tokens": 1350,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Good question! Yes, plese bring your ID, insurance card if you have one, and a list of any medicaton you take. The blood work from last year can be usefull too, so bring it just in case, the doctor can decide. A referal isnt needed for this visit.",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dziękuję za to pytanie. Tak, proszę zabrać ze sobą dowód osobisty, kartę ubezpieczenia, jeśli Pani ją posiada, oraz listę wszystkich przyjmowanych leków. Zeszłoroczne wyniki badań krwi również mogą okazać się przydatne, dlatego proszę zabrać je na wszelki wypadek, a lekarz zdecyduje, czy będą potrzebne. Skierowanie na tę wizytę nie jest wymagane.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1613,
+    "output_tokens": 181,
+    "elapsed_ms": 2169.1182919967105,
+    "bot_input_tokens": 1143,
+    "bot_output_tokens": 86
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "od jak dawna Pani dolega",
+       "explanation": "Bez słowa „to” zdanie brzmi niepełno, bo czasownik „dolegać” potrzebuje podmiotu.",
+       "better": "od jak dawna to Pani dolega"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "to jest pomocne",
+       "explanation": "Це дослівна калька з англійської. Польською природніше сказати «це мені допомагає».",
+       "better": "to mi bardzo pomaga"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Czy mogłabym prosić",
+       "explanation": "Реєстратор — чоловік, а переклад вжив жіночу форму дієслова.",
+       "better": "Czy mógłbym prosić"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Would you mind letting me know?",
+       "explanation": "Перекладач додав власне питання, якого немає в оригіналі. Стиль «gentle» забороняє додавати нові речення.",
+       "better": "(без цього речення)"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: імена, номер телефону, дати й час передано без помилок, а стилі «business» і «gentle» витримано добре. Головна вада — жіноча форма дієслова в репліці реєстратора-чоловіка. Решта зауважень дрібні: невеликі кальки та одне зайве додане питання."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5914,
+  "output_tokens": 1461,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

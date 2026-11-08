@@ -1,0 +1,261 @@
+{
+ "key": "20261019-nl-uk-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hoi buurman, ik hoop dat je het niet vervelend vindt dat ik je zo even via de app aanschiet, want eigenlijk wilde ik gewoon bij je aanbellen, maar het was alweer laat en ik dacht, nou ja, straks haal ik je uit bed, terwijl ik juist wilde vragen of je misschien na tien uur 's avonds de muziek of het verbouwen of wat het ook precies is een tikkeltje zachter kunt zetten, want ik hoor het door de muur heen en slaap dan écht niet meer, en ik wil er geen gedoe van maken hoor, we wonen hier tenslotte nog lang naast elkaar.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Доброго вечора, шановна сусідко. Сподіваюся, ви не заперечуєте, що я пишу вам через застосунок. Спочатку я хотів зайти до вас особисто, але було вже пізно, і я не хотів вас будити. Я хотів би попросити вас, якщо це можливо, після десятої вечора вимикати музику або зменшувати гучність, а також, якщо йдеться про ремонтні роботи, зводити шум до мінімуму, бо все чути крізь стіну, і я після цього зовсім не можу заснути. Я не хочу створювати жодних непорозумінь, адже ми ще довго житимемо поруч.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1232,
+    "output_tokens": 225,
+    "elapsed_ms": 4024.9541249941103,
+    "bot_input_tokens": 334,
+    "bot_output_tokens": 236
+   },
+   {
+    "side": "b",
+    "original": "добрий вечір) та нема проблем що пишете тільки в мене вчора був день народження тому трохи погуділи один раз на рік буває а так то й у вас теж часто чути то телевізор то якісь стуки ввечері я ж не скаржусь))",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Goedenavond) en geen probleem dat u me hierover schrijft, hoor. Gisteren was het alleen mijn verjaardag, dus we hebben even wat feest gevierd; dat gebeurt maar één keer per jaar. En eerlijk gezegd is er bij u 's avonds ook vaak wel wat te horen, soms de tv, soms wat gestommel, maar daar zeg ik niets van, hoor. Als u het goedvindt, kunnen we er gewoon allebei een beetje rekening mee houden.))",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1449,
+    "output_tokens": 184,
+    "elapsed_ms": 3239.2850419855677,
+    "bot_input_tokens": 562,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "a",
+    "original": "Ah, gefeliciteerd nog met je verjaardag, dat wist ik niet, en dan snap ik natuurlijk helemaal dat er een keertje wat feest was, want dat gun ik iedereen, ik zou zelf waarschijnlijk ook wat harder hebben gedraaid op zo'n dag, al weet ik niet of ik dan de hele buurt wakker had gehouden, haha, maar goed, dat is dus afgesproken: rekening houden met elkaar, en als ik zelf ergens te veel stommel na tien uur, zeg het gerust, dan let ik daar beter op, want ik wil het ook niet andersom vervelend maken.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "О, запізно вітаю вас із днем народження, я цього не знав. Тоді я, звісно, цілком розумію, що був невеликий святковий вечір, адже я щиро бажаю цього кожному. Я й сам, імовірно, увімкнув би музику гучніше в такий день, хоча не впевнений, що через це не спала б уся округа, ха-ха. Отже, домовилися: враховуємо одне одного. Якщо ж я сам після десятої вечора створюватиму надмірний шум, будь ласка, скажіть мені про це, і я буду уважнішим, оскільки не хочу завдавати вам незручностей у відповідь.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1865,
+    "output_tokens": 223,
+    "elapsed_ms": 3479.2388750065584,
+    "bot_input_tokens": 754,
+    "bot_output_tokens": 230
+   },
+   {
+    "side": "b",
+    "original": "дякую за привітання) та добре домовились я теж буду уважніша після десятої а якщо в вас щось гупає то я так і скажу без образ))",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Dank u wel voor de felicitaties) en goed, dat is dan afgesproken: ik let na tien uur ook beter op. En als er bij u iets bonst, zeg ik het gewoon, zonder boze bedoelingen, hoor.))",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1939,
+    "output_tokens": 86,
+    "elapsed_ms": 8946.580083982553,
+    "bot_input_tokens": 873,
+    "bot_output_tokens": 56
+   },
+   {
+    "side": "a",
+    "original": "Prima, dat klinkt als een goed plan, en ik waardeer het echt dat je er zo makkelijk in meegaat, want je hoort wel eens verhalen over buren die er maanden ruzie over maken, en dat wil niemand, dus als er bij mij iets bonst na tien uur zeg je het gewoon, en ik kom anders ook gewoon een keer aanbellen met een stukje taart of zo, want je verjaardag moet toch nog een beetje gevierd worden, haha, fijne avond verder en slaap lekker straks!",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Чудово, такий план мене цілком влаштовує, і я щиро ціную, що ви так охоче погодилися. Трапляється, що сусіди місяцями сперечаються через подібні речі, а цього ніхто не хоче. Тож якщо після десятої вечора у мене щось гупатиме, просто скажіть мені про це. Крім того, я можу якось зайти до вас зі шматком торта, адже ваш день народження все-таки варто відзначити, ха-ха. Гарного вам вечора і доброї ночі!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2344,
+    "output_tokens": 182,
+    "elapsed_ms": 2495.818249997683,
+    "bot_input_tokens": 1070,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "b",
+    "original": "та заходьте якось з тортом буду рада)) гарного вечора і вам і доброї ночі без гупання))",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Kom gerust eens langs met een taartje, dat zou fijn zijn)) Fijne avond verder, en een goede nacht zonder gebonk))",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2263,
+    "output_tokens": 54,
+    "elapsed_ms": 1246.361583005637,
+    "bot_input_tokens": 1107,
+    "bot_output_tokens": 44
+   },
+   {
+    "side": "a",
+    "original": "Haha, dan doe ik dat, een taartje komt er zeker aan, misschien dit weekend als jij tenminste thuis bent, want ik moet nog even kijken wat ik zelf allemaal heb staan, maar goed, bedankt voor het gesprek en fijne avond, en slaap lekker straks zonder te veel gestommel van mijn kant!",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ха-ха, тоді так і зроблю: торт обов'язково буде, можливо, цими вихідними, якщо ви, звісно, будете вдома. Мені ще потрібно переглянути, що саме є вдома. Дякую за розмову і гарного вам вечора. Сподіваюся, що вночі від мене не буде надмірного шуму і ви спокійно виспитеся!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2235,
+    "output_tokens": 134,
+    "elapsed_ms": 2404.10708298441,
+    "bot_input_tokens": 1312,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "домовились) на вихідних я вдома майже точно напишіть коли будете йти))",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Afgesproken)) In het weekend ben ik bijna zeker thuis, laat u gerust weten wanneer u langskomt))",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1972,
+    "output_tokens": 47,
+    "elapsed_ms": 1005.1837080100086,
+    "bot_input_tokens": 1281,
+    "bot_output_tokens": 34
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "після десятої вечора вимикати музику або зменшувати гучність",
+       "explanation": "Автор просив лише зробити трохи тихіше («een tikkeltje zachter»). Слово «вимикати» додає вимогу, якої не було, і робить прохання жорсткішим.",
+       "better": "після десятої вечора, якщо можливо, трохи зменшувати гучність музики"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Als u het goedvindt, kunnen we er gewoon allebei een beetje rekening mee houden.",
+       "explanation": "Цього речення в оригіналі немає: перекладач сам додав пропозицію домовитися. Стиль «gentle» забороняє додавати власні речення.",
+       "better": "(речення слід прибрати)"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "запізно вітаю вас із днем народження",
+       "explanation": "«Запізно» означає «надто пізно» і звучить незграбно. Природніше сказати «із запізненням».",
+       "better": "Вітаю вас із запізненням із днем народження"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "zonder boze bedoelingen",
+       "explanation": "Нідерландською так зазвичай не кажуть. Ідіоматичний відповідник «без образ» — «niet persoonlijk bedoeld».",
+       "better": "en dat is dan niet persoonlijk bedoeld, hoor"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Мені ще потрібно переглянути, що саме є вдома.",
+       "explanation": "В оригіналі йдеться про те, які в автора плани на вихідні («wat ik heb staan»), а не про те, що є вдома. Зміст спотворено.",
+       "better": "Мені ще треба подивитися, що в мене заплановано."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає ділову ввічливість А та м'якість Б, рід співрозмовників витримано правильно. Водночас трапляються смислові огріхи: посилене прохання «вимикати музику», вигадане речення в репліці Б і хибно перекладене «wat ik heb staan». Кілька висловів звучать дещо незграбно."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5671,
+  "output_tokens": 2319,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

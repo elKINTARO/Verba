@@ -1,0 +1,282 @@
+{
+ "key": "20261019-nl-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hoi! Ik ben Sanne, we hebben afgesproekn voor een gesprek volgende week. Kan je mij vooraf alvast zeggen wat het salarisbereik is voor de functe? En is er ook de mogelijkheid om deels thuis te werken?",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Hallo! Ich bin Sanne, wir haben für nächste Woche ein Gespräch vereinbart. Kannst du mir vorab schon sagen, wie hoch die Gehaltsspanne für die Stelle ist? Und gibt es auch die Möglichkeit, teilweise im Homeoffice zu arbeiten?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 881,
+    "output_tokens": 117,
+    "elapsed_ms": 1924.8595419921912,
+    "bot_input_tokens": 397,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Hallo Sanne! 👋😊 Schön, dass du dich meldest! 🎉\n\nZur Gehaltsspanne und zum Homeoffice kann ich dir gern etwas sagen, aber ich muss kurz nachschauen, was wir intern freigegeben haben 📋🔍 – das bekommst du spätestens im Gespräch ganz transparent! 💶✅ Homeoffice ist teilweise möglich, da sind wir flexibel! 🏠💻👍\n\nVorab würde ich gern kurz wissen: Welche Erfahrung bringst du für die Stelle mit? 🤔📈 Und passt dir der Termin nächste Woche noch, oder sollen wir die Uhrzeit nochmal abstimmen? 🕒📅😊",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Hallo Sanne! 👋😊 Fijn dat je contact opneemt! 🎉\n\nOver het salarisbereik en thuiswerken: ik moet eerst nagaan wat intern is vrijgegeven 📋🔍. Je krijgt het uiterlijk in het gesprek, helemaal transparant. 💶✅ Deels thuiswerken kan, daar zijn we flexibel in. 🏠💻👍\n\nEerst wil ik dit weten: welke ervaring heb je voor deze functie? 🤔📈 En past de afspraak van volgende week nog, of moeten we de tijd opnieuw afstemmen? 🕒📅😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1416,
+    "output_tokens": 229,
+    "elapsed_ms": 3205.8807919966057,
+    "bot_input_tokens": 442,
+    "bot_output_tokens": 268
+   },
+   {
+    "side": "a",
+    "original": "Fijn te horen dat thuiswerken kan! Maar kun je het salarisbereik niet alvast even mailen of hier zetten? Dan weten we beide of het past voordat we tijd inplanen. De afspraak van volgende week past trouwens nog prima.",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Schön zu hören, dass Homeoffice möglich ist! Kannst du die Gehaltsspanne nicht schon mal kurz per E-Mail schicken oder hier hineinschreiben? Dann wissen wir beide, ob es passt, bevor wir Zeit einplanen. Der Termin nächste Woche passt übrigens nach wie vor gut.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1436,
+    "output_tokens": 127,
+    "elapsed_ms": 2545.089790975908,
+    "bot_input_tokens": 721,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "b",
+    "original": "Das ist ein fairer Punkt, Sanne! 👍😊 Ich kläre das heute noch intern ab 📋✅ und schreibe dir die Spanne bis morgen hier rein! 💶📩\n\nSuper, dass der Termin weiterhin passt! 🎉📅 Magst du mir bis dahin kurz deine wichtigsten Stationen und Erfahrungen für die Stelle schreiben? 🤔💼✨",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Terecht punt, Sanne! 👍😊 Ik regel dit vandaag nog intern 📋✅ en zet de salarisschaal uiterlijk morgen hier neer! 💶📩\n\nMooi dat de afspraak nog past! 🎉📅 Schrijf me tot dan je belangrijkste werkervaring en ervaringen voor de functie. 🤔💼✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1906,
+    "output_tokens": 135,
+    "elapsed_ms": 2009.0795000141952,
+    "bot_input_tokens": 837,
+    "bot_output_tokens": 153
+   },
+   {
+    "side": "a",
+    "original": "Top, dankje! Dan wacht ik tot morgen op het salaris hier. Over mijn ervaring: ik werk nu 5 jaar als projectcoordinator en heb veel met plannign en klantcontact gedaan. Meer vertel ik graag in het gesprek.",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Top, danke dir! Dann warte ich bis morgen hier auf die Angaben zum Gehalt. Zu meiner Erfahrung: Ich arbeite jetzt seit 5 Jahren als Projektkoordinatorin und habe viel mit Planung und Kundenkontakt zu tun gehabt. Mehr erzähle ich gern im Gespräch.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1837,
+    "output_tokens": 130,
+    "elapsed_ms": 1641.912291990593,
+    "bot_input_tokens": 948,
+    "bot_output_tokens": 101
+   },
+   {
+    "side": "b",
+    "original": "Klasse, danke dir, Sanne! 🙌😊 Fünf Jahre als Projektkoordinatorin mit Planung und Kundenkontakt, das klingt richtig gut für uns! 📊🤝✨\n\nDen Rest besprechen wir dann gern im Gespräch! 💬👍 Welcher Tag und welche Uhrzeit nächste Woche passen dir am besten? 📅🕒 Dann fixiere ich den Termin gleich! ✅🎉",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Goed, Sanne. 🙌😊 Vijf jaar als projectcoördinator met planning en klantcontact, dat past goed bij ons. 📊🤝✨\n\nDe rest bespreken we in het gesprek. 💬👍 Geef door welke dag en welke tijd volgende week jou het beste uitkomen. 📅🕒 Dan leg ik de afspraak direct vast. ✅🎉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2325,
+    "output_tokens": 142,
+    "elapsed_ms": 1976.645541988546,
+    "bot_input_tokens": 1120,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Woensdag of donderdag na 14:00 komt mij het beste uit. Kun je dan ook bevestigen dat deelts thuiswerken echt kan, bijvoorbeeld twee dagen per wek?",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Mittwoch oder Donnerstag nach 14:00 Uhr passt mir am besten. Kannst du dann auch bestätigen, dass teilweises Homeoffice wirklich möglich ist, zum Beispiel zwei Tage pro Woche?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2000,
+    "output_tokens": 91,
+    "elapsed_ms": 2543.2409170025494,
+    "bot_input_tokens": 1187,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Mittwoch oder Donnerstag nach 14:00 Uhr passt prima! 🎉📅 Ich schlage Donnerstag um 14:30 Uhr vor! 🕝✅\n\nBeim Homeoffice bin ich ehrlich: Teilweise ist möglich, ob es genau zwei Tage pro Woche sind, bestätige ich dir zusammen mit der Gehaltsspanne morgen, damit ich dir nichts Falsches verspreche! 🏠💻🙏😊\n\nPasst dir Donnerstag um 14:30 Uhr? 🤔👍",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Woensdag of donderdag na 14:00 uur kan. 🎉📅 Ik stel donderdag 14:30 uur voor. 🕝✅\n\nOver thuiswerken: gedeeltelijk kan. Of het precies twee dagen per week zijn, bevestig ik morgen samen met de salarisschaal. Dan beloof ik je niets verkeerds. 🏠💻🙏😊\n\nPast donderdag 14:30 uur jou? 🤔👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2152,
+    "output_tokens": 163,
+    "elapsed_ms": 2170.1310829957947,
+    "bot_input_tokens": 1380,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "a",
+    "original": "Donderdag 14:30 past prima, dank je! Dan wacht ik morgen op de salarisschaal en de bevestiging over het thuiwerken hier in de chat. Tot donderdag!",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Donnerstag um 14:30 Uhr passt prima, danke dir! Dann warte ich morgen hier im Chat auf die Gehaltsspanne und die Bestätigung zum Homeoffice. Bis Donnerstag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1887,
+    "output_tokens": 83,
+    "elapsed_ms": 1630.1267920061946,
+    "bot_input_tokens": 1425,
+    "bot_output_tokens": 73
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Fijn dat je contact opneemt! 🎉",
+       "explanation": "Для прямого стилю цю ввічливу фразу варто було прибрати або скоротити. Вона лишилася майже без змін.",
+       "better": "Hallo Sanne! 👋😊"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Schrijf me tot dan je belangrijkste werkervaring en ervaringen voor de functie.",
+       "explanation": "«werkervaring en ervaringen» звучить як повтор. Нідерландською кажуть «vóór die tijd», а не «tot dan». Слово «Stationen» (попередні місця роботи) передано невдало.",
+       "better": "Stuur me vóór die tijd je belangrijkste functies en ervaring voor deze rol."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "dat past goed bij ons",
+       "explanation": "В оригіналі сказано «звучить дуже добре для нас», а не «добре нам підходить». Це трохи сильніше твердження.",
+       "better": "dat klinkt goed voor ons"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Dan beloof ik je niets verkeerds.",
+       "explanation": "Фраза звучить незграбно й двозначно. В оригіналі йдеться про мету: «щоб не пообіцяти нічого неправильного».",
+       "better": "Zo beloof ik je niets wat niet klopt."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Past donderdag 14:30 uur jou?",
+       "explanation": "Порядок слів неприродний для нідерландської.",
+       "better": "Komt donderdag 14:30 uur je uit?"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Повідомлення кандидатки перекладено точно й природно, жіночий рід (Projektkoordinatorin) враховано правильно, а друкарські помилки оригіналу розпізнано без проблем. Прямий стиль для менеджера загалом витримано: прохання стали вказівками, зайву ввічливість здебільшого прибрано. Проте в кількох рядках нідерландська звучить незграбно («werkervaring en ervaringen», «Past donderdag 14:30 uur jou?»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6262,
+  "output_tokens": 2040,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

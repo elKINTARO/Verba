@@ -1,0 +1,260 @@
+{
+ "key": "20261019-tr-pl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba! 👋😊 Görüşme için yazıyorum, ilanınızı çok beğendim! ✨ Randevuyu ayarlamadan önce iki şeyi öğrenebilir miyim? 🙏 Maaş aralığı nedir 💰❓ Ayrıca uzaktan çalışma imkânı var mı 🏠💻❓",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dzień dobry. Piszę w sprawie rozmowy kwalifikacyjnej. Ogłoszenie mi się podoba. Zanim umówię termin, odpowiedz na dwa pytania. Jaki jest przedział wynagrodzenia? Czy jest możliwa praca zdalna?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1187,
+    "output_tokens": 108,
+    "elapsed_ms": 1733.6490000016056,
+    "bot_input_tokens": 345,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "b",
+    "original": "Hej, spoko, że się odezwałeś. Widełki to 7-9 tys. brutto na start, zależy od tego, co umiesz i ile masz doświadczenia. Praca zdalna jest hybrydowo, 2 dni w biurze, reszta z domu. A powiedz mi, ile już działasz w tej branży i na czym głównie pracowałeś?",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Merhaba, bize yazmanız çok güzel oldu. Maaş aralığı başlangıç için brüt 7-9 bin; bu, neleri bildiğinize ve ne kadar deneyiminiz olduğuna bağlı. Uzaktan çalışma hibrit olarak yürüyor: haftada 2 gün ofiste, geri kalan günler evden. Rica etsem, bu sektörde ne kadardır çalışıyorsunuz ve ağırlıklı olarak hangi alanlarda çalıştınız, paylaşır mısınız?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1493,
+    "output_tokens": 197,
+    "elapsed_ms": 2739.109458983876,
+    "bot_input_tokens": 418,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkür ederim, net bilgi verdiğiniz için sevindim! 😊🙏 Hibrit düzen bana çok uyar 🏠💻✨ \n\nSektörde yaklaşık 3 yıldır çalışıyorum 📈 Ağırlıklı olarak müşteri iletişimi ve proje koordinasyonu alanlarında deneyimim var 💼👩‍💻 Rakam brüt 7-9 bin demiştiniz, 3 yıllık deneyimle üst banda yakın bir teklif mümkün olur mu? 🤔💰",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dziękuję za konkretne informacje. Układ hybrydowy mi odpowiada.\n\nPracuję w branży od około 3 lat. Mam doświadczenie głównie w komunikacji z klientem i koordynacji projektów. Podałeś widełki 7-9 tys. brutto. Przy 3 latach doświadczenia oczekuję oferty blisko górnej granicy. Czy to możliwe?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1711,
+    "output_tokens": 144,
+    "elapsed_ms": 1816.2098329921719,
+    "bot_input_tokens": 670,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "Ogarniam, 3 lata i klient plus koordynacja to fajna baza. Górna granica jest możliwa, ale zależy od tego, jak się pokażesz na rozmowie i czy masz coś konkretnego do pokazania, np. jakieś projekty, którymi kierowałeś. Daj znać, jakie masz terminy w tym tygodniu, to coś ustawimy. Mi pasuje środa po 14 albo czwartek rano.",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Anladım, 3 yıllık deneyim ve müşteri iletişimiyle koordinasyonun bir arada olması güzel bir temel. Üst banda yaklaşmak mümkün, ancak bu, görüşmede kendinizi nasıl ortaya koyduğunuza ve gösterebileceğiniz somut bir şeyiniz olup olmadığına bağlı; örneğin yönettiğiniz birkaç projeniz olabilir. Bu hafta hangi günlerin sizin için uygun olduğunu bildirirseniz, bir zaman ayarlarız. Benim için çarşamba öğleden sonra saat 14'ten sonrası ya da perşembe sabahı uygun olur.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2066,
+    "output_tokens": 248,
+    "elapsed_ms": 2748.266707989387,
+    "bot_input_tokens": 690,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "Teşekkürler, çok açıklayıcı oldu! 😊✨ Görüşmeye yönettiğim birkaç projeyi örnekleriyle birlikte hazırlayıp geleceğim 📂💪 \n\nPerşembe sabahı bana çok uygun! 🙌 Saat 10:00 olur mu? ⏰😊 Böylece hem maaş aralığını hem de hibrit çalışma düzenini öğrenmiş oldum, çok teşekkür ederim! 🙏💖 Perşembe görüşmek üzere! 👋🌸",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dzięki, wszystko jasne. Przyjdę na rozmowę z przygotowanymi przykładami projektów, którymi kierowałam.\n\nCzwartek rano mi pasuje. Ustalmy godzinę 10:00. Znam już przedział wynagrodzenia i model pracy hybrydowej. Do czwartku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2238,
+    "output_tokens": 117,
+    "elapsed_ms": 2007.3334160260856,
+    "bot_input_tokens": 1124,
+    "bot_output_tokens": 203
+   },
+   {
+    "side": "b",
+    "original": "Śmiga, czwartek 10:00 wpisuję w kalendarz. Sorry, że wcześniej napisałem w męskiej formie, wyszło automatycznie. Weź te projekty i najlepiej jakieś liczby, ile osób, jaki budżet, co udało się dowieźć. Do czwartku!",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Harika, perşembe saat 10:00'u takvime yazıyorum. Daha önce size erkek formuyla hitap ettiğim için özür dilerim, kendiliğinden öyle çıktı. Projeleri yanınıza alırsanız çok iyi olur; mümkünse birkaç rakam da ekleyebilir misiniz: kaç kişiyle çalıştığınızı, bütçenin ne kadar olduğunu, neleri başarıyla teslim ettiğinizi? Perşembe görüşmek üzere!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2633,
+    "output_tokens": 186,
+    "elapsed_ms": 2701.458499999717,
+    "bot_input_tokens": 965,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "a",
+    "original": "Hiç sorun değil, takılmayın! 😊🌸 Projeleri rakamlarla hazırlayacağım 📊✨ Ekip büyüklüğünü, bütçeyi ve teslim ettiğim sonuçları not alıp geleceğim 📝💪 Perşembe saat 10:00'da görüşürüz, çok teşekkür ederim! 🙏💖👋",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Nie ma sprawy, nie ma o czym mówić. Przygotuję projekty z liczbami. Zapiszę wielkość zespołu, budżet i wyniki, które dowiozłam. Do zobaczenia w czwartek o 10:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2374,
+    "output_tokens": 89,
+    "elapsed_ms": 1414.4611659867223,
+    "bot_input_tokens": 1509,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Git, to do zobaczenia w czwartek o 10:00. Adres i szczegóły wyślę Ci jeszcze mailem albo tu na czacie, jakby co to pisz. Trzymaj się!",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Harika, o zaman perşembe saat 10:00'da görüşürüz. Adresi ve ayrıntıları size ayrıca e-postayla ya da burada, sohbetten göndereceğim; bir şey olursa lütfen yazın. Kendinize iyi bakın!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2594,
+    "output_tokens": 98,
+    "elapsed_ms": 2250.957082986133,
+    "bot_input_tokens": 1166,
+    "bot_output_tokens": 78
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zanim umówię termin, odpowiedz na dwa pytania.",
+       "explanation": "Після формального «Dzień dobry» раптом іде фамільярний наказ на «ти». Різка зміна тону звучить дивно навіть для прямого стилю.",
+       "better": "Zanim umówię termin, proszę o odpowiedź na dwa pytania."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Podałeś widełki 7-9 tys. brutto.",
+       "explanation": "Стать менеджера невідома, а переклад звертається до нього в чоловічому роді. Цього легко уникнути безособовою конструкцією.",
+       "better": "Widełki to 7-9 tys. brutto."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Przy 3 latach doświadczenia oczekuję oferty blisko górnej granicy.",
+       "explanation": "Кандидатка лише питала, чи можлива пропозиція ближче до верхньої межі. Переклад додає вимогу «очікую», якої в оригіналі не було.",
+       "better": "Czy przy 3 latach doświadczenia możliwa jest oferta blisko górnej granicy?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "çarşamba öğleden sonra saat 14'ten sonrası",
+       "explanation": "Зайвий повтор: «після обіду після 14-ї». Природніше сказати лише час.",
+       "better": "çarşamba saat 14'ten sonra"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "erkek formuyla hitap ettiğim için",
+       "explanation": "Вираз «erkek formu» звучить незграбно. Природніше сказати «у чоловічому роді».",
+       "better": "eril hitapla yazdığım için"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дати й час передано без помилок, жіночий рід кандидатки в польській збережено, а м'який стиль у турецькій витримано добре. Слабкі місця — чоловічий рід щодо менеджера невідомої статі та додана в рядку 3 вимога «очікую». Також трапляються дрібні незграбності у формулюваннях."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5863,
+  "output_tokens": 2204,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

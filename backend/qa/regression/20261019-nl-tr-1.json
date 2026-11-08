@@ -1,0 +1,260 @@
+{
+ "key": "20261019-nl-tr-1",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hey, heb jij je cijfers voor het rapport al klaar? moet morgen om 9 uur de deur uit dus ik heb ze vandaag echt nodig",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Hey, senin raporun için sayıların hazır mı? Yarın saat 9'da çıkmam lazım, o yüzden bugün gerçekten ihtiyacım var.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1029,
+    "output_tokens": 63,
+    "elapsed_ms": 1625.657415977912,
+    "bot_input_tokens": 350,
+    "bot_output_tokens": 58
+   },
+   {
+    "side": "b",
+    "original": "Selam! 😅 Valla şu an tam hazır değil, çok üzgünüm! 🙏 Finans ekibinden gelen veriler bugün öğlen geldi, bir de içinde tutarsız rakamlar çıktı 😩📉 Şu an tek tek kontrol ediyorum ki yanlış rapor vermeyelim! ✅ Sana bir gün daha tanıyabilir misin? ⏰ Yarın sabah 9'dan önce kesin elinde olur, söz! 🤞😊",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hoi! 😅 Eerlijk gezegd is het nu nog niet helemaal klaar, het spijt me echt! 🙏 De gegevens van het financiële team kwamen vandaag pas rond het middaguur binnen en er zaten ook nog tegenstrijdige cijfers tussen 😩📉 Ik loop ze nu stuk voor stuk na, zodat we geen verkeerd rapport afleveren! ✅ Kun je me nog een dag extra geven? ⏰ Morgenochtend vóór 9 uur heb je het zeker in handen, beloofd! 🤞😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1136,
+    "output_tokens": 210,
+    "elapsed_ms": 3079.2926249851007,
+    "bot_input_tokens": 380,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "a",
+    "original": "ja da's lastig maar morgenochtend is te laat want het rapport moet dan om 9 uur al weg dus ik moet ze vandaag hebben. kun je me anders de cijfers sturen die al wel kloppen en dan vul ik de rest later aan? of een ruwe versie vanavond, dan kijk ik er zelf ook even naar",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Evet, zor biliyorum ama yarın sabah çok geç, çünkü rapor 9'da gitmiş olması lazım, o yüzden bugün elimde olması gerek. Yoksa şimdilik tutan rakamları bana atsana, gerisini ben sonra tamamlarım? Ya da bu akşam ham bir versiyon at, ben de bir göz atarım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1484,
+    "output_tokens": 134,
+    "elapsed_ms": 2470.902417000616,
+    "bot_input_tokens": 618,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "b",
+    "original": "Tamam haklısın, anladım! 😅 Ham versiyon fikri iyi aslında 👍 Şu ana kadar kontrol ettiğim kısımları bu akşam 18.00 gibi sana atarım! 📊⏰ Tutarsız çıkan rakamları ayrıca işaretlerim ki karıştırmayalım ⚠️✅ Yalnız o kısımların son halini yarın sabah 8.00'e kadar sana yetiştiririm, olur mu? 🙏😊",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Oké, je hebt gelijk, ik begrijp het! 😅 Het idee van een ruwe versie is eigenlijk best goed 👍 De delen die ik tot nu toe heb gecontroleerd stuur ik je vanavond rond 18.00 uur! 📊⏰ De cijfers die niet kloppen markeer ik apart, zodat we niets door elkaar halen ⚠️✅ Alleen de definitieve versie van die delen kan ik je pas morgenochtend om 8.00 uur bezorgen, is dat goed? 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1664,
+    "output_tokens": 196,
+    "elapsed_ms": 2090.293916990049,
+    "bot_input_tokens": 696,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "a",
+    "original": "goed, 18.00 vanavond is prima en markeer die twijfelcijfers inderdaad apart. 8.00 morgen voor de definitieve delen gaat net, ik moet om 9 weg dus dan heb ik maar een uur om ze erin te zetten. kun je me bij 18.00 ook alvast zeggen welke delen nog kunnen veranderen en ongeveer hoeveel",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Tamam, akşam 18.00 iyi, şüpheli rakamları da ayrı işaretle, güzel olur. Yarın 8.00 de zar zor yetişir, ben 9'da çıkıyorum, yani onları rapora koymak için sadece bir saatim kalıyor. 18.00'de hangi kısımların hâlâ değişebileceğini, bir de kabaca ne kadar değişeceğini şimdiden söyleyebilir misin?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1934,
+    "output_tokens": 161,
+    "elapsed_ms": 3093.2772920059506,
+    "bot_input_tokens": 934,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "b",
+    "original": "Tabii, söylerim! 😊👍 18.00'de her şüpheli rakamın yanına \"değişebilir\" diye not düşerim ⚠️ Kabaca aralık da yazarım, mesela \"şu rakam en fazla %5 oynar\" gibi 📊✅ Henüz tam net değilim ama finans ekibine şimdi yazıp hangi kalemlerin yanlış olabileceğini soracağım! 📩💪 Yarın 8.00 yerine 7.30'a çekmeye çalışırım, sana bir saat yerine daha fazla zaman kalsın! ⏰🙏😊",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Tuurlijk, dat doe ik! 😊👍 Om 18.00 uur zet ik bij elk twijfelachtig cijfer een notitie \"kan veranderen\" ⚠️ Ik schrijf er ook een grove bandbreedte bij, bijvoorbeeld \"dit cijfer verschuift maximaal 5%\" 📊✅ Ik weet het zelf nog niet helemaal zeker, maar ik ga het financiële team nu mailen om te vragen welke posten er fout kunnen zitten! 📩💪 Ik probeer de definitieve versie van 8.00 uur naar 7.30 uur te trekken, zodat je meer dan een uur overhoudt! ⏰🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2221,
+    "output_tokens": 249,
+    "elapsed_ms": 3252.420250006253,
+    "bot_input_tokens": 1035,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "a",
+    "original": "top, dankje, 18.00 vanavond dan en als je 7.30 haalt is dat mooi meegenomen maar geen stress als het 8.00 wordt. app me gerust als het financiële team vandaag nog iets terugstuurt dan kijk ik er meteen naar",
+    "source_lang": "nl",
+    "target_lang": "tr",
+    "translation": "Süper, sağ ol, o zaman bu akşam 18.00. 7.30'a yetiştirebilirsen çok iyi olur ama 8.00 olursa da stres yapma. Finans ekibi bugün bir şey geri gönderirse bana yaz, hemen bakarım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2300,
+    "output_tokens": 101,
+    "elapsed_ms": 1708.457916014595,
+    "bot_input_tokens": 1321,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Çok teşekkürler, anlayışın için! 🙏😊 Finans ekibinden bir şey gelir gelmez hemen sana yazarım! 📩⚡ 18.00'de ham versiyonu şüpheli rakamlar işaretli şekilde atıyorum, 7.30'a da yetiştirmeye çalışacağım! 💪📊 Görüşürüz akşam! 👋😄",
+    "source_lang": "tr",
+    "target_lang": "nl",
+    "translation": "Hartelijk dank voor je begrip! 🙏😊 Zodra er iets van het financiële team komt, app ik je meteen! 📩⚡ Om 18.00 uur stuur ik de ruwe versie, met de twijfelcijfers gemarkeerd, en ik ga proberen om 7.30 uur de definitieve versie klaar te hebben! 💪📊 Tot vanavond! 👋😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2255,
+    "output_tokens": 145,
+    "elapsed_ms": 2797.23749999539,
+    "bot_input_tokens": 1351,
+    "bot_output_tokens": 147
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Yarın saat 9'da çıkmam lazım",
+       "explanation": "В оригіналі сказано, що звіт має бути відправлений завтра о 9, а в перекладі — що сам відправник мусить завтра о 9 піти. Дедлайн звіту зник.",
+       "better": "Rapor yarın saat 9'da gitmesi lazım"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "senin raporun için sayıların",
+       "explanation": "Виходить «твої цифри для твого звіту», хоча звіт спільний або належить відправникові.",
+       "better": "rapor için rakamların"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "rapor 9'da gitmiş olması lazım",
+       "explanation": "Граматично незграбна конструкція: бракує родового відмінка, турок так не скаже.",
+       "better": "rapor 9'da gitmiş olmalı"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "kan ik je pas morgenochtend om 8.00 uur bezorgen",
+       "explanation": "В оригіналі «до 8:00», а в перекладі «лише о 8:00». Відтінок змінився: зникла можливість надіслати раніше.",
+       "better": "kan ik je uiterlijk morgenochtend om 8.00 uur bezorgen"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Hartelijk dank voor je begrip!",
+       "explanation": "Звучить трохи офіційно для дружнього повідомлення, повного емодзі.",
+       "better": "Heel erg bedankt voor je begrip!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади здебільшого точні й природні, емодзі та розмовний тон відправника збережено. Головна помилка в першому повідомленні: дедлайн звіту о 9:00 перетворився на те, що відправник сам іде о 9:00. Решта зауважень дрібні: незграбна граматика в турецькій та невеликі зсуви відтінків значення."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5949,
+  "output_tokens": 1952,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

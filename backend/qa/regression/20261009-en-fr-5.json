@@ -1,0 +1,283 @@
+{
+ "key": "20261009-en-fr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Alright, I've got a bit of a problem here. I ordered a jacket last week and what turned up is a large, but I'd ordered a medium, so it's miles too big on me. Could I get it swapped for the right size, or me money back if you've none in stock? Ta very much.",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "translation": "Bonjour, j'ai un petit souci. J'ai commandé une veste la semaine dernière et on m'a livré une taille L alors que j'avais commandé une taille M ; elle est donc beaucoup trop grande pour moi. Serait-il possible de l'échanger contre la bonne taille, ou de me rembourser si vous n'en avez plus en stock ? Merci beaucoup.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 871,
+    "output_tokens": 135,
+    "elapsed_ms": 2219.229374997667,
+    "bot_input_tokens": 321,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Salut ! Ah mince, désolé pour la galère, c'est relou cette erreur 😕 Pas de souci, on va te faire un échange contre une M, c'est carrément le plus simple. Tu peux me filer ton numéro de commande ? Je check direct si la M est dispo en stock 👍",
+    "source_lang": "fr",
+    "target_lang": "en",
+    "translation": "Hi! Oh no, sorry about the hassle, that's such a pain, that mix-up 😕 No worries, we'll swap it for a medium, that's by far the easiest way. Can you send me your order number? I'll check right away if we've got the medium in stock 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1198,
+    "output_tokens": 89,
+    "elapsed_ms": 1626.8327080033487,
+    "bot_input_tokens": 440,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Cheers, that's very good of you. Order number's 48213-B, love. Let me know if the medium's in, and if it's not I'd be happy with me money back instead, no bother.",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "translation": "Merci, c'est vraiment sympa de votre part. Mon numéro de commande est le 48213-B. Dites-moi si la M est en stock, et si ce n'est pas le cas, je préfère être remboursé, aucun souci.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1253,
+    "output_tokens": 81,
+    "elapsed_ms": 1638.0873749949387,
+    "bot_input_tokens": 499,
+    "bot_output_tokens": 59
+   },
+   {
+    "side": "b",
+    "original": "Nickel merci ! Je check ça tout de suite pour la M 🔎 Bon alors bonne nouvelle, y'a encore des M en stock, donc je te lance l'échange direct. Tu me confirmes juste ton adresse de livraison, que ça parte au bon endroit ? Et pour le retour de la L, t'inquiète, on t'envoie une étiquette gratos par mail 👌",
+    "source_lang": "fr",
+    "target_lang": "en",
+    "translation": "Perfect, thanks! Checking on the medium right now 🔎 Good news, we've still got mediums in stock, so I'm setting up the swap straight away. Can you just confirm your delivery address so it goes to the right place? And don't worry about sending the large back, we'll email you a free label 👌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1506,
+    "output_tokens": 98,
+    "elapsed_ms": 1842.1040419998462,
+    "bot_input_tokens": 625,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Lovely, ta. It's Flat 3, 27 Harcourt Road, Leeds, LS6 2PQ. Will the label come by email then? And is the medium sent out straight away, or do I have to post the large back first? Just so I know where I stand, like.",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "translation": "Super, merci. C'est au Flat 3, 27 Harcourt Road, Leeds, LS6 2PQ. L'étiquette arrivera donc bien par e-mail ? Et la M part-elle tout de suite, ou dois-je d'abord vous renvoyer la L par la poste ? C'est simplement pour savoir où j'en suis.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1577,
+    "output_tokens": 121,
+    "elapsed_ms": 2046.1172079958487,
+    "bot_input_tokens": 656,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "b",
+    "original": "Yes, l'étiquette arrive par mail dans la journée, check aussi tes spams au cas où 📩 La M part direct de notre côté, t'as pas besoin d'attendre d'avoir renvoyé la L. Par contre tu nous la renvoies sous 14 jours, ça roule ? Dis-moi si t'as d'autres questions 👍",
+    "source_lang": "fr",
+    "target_lang": "en",
+    "translation": "Yep, the label's coming by email today, and check your spam too just in case 📩 We're sending the medium out right away, so you don't have to wait till you've sent the large back. Just get the large back to us within 14 days though, that alright? Let me know if you've got any other questions 👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1832,
+    "output_tokens": 90,
+    "elapsed_ms": 1703.8820830057375,
+    "bot_input_tokens": 884,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "That's grand, 14 days is plenty, I'll get it posted this week. Cheers for sorting it so quick, you've been a right help. Have a good one!",
+    "source_lang": "en",
+    "target_lang": "fr",
+    "translation": "Parfait, 14 jours, c'est largement suffisant, je l'envoie cette semaine. Merci d'avoir réglé ça aussi vite, vous m'avez été d'une grande aide. Bonne journée !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1646,
+    "output_tokens": 76,
+    "elapsed_ms": 1672.2560839989455,
+    "bot_input_tokens": 833,
+    "bot_output_tokens": 56
+   },
+   {
+    "side": "b",
+    "original": "Avec plaisir, ça roule alors ! Ta M arrive bientôt, et dis-nous si t'as le moindre souci. Bonne journée à toi aussi 😊👋",
+    "source_lang": "fr",
+    "target_lang": "en",
+    "translation": "My pleasure, all good then! Your medium's on its way soon, so just shout if you run into any bother. Have a great day too 😊👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1744,
+    "output_tokens": 46,
+    "elapsed_ms": 1186.2265829986427,
+    "bot_input_tokens": 1083,
+    "bot_output_tokens": 68
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Serait-il possible de l'échanger contre la bonne taille",
+       "explanation": "Оригінал написано невимушено й по-простому («Alright», «Ta very much»), а переклад звучить як офіційний лист. Режим «auto» мав зберегти розмовний тон.",
+       "better": "Est-ce que vous pourriez me l'échanger contre la bonne taille"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "that's such a pain, that mix-up",
+       "explanation": "Повтор «that» після коми звучить незграбно. Носій мови сказав би це простіше.",
+       "better": "what a pain of a mix-up"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "je préfère être remboursé",
+       "explanation": "Клієнт казав, що його влаштує повернення грошей як запасний варіант, а не що він цьому віддає перевагу. Переклад зміщує акцент.",
+       "better": "un remboursement me conviendrait très bien"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "être remboursé",
+       "explanation": "Стать відправника невідома, а переклад вжив чоловічий рід. Варто обрати нейтральне формулювання.",
+       "better": "un remboursement me conviendrait"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Mon numéro de commande est le 48213-B.",
+       "explanation": "Пропало дружнє звертання «love» і розмовна легкість оригіналу.",
+       "better": "Le numéro de commande, c'est le 48213-B."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "And don't worry about sending the large back",
+       "explanation": "Англійською це звучить так, ніби куртку взагалі не треба повертати. Насправді в оригіналі лише сказано, що етикетку для повернення надішлють безкоштовно.",
+       "better": "As for sending the large back, no worries, we'll email you a free label"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Et la M part-elle tout de suite, ou dois-je d'abord vous renvoyer la L par la poste ?",
+       "explanation": "Інверсія звучить книжно, а оригінал розмовний.",
+       "better": "Et la M, elle part tout de suite, ou je dois d'abord vous renvoyer la L ?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Your medium's on its way soon",
+       "explanation": "Поєднання «on its way» і «soon» звучить трохи незграбно.",
+       "better": "Your medium will be with you soon"
+      }
+     ]
+    }
+   ],
+   "summary": "Факти, номер замовлення, адреса й терміни передано точно, а французькі повідомлення агента природно перекладено невимушеною англійською. Переклади клієнта французькою надто офіційні й втрачають його простий тон. Найсерйозніша помилка в рядку 4: фразу «don't worry about sending the large back» можна зрозуміти так, ніби повертати куртку не потрібно."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4932,
+  "output_tokens": 2057,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

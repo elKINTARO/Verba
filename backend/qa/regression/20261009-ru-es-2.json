@@ -1,0 +1,267 @@
+{
+ "key": "20261009-ru-es-2",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "¡Ey, hola! Mira, me comentaron que andas con lo del permiso de residencia, ¿no? Yo trabajo en una oficina de extranjería y te puedo echar un cable. Dime, ¿qué tipo de permiso es el tuyo y cuánto llevas ya aquí, pues?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Привет. Мне сказали, ты оформляешь вид на жительство. Я работаю в миграционной службе и помогу. Назови тип своего разрешения и скажи, сколько ты уже здесь живёшь.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1011,
+    "output_tokens": 75,
+    "elapsed_ms": 1704.6641660053865,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Привет! О, круто, что ты в миграционке, прям выручишь) Я пока только на старте, хочу ВНЖ оформить, но вообще не шарю че там по доктам. Живу тут года три, по рабочей визе. Подскажешь, какие бумаги нужны и сколько это всё по времени займёт? А то в инете каждый второй че-то своё пишет, мозг кипит))",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "ÂĄHola! QuĂ© bueno que trabajes en extranjerĂa, la verdad es que me vendrĂa de maravilla tu ayuda. Por ahora estoy solo empezando, quiero tramitar la residencia, pero no tengo ni idea de los documentos que hacen falta. Llevo unos tres años viviendo aquĂ, con un visado de trabajo. ÂżCrees que podrĂas decirme quĂ© papeles se necesitan y cuĂĄnto tiempo suele llevar todo el proceso? Es que en internet cada uno dice una cosa distinta y ya no sĂ© ni quĂ© pensar, me tiene la cabeza hecha un lĂo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1307,
+    "output_tokens": 246,
+    "elapsed_ms": 3281.4481660025194,
+    "bot_input_tokens": 379,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "¡Ay, normal que andes liado, en internet hay de todo, chacho! Mira, si llevas tres años con permiso de trabajo, lo más probable es que vayas a por la residencia de larga duración, que piden cinco años, así que ojo con eso, a lo mejor aún no te toca. Para renovar o cambiar, lo básico es: pasaporte completo y en vigor, la TIE actual, el formulario de solicitud, la tasa pagada (modelo 790), empadronamiento y contrato o vida laboral. ¿Tu permiso cuándo caduca? Porque el plazo es clave: puedes presentar desde 60 días antes hasta 90 días después de que caduque, pero lo suyo es no dejarlo para el final.",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Нормально, что у тебя каша в голове: в интернете пишут что угодно. Если у тебя три года рабочее разрешение, то, скорее всего, ты метишь на долгосрочный ВНЖ. Для него нужно пять лет, так что тебе, возможно, пока рано. Для продления или смены статуса нужны: полный действующий загранпаспорт, текущая TIE, заявление, оплаченная пошлина (модель 790), падрон и контракт или выписка о трудовом стаже. Когда у тебя истекает разрешение? Это главное, от него зависят сроки. Подать документы можно за 60 дней до окончания срока и до 90 дней после него. Не тяни до последнего.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1473,
+    "output_tokens": 241,
+    "elapsed_ms": 3003.0563750042347,
+    "bot_input_tokens": 700,
+    "bot_output_tokens": 254
+   },
+   {
+    "side": "a",
+    "original": "Ого, спасибо, прям по полочкам разложил)) Разрешение у меня истекает через пару месяцев, так что видимо уже надо шевелиться. А если мне пока рано на долгосрочный, то это значит, что надо просто продлевать рабочее? И по срокам: после подачи сколько обычно ждать ответа? Месяц, три, полгода?",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "Vaya, muchas gracias, me lo has explicado todo muy claro. Mi permiso caduca dentro de un par de meses, así que, por lo que veo, ya toca ponerse manos a la obra. Y si todavía es pronto para solicitar el de larga duración, ¿eso significa que lo que tengo que hacer es simplemente renovar el de trabajo? En cuanto a los plazos, ¿cuánto suele tardar la respuesta una vez presentada la solicitud: un mes, tres, seis? Cuando puedas, cuéntame, por favor.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1689,
+    "output_tokens": 195,
+    "elapsed_ms": 2250.1019579940476,
+    "bot_input_tokens": 756,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "b",
+    "original": "Sí, lo que te toca es renovar el de trabajo, tú tranquilo. Y como caduca en un par de meses, ya estás dentro de los 60 días, así que no lo dejes, ¡a moverse ya!\n\nLa resolución suele tardar unos tres meses, que es lo que marca la ley, aunque según la provincia a veces se alarga. Lo bueno es que si presentas dentro de plazo, tu situación queda prorrogada hasta que te contesten, o sea que no te quedas en el aire.\n\nY ojo, que aquí es donde más se equivoca la gente: pagar la tasa 790 pero con el código equivocado, o presentarla sin el justificante de pago. Te la rechazan o te piden subsanar y pierdes semanas. Mira bien que sea el modelo 790 código 052, el de renovación, y guarda el sello del banco. ¿Tu contrato sigue vigente, por cierto?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Да, тебе нужно продлевать рабочее. Не переживай. Срок истекает через пару месяцев, значит, 60 дней уже идут. Не тяни, действуй сейчас.\n\nРешение обычно приходит за три месяца. Это срок по закону. В зависимости от провинции иногда дольше. Если подашь в срок, твой статус автоматически продлевается до ответа. В воздухе не повисишь.\n\nЗдесь люди чаще всего ошибаются: платят пошлину 790 не с тем кодом или подают заявление без квитанции об оплате. Заявление отклонят или потребуют исправить, и ты потеряешь недели. Проверь: модель 790, код 052, это продление. Сохрани банковскую печать. Контракт у тебя сейчас действует?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1916,
+    "output_tokens": 267,
+    "elapsed_ms": 2856.9118339946726,
+    "bot_input_tokens": 1149,
+    "bot_output_tokens": 315
+   },
+   {
+    "side": "a",
+    "original": "Ого, понял, спасибо, что про код предупредил, я бы точно накосячил)) Контракт действует, работаю на том же месте, че-то менять не собираюсь. Только скажи, падрон это справка о регистрации по адресу, да? Её где брать, в мэрии? И надо свежую или любая подойдёт?",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "¡Vaya, entendido, muchas gracias por avisarme lo del código, seguro que me habría equivocado! El contrato sigue vigente, trabajo en el mismo sitio y no tengo pensado cambiar nada. Solo una cosa, si no es molestia: el padrón es el certificado de registro por domicilio, ¿verdad? ¿Dónde se pide, en el ayuntamiento? ¿Y tiene que ser reciente o vale cualquiera?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2116,
+    "output_tokens": 163,
+    "elapsed_ms": 2144.4897499968647,
+    "bot_input_tokens": 1149,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Eso es, el padrón es el certificado de empadronamiento y se pide en el ayuntamiento de tu pueblo o ciudad, o por internet con certificado digital o Cl@ve, que te ahorra la cola, pues. Normalmente sale al momento y es gratis o cuesta muy poquito.\n\nY sí, tiene que ser reciente: que no pase de tres meses, que si no te lo piden de nuevo. Pídelo cuando ya tengas el resto de papeles listo y así no se te caduca. Ah, y mira que salgan bien tu nombre y tu dirección actual, ¿vale?\n\nCon eso y lo que te dije, ya lo tienes todo, ¡ánimo, chacho! 😉",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Да. Падрон — это справка о регистрации по месту жительства. Бери в мэрии своего города или через интернет по цифровому сертификату или Cl@ve. Так обойдёшься без очереди. Обычно выдают сразу, бесплатно или за копейки.\n\nНужна свежая справка, не старше трёх месяцев. Старую не примут, потребуют новую. Заказывай, когда остальные бумаги уже собраны, чтобы она не просрочилась. Проверь, что имя и текущий адрес указаны верно.\n\nС этим и с тем, что я писала раньше, у тебя есть всё. Давай, удачи! 😉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2166,
+    "output_tokens": 220,
+    "elapsed_ms": 2721.334540998214,
+    "bot_input_tokens": 1627,
+    "bot_output_tokens": 252
+   },
+   {
+    "side": "a",
+    "original": "Спасибо огромное, реально выручила!) Всё понял: паспорт, TIE, заявление, пошлина 790 с кодом 052, свежий падрон и контракт. Пойду собирать, пока время не поджало. Давай, ещё раз спасибо!",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "Muchas gracias, de verdad que me has sacado de un apuro 🙂 Ya lo tengo claro: pasaporte, TIE, solicitud, la tasa 790 con el código 052, un padrón reciente y el contrato. Voy a ir reuniéndolo todo antes de que se me eche el tiempo encima. Gracias otra vez, ¡hasta luego!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2211,
+    "output_tokens": 131,
+    "elapsed_ms": 1940.220541000599,
+    "bot_input_tokens": 1481,
+    "bot_output_tokens": 96
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "critical",
+       "quote": "ÂĄHola! QuĂ© bueno que trabajes en extranjerĂa",
+       "explanation": "Текст пошкоджено кодуванням: замість іспанських літер із наголосами, «¡» та «¿» стоять безглузді символи. Повідомлення важко читати, хоча сам переклад змістовно правильний.",
+       "better": "¡Hola! Qué bueno que trabajes en extranjería"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Нормально, что у тебя каша в голове",
+       "explanation": "«Нормально, что…» у такому значенні звучить незграбно. Природніше сказати «неудивительно».",
+       "better": "Неудивительно, что у тебя каша в голове"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "полный действующий загранпаспорт",
+       "explanation": "«Pasaporte completo» означає паспорт з усіма сторінками (повну копію). «Полный паспорт» російською звучить дивно.",
+       "better": "действующий загранпаспорт (копия всех страниц)"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Cuando puedas, cuéntame, por favor.",
+       "explanation": "Перекладач додав власне речення-прохання, якого в оригіналі немає. М’який стиль дозволяє пом’якшувати формулювання, але не додавати нових фраз.",
+       "better": ""
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "В воздухе не повисишь.",
+       "explanation": "Дослівна калька з іспанського виразу, російською так не кажуть.",
+       "better": "В подвешенном состоянии не останешься."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Сохрани банковскую печать.",
+       "explanation": "Мається на увазі квитанція з печаткою банку. Фраза в перекладі звучить так, ніби треба зберегти саму печатку.",
+       "better": "Сохрани квитанцию с печатью банка."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Зміст переклад передає точно: документи, строки, код 052 і рід співрозмовниці збережено, а різкий і м’який стилі витримано. Найсерйозніша вада — зламане кодування в репліці 2, через яке текст майже нечитабельний. Також трапляються дрібні кальки в російських репліках і одне додане від себе прохання в м’якому стилі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6521,
+  "output_tokens": 2415,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

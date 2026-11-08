@@ -1,0 +1,292 @@
+{
+ "key": "20261008-uk-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привіт! Це ти з сусідньої квартири, шо за стіною? Слухай, не хочу сваритись, але після 22:00 в тебе прям вечірка йде, я вже другу ніч не можу нормально заснути 😅 Може, домовимось, шоб після десятої трошки тихіше було? Буду реально вдячна)",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hoi! Ben jij de buurvrouw achter de muur? Ik wil geen ruzie, maar na 22:00 is het bij jou feest. Ik slaap nu al de tweede nacht slecht. Na tienen moet het stiller. Zorg daarvoor.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 841,
+    "output_tokens": 96,
+    "elapsed_ms": 1868.2528749995981,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "b",
+    "original": "ja da ben ik haha maar het was gisteren mn verjaardag he dus beetje feest mag toch wel 1x per jaar  en jij maakt zelf ook herrie hoor ik hoor je regelmatig tv of stofzuigen laat op de avond dus ik snap t niet helemaal",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Ага, це я, хаха. Але вчора ж був мій день народження, то трохи повеселились, раз на рік можна ж 😅 А ти й сама галасуєш, між іншим — я регулярно чую, як ти пізно ввечері телек вмикаєш або пилососиш, тож я не зовсім розумію, до чого ці претензії.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1007,
+    "output_tokens": 120,
+    "elapsed_ms": 2230.5498749992694,
+    "bot_input_tokens": 431,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Оо, з днем народження тебе, пізно, але від душі! 🎂 Ну раз на рік — то взагалі без питань, я б і сама не чіпляла.\n\nА за телек і пилосос — окей, мабуть, і правда інколи шумлю, я не зрубала, що чутно. Давай так: я стежитиму, шоб після десятої в мене було тихо, а ти так само? Бо в мене саме регулярно, а не раз на рік, от і дістало трохи 😅 Ми ж сусіди, нема сенсу ворогувати)",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "O, gefeliciteerd met je verjaardag, laat, maar gemeend! 🎂 Eén keer per jaar is geen probleem, daar zeur ik niet over.\n\nOver de tv en de stofzuiger: oké, ik maak waarschijnlijk inderdaad soms lawaai. Ik had niet door dat je dat hoort. Dit is de afspraak: ik zorg dat het na tienen stil is bij mij, jij ook. Bij jou is het regelmatig, niet één keer per jaar, en dat is wel de reden dat ik er last van heb 😅 We zijn buren, ruzie maken heeft geen zin)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1196,
+    "output_tokens": 221,
+    "elapsed_ms": 3901.4269999970566,
+    "bot_input_tokens": 584,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "b",
+    "original": "hahaha oke dankjewel 🎂 en ja eerlijk gezegd was t gisteren wel laat geworden sorry daarvoor, maar regelmatig vind ik wel overdreven hoor, t was echt vooral dat weekend\n\nmaar prima na tienen stil lijkt me redelijk voor allebei, dan stofzuig ik ook niet meer laat haha deal",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Хахаха, окей, дякую 🎂 і так, чесно кажучи, учора справді затягнулось допізна, сорі за це, але що \"регулярно\" — це вже перебір, насправді то було тільки в той вихідний\n\nАле ок, після десятої тихо — по-моєму, нормально для обох, тоді я теж пізно пилососити не буду хаха, домовились",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1322,
+    "output_tokens": 129,
+    "elapsed_ms": 2269.1700830000627,
+    "bot_input_tokens": 756,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "Домовились, дякую тобі! 🙌 Ну значить я просто два дні підряд напоролась, окей, не буду вигадувати) Якшо раптом шось знову затягнеться, пиши мені спокійно, без образ, я теж так зроблю. Гарного вечора і ще раз з ДН! 🎉",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Afgesproken, bedankt! 🙌 Dan ben ik twee dagen achter elkaar tegen een feestje aangelopen. Prima, ik ga er niets achter zoeken. Loopt het weer eens uit de hand, stuur me gewoon een bericht. Dat doe ik ook. Fijne avond en nogmaals gefeliciteerd! 🎉",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1441,
+    "output_tokens": 131,
+    "elapsed_ms": 2042.5328340024862,
+    "bot_input_tokens": 902,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "top dankjewel 😊 ja doe ik en jij ook als ik te hard ben, fijne avond ook!",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Спасибі! 😊 Угу, так і буду, а ти теж пиши, якшо я шумітиму. Гарного вечора тобі також!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1176,
+    "output_tokens": 53,
+    "elapsed_ms": 2656.2474579986883,
+    "bot_input_tokens": 1019,
+    "bot_output_tokens": 44
+   },
+   {
+    "side": "a",
+    "original": "Дякую, ти топ! 😊 Тоді все, мир-дружба-жуйка) Відпочивай!",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Dank je, je bent top! 😊 Dan is het gepiept, vrede en vriendschap) Veel rust!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1117,
+    "output_tokens": 34,
+    "elapsed_ms": 1159.310082999582,
+    "bot_input_tokens": 1065,
+    "bot_output_tokens": 45
+   },
+   {
+    "side": "b",
+    "original": "haha ja vrede 😄 slaap lekker straks en tot ziens in de gang!",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "хаха так, мир! 😄 спи добре потім і до зустрічі на сходах!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1057,
+    "output_tokens": 33,
+    "elapsed_ms": 1112.502083000436,
+    "bot_input_tokens": 1101,
+    "bot_output_tokens": 36
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Zorg daarvoor.",
+       "explanation": "Прохання вже стало вказівкою в попередньому реченні, а цей додатковий наказ робить тон різкішим, ніж вимагає прямий стиль.",
+       "better": "Na tienen moet het stiller."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "тож я не зовсім розумію, до чого ці претензії",
+       "explanation": "В оригіналі лише «я не зовсім розумію». Слова «до чого ці претензії» додають трохи докору, якого там не було.",
+       "better": "тож я не зовсім розумію"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "gefeliciteerd met je verjaardag, laat, maar gemeend!",
+       "explanation": "Конструкція «laat, maar gemeend» звучить нідерландською незграбно. Природніше сказати «запізніле, але щире».",
+       "better": "nog gefeliciteerd met je verjaardag, laat maar gemeend!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "в той вихідний",
+       "explanation": "«Weekend» українською — це «вихідні» (множина). «Вихідний» означає один вільний день.",
+       "better": "в ті вихідні"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Loopt het weer eens uit de hand",
+       "explanation": "«Затягнеться» означає «засидимося допізна», а «uit de hand lopen» — «вийде з-під контролю». Це звучить як натяк на скандал.",
+       "better": "Loopt het weer eens laat uit"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Prima, ik ga er niets achter zoeken.",
+       "explanation": "«Не буду вигадувати» означає «не перебільшуватиму», а переклад каже «не шукатиму в цьому прихованого змісту». Це інша думка.",
+       "better": "Prima, ik ga niet overdrijven."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Спасибі! 😊",
+       "explanation": "Пропущено «top», тобто «супер». Розмовне схвалення загубилося.",
+       "better": "Супер, дякую! 😊"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Veel rust!",
+       "explanation": "Як прощальне побажання «Відпочивай!» це звучить неприродно. Нідерландці так не кажуть.",
+       "better": "Rust lekker uit!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "спи добре потім",
+       "explanation": "Дослівне «потім» звучить незграбно. Українці в такому разі просто бажають добраніч.",
+       "better": "солодких снів"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом передає зміст, а розмовний тон нідерландки добре відтворено українською. Прямий стиль витримано, хоча подекуди він різкіший, ніж треба. Найсерйозніші помилки в рядку 5, де «затягнеться» перетворилося на «вийде з-під контролю», а «не вигадуватиму» — на іншу думку."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5183,
+  "output_tokens": 2514,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

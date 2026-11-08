@@ -1,0 +1,342 @@
+{
+ "key": "20261008-uk-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Пишу щодо квартири, бо я от думала, що треба вже нарешті домовитися про дату виїзду, адже договір закінчується в кінці місяця, хоча, якщо чесно, мені б зручніше було виїхати двадцять восьмого, бо тоді якраз вийде з перевезенням речей, і я ще хотіла б заодно уточнити щодо застави, щоб ми все спокійно порахували і я змогла отримати її повністю, бо в квартирі я все тримала в порядку.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Guten Tag! Ich schreibe Ihnen bezüglich der Wohnung. Ich bin der Ansicht, dass wir nun endlich einen Termin für meinen Auszug vereinbaren sollten, da der Mietvertrag Ende des Monats ausläuft. Ehrlich gesagt wäre mir der 28. als Auszugstermin am liebsten, da sich dieser Tag gut mit dem Transport meiner Sachen vereinbaren lässt. Zugleich würde ich gern die Kaution klären, damit wir alles in Ruhe berechnen können und ich sie vollständig zurückerhalte, da ich die Wohnung stets in einem ordentlichen Zustand gehalten habe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 887,
+    "output_tokens": 251,
+    "elapsed_ms": 2332.441958002164,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "b",
+    "original": "Grüß Gott! Der 28. passt mir eigentlich ganz gut, da könnt'n mir die Übergabe gleich am Vormittag machen, so um zehne. Wegen der Kaution muss i erst schaun, wenn i die Wohnung gseh'n hab. Der Teppich im Wohnzimmer hat ja an ordentlichen Fleck, da werd i wohl was einbehalten müssen.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Добрий день! Двадцять восьме мені, власне, цілком підходить, тож, якщо вас це влаштовує, ми могли б зробити передачу квартири вже зранку, десь о десятій. Щодо застави мені спершу треба побачити квартиру, а вже потім я зможу щось сказати. Килим у вітальні, на жаль, має чималу пляму, тож, імовірно, мені доведеться дещо з неї утримати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1212,
+    "output_tokens": 153,
+    "elapsed_ms": 2364.589332999458,
+    "bot_input_tokens": 554,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Добре, тоді двадцять восьме о десятій мені підходить, я буду на місці, тільки, будь ласка, давайте це підтвердимо тут письмово, щоб потім ніхто нічого не плутав. А от щодо килима я трохи здивована, бо, наскільки я пам'ятаю, ця пляма там була ще на момент заселення, ну, тобто я навіть, здається, казала про неї в перший тиждень, і в мене десь є фотографії з того часу, зараз пошукаю, тож мені б не хотілося, щоб із застави щось віднімали за те, чого я не робила.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Gut, dann passt mir der 28. um zehn Uhr, ich werde vor Ort sein. Ich bitte Sie jedoch, dies hier schriftlich zu bestätigen, damit es später keine Missverständnisse gibt. Was den Teppich betrifft, bin ich etwas überrascht: Soweit ich mich erinnere, war dieser Fleck bereits beim Einzug vorhanden. Ich glaube sogar, ihn in der ersten Woche erwähnt zu haben, und ich habe noch Fotos aus dieser Zeit, die ich gerade heraussuche. Daher möchte ich nicht, dass von der Kaution etwas für einen Schaden einbehalten wird, den ich nicht verursacht habe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1315,
+    "output_tokens": 260,
+    "elapsed_ms": 2906.463334002183,
+    "bot_input_tokens": 675,
+    "bot_output_tokens": 208
+   },
+   {
+    "side": "b",
+    "original": "Ja mei, des mit die Fotos wär schon guat, schicken S' mir die einfach her, dann schau i s' mir an. Mir ham beim Einzug damals kein Protokoll gmacht, des muss i ehrlich sagen, und i kann mi an den Fleck net erinnern. Den 28. um zehne bestätig i Ihna hiemit, des gilt so.\n\nAber wenn der Fleck vorher scho da war, müssen S' mir des a belegen können, des is ja Ihre Sach. Mir schaun uns den Teppich bei der Übergabe an, und dann seh'n mir weiter.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, щодо фотографій це було б добре. Якщо вам не складно, надішліть їх мені, і я з ними ознайомлюся. Під час заселення ми, на жаль, не склали протокол, мушу чесно це визнати, і цієї плями я не пам'ятаю. Двадцять восьме о десятій цим підтверджую, тож домовленість у силі.\n\nПроте, якщо пляма була там раніше, вам, будь ласка, потрібно буде це підтвердити, бо, зрештою, це ваша справа. Під час передачі квартири ми разом подивимося на килим, а тоді вже вирішимо, що робити далі.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1638,
+    "output_tokens": 221,
+    "elapsed_ms": 2887.515207999968,
+    "bot_input_tokens": 960,
+    "bot_output_tokens": 214
+   },
+   {
+    "side": "a",
+    "original": "Дякую, що підтвердили двадцять восьме на десяту, це вже півсправи! А фотографії я зараз знайду й надішлю, бо вони десь у телефоні в папці з переїздом, там ще купа знімків із першого тижня, і на одному з них, здається, чітко видно той килим біля дивана, тож, сподіваюся, цього вистачить, хоча, якщо ви все ж не згадуєте цю пляму, то я б дуже хотіла, щоб ми до зустрічі вже чітко домовилися, що заставу ви повертаєте повністю, якщо фото підтвердять, що пляма була до мене.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Vielen Dank, dass Sie den 28. um 10 Uhr bestätigt haben. Damit ist bereits ein wichtiger Teil geklärt. Die Fotos werde ich umgehend heraussuchen und Ihnen zusenden. Sie befinden sich in einem Ordner zum Umzug auf meinem Telefon, der zahlreiche Aufnahmen aus der ersten Woche enthält. Auf einer davon ist meines Erachtens der Teppich neben dem Sofa deutlich zu erkennen, sodass dies hoffentlich als Nachweis ausreicht. Sollten Sie sich dennoch nicht an den Fleck erinnern, würde ich Sie bitten, bereits vor unserem Termin verbindlich mit mir zu vereinbaren, dass Sie mir die Kaution in voller Höhe zurückzahlen, sofern die Fotos belegen, dass der Fleck schon vor meinem Einzug vorhanden war.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1731,
+    "output_tokens": 341,
+    "elapsed_ms": 2994.27416600156,
+    "bot_input_tokens": 1104,
+    "bot_output_tokens": 218
+   },
+   {
+    "side": "b",
+    "original": "Des kann i Ihna so pauschal net zusagen, bevor i die Fotos gseh'n hab. Schicken S' mir s' erst amal her, dann schau i s' mir in Ruh an. Wenn da wirklich der gleiche Fleck drauf is, an derselben Stell, dann reden mir drüber, des is ja fair.\n\nAber a Foto neben'm Sofa sagt no net viel, wenn man den Fleck dann kaum erkennt. Des muss scho klar sei.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так одразу, не бачивши фотографій, я, на жаль, не можу вам це пообіцяти. Будьте так ласкаві, надішліть їх мені спершу, а я потім спокійно їх подивлюся. Якщо на них справді буде та сама пляма, на тому самому місці, тоді поговоримо про це, це ж справедливо.\n\nАле одна фотографія біля дивана ще мало про що говорить, якщо пляму майже не видно. Було б добре, щоб це було чітко видно.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2011,
+    "output_tokens": 174,
+    "elapsed_ms": 2701.856832998601,
+    "bot_input_tokens": 1515,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "a",
+    "original": "Так, звичайно, це справедливо, тому я зараз перегляну всі знімки з першого тижня і надішлю вам ті, де пляма видна найкраще, а якщо вийде, то ще й із датою, бо в телефоні вона зазвичай зберігається у властивостях файлу, і тоді, сподіваюся, питань не буде. Тільки давайте ми домовимося, що ви подивитеся їх до двадцять восьмого, а не прямо в день передачі, бо мені б хотілося прийти вже зі спокійною головою і знати, що заставу ви повертаєте повністю.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Selbstverständlich, das ist fair. Ich werde daher jetzt alle Aufnahmen aus der ersten Woche durchsehen und Ihnen diejenigen zusenden, auf denen der Fleck am besten zu erkennen ist. Sofern möglich, lege ich auch Aufnahmen mit Datum bei, da dieses auf dem Telefon in der Regel in den Dateieigenschaften gespeichert wird; dann dürfte es meines Erachtens keine Fragen geben. Ich würde Sie allerdings bitten, die Fotos bereits vor dem 28. anzusehen und nicht erst am Tag der Übergabe. Ich möchte gern gelassen zum Termin erscheinen und wissen, dass Sie die Kaution vollständig zurückzahlen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1932,
+    "output_tokens": 278,
+    "elapsed_ms": 3063.8152089995856,
+    "bot_input_tokens": 1496,
+    "bot_output_tokens": 205
+   },
+   {
+    "side": "b",
+    "original": "Ja, schicken S' die Fotos nur her, i schau s' mir vor'm 28. an, des is koa Problem. Aber zusagen, dass i die ganze Kaution zruckzahl, kann i Ihna jetzt no net, des entscheid i erst, wenn i den Fleck auf'm Foto und dann den Teppich selber gseh'n hab. Dann mach mer des ordentlich und fair aus.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Так, надішліть, будь ласка, фотографії, я подивлюся їх до двадцять восьмого, це не проблема. А от пообіцяти вам зараз, що поверну всю заставу, я поки не можу: це я вирішу лише тоді, коли побачу пляму на фото, а потім і сам килим. Після цього ми, сподіваюся, домовимося як слід і по-справедливому.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2050,
+    "output_tokens": 138,
+    "elapsed_ms": 2431.405666997307,
+    "bot_input_tokens": 1966,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Добре, тоді я так і зроблю: сьогодні ввечері надішлю вам фотографії, бо зараз я не вдома, а все лежить у телефоні і, чесно кажучи, я хочу вибрати саме ті, де пляму видно чітко, а не просто перше-ліпше, і тоді ви до двадцять восьмого спокійно їх подивитеся. Тільки давайте ви мені після цього напишете коротко, що ви їх бачили і що, якщо пляма там справді та сама, то з застави за килим нічого не віднімаєте, бо мені просто спокійніше, коли це написано, а не лише сказано.",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Gut, dann werde ich es so machen: Ich schicke Ihnen die Fotos heute Abend, da ich derzeit nicht zu Hause bin und alles auf meinem Telefon gespeichert ist. Ehrlich gesagt möchte ich gezielt jene Aufnahmen auswählen, auf denen der Fleck deutlich zu erkennen ist, und nicht einfach die erstbesten. Dann können Sie diese in Ruhe bis zum 28. ansehen. Ich bitte Sie lediglich, mir danach kurz schriftlich zu bestätigen, dass Sie die Fotos gesehen haben und dass Sie, falls es sich dort tatsächlich um denselben Fleck handelt, für den Teppich nichts von der Kaution abziehen. Ich fühle mich einfach wohler, wenn dies schriftlich festgehalten ist und nicht nur mündlich zugesagt wurde.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1947,
+    "output_tokens": 325,
+    "elapsed_ms": 2892.8574999990815,
+    "bot_input_tokens": 1839,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "b",
+    "original": "Des mit \"gesehen\" bestätig i Ihna gern, wenn die Fotos da san. Aber a schriftliche Zusag für die Kaution gib i Ihna jetzt net, bevor i den Teppich selber gseh'n hab. Wenn der Fleck auf'm Foto und im Wohnzimmer derselbe is, dann zieh i nix ab, des sag i Ihna scho. Aber des schau i mir am 28. an, und net vorher.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Те, що я їх «бачив», я охоче підтверджу, щойно фотографії надійдуть. А от письмової обіцянки щодо застави я вам зараз дати не можу, поки сам не побачу килим. Якщо пляма на фото і та, що у вітальні, — одна й та сама, то я нічого не віднімаю, це я вам кажу. Але дивитимуся я на це двадцять восьмого, а не раніше, якщо ви не заперечуєте.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2002,
+    "output_tokens": 162,
+    "elapsed_ms": 2621.6687919986725,
+    "bot_input_tokens": 2437,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Ну, якщо ви от щойно написали, що в такому разі нічого не віднімаєте, то це мене вже влаштовує, бо це, по суті, і є те, чого я хотіла, тож давайте так і залишимо: сьогодні ввечері я надсилаю фотографії, ви підтверджуєте, що їх отримали, а двадцять восьмого о десятій дивимося на килим разом, і якщо пляма та сама, то заставу ви повертаєте повністю, як ви й сказали. Дякую, що пішли назустріч, і до зустрічі!",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Wenn Sie soeben geschrieben haben, dass Sie in diesem Fall nichts abziehen, ist das für mich in Ordnung, denn genau das war mein Anliegen. Ich schlage daher folgendes Vorgehen vor: Ich sende Ihnen heute Abend die Fotos, Sie bestätigen den Erhalt, und am 28. um 10 Uhr sehen wir uns gemeinsam den Teppich an. Handelt es sich um denselben Fleck, erstatten Sie die Kaution wie zugesagt vollständig zurück. Vielen Dank für Ihr Entgegenkommen, und bis dahin!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1867,
+    "output_tokens": 228,
+    "elapsed_ms": 2211.5371670006425,
+    "bot_input_tokens": 2220,
+    "bot_output_tokens": 199
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "мені доведеться дещо з неї утримати",
+       "explanation": "«З неї» граматично відсилає до найближчого слова «пляма», тож виходить, ніби гроші утримають «з плями». Краще прямо назвати заставу.",
+       "better": "мені доведеться дещо утримати із застави"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "вам, будь ласка, потрібно буде це підтвердити, бо, зрештою, це ваша справа",
+       "explanation": "«Це ваша справа» українською звучить як «це ваші проблеми» і може здатися грубим. В оригіналі сказано, що довести це має орендарка. «Будь ласка» посеред констатації теж звучить незграбно.",
+       "better": "вам потрібно буде це довести, адже це, зрештою, лежить на вас"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Було б добре, щоб це було чітко видно.",
+       "explanation": "В оригіналі це чітка вимога («це має бути видно»), а переклад перетворив її на побажання. Пом'якшувати можна слова, але не саму суть.",
+       "better": "Мені важливо, щоб це було чітко видно."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Після цього ми, сподіваюся, домовимося як слід і по-справедливому.",
+       "explanation": "Додано «сподіваюся»: в оригіналі тут упевнене твердження, а не надія.",
+       "better": "Після цього ми домовимося як слід і по-справедливому."
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 10,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Але дивитимуся я на це двадцять восьмого, а не раніше, якщо ви не заперечуєте.",
+       "explanation": "Додане «якщо ви не заперечуєте» перетворює тверду позицію орендодавця на питання, ніби орендарка може з цим не погодитися. Стиль «gentle» не дозволяє робити з констатації прохання.",
+       "better": "Але подивлюся я на це двадцять восьмого, а не раніше."
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Те, що я їх «бачив»",
+       "explanation": "Стать орендодавця невідома, а переклад робить його чоловіком. Краще формулювання, яке не вимагає роду.",
+       "better": "Те, що фотографії мені надійшли і я їх переглянув(-ла)"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "folgendes Vorgehen",
+       "explanation": "За правилами німецької «Folgendes» у такому вжитку пишеться з великої літери. Це дрібна орфографічна помилка.",
+       "better": "Folgendes Vorgehen"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з української на німецьку точні й послідовно витримані в діловому стилі: довгі заплутані речення розбито на чіткі фрази без втрат змісту. У перекладах з німецької на українську пом'якшення інколи доходить до додавання власного змісту («якщо ви не заперечуєте», «сподіваюся»), трапляються незграбні формулювання («це ваша справа», «з неї»), а відправникові без підстав приписано чоловічий рід."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 8393,
+  "output_tokens": 2530,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

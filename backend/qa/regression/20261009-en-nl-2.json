@@ -1,0 +1,237 @@
+{
+ "key": "20261009-en-nl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "en",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Goeiemorgen buur, ik hoor dat je gisteren ineens aan 't klagen bent over den lawaai? Allez, 't was de verjaardag van mijn madam, da's maar één keer per jaar hé. En eerlijk gezegd, ge zijt zelf ook nie van de stilste, ik hoor u regelmatig tot na elven met die boxen bezig.",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Good morning, neighbour. I hear you suddenly started complaining about the noise yesterday? Come on, it was my wife's birthday, and that only happens once a year, you know. And to be honest, you're not exactly the quietest yourself. I regularly hear you at it with those speakers until after eleven.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 911,
+    "output_tokens": 99,
+    "elapsed_ms": 1577.262624996365,
+    "bot_input_tokens": 316,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Good morning! Fair enough, i get that a birthdya is a special thing, and honstly I wasnt trying to spoil it. Happy birthday to your wife by the way.\n\nAs for my speakers, you might be right, I didnt realise it carreied that far. I'll keep them down after 10 from now on, promise. Could you do the same for the ordinary evenings, so we both get some peace? No hard feelings from my side.",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Goeiemorgen. Een verjaardag is iets speciaals, dat snap ik. Ik wilde het niet verpesten. Gefeliciteerd met je vrouw trouwens.\n\nMijn boxen: je hebt misschien gelijk. Ik wist niet dat het zo ver droeg. Vanaf nu staan ze na tienen zachter. Beloofd. Doe jij hetzelfde op gewone avonden. Dan hebben we allebei rust. Van mijn kant geen wrok.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1316,
+    "output_tokens": 176,
+    "elapsed_ms": 2686.402791994624,
+    "bot_input_tokens": 449,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "Allez, da's nog eens een nette reactie, merci hé! Ik zal zeker de boodschap doorgeven aan mijn madam. En ja, afspraak: op gewone avonden hou ik 't ook binnen 't redelijke, ge gaat daar geen last meer van hebben. Gisteren was een uitzondering, 't was wat uit de hand gelopen, sorry daarvoor. Zonder wrok langs mijn kant ook, een pintje bij gelegenheid?",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Well, that's a decent reply for once, thanks a lot! I'll definitely pass the message on to my wife. And yes, deal: on ordinary evenings I'll keep it within reason too, you won't be bothered by it any more. Yesterday was an exception, it got a bit out of hand, sorry about that. No hard feelings on my side either, how about a pint sometime?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1398,
+    "output_tokens": 122,
+    "elapsed_ms": 1823.638709000079,
+    "bot_input_tokens": 624,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "a",
+    "original": "Thanks mate, I really appreciate that, and no worries about yesterday, it hapens. A pint sounds great, im in! Just tell me wich evening suits you and we'll sort it out. Cheers to quiet nights and good neigbours :)",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Dank je. Over gisteren: geen probleem, dat kan gebeuren. Een pintje doe ik. Zeg welke avond jou uitkomt, dan regelen we het. Op rustige nachten en goede buren :)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1754,
+    "output_tokens": 79,
+    "elapsed_ms": 1798.5449169937056,
+    "bot_input_tokens": 707,
+    "bot_output_tokens": 86
+   },
+   {
+    "side": "b",
+    "original": "Amai, top! Zaterdagavond zou voor mij goed uitkomen, rond een uur of acht bij mij in de tuin? Ik zorg voor 't bier, ge moogt zelf uw gezeur meebrengen, hahaha. Op goede buren, tot zaterdag dan!",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Wow, great! Saturday evening would work for me, around eight at my place, in the garden? I'll sort the beer, you're welcome to bring your own grumbling, hahaha. Here's to good neighbours, see you Saturday then!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1735,
+    "output_tokens": 78,
+    "elapsed_ms": 1717.270124994684,
+    "bot_input_tokens": 871,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "Saturday at eight works for me, see you in the garden! Ill bring the grumbling, and maybe some snaks too, haha. Have a good day mate!",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Zaterdag acht uur past. Tot dan in de tuin. Ik neem het gezeur mee en wat hapjes, haha. Fijne dag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2000,
+    "output_tokens": 55,
+    "elapsed_ms": 1544.2389160016319,
+    "bot_input_tokens": 867,
+    "bot_output_tokens": 56
+   },
+   {
+    "side": "b",
+    "original": "Top, zaterdag om acht uur dan! Hapjes zijn altijd welkom, dan zorg ik dat de frigo vol ligt. Ook nen fijne dag, buur, en tot dan!",
+    "source_lang": "nl",
+    "target_lang": "en",
+    "translation": "Great, Saturday at eight it is then! Snacks are always welcome, and I'll make sure the fridge is stocked. Have a good day too, neighbour, and see you then!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1703,
+    "output_tokens": 59,
+    "elapsed_ms": 1574.0310409964877,
+    "bot_input_tokens": 1029,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "a",
+    "original": "See you Saturday then, cheers mate! Ill bring somehting tasty, and no speakers in the garden, I promise, haha.",
+    "source_lang": "en",
+    "target_lang": "nl",
+    "translation": "Tot zaterdag dan, proost! Ik neem iets lekkers mee, en geen speakers in de tuin, dat beloof ik, haha.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1732,
+    "output_tokens": 53,
+    "elapsed_ms": 1084.927083000366,
+    "bot_input_tokens": 978,
+    "bot_output_tokens": 49
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Well, that's a decent reply for once, thanks a lot!",
+       "explanation": "Фламандське «da's nog eens een nette reactie» означає щире «оце так гарна відповідь». «For once» («хоч раз») додає докір, якого в оригіналі немає. У парі з «thanks a lot» фраза може прозвучати саркастично.",
+       "better": "Now that's a nice reply, thanks!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Tot zaterdag dan, proost!",
+       "explanation": "Англійське «cheers» тут означає прощання. Нідерландське «proost» — це лише тост, тому як прощання воно звучить дещо дивно.",
+       "better": "Tot zaterdag dan, salut!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Фламандські регіоналізми («allez», «amai», «madam», «frigo») передано живими англійськими відповідниками. Стиль «blunt» для англійських повідомлень витримано добре: прохання стали прямими, зайві пом'якшення прибрано, зміст збережено. Головна хиба — у рядку 3 додано «for once», що вносить небажаний докір; дрібна незграбність — калька «proost» як прощання."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5195,
+  "output_tokens": 1762,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

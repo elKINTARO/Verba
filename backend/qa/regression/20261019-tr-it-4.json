@@ -1,0 +1,268 @@
+{
+ "key": "20261019-tr-it-4",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Buongiorno e grazie per la disponibilità. Vorrei innanzitutto concordare con Lei la data definitiva della consegna delle chiavi; quanto alla cauzione, durante il sopralluogo ho purtroppo riscontrato una vistosa macchia sulla moquette del soggiorno, per cui mi vedrò costretto a trattenerne una parte a titolo di risarcimento.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Günaydın, ilginiz için çok teşekkür ederim. Öncelikle anahtarların teslimi için kesin tarihi sizinle birlikte belirlemek isterim. Depozito konusuna gelince, yaptığım kontrol sırasında maalesef oturma odasındaki halıfleks üzerinde dikkat çeken bir leke fark ettim; bu nedenle tazminat olarak depozitonun bir kısmını tutmak zorunda kalacağım. Anlayışınız için şimdiden teşekkür ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1311,
+    "output_tokens": 189,
+    "elapsed_ms": 2864.9606669787318,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "a",
+    "original": "günaydın tamam anahtar tarihini belirleyelim de depozitoyu kesmenize katılmıyorum açıkçası  halıfleks eski zaten ve normal kullanım aşınması sayılır  hangi leke var fotoğraf atabilir misiniz  ben 30unda teslim etmeyi düşünüyorum size uyar mı",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Buongiorno. D'accordo, fissiamo la data per le chiavi. Sulla trattenuta della cauzione non sono d'accordo. La moquette è vecchia e quella è normale usura. Mandi una foto della macchia. Io consegno il 30. Le va bene?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1396,
+    "output_tokens": 97,
+    "elapsed_ms": 2009.750791999977,
+    "bot_input_tokens": 529,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "Il 30 mi va benissimo: possiamo incontrarci alle dieci davanti all'appartamento, se per Lei è comodo. Quanto alla macchia, Le invierò volentieri una fotografia, ma devo precisare che non si tratta di semplice usura: è un alone scuro, esteso e ben definito, che a mio avviso non è riconducibile al normale utilizzo. Per equità, tratterrò soltanto una somma ragionevole, commisurata al costo della pulizia professionale.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Ayın 30'u bana çok uygun; sizin için de müsaitse saat onda dairenin önünde buluşabiliriz. Lekeye gelince, size memnuniyetle bir fotoğraf göndereceğim, ancak bunun basit bir aşınma olmadığını belirtmek zorundayım: koyu renkli, geniş ve net sınırları olan bir halka şeklinde ve bana kalırsa normal kullanımdan kaynaklanmıyor. Hakkaniyet gereği, yalnızca profesyonel temizliğin maliyetiyle orantılı makul bir tutarı tutacağım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1874,
+    "output_tokens": 218,
+    "elapsed_ms": 3047.478415974183,
+    "bot_input_tokens": 555,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "a",
+    "original": "30unda saat onda olur tamam not aldım  fotoğrafı görmeden bi şey diyemem ama halıfleks zaten yıllardır serili kimin döşediği belli değil  leke çıkarsa temizletirim kendim ayrıca profesyonel temizlik fişini getiririm sana  depozitonun tamamını teslimde almak istiyorum yani kesinti olmadan  olur mu",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Il 30 alle dieci va bene. Preso nota. Senza vedere la foto non dico nulla, ma la moquette è stesa da anni e non si sa nemmeno chi l'abbia messa. Se la macchia c'è, la faccio pulire io e ti porto lo scontrino della pulizia professionale. Voglio l'intera cauzione alla consegna, senza trattenute. Ci stai?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1822,
+    "output_tokens": 140,
+    "elapsed_ms": 1768.9277080062311,
+    "bot_input_tokens": 870,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "La Sua proposta è ragionevole, e La ringrazio per la disponibilità a occuparsi della pulizia. Tuttavia, poiché non posso verificare in anticipo la qualità dell'intervento, preferisco una soluzione più prudente: trattenere una somma contenuta, che restituirò per intero qualora, il giorno della consegna, la moquette risulti perfettamente pulita e la macchia scomparsa. Le invio intanto la fotografia, così potrà valutare di persona l'entità del danno.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Önerinizi makul buluyorum, temizlik işini üstlenmeye gönüllü olduğunuz için de teşekkür ederim. Ancak yapılacak temizliğin kalitesini önceden göremeyeceğim için biraz daha temkinli bir çözümü tercih ederim: küçük bir tutarı tutayım; teslim günü halıfleks tertemiz çıkar ve leke tamamen giderilmiş olursa bu tutarı eksiksiz olarak iade edeceğim. Bu arada fotoğrafı da gönderiyorum, böylece hasarın boyutunu kendiniz değerlendirebilirsiniz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2439,
+    "output_tokens": 228,
+    "elapsed_ms": 2656.0579580254853,
+    "bot_input_tokens": 868,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "a",
+    "original": "fotoğraf henüz gelmedi görünmüyor bir daha atar mısınız  küçük tutar dediğiniz ne kadar  teslim günü leke çıkmışsa zaten iade edeceğim diyorsunuz o zaman tutmaya gerek yok bence  temizlik fişi ve halının temiz halini orada birlikte görürüz  görüp memnun kalırsanız depozitonun hepsini aynı anda elden ya da havale ile verin  yazılı olarak da bi mesajla netleştirelim 30unda saat 10da tam teslim ve tam iade diye",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "La foto non è arrivata. Rimandala. Quanto sarebbe la \"somma contenuta\"? Dici che se il giorno della consegna la macchia è sparita, restituisci tutto. Allora non serve trattenere niente. Guardiamo lì insieme lo scontrino della pulizia e la moquette pulita. Se sei soddisfatto, mi dai tutta la cauzione subito, in contanti o con bonifico. Mettiamolo per iscritto in un messaggio: il 30 alle 10 in punto, consegna completa e restituzione completa.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2363,
+    "output_tokens": 193,
+    "elapsed_ms": 2223.9153340051416,
+    "bot_input_tokens": 1240,
+    "bot_output_tokens": 206
+   },
+   {
+    "side": "b",
+    "original": "Ha ragione: la fotografia non risulta ancora recapitata, e gliela rinvierò subito dopo questo messaggio. La somma che avrei trattenuto è di duecento euro, ma comprendo l'obiezione: se la moquette sarà pulita, la trattenuta perderebbe ogni ragione. Accetto dunque la Sua proposta, a una condizione precisa: che la macchia sia scomparsa del tutto e che mi mostri lo scontrino della pulizia professionale. In tal caso Le restituirò l'intera cauzione, tramite bonifico, il giorno stesso.\n\nConfermo per iscritto: giovedì 30, alle dieci in punto, davanti all'appartamento, consegna delle chiavi e verifica congiunta dello stato della moquette.",
+    "source_lang": "it",
+    "target_lang": "tr",
+    "translation": "Haklısınız, fotoğraf henüz size ulaşmamış görünüyor; bu mesajdan hemen sonra tekrar göndereceğim. Tutacağım tutar iki yüz avroydu, ancak itirazınızı anlıyorum: halıfleks temiz çıkarsa kesintinin hiçbir gerekçesi kalmaz. Bu nedenle önerinizi, tek bir şartla kabul ediyorum: lekenin tamamen çıkmış olması ve profesyonel temizliğin fişini bana göstermeniz. Bu durumda depozitonun tamamını aynı gün havaleyle iade edeceğim.\n\nYazılı olarak da teyit ediyorum: ayın 30'u Perşembe, saat tam onda, dairenin önünde anahtar teslimi ve halıfleksin durumunun birlikte kontrolü.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2811,
+    "output_tokens": 304,
+    "elapsed_ms": 2887.3326249886304,
+    "bot_input_tokens": 1239,
+    "bot_output_tokens": 271
+   },
+   {
+    "side": "a",
+    "original": "tamam anlaştık o zaman 30u perşembe saat 10da dairenin önünde anahtar teslimi ve halıfleks kontrolü  leke çıkmış ve fişi gösterirsem depozitonun tamamı aynı gün havale ile iade  fotoğrafı da bekliyorum bi bakayım  teşekkürler iyi günler",
+    "source_lang": "tr",
+    "target_lang": "it",
+    "translation": "Siamo d'accordo. Giovedì 30 alle 10 davanti all'appartamento: consegna delle chiavi e controllo della moquette. Se la macchia è sparita e ti mostro lo scontrino, restituisci l'intera cauzione lo stesso giorno con bonifico. Aspetto la foto, voglio vederla. Grazie, buona giornata.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2593,
+    "output_tokens": 129,
+    "elapsed_ms": 1660.8004160225391,
+    "bot_input_tokens": 1750,
+    "bot_output_tokens": 129
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Anlayışınız için şimdiden teşekkür ederim.",
+       "explanation": "Bu cümle orijinalde yok: çevirmen kendinden bir nezaket cümlesi eklemiş. Kibar üslup böyle eklemelere izin vermiyor.",
+       "better": "(cümle çıkarılmalı)"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "net sınırları olan bir halka şeklinde",
+       "explanation": "İtalyanca \"alone\" burada sadece belirgin bir iz, leke anlamına geliyor; \"halka şeklinde\" demek lekenin biçimine fazladan bir detay ekliyor.",
+       "better": "net sınırları olan bir leke"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Senza vedere la foto non dico nulla",
+       "explanation": "Orijinal \"bir şey diyemem\", yani \"bir şey söyleyemem\" diyor. Çeviri ise \"bir şey söylemiyorum\" gibi, konuşmayı reddeden bir ifadeye dönüşmüş.",
+       "better": "Senza vedere la foto non posso dire nulla"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Rimandala.",
+       "explanation": "Kiracı bu mesajda yeniden \"siz\" diye hitap ediyor (atar mısınız, diyorsunuz, verin). Çeviri ise samimi \"tu\" kullanmış. Doğrudan üslup hitap biçimini değiştirmeyi gerektirmez.",
+       "better": "La rimandi."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "il 30 alle 10 in punto, consegna completa",
+       "explanation": "Orijinaldeki \"tam\" kelimesi teslime ait (\"tam teslim\"). Çeviri bunu hem saate \"in punto\" olarak hem de teslime eklemiş, yani fazladan bir dakiklik vurgusu var.",
+       "better": "il 30 alle 10, consegna completa"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Se la macchia è sparita e ti mostro lo scontrino, restituisci l'intera cauzione",
+       "explanation": "Taraflar birbirine \"siz\" diye hitap ediyor. Çevirinin \"tu\"ya geçmesi gereksiz bir samimiyet katıyor.",
+       "better": "Se la macchia è sparita e Le mostro lo scontrino, restituisce l'intera cauzione"
+      }
+     ]
+    }
+   ],
+   "summary": "Çeviriler genel olarak doğru: tarihler, saat, 200 avro ve anlaşma şartları eksiksiz aktarılmış, doğrudan ve kibar üsluplar büyük ölçüde iyi uygulanmış. Başlıca sorunlar, kiracının resmî \"siz\" hitabının İtalyancada \"tu\"ya çevrilmesi ve ilk mesaja orijinalde olmayan bir teşekkür cümlesinin eklenmesi. Ayrıca birkaç küçük anlam kayması var."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6425,
+  "output_tokens": 2433,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,304 @@
+{
+ "key": "20261009-pl-fr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Alors, qu'est-ce qu'on fait ce week-end, mon pote ? Dis-moi pas qu'on va encore rester vautrés sur le canapé comme deux veaux, pardi ! 😄",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Zatem jakie mamy plany na ten weekend? Mam nadzieję, że nie spędzimy go znowu w bezruchu na kanapie, jak gdyby nic innego nie było do roboty. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 921,
+    "output_tokens": 75,
+    "elapsed_ms": 1676.6186670065508,
+    "bot_input_tokens": 313,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "a",
+    "original": "Skoro sam poruszasz ten temat, to mam dla nas propozycję znacznie lepszą od kanapy: wyjedźmy w sobotę nad morze! 🌊 Prognoza obiecuje słońce, a ja nie wyobrażam sobie piękniejszego sposobu na spłoszenie weekendowego lenistwa niż spacer brzegiem, wśród krzyków mew i zapachu soli. Co ty na to?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Puisque c'est toi qui amènes le sujet, j'ai une proposition bien meilleure que le canapé : partons samedi au bord de la mer ! 🌊 La météo annonce du soleil, et je ne vois pas de plus belle façon de chasser la flemme du week-end qu'une balade le long du rivage, parmi les cris des mouettes et l'odeur du sel. Qu'est-ce que t'en dis ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 975,
+    "output_tokens": 148,
+    "elapsed_ms": 2061.124459003622,
+    "bot_input_tokens": 375,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "b",
+    "original": "Ah ben dis donc, te voilà poète, mon bon ! 😄 Les mouettes, le sel... t'as avalé un recueil de poèmes ou quoi ? Mais bon, la mer, pourquoi pas, pardi. Faut voir le programme côté ventre : on mange quoi là-bas ? Si c'est un sandwich triangle tout sec sur un banc, je reste dans mon canapé avec mes veaux !",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "No proszę, zrobił się z ciebie poeta! 😄 Mewy, sól... czyżbyś połknął tomik wierszy? Skoro jednak mowa o morzu, możemy się wybrać. Musimy jeszcze ustalić kwestię posiłków: co będziemy tam jeść? Jeśli miałby to być suchy trójkątny sandwicz zjedzony na ławce, wolę zostać na kanapie razem z moimi cielakami!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1289,
+    "output_tokens": 162,
+    "elapsed_ms": 2415.512416999263,
+    "bot_input_tokens": 535,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "a",
+    "original": "Poeta, rzecz jasna, nie jada suchych kanapek, więc możesz spać spokojnie. 😄 Proponuję zacząć od świeżo smażonej flądry z frytkami, kupionej w jakiejś nadmorskiej smażalni, a na deser gorące gofry z bitą śmietaną, zjedzone na nadbrzeżnej promenadzie. Zgoda? Wtedy ruszamy w sobotę skoro świt, żeby uniknąć korków.",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Un poète, évidemment, ça ne mange pas de sandwichs secs, donc tu peux dormir sur tes deux oreilles. 😄 Je propose de commencer par une plie fraîchement frite avec des frites, achetée dans une friterie en bord de mer, et en dessert des gaufres bien chaudes avec de la chantilly, dégustées sur la promenade du front de mer. Marché conclu ? Dans ce cas, on part samedi aux aurores, histoire d'éviter les bouchons.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1290,
+    "output_tokens": 176,
+    "elapsed_ms": 2345.9672089957166,
+    "bot_input_tokens": 692,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "b",
+    "original": "Ah ben voilà, ça c'est parler, mon bon ! 😄 Une plie frite avec des frites et des gaufres à la chantilly, pardi, tu m'as eu par le ventre ! Par contre « aux aurores », faut pas pousser mémé dans les orties : on dit 8h et pas une minute avant, sinon je te fais le coup du veau qui ne bouge plus du canapé ! 😂",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Doskonale, właśnie tak należy to ująć. 😄 Smażona flądra z frytkami i gofry z bitą śmietaną to propozycja nie do odrzucenia, przekonał mnie Pan żołądkiem. Natomiast wyjazd o świcie to już przesada: proponuję godzinę 8:00 i ani minuty wcześniej, w przeciwnym razie zostanę na kanapie jak ten cielak, który nie daje się z niej ruszyć. 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1611,
+    "output_tokens": 171,
+    "elapsed_ms": 2538.3250410013716,
+    "bot_input_tokens": 862,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "a",
+    "original": "Ósma rano, zgoda, choć przyznaję, że robię to z bólem serca, bo moje korkowe obawy właśnie legły w gruzach. 😄 Przyjadę po ciebie punktualnie o 8:00, więc proszę nie kazać mi czekać pod drzwiami niczym woźnicy w deszczu. Jeśli zaś pójdzie nam gładko, zatrzymamy się jeszcze po drodze na kawę.",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Huit heures du matin, d'accord, même si je le fais le cœur lourd, car mes craintes d'embouteillages viennent de s'effondrer. 😄 Je passe te prendre à 8h pile, alors je te prie de ne pas me laisser poireauter devant ta porte comme un cocher sous la pluie. Et si tout se passe bien, on s'arrêtera encore en chemin pour un café.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1585,
+    "output_tokens": 141,
+    "elapsed_ms": 2044.43395799899,
+    "bot_input_tokens": 1035,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "b",
+    "original": "Marché conclu, mon bon, 8h pile et je serai en bas, pardi ! 😄 Et un petit café en route, ça se refuse pas, surtout si y a un croissant qui traîne avec. Mais gare à toi : si la plie est pas fraîche, je te laisse sur la plage avec les mouettes ! 😂 À samedi, poète !",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Umowa stoi, punktualnie o 8:00 będę na dole. 😄 Kawa po drodze to propozycja, której się nie odrzuca, zwłaszcza jeśli znajdzie się do niej rogalik. Uprzedzam jednak, że jeśli flądra nie będzie świeża, zostawię cię na plaży razem z mewami. 😂 Do soboty, poeto!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1811,
+    "output_tokens": 139,
+    "elapsed_ms": 2106.385166000109,
+    "bot_input_tokens": 1147,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Przysięgam na wszystkie mewy Bałtyku, że flądra będzie świeża, a rogalik czekał będzie na ciebie z należnymi honorami. 😄 W takim razie do soboty, o ósmej, pod twoim domem. Nie zapomnij tylko o kremie z filtrem i dobrym humorze!",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Je te jure sur toutes les mouettes de la Baltique que la plie sera fraîche et que le croissant t'attendra avec tous les honneurs dus à son rang ! 😄 Alors à samedi, à 8h, en bas de chez toi. N'oublie surtout pas la crème solaire et la bonne humeur !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1593,
+    "output_tokens": 112,
+    "elapsed_ms": 1807.1216659955098,
+    "bot_input_tokens": 1333,
+    "bot_output_tokens": 121
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "w bezruchu na kanapie, jak gdyby nic innego nie było do roboty",
+       "explanation": "Порівняння «як двоє телят» зникло, а натомість додано нову думку «наче нема чого більше робити». Через це пізніші згадки про телят втрачають зв'язок із цим рядком.",
+       "better": "bezczynnie na kanapie niczym dwa cielaki"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Qu'est-ce que t'en dis ?",
+       "explanation": "Оригінал написаний літературно, а розмовні «t'en» і «flemme» трохи знижують цей тон.",
+       "better": "Qu'en dis-tu ?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "c'est toi qui amènes le sujet",
+       "explanation": "Французькою тему зазвичай «abordent», а не «amènent», тож зворот звучить як калька.",
+       "better": "c'est toi qui abordes le sujet"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "czyżbyś połknął tomik wierszy?",
+       "explanation": "Стать співрозмовника невідома, проте переклад обрав чоловічий рід.",
+       "better": "czyżby ktoś tu połknął tomik wierszy?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "wolę zostać na kanapie razem z moimi cielakami!",
+       "explanation": "У першому рядку телят у перекладі не було, тому «мої телята» звучать для поляка дивно й незрозуміло.",
+       "better": "wolę zostać na kanapie i leżeć jak cielę!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "suchy trójkątny sandwicz",
+       "explanation": "Слово «sandwicz» польською звучить незвично, природніше сказати «kanapka».",
+       "better": "sucha kanapka w trójkącie"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "une plie fraîchement frite avec des frites",
+       "explanation": "Повтор «frite… frites» звучить незграбно.",
+       "better": "une plie tout juste sortie de la friture, avec des frites"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "przekonał mnie Pan żołądkiem",
+       "explanation": "Раптовий перехід на «Pan» між друзями, які в попередніх рядках були на «ти», звучить дивно навіть у діловому стилі. До того ж це знову чоловічий рід, хоча стать невідома.",
+       "better": "trafiłeś do mnie przez żołądek"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "przekonał mnie Pan żołądkiem",
+       "explanation": "«Переконав мене шлунком» означає, що співрозмовник переконував власним шлунком. Насправді сенс у тому, що він підкорив адресата через його шлунок.",
+       "better": "przekonałeś mnie przez żołądek"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mes craintes d'embouteillages viennent de s'effondrer",
+       "explanation": "Французькою це звучить так, ніби страхи зникли, а це суперечить «важкому серцю». Насправді йдеться про те, що зірвався план уникнути заторів.",
+       "better": "mon plan anti-bouchons vient de tomber à l'eau"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "poireauter",
+       "explanation": "Розмовне слово трохи знижує літературний тон оригіналу.",
+       "better": "attendre"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з польської на французьку загалом точні й природні, хоча подекуди трохи знижують літературний тон. У перекладах на польську діловий стиль витримано, але вони мають вади: невиправданий чоловічий рід, раптовий перехід на «Pan» і спотворене «переконав шлунком». Крім того, жарт про телят загублено в першому рядку, тож пізніші згадки про них стали незрозумілими."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5763,
+  "output_tokens": 3014,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

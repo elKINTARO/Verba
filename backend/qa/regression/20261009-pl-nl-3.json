@@ -1,0 +1,261 @@
+{
+ "key": "20261009-pl-nl-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "pl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry, pisze w sprawie rozmowy rekrutacyjenj na stanowisko, na które aplikowałam. Czy moge jeszcze zapytać o widełki wynagrodzenai i czy jest możliwość pracy zdalnj?",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Goedemiddag, ik schrijf u naar aanleiding van het sollicitatiegesprek voor de functie waarop ik heb gesolliciteerd. Mag ik u nog vragen naar de salarisrange en of er de mogelijkheid bestaat om op afstand te werken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 847,
+    "output_tokens": 100,
+    "elapsed_ms": 1835.980625000957,
+    "bot_input_tokens": 396,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "b",
+    "original": "dag, ja leuk dat je reageert. salaris hangt af van ervaring, ligt rond de 3500-4200 bruto p/m bij 40 uur en thuiswerken kan 2 dagen p/w. wat voor ervaring heb je eigenlijk al in dit vak en hoe lang ongeveer",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, miło, że się odezwałaś. Wynagrodzenie zależy od doświadczenia, wynosi około 3500–4200 brutto miesięcznie przy 40 godzinach tygodniowo, a praca zdalna jest możliwa 2 dni w tygodniu. Jakie masz właściwie dotychczasowe doświadczenie w tej branży i mniej więcej jak długie?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1031,
+    "output_tokens": 144,
+    "elapsed_ms": 2097.113707997778,
+    "bot_input_tokens": 417,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Dziekuję za informacje. Mam okolo 3 lat doświadczenia w tej branży, głownie w obsłudze klienta i koordynacji projketów. Czy te 2 dni zdalne są stałe, czy można je ustalac elastycznie z zespołem?",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Dank u voor de informatie. Ik heb ongeveer 3 jaar ervaring in deze branche, voornamelijk in klantenservice en projectcoördinatie. Zijn die 2 thuiswerkdagen vast, of kunnen ze flexibel met het team worden afgestemd?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1109,
+    "output_tokens": 103,
+    "elapsed_ms": 1847.1988750025048,
+    "bot_input_tokens": 632,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "thuiswerkdagen zijn redelijk flexibel, wel afstemmen met het team zodat er altijd genoeg mensen op kantoor zijn. 3 jaar klinkt goed, wat deed je precies bij projectcoördinatie en welke tools gebruikte je. dan kunnen we daarna een tijd prikken voor het gesprek, past volgende week dinsdag of donderdag middag jou?",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dni pracy zdalnej są dość elastyczne, trzeba je tylko uzgadniać z zespołem, żeby w biurze zawsze było wystarczająco dużo osób. 3 lata to dobry wynik. Czym dokładnie zajmowałaś się w koordynacji projektów i z jakich narzędzi korzystałaś? Potem możemy umówić termin rozmowy — czy pasuje Ci przyszły wtorek lub czwartek po południu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1269,
+    "output_tokens": 165,
+    "elapsed_ms": 2077.9829579987563,
+    "bot_input_tokens": 629,
+    "bot_output_tokens": 143
+   },
+   {
+    "side": "a",
+    "original": "Koordynowałam harmonogramy i budżety małych projektów, pilnowałam terminów i kontaktu z klientem. Pracowałam głównie w Jirze, Trello i Excelu. Wtorek po 15 mi pasuje, czy mogłabym prosic o potwierdzenie godziny?",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Ik coördineerde de planningen en budgetten van kleine projecten en bewaakte de deadlines en het contact met de klant. Ik werkte vooral met Jira, Trello en Excel. Dinsdag na 15.00 uur past mij goed, zou ik om een bevestiging van het tijdstip mogen vragen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1361,
+    "output_tokens": 113,
+    "elapsed_ms": 1897.2687079949537,
+    "bot_input_tokens": 892,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "b",
+    "original": "top, dan prikken we dinsdag om 15.30 uur, past dat? duurt ongeveer een uur en is op kantoor, ik stuur je het adres en een bevestiging per mail nog door. heb je nog vragen vooraf",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Świetnie, w takim razie umówmy się na wtorek na 15:30, pasuje Pani? Spotkanie potrwa mniej więcej godzinę i odbędzie się w biurze, adres oraz potwierdzenie prześlę jeszcze mailem. Czy ma Pani jakieś pytania przed spotkaniem?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1448,
+    "output_tokens": 118,
+    "elapsed_ms": 1970.5381660023704,
+    "bot_input_tokens": 885,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "a",
+    "original": "Tak, wtorek 15:30 mi pasuje, dziekuję. Pytań już nie mam, bo wszystko co chciałam wiedzieć o wynagrodzeniu i pracy zdalnej juz ustaliliśmy. Poczekam na maila z adresem, do zobaczenai!",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Ja, dinsdag 15.30 uur past me, dank je wel. Vragen heb ik verder niet, want alles wat ik wilde weten over het salaris en het thuiswerken hebben we al besproken. Ik wacht op de mail met het adres, tot dinsdag!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1454,
+    "output_tokens": 97,
+    "elapsed_ms": 1703.9369589983835,
+    "bot_input_tokens": 1117,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "prima, dan zie ik je dinsdag om 15.30 uur, mail komt vandaag nog. tot dan en succes met de voorbereiding",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Świetnie, to zobaczymy się we wtorek o 15:30, mail przyjdzie jeszcze dziś. Do zobaczenia i powodzenia w przygotowaniach!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1403,
+    "output_tokens": 67,
+    "elapsed_ms": 1262.8083329982474,
+    "bot_input_tokens": 1064,
+    "bot_output_tokens": 56
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Goedemiddag",
+       "explanation": "«Dzień dobry» — це звичайне привітання без прив'язки до часу, а «Goedemiddag» означає саме «добрий день (по обіді)». Різниця дрібна, але зайва.",
+       "better": "Goedendag"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "i mniej więcej jak długie?",
+       "explanation": "Польською так не кажуть: про тривалість досвіду питають «як довго», а не «яке довге». Фраза звучить незграбно.",
+       "better": "i mniej więcej od jak dawna?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "3 lata to dobry wynik.",
+       "explanation": "В оригіналі сказано «3 роки звучить добре», а не «це хороший результат». Відтінок трохи змінено, як ніби досвід оцінюють як досягнення.",
+       "better": "3 lata brzmi dobrze."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "pasuje Pani?",
+       "explanation": "Менеджер пише неформально, на «ти» («je»), і в попередніх повідомленнях переклад теж звертався на «ти». Тут раптом з'являється офіційне «Pani», і тон стає непослідовним та надто формальним.",
+       "better": "pasuje Ci?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "dank je wel",
+       "explanation": "Кандидатка пише ввічливо й стримано, і раніше переклад передавав це через «u». Тут він раптом переходить на «je», тому звертання стає непослідовним.",
+       "better": "dank u wel"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає всі факти: суми, дні, години, інструменти. Рід кандидатки скрізь правильний. Слабке місце — непослідовне звертання: в одному повідомленні переклад раптом переходить на «Pani», в іншому — на «je». Також трапляються поодинокі незграбні фрази на кшталт «jak długie»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5338,
+  "output_tokens": 1526,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

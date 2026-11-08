@@ -1,0 +1,274 @@
+{
+ "key": "20261008-uk-fr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий день! Вибач, що турбую, але знаю, що ти працюєш в офісі, де займаються питаннями міграції. Чи не могла б ти підказати, які документи потрібні для оформлення посвідки на проживання і скільки часу зазвичай триває розгляд?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Bonjour,\n\nJe vous prie de m'excuser de vous déranger, mais je sais que vous travaillez dans un bureau qui traite les questions de migration. Pourriez-vous m'indiquer quels documents sont nécessaires pour constituer une demande de titre de séjour, ainsi que la durée habituelle de son instruction ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 800,
+    "output_tokens": 117,
+    "elapsed_ms": 1746.7360420014302,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "salut pas de souci | ça dépend du type de titre (salarié étudiant famille) mais en gros il faut passeport valide, justificatif de domicile récent, photos d'identité, acte de naissance traduit et le visa ou l'ancien titre | après selon le motif contrat de travail ou certificat de scolarité ou livret de famille etc | côté délais compte 2 à 4 mois en moyenne et dépose bien avant l'expiration, idéalement 2-3 mois avant | l'erreur classique c'est d'attendre le dernier moment ou de rapporter des copies non traduites ou périmées | tu postules pour quel motif toi",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Привіт. Залежить від типу посвідки (працівник, студент, сім'я). Загалом потрібні: чинний паспорт, свіже підтвердження місця проживання, фото на документи, перекладене свідоцтво про народження та віза або стара посвідка. Далі за підставою: трудовий договір, довідка з навчального закладу, сімейна книжка тощо. Розгляд триває в середньому 2–4 місяці. Подавай документи задовго до закінчення терміну, найкраще за 2–3 місяці. Типова помилка: чекати до останнього або приносити неперекладені чи прострочені копії. Яку підставу ти обираєш?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1118,
+    "output_tokens": 226,
+    "elapsed_ms": 2485.4894999989483,
+    "bot_input_tokens": 454,
+    "bot_output_tokens": 219
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую за такі докладні роз'яснення! Я планую оформлювати посвідку за сімейною підставою, бо мій чоловік уже має законний статус. Чи потрібно в такому разі додатково подавати свідоцтво про шлюб, перекладене та засвідчене, і чи вимагають підтвердження його доходу або житла?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Je vous remercie sincèrement pour ces explications très détaillées. Je prévois de déposer ma demande de titre de séjour pour motif familial, mon mari bénéficiant déjà d'un statut légal. Dans ce cas, dois-tu fournir en complément l'acte de mariage, traduit et certifié ? Par ailleurs, exige-t-on un justificatif de ses revenus ou de son logement ?\n\nCorrection, to keep the register consistent and the addressee properly handled:\n\nJe te remercie sincèrement pour ces explications très détaillées. Je prévois de déposer ma demande de titre de séjour pour motif familial, mon mari bénéficiant déjà d'un statut légal. Dans ce cas, faut-il fournir en complément l'acte de mariage, traduit et certifié ? Par ailleurs, exige-t-on un justificatif de ses revenus ou de son logement ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1204,
+    "output_tokens": 308,
+    "elapsed_ms": 2685.1677089980512,
+    "bot_input_tokens": 665,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "oui l'acte de mariage il le faut, traduit par un traducteur assermenté et souvent il faut aussi qu'il soit récent (moins de 3 mois parfois) | pour les revenus et le logement oui en général on demande les deux pour ton mari: bulletins de salaire ou avis d'imposition des derniers mois, et bail ou quittance de loyer ou titre de propriété | il faudra aussi sa copie de titre de séjour et sa pièce d'identité | l'erreur que les gens font c'est de ne pas vérifier les seuils de ressources avant de déposer, du coup dossier refusé ou en attente | va voir la liste exacte sur le site de la préfecture car ça change selon les endroits",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Так, свідоцтво про шлюб потрібне. Переклад робить присяжний перекладач. Часто документ має бути свіжим, іноді не старшим за 3 місяці. Доходи й житло зазвичай перевіряють обидва. Для чоловіка подай: розрахункові листки або податкову декларацію за останні місяці, а також договір оренди, квитанцію про оплату оренди або документ про право власності. Додай копію його посвідки на проживання та документа, що посвідчує особу. Люди часто не перевіряють пороги доходу перед подачею. Наслідок: відмова або затримка розгляду. Точний перелік дивись на сайті префектури. У різних місцях він різний.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1481,
+    "output_tokens": 240,
+    "elapsed_ms": 3154.4437919983466,
+    "bot_input_tokens": 981,
+    "bot_output_tokens": 244
+   },
+   {
+    "side": "a",
+    "original": "Щиро дякую, це дуже допомогло! Я неодмінно перевірю на сайті префектури точний перелік і пороги доходу, а також подбаю про свіжий переклад свідоцтва про шлюб. Востаннє уточню: чи потрібно записуватися на подачу документів заздалегідь, чи можна просто прийти особисто?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Je vous remercie sincèrement, cela m'a été très utile. Je consulterai sans faute le site de la préfecture afin de vérifier la liste exacte des pièces et les seuils de revenus, et je ferai également établir une traduction récente de l'acte de mariage. Une dernière précision : faut-il prendre rendez-vous à l'avance pour déposer le dossier, ou est-il possible de se présenter directement au guichet ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1567,
+    "output_tokens": 150,
+    "elapsed_ms": 2006.2363750002987,
+    "bot_input_tokens": 1026,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "de rien | en général faut prendre rdv, souvent en ligne sur le site de la préfecture, se présenter direct au guichet ça passe rarement | et les créneaux partent vite donc check souvent ou dès que tu as ton dossier prêt | garde bien la confirmation du rdv imprimée | et en attendant la décision tu reçois un récépissé, garde le précieusement il prouve que tu es en règle | bon courage pour ton dossier",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Нема за що. Запис потрібен: зазвичай онлайн на сайті префектури. Прийти просто до віконця майже ніколи не виходить. Вільні місця розбирають швидко, тож перевіряй сайт часто або записуйся, щойно зберeш документи. Роздрукуй підтвердження запису й тримай при собі. Поки чекаєш на рішення, тобі видадуть розписку (récépissé). Збережи її: вона доводить, що ти перебуваєш тут легально. Успіху з документами.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1753,
+    "output_tokens": 181,
+    "elapsed_ms": 2784.060624999256,
+    "bot_input_tokens": 1375,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "Щиро дякую за всі поради, особливо за підказку про розписку та запис онлайн! Тепер я чітко розумію, з чого починати. Гарного тобі дня!",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Je vous remercie sincèrement pour tous vos conseils, en particulier pour l'information concernant le récépissé et la prise de rendez-vous en ligne. J'ai maintenant une idée claire de la marche à suivre. Je vous souhaite une très bonne journée.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1685,
+    "output_tokens": 95,
+    "elapsed_ms": 1647.8307500001392,
+    "bot_input_tokens": 1328,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "b",
+    "original": "avec plaisir | n'hésite pas si t'as un doute en préparant le dossier | bonne journée à toi aussi et bon courage",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "З задоволенням | не вагайся, якщо щось незрозуміло під час підготовки документів | гарного дня й удачі з досьє",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1233,
+    "output_tokens": 50,
+    "elapsed_ms": 1302.693542002089,
+    "bot_input_tokens": 1623,
+    "bot_output_tokens": 52
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 1,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Correction, to keep the register consistent and the addressee properly handled:",
+       "explanation": "Читач отримав дві версії перекладу та службову примітку англійською мовою. Це внутрішній текст перекладача, який не мав потрапити до співрозмовника.",
+       "better": "Je vous remercie sincèrement pour ces explications très détaillées. Je prévois de déposer ma demande de titre de séjour pour motif familial, mon mari bénéficiant déjà d'un statut légal. Dans ce cas, faut-il fournir en complément l'acte de mariage, traduit et certifié ? Par ailleurs, exige-t-on un justificatif de ses revenus ou de son logement ?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "dois-tu fournir en complément l'acte de mariage",
+       "explanation": "У першій версії виходить, що це співрозмовник має подати свідоцтво про шлюб. Насправді авторка питає, чи потрібно подавати його їй.",
+       "better": "faut-il fournir en complément l'acte de mariage"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Je vous remercie sincèrement pour ces explications très détaillées.",
+       "explanation": "Звертання непослідовне: в одному тексті перемішано «vous» і «tu». Для ділового стилю це помітний збій.",
+       "better": "Je vous remercie sincèrement pour ces explications très détaillées."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Доходи й житло зазвичай перевіряють обидва.",
+       "explanation": "Речення звучить незграбно. Слово «обидва» тут двозначне й не по-українськи.",
+       "better": "Зазвичай вимагають підтвердити і доходи, і житло."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "зберeш",
+       "explanation": "У слові латинська літера «e» замість кириличної. Це технічна помилка, яку видно під час пошуку чи копіювання.",
+       "better": "збереш"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "З задоволенням | не вагайся, якщо щось незрозуміло під час підготовки документів | гарного дня й удачі з досьє",
+       "explanation": "У перекладі лишилися службові роздільники «|» і немає нормальних речень, хоча в інших повідомленнях вони були. «Не вагайся» — калька з французької.",
+       "better": "Із задоволенням. Якщо щось буде незрозуміло під час підготовки документів, звертайся. Гарного дня й тобі, удачі."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "удачі з досьє",
+       "explanation": "«Досьє» в такому контексті українською звучить як калька. Природніше сказати «з документами». До того ж пропущено «й тобі» у відповідь на побажання.",
+       "better": "гарного й тобі дня, удачі з документами"
+      }
+     ]
+    }
+   ],
+   "summary": "Більшість повідомлень перекладено точно: зміст, цифри й терміни збережено, ділове та пряме звучання витримано. Головний провал — третє повідомлення: читач побачив дві версії тексту і службову примітку, а перша версія ще й спотворювала зміст. Останнє повідомлення залишилося неоформленим, із роздільниками та кальками."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5985,
+  "output_tokens": 2203,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

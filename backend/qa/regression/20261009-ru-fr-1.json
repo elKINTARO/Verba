@@ -1,0 +1,312 @@
+{
+ "key": "20261009-ru-fr-1",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! Мне бы на приём попасть на этой неделе, а то спина опять разболелась, уж сколько раз возвращается, мочи нету. Подскажите, есть у вас свободные окошки?",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Bonjour. Je dois avoir un rendez-vous cette semaine. Mon dos me fait de nouveau mal, il revient sans arrêt, je n'en peux plus. Indiquez-moi vos créneaux libres.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 974,
+    "output_tokens": 80,
+    "elapsed_ms": 2034.056791999319,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Bonjour, désolé d'apprendre que votre dos vosu fait encore souffrir. J'ai un créneua jeudi à 10h30 ou vendredi à 14h, loequel vous arrangerait ? Et depuis quand avez-vous cette douleur, svp ?",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! Жаль, что спина опять вас беспокоит. Могу записать вас на четверг в 10:30 или на пятницу в 14:00 — какое время вам удобнее? И давно у вас эта боль?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1143,
+    "output_tokens": 79,
+    "elapsed_ms": 1694.7908750007628,
+    "bot_input_tokens": 432,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "a",
+    "original": "Ой, спасибо! Лучше бы на четверг, на 10:30, мне так сподручнее будет. Болит-то уж давненько, месяца три, то отпустит, то опять прихватит. А к какому врачу вы меня запишете, к неврологу или к кому?",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Jeudi, 10 h 30. C'est plus pratique pour moi. J'ai mal depuis trois mois. Ça passe, puis ça reprend. Avec quel médecin me donnez-vous rendez-vous ? Un neurologue, ou un autre ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1225,
+    "output_tokens": 93,
+    "elapsed_ms": 1867.5398749983287,
+    "bot_input_tokens": 497,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "b",
+    "original": "Parfait, jeudi 10h30 c'est noté. Vous serez avec le Dr Martin, mdécin généraliste, c'est lui qui voit d'abord les douleurs de dos et il vous orientra vers un spécialiste si besoin. Pouvez-vosu me donner votre nom et prénom pour finaliser ?",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Отлично, четверг, 10:30 — записала. Вы попадёте к доктору Мартену, он терапевт. Со спиной все сначала идут к нему, а если надо, он направит вас к узкому специалисту. Назовите, пожалуйста, ваши имя и фамилию, чтобы я оформила запись.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1350,
+    "output_tokens": 110,
+    "elapsed_ms": 1702.952457999345,
+    "bot_input_tokens": 622,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Ладно, к терапевту так к терапевту, вам виднее. Меня Ольга Петровна Сидорова зовут. Мне с собой чего брать-то надобно, полис, паспорт? Может, снимки какие, если раньше делала?",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Va pour le généraliste. Je m'appelle Olga Petrovna Sidorova. Qu'est-ce que je dois apporter : carte vitale, pièce d'identité ? Et les radios, si j'en ai déjà fait ? Dites-moi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1423,
+    "output_tokens": 90,
+    "elapsed_ms": 1914.2842080036644,
+    "bot_input_tokens": 701,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Merci Mme Sidorova, c'est bien noté pour jeudi à 10h30 avec le Dr Martin. Oui, apportez votre carte vitale, une pièce d'identié et votre carte de mutulle si vous en avez une. Et aussi les radios ou comptes rendus d'imagrie que vous avez déjà, ça aidera bcp le docteur. À jeudi !",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Спасибо, Ольга Петровна, записала вас на четверг, 10:30, к доктору Мартену. Да, берите с собой карту Vitale (это полис медстрахования), документ, удостоверяющий личность, и карту взаимного страхования, если она у вас есть. И снимки или заключения по обследованиям, какие уже делали, тоже захватите, врачу это очень поможет. До четверга!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1563,
+    "output_tokens": 140,
+    "elapsed_ms": 1839.30579200387,
+    "bot_input_tokens": 827,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Спасибо вам огромное, милая! Всё поняла, в четверг к половине одиннадцатого буду как штык. Снимки поищу, чай, где-то в шкафу лежат. Всего вам доброго!",
+    "source_lang": "ru",
+    "target_lang": "fr",
+    "translation": "Merci. J'ai tout compris. Jeudi, je serai là à dix heures et demie précises. Je cherche les radios. Elles sont sûrement dans un placard. Au revoir.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1558,
+    "output_tokens": 66,
+    "elapsed_ms": 1644.866082999215,
+    "bot_input_tokens": 926,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "b",
+    "original": "Parfait, à jeudi alors Mme Sidorova ! Si vous ne trouvez pas les radios ce n'est pas grave, venez qaund même. Arrivez uen petite dizaine de minutes avant si possible. Bon courage pour la douleur, au revoir !",
+    "source_lang": "fr",
+    "target_lang": "ru",
+    "translation": "Отлично, тогда до четверга, Ольга Петровна! Если снимки не найдёте, ничего страшного, всё равно приходите. Постарайтесь приехать минут за десять до приёма, если получится. Держитесь, чтобы спина поменьше беспокоила. До свидания!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1562,
+    "output_tokens": 101,
+    "elapsed_ms": 1970.3966250017402,
+    "bot_input_tokens": 1027,
+    "bot_output_tokens": 100
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "il revient sans arrêt",
+       "explanation": "Займенник «il» граматично відноситься до спини, а не до болю, тож виходить, що «спина постійно повертається». В оригіналі мова про біль, що повертається.",
+       "better": "la douleur revient sans arrêt"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Je dois avoir un rendez-vous cette semaine.",
+       "explanation": "В оригіналі це прохання («мені б потрапити»), а переклад звучить як обов'язок («я мушу»). Для прямого стилю краще просто сказати, що потрібно.",
+       "better": "Il me faut un rendez-vous cette semaine."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "J'ai mal depuis trois mois.",
+       "explanation": "В оригіналі «місяці зо три», тобто приблизно. У перекладі ця приблизність зникла.",
+       "better": "J'ai mal depuis environ trois mois."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Avec quel médecin me donnez-vous rendez-vous ?",
+       "explanation": "Звучить трохи громіздко. Французи частіше кажуть «chez quel médecin».",
+       "better": "Chez quel médecin vous m'inscrivez ?"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "записала",
+       "explanation": "Стать адміністратора невідома, а переклад зробив її жінкою. У французькому «c'est noté» роду немає, тож краще нейтральна форма.",
+       "better": "записываю"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "чтобы я оформила запись",
+       "explanation": "Тут теж приписано жіночий рід адміністраторові, стать якого невідома.",
+       "better": "чтобы оформить запись"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Dites-moi.",
+       "explanation": "Наприкінці додано окреме «Скажіть мені», якого в оригіналі немає. Сенс не страждає, але це зайве доповнення.",
+       "better": ""
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "записала вас",
+       "explanation": "Знову адміністраторові приписано жіночий рід, хоча стать невідома.",
+       "better": "записываю вас"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "карту взаимного страхования",
+       "explanation": "Це дослівна калька з «mutuelle». Російською так не кажуть, і читачеві незрозуміло, про що йдеться: насправді це картка додаткового медичного страхування.",
+       "better": "карту дополнительной страховки"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "документ, удостоверяющий личность",
+       "explanation": "Канцелярський зворот, який не пасує до розмовного стилю.",
+       "better": "паспорт или другой документ"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Je cherche les radios.",
+       "explanation": "В оригіналі «пошукаю», тобто майбутній час, а в перекладі «шукаю» зараз.",
+       "better": "Je chercherai les radios."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Держитесь, чтобы спина поменьше беспокоила.",
+       "explanation": "Фраза складена незграбно: виходить, ніби людина має «триматися», щоб спина менше боліла.",
+       "better": "Держитесь, пусть спина поскорее отпустит."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає дати, час, ім'я та суть розмови, а прямий стиль для пацієнтки витримано: ввічливі звороти прибрано, прохання стали вказівками. Головні вади такі: адміністраторові кілька разів приписано жіночий рід, є калька «карта взаимного страхования» і незграбні фрази («il revient» про спину, побажання в останньому рядку). Регіональний колорит пацієнтки у прямому стилі закономірно зник."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5142,
+  "output_tokens": 2586,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

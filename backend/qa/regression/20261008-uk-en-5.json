@@ -1,0 +1,289 @@
+{
+ "key": "20261008-uk-en-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "en",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Доброго вечора! Вибачте що турбую, я ваша сусідка знизу. Після 22:00 в вас дуже чутно музикц чи якісь стуки, і я нє можу заснути. Можемо якось домовитись щоб пісял десятої було тихіше?",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Hi, good evening! Sorry to bother you, I'm your neighbor from downstairs. After 10 pm I can hear a lot of music or some thumping from your place, and I can't fall asleep. Could we maybe work something out so it's quieter after ten?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 796,
+    "output_tokens": 86,
+    "elapsed_ms": 1443.7928330007708,
+    "bot_input_tokens": 394,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Evening! Ah, right, that'll have been Saturday, me mate's birthday, so it was. Fair enough, it ran a bit late, but that's once in a blue moon, like. And no offence now, but your own place isn't exactly a library either, I hear your telly and the kids running about of a morning. Happy enough to keep it down after ten on a normal night though.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Добрий вечір! Ага, це, мабуть, була субота, у мого друга був день народження. Так, трохи затягнулося, але таке буває дуже рідко. І не сприймайте, будь ласка, як образу, але у вас теж не бібліотечна тиша: зранку я чую і телевізор, і як бігають діти. Втім, у звичайні дні після десятої вечора я охоче буду тихіше, якщо вам так буде зручніше.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1093,
+    "output_tokens": 156,
+    "elapsed_ms": 2631.1536249995697,
+    "bot_input_tokens": 384,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам велике, що готові піти назустріч! І ви праві, діти в мене справді гупають, особливо зранку, я з ними поговорю і теж слідкуватиму за телевізором. А якщо знову буде якесь свято, просто напишіть мені заздалегідь, і я хоч буду знати і підготуюсь)",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Thanks so much for meeting me halfway! And you're right, my kids really do stomp around, especially in the mornings. I'll talk to them and I'll keep an eye on the TV too. And if you've got another party coming up, just text me ahead of time, so at least I'll know and be ready :)",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1091,
+    "output_tokens": 95,
+    "elapsed_ms": 1982.5570419998257,
+    "bot_input_tokens": 645,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "Grand so, that sounds fair enough! I'll give you a shout before any do, no bother at all. And don't be worrying about the kids, sure they're only kids, I'd just ask ye to go easy on the telly of a late night. Cheers for being so decent about it.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Чудово, то й добре, мене це цілком влаштовує! Я обов'язково напишу вам перед кожним святом, це зовсім не проблема. І не хвилюйтеся через дітей, вони ж ще діти, я б лише попросила вас, якщо можна, не вмикати телевізор надто гучно пізно ввечері. Дуже дякую, що ви так ставитеся до цього з розумінням.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1299,
+    "output_tokens": 142,
+    "elapsed_ms": 2306.1174579997896,
+    "bot_input_tokens": 597,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "a",
+    "original": "Звісно, телевізор після десятої буду вмикати тихіше, домовились! Дякую вам, що так спокійно все обговорили, дуже приємно мати таку розумну сусідку) Гарного вам вечора і солодких снів!",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Of course, I'll keep the TV down after ten, deal! Thanks for talking it through so calmly, it's really nice having such a sensible neighbor :) Have a good evening and sweet dreams!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1257,
+    "output_tokens": 67,
+    "elapsed_ms": 1473.8838750017749,
+    "bot_input_tokens": 902,
+    "bot_output_tokens": 87
+   },
+   {
+    "side": "b",
+    "original": "Deal so! Yerra, you're very good yourself, it's a pleasure having a neighbour who'll just knock and have a chat. Sleep well tonight, and I'll keep it down, don't you worry. Night now!",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Домовились! Та ви й самі дуже добра, мені приємно мати сусідку, яка просто приходить і розмовляє. Гарно вам поспати сьогодні, а я триматиму тишу, не хвилюйтеся. На добраніч!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1453,
+    "output_tokens": 87,
+    "elapsed_ms": 1858.9288750008564,
+    "bot_input_tokens": 751,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "a",
+    "original": "Дякую, і вам на добраніч! Якщо щось буде заважати, пишіть мені сміло, я теж не ображусь)",
+    "source_lang": "uk",
+    "target_lang": "en",
+    "translation": "Thanks, and good night to you too! If anything bothers you, just message me, I won't take offense either.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1028,
+    "output_tokens": 29,
+    "elapsed_ms": 870.1099999998405,
+    "bot_input_tokens": 1072,
+    "bot_output_tokens": 51
+   },
+   {
+    "side": "b",
+    "original": "Will do, sure that's the way to go about it! Good night to you now, mind yourself.",
+    "source_lang": "en",
+    "target_lang": "uk",
+    "translation": "Звісно, це найкращий спосіб! Гарного вам вечора, дбайте про себе.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1032,
+    "output_tokens": 36,
+    "elapsed_ms": 1015.4112499985786,
+    "bot_input_tokens": 858,
+    "bot_output_tokens": 34
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "якщо вам так буде зручніше",
+       "explanation": "Перекладач додав умову, якої в оригіналі немає: сусід просто погоджується бути тихіше після десятої.",
+       "better": "Втім, у звичайні вечори після десятої я охоче поводитимусь тихіше."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "я охоче буду тихіше",
+       "explanation": "Сказати «буду тихіше» без дієслова звучить трохи незграбно.",
+       "better": "я охоче поводитимусь тихіше"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "я б лише попросила вас",
+       "explanation": "Стать відправника невідома, а переклад робить його жінкою. Через це сусідка далі звертається до нього як до «сусідки».",
+       "better": "я лише хотів би попросити вас"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "я б лише попросила вас",
+       "explanation": "Через жіночу форму A у наступному повідомленні називає співрозмовника «розумною сусідкою», хоча стать B не відома.",
+       "better": "прошу лише, якщо можна"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Чудово, то й добре, мене це цілком влаштовує!",
+       "explanation": "Нагромадження «чудово» і «то й добре» звучить неприродно.",
+       "better": "Чудово, це цілком чесно!"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Гарно вам поспати сьогодні",
+       "explanation": "Дослівна калька, українською так не кажуть.",
+       "better": "Добре вам виспатися сьогодні"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "I won't take offense either.",
+       "explanation": "Загублено смайлик «)», який робив повідомлення теплішим і невимушеним.",
+       "better": "I won't take offense either :)"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Звісно, це найкращий спосіб!",
+       "explanation": "Пропущено «Will do» — обіцянку так і робити, тобто писати.",
+       "better": "Так і зроблю, це найкращий спосіб!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Гарного вам вечора",
+       "explanation": "В оригіналі прощання на ніч — «Good night», а не побажання гарного вечора.",
+       "better": "На добраніч вам"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає тон: український текст з одруківками зрозумілий, а ірландські регіоналізми переведено живою, м'якою мовою. Головна вада — довільна жіноча форма для B у рядку 4, через яку A потім називає B «сусідкою». Ще трапляються дрібні пропуски («Will do») і кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4955,
+  "output_tokens": 2023,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

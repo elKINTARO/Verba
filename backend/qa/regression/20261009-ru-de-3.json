@@ -1,0 +1,237 @@
+{
+ "key": "20261009-ru-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! 👋😊 Спасибо большое, что пригласили меня на собеседование! 🙏✨ Подскажите, пожалуйста, когда нам удобно встретиться? 📅🕐 И ещё у меня два вопроса заранее: какая вилка по зарплате 💰❓ и возможна ли удалённая работа 🏠💻❓ Заранее благодарю! 🌸",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Guten Tag! 👋 Danke für die Einladung zum Vorstellungsgespräch! 🙏 Nennen Sie mir einen Termin. 📅🕐 Zwei Fragen vorab: Wie hoch ist die Gehaltsspanne? 💰 Ist Homeoffice möglich? 🏠💻 Danke! 🌸",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 991,
+    "output_tokens": 126,
+    "elapsed_ms": 1930.6152919962187,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Guten Tag und danke für Ihre Nachricht, schön, dass es bei Ihnen geklappt hat, wobei ich ehrlich gesagt erst noch kurz nachfragen möchte, was Sie bisher eigentlich beruflich gemacht haben, weil ich Ihre Unterlagen zwar überflogen habe, aber bei dem ganzen Trubel diese Woche nicht mehr genau weiß, welche Stationen bei Ihnen am wichtigsten waren. Zur Gehaltsspanne und zum Homeoffice sage ich Ihnen gern etwas, sobald ich weiß, wo Sie fachlich stehen, und einen Termin finden wir bestimmt auch, vielleicht Donnerstag oder Freitag, je nachdem, wie es bei Ihnen passt?",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Добрый день! Спасибо за сообщение, рада, что у вас всё получилось. Хотя, честно говоря, сначала хочу коротко уточнить, чем вы вообще занимались раньше: резюме я просмотрел по диагонали, а из-за всей этой суматохи на неделе уже не помню точно, какие места работы у вас самые важные. Про вилку по зарплате и удалёнку с радостью расскажу, как только пойму, на каком вы уровне по профессии. А время для встречи мы наверняка найдём, может, в четверг или пятницу, смотря как вам удобно?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1341,
+    "output_tokens": 205,
+    "elapsed_ms": 2474.0737909960444,
+    "bot_input_tokens": 447,
+    "bot_output_tokens": 286
+   },
+   {
+    "side": "a",
+    "original": "Конечно, расскажу! 😊✨ Последние 5 лет я работала маркетологом 📈💼: сначала в небольшой компании, потом в крупной, где вела рекламные кампании и команду из 3 человек 👩‍💻👥🎯 Думаю, это самое важное! 💪🌟 А по времени мне удобно и в четверг, и в пятницу 📅👍 Лучше во второй половине дня 🕑😊 Теперь расскажете про вилку и удалёнку? 💰🏠🙏",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Ich war die letzten 5 Jahre Marketingmanagerin. Erst in einer kleinen Firma, dann in einem großen Unternehmen. Dort habe ich Werbekampagnen geleitet und ein Team von 3 Personen geführt. Das ist das Wichtigste. Donnerstag und Freitag passen mir beide, am besten am Nachmittag. Nennen Sie mir jetzt die Gehaltsspanne und sagen Sie, ob Homeoffice möglich ist.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1510,
+    "output_tokens": 176,
+    "elapsed_ms": 2015.6660829961766,
+    "bot_input_tokens": 691,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "b",
+    "original": "Vielen Dank, das klingt für die Stelle wirklich interessant, gerade die Teamführung, wobei ich mich frage, wie groß die Kampagnen im großen Unternehmen waren, also ob Sie eher regionale Sachen betreut haben oder auch bundesweit, aber das können wir ja am besten im Gespräch klären. Dann sagen wir Donnerstag um 14 Uhr, außer es wäre Ihnen Freitag lieber, und zur Gehaltsspanne kann ich Ihnen vorab sagen, dass wir bei etwa 55.000 bis 65.000 Euro im Jahr liegen, je nach Erfahrung, und Homeoffice ist an zwei Tagen pro Woche möglich, was bei uns im Team eigentlich ganz gut funktioniert.",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Спасибо, для этой позиции звучит реально интересно, особенно руководство командой. Хотя интересно, насколько масштабными были кампании в крупной компании: вы вели скорее региональные проекты или и по всей стране тоже? Впрочем, это лучше обсудить уже на встрече. Тогда давайте в четверг в 14:00, если только вам не удобнее в пятницу. По вилке могу сразу сказать: у нас примерно 55 000–65 000 евро в год, смотря по опыту. А удалёнка возможна два дня в неделю, и в нашей команде это вполне неплохо работает.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1802,
+    "output_tokens": 211,
+    "elapsed_ms": 2490.6596660002833,
+    "bot_input_tokens": 909,
+    "bot_output_tokens": 284
+   },
+   {
+    "side": "a",
+    "original": "Отлично, спасибо! 🎉😊 Четверг в 14:00 мне подходит! 📅🕑👍 Кампании были и региональные, и по всей стране 🗺️📈 — подробности расскажу на встрече! 😉✨ Вилка 55–65 тысяч евро в год 💶👌 и удалёнка 2 дня в неделю 🏠💻 — меня это устраивает! 🙌🌸 До встречи в четверг! 👋😊",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Donnerstag, 14:00 Uhr passt. Die Kampagnen liefen regional und bundesweit. Details nenne ich im Gespräch. Die Spanne von 55.000 bis 65.000 Euro im Jahr und zwei Tage Homeoffice pro Woche sind für mich in Ordnung. Bis Donnerstag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1965,
+    "output_tokens": 122,
+    "elapsed_ms": 2059.566541996901,
+    "bot_input_tokens": 1083,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "b",
+    "original": "Wunderbar, dann bleibt es bei Donnerstag um 14 Uhr, und ich freue mich, dass Sie mit der Spanne und den zwei Homeoffice-Tagen einverstanden sind, wobei ich die genaue Adresse und den Namen der Person am Empfang noch heraussuchen muss, die schicke ich Ihnen aber morgen kurz per Nachricht, falls ich es nicht vergesse, und bringen Sie bitte ein, zwei Beispiele Ihrer Kampagnen mit, das macht das Gespräch meist deutlich lebendiger. Bis Donnerstag also!",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Отлично, значит, в четверг в 14:00 и встречаемся! Рад, что вас устраивают вилка и два дня удалёнки. Точный адрес и имя сотрудника на ресепшене мне ещё надо найти, но завтра я вам коротко напишу, если не забуду. И захватите, пожалуйста, пару примеров ваших кампаний, с ними разговор обычно получается намного живее. До четверга!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2189,
+    "output_tokens": 147,
+    "elapsed_ms": 2040.5298749974463,
+    "bot_input_tokens": 1315,
+    "bot_output_tokens": 224
+   },
+   {
+    "side": "a",
+    "original": "Хорошо, обязательно захвачу примеры кампаний! 📊✨😊 Буду ждать от вас адрес и имя сотрудника на ресепшене 📍🙏 Спасибо вам большое, до четверга! 👋🌸🎉",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Ich bringe Beispiele meiner Kampagnen mit. Schicken Sie mir die Adresse und den Namen der Person am Empfang. Bis Donnerstag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2127,
+    "output_tokens": 63,
+    "elapsed_ms": 1255.0031669961754,
+    "bot_input_tokens": 1393,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Ja, das mache ich, die Adresse und den Namen vom Empfang schicke ich Ihnen gleich morgen früh, noch bevor der Tag richtig losgeht, es sei denn, mir kommt wieder irgendein Termin dazwischen, aber ich notiere es mir gleich. Dann bis Donnerstag um 14 Uhr, und kommen Sie gut an!",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Да, сделаю: адрес и имя с ресепшена пришлю завтра с утра пораньше, ещё до начала рабочего дня. Если только опять какая-нибудь встреча не вклинится, но я прямо сейчас себе пометку сделаю. Тогда до четверга, до 14:00, и доброй вам дороги!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1976,
+    "output_tokens": 115,
+    "elapsed_ms": 1833.175540996308,
+    "bot_input_tokens": 1598,
+    "bot_output_tokens": 140
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "рада, что у вас всё получилось",
+       "explanation": "Відправник — чоловік, а в перекладі він говорить про себе в жіночому роді («рада»). Далі в тому ж повідомленні вжито «просмотрел», тож рід ще й непослідовний.",
+       "better": "рад, что у вас всё получилось"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Спасибо, для этой позиции звучит реально интересно, особенно руководство командой. Хотя интересно",
+       "explanation": "Фраза «звучит» без підмета звучить незграбно, а слово «интересно» повторюється двічі поспіль.",
+       "better": "Спасибо, для этой позиции это звучит реально интересно, особенно руководство командой. Правда, хотелось бы понять"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає зміст: дати, час, зарплатну вилку й умови віддаленої роботи. Прямий стиль кандидатки в німецькому перекладі витримано послідовно, а розмовний стиль менеджера в російському звучить природно. Головна вада — жіночий рід «рада» в репліці менеджера-чоловіка; є й дрібна незграбність із повтором «интересно»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6156,
+  "output_tokens": 1343,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

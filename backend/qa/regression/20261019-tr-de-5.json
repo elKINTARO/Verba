@@ -1,0 +1,259 @@
+{
+ "key": "20261019-tr-de-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "tr",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Heyy hafta sonu napıyorsun? Bence denize gidelim, hava harkia olcakmış valla. Evde çürümeyelim artık ya",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Hey, was machst du am Wochenende? Ich finde, wir fahren ans Meer, das Wetter soll ja super werden. Wir verrotten doch nicht zuhause, komm schon.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1009,
+    "output_tokens": 69,
+    "elapsed_ms": 1226.9837079802528,
+    "bot_input_tokens": 392,
+    "bot_output_tokens": 57
+   },
+   {
+    "side": "b",
+    "original": "Das Meer, aha! Ich sehe schon, du möchtest mich aus meiner wohlverdienten Höhle locken, und ich muss gestehen, dass dein Argument mit dem Wetter nicht ganz unbegründet ist. Allerdings knüpfe ich meine Begeisterung an eine unverzichtbare Bedingung: Was gibt es dort Ordentliches zu essen? Wenn du mir frischen Fisch und ein anständiges Eis in Aussicht stellst, überlege ich es mir, aber für eine trockene Brezel am Strand verlasse ich mein Sofa nicht.",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Deniz mi, vay vay! Beni hak ettiğim inzivadan çıkarmaya çalıştığını anladım ve itiraf etmeliyim ki hava konusundaki argümanın tamamen temelsiz sayılmaz. Yalnız heyecanımı vazgeçilmez bir şarta bağlıyorum: Orada yenecek doğru düzgün bir şey var mı? Bana taze balık ve adamakıllı bir dondurma vaat edersen düşünürüm, ama sahilde kuru bir simit için koltuğumdan kalkmam.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1161,
+    "output_tokens": 201,
+    "elapsed_ms": 12156.806750019314,
+    "bot_input_tokens": 388,
+    "bot_output_tokens": 215
+   },
+   {
+    "side": "a",
+    "original": "Hahaha koltuk aşkına ihanet etmem lazım yani 😂 Var tabi canım, orda sahilde bi balıkçı var taze taze çipura levrek yapıyo, üstüne de dondurmayı ben ısmarlarım. Simit yok söz, yeminnn",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Hahaha, ich soll also meine Liebe zum Sofa verraten 😂 Klar gibt es was. Da ist am Strand ein Fischer, der frische Dorade und Wolfsbarsch brät. Das Eis zahle ich. Keine Brezel, versprochen, großes Ehrenwort.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1482,
+    "output_tokens": 110,
+    "elapsed_ms": 1968.7703750096262,
+    "bot_input_tokens": 649,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Frische Dorade, ein Wolfsbarsch vom Grill und obendrein ein Eis auf deine Kosten, das nenne ich ein Angebot, bei dem mein Sofa vor Eifersucht erblassen dürfte. Dein Ehrenwort nehme ich dankbar entgegen, ich werde dich allerdings daran erinnern, falls am Ende doch eine verirrte Brezel auftaucht. Abgemacht, ich bin dabei! Wann fahren wir los, und wer von uns beiden übernimmt das Steuer?",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Taze çipura, ızgara levrek, üstüne bir de senin hesabına dondurma; koltuğumun kıskançlıktan sararıp solacağı bir teklif bu doğrusu. Namus sözünü minnetle kabul ediyorum ama sonunda yine de başıboş bir simit çıkarsa sana hatırlatacağım. Anlaştık, ben de varım! Ne zaman yola çıkıyoruz, direksiyona hangimiz geçecek?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1676,
+    "output_tokens": 168,
+    "elapsed_ms": 2953.142749989638,
+    "bot_input_tokens": 713,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "Yaşasınnn anlaştık o zaman 🎉 Cumartesi sabah gidelim derim, kalabalık olmadan yer kapalım. Direksiyona ben geçerim bence, sen arkada koltuk hasretini gidersin hahaha. Saat 9 gibi alırım seni, uyanabilcek misin bakalım 😂",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Yeah, abgemacht 🎉 Wir fahren Samstagfrüh. Dann kriegen wir Plätze, bevor es voll wird. Ich fahre. Du sitzt hinten und holst deine Sofa-Sehnsucht nach, hahaha. Ich hole dich gegen 9 ab. Mal sehen, ob du aus dem Bett kommst 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1933,
+    "output_tokens": 135,
+    "elapsed_ms": 1960.6943750113714,
+    "bot_input_tokens": 920,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "b",
+    "original": "Hinten sitzen und die Sofa-Sehnsucht nachholen, du verstehst es, einem Mann die Würde zu rauben! Aber gut, ich beuge mich der Fahrerautorität. Um neun stehe ich bereit, frisch gekämmt und mit knurrendem Magen, denn den werde ich vorsorglich nicht mit Frühstück belasten, schließlich wartet die Dorade auf uns. Sollte ich nicht auf dein Klingeln reagieren, wirf einfach einen Kieselstein ans Fenster.",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Arkada oturup koltuk hasretini gidermek ha, bir adamın onurunu elinden almayı iyi biliyorsun! Neyse, şoför otoritesine boyun eğiyorum. Dokuzda hazır olurum, taranmış saçlarla ve guruldayan bir mideyle; çünkü onu önlem olarak kahvaltıyla doldurmayacağım, nihayetinde çipura bizi bekliyor. Zilini duymazsam, pencereye bir çakıl taşı at yeter.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2175,
+    "output_tokens": 183,
+    "elapsed_ms": 2737.138917000266,
+    "bot_input_tokens": 1043,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "Hahaha tamam çakıl taşı planı kabul, camı kırarsam sen ödersin ama 😂 Aç gelmeni takdir ettim bu arada, bende kahvaltı yapmam ozaman. Cumartesi 9da kapıdaysn, sakın uyuma ya 🤞🏖️",
+    "source_lang": "tr",
+    "target_lang": "de",
+    "translation": "Hahaha, der Kieselstein-Plan gilt. Wenn ich die Scheibe einwerfe, zahlst du. 😂 Dass du hungrig kommst, finde ich gut. Ich frühstücke dann auch nicht. Samstag um 9 stehst du an der Tür. Schlaf bloß nicht ein. 🤞🏖️",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2255,
+    "output_tokens": 126,
+    "elapsed_ms": 2874.5321669848636,
+    "bot_input_tokens": 1227,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Die Scheibe geht selbstverständlich auf deine Rechnung, schließlich handelt es sich dabei um einen Akt der Freundschaft, nicht um Vandalismus! Ich werde pünktlich an der Tür stehen, wach und hungrig wie ein Wolf, und die Dorade wird sich vor uns in Acht nehmen müssen. Bis Samstag also, und vergiss das Eis nicht, mein Lieber! 🍦",
+    "source_lang": "de",
+    "target_lang": "tr",
+    "translation": "Cam tabii ki senin hesabına, sonuçta bu bir dostluk hareketi, vandalizm değil! Zamanında kapıda olacağım, uyanık ve kurt gibi aç, çipura bizden çekinmek zorunda kalacak. O zaman cumartesi görüşürüz, dondurmayı da unutma, canım! 🍦",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2158,
+    "output_tokens": 126,
+    "elapsed_ms": 2497.6981669897214,
+    "bot_input_tokens": 1364,
+    "bot_output_tokens": 164
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Wir verrotten doch nicht zuhause, komm schon.",
+       "explanation": "Для стилю «blunt» зайві пом'якшувачі на кшталт «doch», «komm schon», а також «Ich finde» і «ja». Крім того, речення звучить як констатація («ми ж не гниємо вдома»), а не як заклик більше не сидіти вдома.",
+       "better": "Wir verrotten nicht länger zu Hause."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ich finde, wir fahren ans Meer, das Wetter soll ja super werden.",
+       "explanation": "«Ich finde» і частка «ja» пом'якшують пропозицію, а для прямого стилю вона має бути простою вказівкою.",
+       "better": "Wir fahren ans Meer. Das Wetter wird super."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Da ist am Strand ein Fischer",
+       "explanation": "Турецьке «balıkçı» тут означає рибний ресторанчик, а не рибалку. Німецьке «Fischer» означає саме рибалку.",
+       "better": "Da ist am Strand ein Fischlokal"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "holst deine Sofa-Sehnsucht nach",
+       "explanation": "«Sehnsucht nachholen» по-німецьки звучить дивно. Тугу «втамовують», а не «надолужують».",
+       "better": "stillst deine Sofa-Sehnsucht"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Samstagfrüh",
+       "explanation": "Правильно писати окремо: «Samstag früh».",
+       "better": "Samstag früh"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з німецької на турецьку дуже якісні: вони зберігають літературний, жартівливий тон і вдало адаптують «Brezel» як «simit». Переклади з турецької на німецьку загалом точні, але в першому повідомленні лишилися пом'якшувачі, недоречні для прямого стилю. Трапляються й дрібні неточності: «Fischer» замість рибного ресторанчика та незграбне «Sehnsucht nachholen»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5888,
+  "output_tokens": 2276,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

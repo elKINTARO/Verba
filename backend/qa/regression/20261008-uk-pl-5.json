@@ -1,0 +1,268 @@
+{
+ "key": "20261008-uk-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Привіт! Слухай, звіт треба здати завтра до 9 ранку, а я досі чкаю твої цифри. Можеш скинути іх сьогодні, будь ласка?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ej, hej! Słuchaj, raport trzeba oddać jutro do 9 rano, a ja wciąż czekam na twoje liczby. Możesz mi je przesłać dzisiaj, proszę?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 477,
+    "output_tokens": 63,
+    "elapsed_ms": 1059.2824580016895,
+    "bot_input_tokens": 371,
+    "bot_output_tokens": 66
+   },
+   {
+    "side": "b",
+    "original": "Cześć! No słuchaj, nie zdążę dzisiaj, bo mi się dane z działu sprzedaży strasznie przeciągnęły, dopiero po obiedzie mi je przysłali. Tera siedzę nad tym jak głupi, ale połowy jeszcze nie mam sprawdzonej. Dałbyś radę poczekać jeszcze jeden dzień? Jutro do południa na pewno ci wyślę, jak Boga kocham.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Привіт! Слухай, я сьогодні не встигну, бо дані з відділу продажів страшенно затрималися, тільки після обіду мені їх прислали. Зараз сиджу над ними як навіжений, але половину ще не перевірив. Чи міг би ти ще один день зачекати? Завтра до обіду точно скину, їй-богу.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 721,
+    "output_tokens": 122,
+    "elapsed_ms": 2153.4849170020607,
+    "bot_input_tokens": 370,
+    "bot_output_tokens": 163
+   },
+   {
+    "side": "a",
+    "original": "Та я б зачекав, але звіт треба здати завтра до 9 ранку, тому до обіду буде пізно(( Може скинеш хоча б те шо вже перевірив, а решту дошлеш ввечері?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "No, poczekałbym, ale raport muszę oddać jutro do 9 rano, więc do południa będzie za późno(( Może wrzucisz chociaż to, co już sprawdziłeś, a resztę dośle się wieczorem?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 937,
+    "output_tokens": 83,
+    "elapsed_ms": 1923.337584001274,
+    "bot_input_tokens": 558,
+    "bot_output_tokens": 76
+   },
+   {
+    "side": "b",
+    "original": "No dobra, to się da zrobić. Wrzucę ci zaraz to, co już mam sprawdzone, tylko pamiętaj, że to jeszcze robocze liczby, a nie ostateczne. Resztę dośle ci wieczorem, jak się wyrobię, najpóźniej do dziewiątej. A jakby co, to możesz w raporcie dać dopisek, że dane końcowe będą dosłane później? Bo wolę nie dawać ci na łapu-capu czegoś, co potem trzeba będzie poprawiać.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ну добре, це можна зробити. Зараз скину тобі те, що вже перевірив, тільки пам'ятай, що це ще робочі цифри, а не остаточні. Решту дошлю ввечері, як встигну, не пізніше дев'ятої. А якщо що, можеш у звіті зробити примітку, що остаточні дані будуть надіслані пізніше? Бо не хочу віддавати тобі абияк щось, що потім доведеться виправляти.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 994,
+    "output_tokens": 162,
+    "elapsed_ms": 2038.7953749996086,
+    "bot_input_tokens": 616,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Дякую, це дуже виручить! Примітку зроблю, не проблема. Тільки скинь, будь ласка, як мога скоріш, а решту чекаю до дев'ятої вечора, бо мені ще треба все звести до купи.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki, mega mnie tym ratujesz! Dopisek zrobię, spoko. Tylko wrzuć mi to jak najszybciej, a resztę czekam do dziewiątej wieczorem, bo jeszcze muszę wszystko pozbierać do kupy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1206,
+    "output_tokens": 99,
+    "elapsed_ms": 1852.8651250016992,
+    "bot_input_tokens": 796,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Spoko, już ci to wrzucam, daj mi tylko dosłownie pięć minut, bo muszę jeszcze podpisać arkusz. Resztę przyślę przed dziewiątą wieczorem, jak obiecałem. Jakby co, to pisz, to ci na bieżąco powiem, jak mi idzie.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Спокі, уже скидаю, дай мені буквально п'ять хвилин, бо мушу ще підписати аркуш. Решту надішлю до дев'ятої вечора, як і обіцяв. Якщо що, пиши, то буду розказувати, як у мене йдуть справи.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1194,
+    "output_tokens": 100,
+    "elapsed_ms": 1734.6086670004297,
+    "bot_input_tokens": 904,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Добре, дякую тоби! Чекаю ці п'ять хвилин, а потім до девятої решту. Якщо щось буде незрозуміле по цифрах, напишу.",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Okay, dzięki! Czekam te pięć minut, a potem resztę do dziewiątej. Jak coś będzie niejasne w liczbach, to napiszę.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1044,
+    "output_tokens": 53,
+    "elapsed_ms": 1291.5067499998258,
+    "bot_input_tokens": 980,
+    "bot_output_tokens": 67
+   },
+   {
+    "side": "b",
+    "original": "Jasne, pisz śmiało, jakby co to na bieżąco poprawię. Już się biorę za wysyłanie, za momencik masz to na mailu. Dzięki, że dałeś radę to tak ogarnąć, naprawdę to doceniam.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Звісно, пиши сміливо, якщо що, я одразу поправлю. Вже беруся за відправку, за хвилинку буде у тебе на пошті. Дякую, що встиг це так організувати, справді ціную.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1114,
+    "output_tokens": 78,
+    "elapsed_ms": 1901.6356669999368,
+    "bot_input_tokens": 1080,
+    "bot_output_tokens": 95
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ej, hej!",
+       "explanation": "Подвійне привітання звучить штучно; поляк просто написав би одне слово.",
+       "better": "Hej!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "a resztę dośle się wieczorem",
+       "explanation": "Безособова форма «dośle się» тут граматично невдала й незрозуміло, хто має дослати. В оригіналі звертаються прямо до колеги: «дошлеш».",
+       "better": "a resztę doślesz wieczorem"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "a resztę czekam do dziewiątej wieczorem",
+       "explanation": "Польською дієслово «czekać» потребує прийменника «na», без нього фраза звучить неграмотно.",
+       "better": "a na resztę czekam do dziewiątej wieczorem"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Спокі",
+       "explanation": "Польське «spoko» перенесено калькою; українською такого слова немає, читач спіткнеться.",
+       "better": "Без проблем"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "пиши, то буду розказувати",
+       "explanation": "Сполучник «то» тут незграбний, звучить як дослівний переклад.",
+       "better": "пиши, і я одразу розкажу"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Дякую, що встиг це так організувати",
+       "explanation": "«Dałeś radę» означає «зміг, впорався», а не «встиг»; відтінок трохи зміщено.",
+       "better": "Дякую, що зміг це так розрулити"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, час і домовленості передано правильно, невимушений тон збережено. Слабкі місця — безособова форма «dośle się» у польському тексті, калька «Спокі» та кілька дрібних граматичних огріхів."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5241,
+  "output_tokens": 1619,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

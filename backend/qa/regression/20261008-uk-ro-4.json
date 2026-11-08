@@ -1,0 +1,267 @@
+{
+ "key": "20261008-uk-ro-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "uk",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "salut ai zis ca te intereseaza permisul de sedere nu? zi-mi pt ce e, munca, studii sau familie ca difera putin actele",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "привіт, ти казала, що тебе цікавить дозвіл на проживання, так? розкажи мені, для чого він потрібен — робота, навчання чи сім'я, бо документи трошки різняться",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 565,
+    "output_tokens": 71,
+    "elapsed_ms": 1423.5038750011881,
+    "bot_input_tokens": 333,
+    "bot_output_tokens": 54
+   },
+   {
+    "side": "a",
+    "original": "Привіт! Так, усе правильно. Мене цікавить дозвіл на проживання на підставі роботи: я вже маю пропозицію від роботодавця й хотіла б заздалегідь дізнатися, які саме документи необхідно підготувати. Чи не підкажеш також, скільки часу зазвичай триває розгляд такої заяви?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Salut! Da, exact. Mă interesează permisul de ședere pe motiv de muncă: am deja o ofertă de la un angajator și aș vrea să aflu din timp ce documente anume trebuie să pregătesc. Mi-ai putea spune, te rog, și cât durează de obicei soluționarea unei astfel de cereri?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 796,
+    "output_tokens": 118,
+    "elapsed_ms": 1717.8869590024988,
+    "bot_input_tokens": 396,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "ok pt munca deci in general angajatorul face prima parte, ia avizul de angajare de la inspectoratul de imigrari (are 30 zile sa se rezolve de obicei) si abia dupa aia tu ceri viza de lunga sedere la ambasada daca ai nevoie\n\nactele tale: pasaport valabil, cazier de la tara de origine, certificat medical, diploma sau calificarea apoi contractul si dovada spatiului de locuit, toate traduse si legalizate\n\ndupa ce intri in tara ai 90 zile sa ceri permisul efectiv, nu astepta ultima zi ca se aglomereaza programarile\n\ngreseala la care pica multi e cazierul: il fac prea devreme si expira pana depui dosarul ca e valabil doar 6 luni, deci ia-l abia cand ai avizul in mana",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Ок, для роботи все загалом так: першу частину робить роботодавець, бере дозвіл на працевлаштування в інспектораті з імміграції (зазвичай там усе вирішують за 30 днів), і вже потім ти просиш довгострокову візу в посольстві, якщо вона тобі потрібна.\n\nТвої документи: дійсний паспорт, довідка про несудимість із країни походження, медична довідка, диплом або кваліфікація, потім контракт і підтвердження житла, і все це перекладене та засвідчене.\n\nПісля в'їзду в країну в тебе є 90 днів, щоб подати на сам дозвіл на проживання, не чекай останнього дня, бо запис швидко розбирають.\n\nПомилка, на якій багато хто пролітає, це довідка про несудимість: роблять її надто рано, і вона встигає прострочитись до подачі досьє, бо діє лише 6 місяців. Тож бери її, тільки коли дозвіл на працевлаштування буде в тебе на руках.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1267,
+    "output_tokens": 350,
+    "elapsed_ms": 4198.02462500229,
+    "bot_input_tokens": 505,
+    "bot_output_tokens": 288
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую, це надзвичайно корисні відомості! Я неодмінно візьму до уваги пораду щодо довідки про несудимість і не поспішатиму з нею.\n\nПідкажи, будь ласка, ще одну річ: скільки часу зазвичай минає від подання заяви на сам дозвіл на проживання до його отримання? І чи варто заздалегідь замовляти переклади, чи краще зробити це вже після того, як усі оригінали будуть на руках?",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Mulțumesc mult, informațiile sunt extrem de utile! Voi ține cu siguranță cont de sfatul despre cazierul judiciar și nu mă voi grăbi cu el.\n\nSpune-mi, te rog, încă un lucru: cât durează de obicei de la depunerea cererii pentru permisul de ședere până când îl primești efectiv? Și merită să comand traducerile din timp, sau e mai bine să le fac abia după ce am toate originalele în mână?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1260,
+    "output_tokens": 167,
+    "elapsed_ms": 1962.551666998479,
+    "bot_input_tokens": 866,
+    "bot_output_tokens": 166
+   },
+   {
+    "side": "b",
+    "original": "de la depunere pana primesti permisul e cam 30 de zile in mod normal, uneori se duce la 45 daca le lipseste ceva sau e aglomerat, deci pune un pic de rezerva\n\ntraducerile le faci abia dupa ce ai originalele in mana ca se traduc si se legalizeaza cu actul in fata, nu merge pe ceva ce se schimba pe parcurs\n\ndoar la ce nu expira, gen diploma, o poti face mai din timp ca nu pierzi nimic, cazierul si certificatul medical lasa-le la final",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "Від подачі до отримання дозволу зазвичай десь 30 днів, іноді доходить до 45, якщо чогось не вистачає або там завал, тож закладай трохи запасу.\n\nПереклади роби вже тоді, як будуть оригінали на руках, бо перекладають і легалізують з документом перед очима, а те, що може змінитися по дорозі, так не зробиш.\n\nТільки те, що не втрачає чинності, як-от диплом, можна зробити заздалегідь, нічого не втратиш. А довідку про несудимість і медичну довідку лишай насамкінець.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1614,
+    "output_tokens": 202,
+    "elapsed_ms": 2754.966874999809,
+    "bot_input_tokens": 960,
+    "bot_output_tokens": 193
+   },
+   {
+    "side": "a",
+    "original": "Щиро дякую, тепер у мене склалася чітка картина: орієнтовно 30–45 днів на розгляд, а диплом можна перекласти заздалегідь, тоді як довідки — наприкінці. Це дуже допомогло мені спланувати підготовку. Бажаю тобі гарного дня!",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Mulțumesc mult, acum mi-e totul mult mai clar: cam 30–45 de zile pentru soluționare, diploma pot s-o traduc din timp, iar certificatele las-o pentru final. M-ai ajutat enorm să-mi planific pregătirea. O zi bună!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1560,
+    "output_tokens": 103,
+    "elapsed_ms": 1857.4630830007663,
+    "bot_input_tokens": 1234,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "cu placere si succes cu dosarul, daca ramai blocat la ceva scrie-mi\nzi buna si tie",
+    "source_lang": "ro",
+    "target_lang": "uk",
+    "translation": "З задоволенням, і успіхів із документами — якщо щось застрягне, напиши мені\nГарного дня й тобі",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1377,
+    "output_tokens": 45,
+    "elapsed_ms": 1200.9795000012673,
+    "bot_input_tokens": 1256,
+    "bot_output_tokens": 45
+   },
+   {
+    "side": "a",
+    "original": "Дуже дякую тобі за підтримку та щиру пропозицію! Якщо виникнуть труднощі, я неодмінно зверну́ся. Гарного тобі вечора!",
+    "source_lang": "uk",
+    "target_lang": "ro",
+    "translation": "Ți mulțumesc mult pentru sprijin și pentru oferta sinceră! Dacă vor apărea dificultăți, cu siguranță mă voi adresa. Îți doresc o seară frumoasă!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1190,
+    "output_tokens": 60,
+    "elapsed_ms": 1313.710667000123,
+    "bot_input_tokens": 1387,
+    "bot_output_tokens": 69
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "до подачі досьє",
+       "explanation": "«Досьє» — калька з румунського «dosar». Українською тут кажуть «пакет документів».",
+       "better": "до подачі документів"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ти просиш довгострокову візу в посольстві",
+       "explanation": "«Просиш візу» звучить неприродно. Про візи кажуть «подаєшся на візу» або «оформлюєш візу».",
+       "better": "ти подаєшся на довгострокову візу в посольстві"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "iar certificatele las-o pentru final",
+       "explanation": "Тут граматична помилка: «las-o» означає наказ в однині жіночого роду («залиш її»), хоча йдеться про множину. До того ж відправниця говорить про власний план, а не наказує співрозмовнику.",
+       "better": "iar certificatele le las pentru final"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "якщо щось застрягне",
+       "explanation": "В оригіналі йдеться про те, що застрягне сама людина («якщо ти застрягнеш»), а не щось. Зміст майже той самий, але зсув є.",
+       "better": "якщо десь застрягнеш"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "З задоволенням",
+       "explanation": "За правилами милозвучності перед «з» тут краще «Із» або «Нема за що».",
+       "better": "Нема за що"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "cu siguranță mă voi adresa",
+       "explanation": "Румунською «mă voi adresa» без додатка звучить незавершено й надто офіційно. Природніше сказати «обов'язково тобі напишу».",
+       "better": "cu siguranță îți voi scrie"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: терміни, строки й цифри передано правильно, а невимушений стиль повідомлень B добре відтворено українською. Літературний тон A теж збережено. Головна вада — граматична помилка в рядку 6 («las-o»), трапляються й окремі кальки («досьє», «просиш візу»)."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5686,
+  "output_tokens": 1783,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

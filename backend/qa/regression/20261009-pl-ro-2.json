@@ -1,0 +1,290 @@
+{
+ "key": "20261009-pl-ro-2",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Bună ziua! Am înțeles că vă interesează obținerea unui permis de ședere și, cum lucrez într-un birou care se ocupă tocmai de astfel de dosare, v-aș putea oferi câteva lămuriri. Spuneți-mi, vă rog, în ce situație vă aflați: sunteți angajat, student sau vă reuniți cu familia?",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! Dowiedziałam się, że interesuje Pana/Panią uzyskanie karty pobytu, a ponieważ pracuję w biurze zajmującym się właśnie takimi sprawami, mogłabym udzielić kilku wyjaśnień. Proszę mi powiedzieć, w jakiej sytuacji Pan się znajduje: czy jest Pan zatrudniony, studiuje, czy łączy się z rodziną?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 869,
+    "output_tokens": 160,
+    "elapsed_ms": 2089.4140000018524,
+    "bot_input_tokens": 346,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "a",
+    "original": "Hej, super że się odezwałaś, serio mi się przyda! 😅 Ja jestem w sumie kobietą, więc bez \"Pana\" luzik. Pracuję na umowie zlecenie, ale chcę zostać dłużej, więc kombinuję z kartą pobytu. Jakie papiery trzeba ogarnąć i ile to w ogóle trwa? Bo słyszałam różne rzeczy, że miesiące albo nawet rok i już mi się odechciewa xd",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Hei, super că ți-ai făcut timp să-mi scrii, chiar îmi prinde bine! 😅 Sunt de fapt femeie, deci fără „domnule”, nicio problemă. Lucrez pe contract de prestări servicii, dar vreau să rămân mai mult, așa că mă învârt în jurul unui permis de ședere. Ce acte trebuie să rezolv și cât durează toată treaba? Că am auzit tot felul de lucruri, că ar dura luni de zile sau chiar un an și deja mi se taie cheful xd",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1277,
+    "output_tokens": 194,
+    "elapsed_ms": 2759.2440829976113,
+    "bot_input_tokens": 464,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Vă rog să mă iertați pentru confuzie, nu am vrut să presupun nimic! Să încercăm să punem lucrurile în ordine, ca să nu vă mai taie cheful. În mare, dosarul cuprinde pașaportul valabil, dovada unui venit stabil (contractul de prestări servicii și extrase de cont), dovada spațiului de locuit, asigurarea medicală și cazierul judiciar. Înainte de orice, spuneți-mi însă, vă rog, în ce țară locuiți acum și de unde veniți, fiindcă lista și termenele diferă destul de mult de la un caz la altul.",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Bardzo przepraszam za zamieszanie, nie chciałam niczego zakładać! Spróbujmy uporządkować sprawy, żeby nie odechciało się Pani całkiem. Ogólnie rzecz biorąc, wniosek obejmuje ważny paszport, dowód stałego dochodu (umowę zlecenia i wyciągi z konta), dokument potwierdzający miejsce zamieszkania, ubezpieczenie zdrowotne oraz zaświadczenie o niekaralności. Zanim jednak przejdziemy dalej, proszę mi powiedzieć, w jakim kraju Pani obecnie mieszka i skąd Pani pochodzi, ponieważ lista dokumentów i terminy dość mocno różnią się w zależności od konkretnego przypadku.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1330,
+    "output_tokens": 280,
+    "elapsed_ms": 3176.449541999318,
+    "bot_input_tokens": 670,
+    "bot_output_tokens": 220
+   },
+   {
+    "side": "a",
+    "original": "Spoko, nic się nie stało! 😄 Mieszkam w Polsce, a pochodzę z Ukrainy. Mam ważny paszport, umowę zlecenie od jakichś 8 miesięcy i meldunek wynajmuję od kumpeli. Ubezpieczenie chyba mam z ZUS-u, ale nie jestem pewna. Czy ta niekaralność to z Polski czy z Ukrainy? I ile to wszystko potrwa, tak mniej więcej?",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Bine, nicio problemă! 😄 Locuiesc în Polonia și sunt din Ucraina. Am pașaport valabil, contract de prestări servicii de vreo 8 luni și închiriez o adresă de la o prietenă. Asigurarea cred că o am de la ZUS, dar nu sunt sigură. Cazierul ăla trebuie din Polonia sau din Ucraina? Și cam cât o să dureze toată povestea, aproximativ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1671,
+    "output_tokens": 162,
+    "elapsed_ms": 2395.5830420018174,
+    "bot_input_tokens": 915,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "Vă mulțumesc pentru lămuriri, acum lucrurile se așază mai bine. Cazierul se cere de regulă doar dacă oficiul voievodal o solicită expres, de aceea merită să verificați pe site-ul lui; dacă e nevoie, se obține din Ucraina. Asigurarea de la ZUS trebuie confirmată printr-o adeverință, iar pentru locuință vă recomand un contract de închiriere scris sau o declarație a proprietarei. Legal, termenul este de circa 60 de zile, însă în practică așteptarea poate dura mult mai mult, uneori chiar un an. Greșeala cea mai frecventă este depunerea dosarului după expirarea șederii legale, așa că depuneți-l din timp, cu mult înainte de acea dată. Când expiră actualul vostru drept de ședere?",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Dziękuję za wyjaśnienia, teraz wszystko się lepiej układa. Zaświadczenie o niekaralności zazwyczaj wymagane jest tylko wtedy, gdy urząd wojewódzki wyraźnie o nie poprosi, dlatego warto sprawdzić to na jego stronie; jeśli będzie potrzebne, można je uzyskać z Ukrainy. Ubezpieczenie z ZUS-u trzeba potwierdzić zaświadczeniem, a w kwestii mieszkania polecam pisemną umowę najmu albo oświadczenie właścicielki. Zgodnie z prawem termin wynosi około 60 dni, ale w praktyce czekanie może trwać znacznie dłużej, czasem nawet rok. Najczęstszy błąd to złożenie wniosku po wygaśnięciu legalnego pobytu, więc złóż go odpowiednio wcześniej, z dużym wyprzedzeniem przed tą datą. Kiedy wygasa twoje obecne prawo pobytu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1793,
+    "output_tokens": 369,
+    "elapsed_ms": 2833.9212499995483,
+    "bot_input_tokens": 1052,
+    "bot_output_tokens": 727
+   },
+   {
+    "side": "a",
+    "original": "Dzięki, git, to mi dużo rozjaśnia! 😅 Tylko że szczerze, nie wiem dokładnie kiedy mi wygasa, muszę zerknąć do paszportu i na naklejkę czy co tam mam. Chyba za jakieś 4 miesiące, ale nie dam głowy. Czy jak złożę wniosek przed terminem, to mogę normalnie siedzieć i pracować, póki czekam? Bo to chyba najbardziej mnie stresuje xd",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Mersi, super, mi-a lămurit multe! 😅 Doar că, sincer, nu știu exact când îmi expiră, trebuie să mă uit în pașaport și pe autocolantul ăla sau ce am acolo. Cred că peste vreo 4 luni, dar nu bag mâna în foc. Dacă depun cererea înainte de termen, pot să stau și să lucrez normal cât aștept? Că asta mă streseză cel mai tare, cred xd",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2151,
+    "output_tokens": 164,
+    "elapsed_ms": 2777.497499999299,
+    "bot_input_tokens": 1458,
+    "bot_output_tokens": 177
+   },
+   {
+    "side": "b",
+    "original": "Înțeleg perfect de ce vă neliniștește acest lucru. Da, dacă depuneți cererea înainte de expirarea șederii legale, aveți dreptul să rămâneți în țară cât timp dosarul este în curs de soluționare, iar oficiul pune o ștampilă în pașaport care confirmă acest lucru. În ceea ce privește munca, de regulă puteți continua pe aceeași bază, dar verificați cu oficiul sau cu un jurist, fiindcă detaliile depind de tipul vizei sau al autocolantului pe care îl aveți. Până atunci, uitați-vă în pașaport la data exactă și, dacă mai e nevoie, scrieți-mi și ne gândim împreună.",
+    "source_lang": "ro",
+    "target_lang": "pl",
+    "translation": "Rozumiem doskonale, dlaczego to Panią niepokoi. Tak, jeśli złoży Pani wniosek przed wygaśnięciem legalnego pobytu, ma Pani prawo pozostać w kraju na czas rozpatrywania sprawy, a urząd odciska w paszporcie pieczątkę, która to potwierdza. Co do pracy, zazwyczaj może Pani kontynuować ją na dotychczasowych zasadach, ale proszę to sprawdzić w urzędzie lub u prawnika, bo szczegóły zależą od rodzaju wizy lub naklejki, którą Pani posiada. Do tego czasu proszę zajrzeć do paszportu i sprawdzić dokładną datę, a jeśli będzie jeszcze coś potrzebne, proszę napisać do mnie, a wspólnie to przemyślimy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2091,
+    "output_tokens": 304,
+    "elapsed_ms": 2917.8418750016135,
+    "bot_input_tokens": 1511,
+    "bot_output_tokens": 254
+   },
+   {
+    "side": "a",
+    "original": "Super, dzięki wielkie, mega mi pomogłaś! 😄 Zaraz zerknę do paszportu na tę datę i sprawdzę na stronie urzędu wojewódzkiego, co tam jeszcze wymagają. Jak coś mi się nie zgodzi, to napiszę, ale na razie już ogarniam całą listę, spoko. Miłego dnia!",
+    "source_lang": "pl",
+    "target_lang": "ro",
+    "translation": "Super, mulțumesc mult, m-ai ajutat enorm! 😄 Mă uit acum în pașaport la data aia și verific pe site-ul oficiului voievodal ce mai cer. Dacă ceva nu se potrivește, îți scriu, dar deocamdată am prins toată lista, e ok. O zi faină!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2229,
+    "output_tokens": 116,
+    "elapsed_ms": 2073.352542000066,
+    "bot_input_tokens": 1939,
+    "bot_output_tokens": 139
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "w jakiej sytuacji Pan się znajduje: czy jest Pan zatrudniony, studiuje, czy łączy się z rodziną?",
+       "explanation": "Переклад спершу пише «Pana/Panią», а потім без підстав звертається тільки до чоловіка. Через це співрозмовниця мусила поправляти, що вона жінка.",
+       "better": "w jakiej sytuacji się Pan/Pani znajduje: czy pracuje Pan/Pani, studiuje, czy dołącza do rodziny?"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "minor",
+       "quote": "czy jest Pan zatrudniony",
+       "explanation": "Чоловічий рід у звертанні змусив адресатку уточнювати, що вона жінка.",
+       "better": "czy pracuje Pan/Pani"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "super că ți-ai făcut timp să-mi scrii",
+       "explanation": "В оригіналі просто «добре, що ти озвалася». Думка про те, що співрозмовниця «знайшла час», додана від себе.",
+       "better": "super că mi-ai scris"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mă învârt în jurul unui permis de ședere",
+       "explanation": "Дослівний вираз звучить трохи штучно. Природніше сказати, що людина займається оформленням дозволу.",
+       "better": "mă ocup de un permis de ședere"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "închiriez o adresă de la o prietenă",
+       "explanation": "Губиться, що йдеться саме про реєстрацію за адресою (meldunek). «Орендую адресу» звучить дивно.",
+       "better": "am viza de flotant / domiciliul înregistrat la o prietenă de la care închiriez"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "więc złóż go odpowiednio wcześniej",
+       "explanation": "Увесь лист написано ввічливо на «Pani», а тут раптом перехід на «ти». Оригінал залишається ввічливим.",
+       "better": "więc proszę złożyć go odpowiednio wcześniej"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Kiedy wygasa twoje obecne prawo pobytu?",
+       "explanation": "Знову звертання на «ти» замість ввічливої форми, яку відправниця використовує всюди.",
+       "better": "Kiedy wygasa Pani obecne prawo pobytu?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mă streseză",
+       "explanation": "У перекладі помилка в слові: правильна форма «stresează».",
+       "better": "mă stresează"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "urząd odciska w paszporcie pieczątkę",
+       "explanation": "Польською про печатку в паспорті зазвичай кажуть «wbija», а «odciska» звучить книжно.",
+       "better": "urząd wbija do paszportu pieczątkę"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний. Розмовний стиль польської сторони добре передано румунською, ідіоми підібрано вдало, наприклад «nu bag mâna în foc». Основні вади в польській частині: у першому повідомленні без підстав обрано чоловічий рід, а в п'ятому звертання непослідовно перескакує з «Pani» на «ти». Трапляються й дрібні огріхи: друкарська помилка «streseză» та неточно передане «meldunek»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6791,
+  "output_tokens": 2429,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

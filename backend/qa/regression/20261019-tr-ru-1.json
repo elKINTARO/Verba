@@ -1,0 +1,245 @@
+{
+ "key": "20261019-tr-ru-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "lan bu hafta sonu ne yapıyoruz deniz var mı aklında ben sıkıldım şehirden bi kaçalım artık",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Слушай, что мы в эти выходные делаем? Может, на море махнём? Я уже устал от города, давай сбежим отсюда куда-нибудь.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1010,
+    "output_tokens": 56,
+    "elapsed_ms": 1270.153332996415,
+    "bot_input_tokens": 349,
+    "bot_output_tokens": 51
+   },
+   {
+    "side": "b",
+    "original": "Ого, на море? Ты там вообще плавать собралсяв в такую погоду, или будешь как тюлень на берегу лежать? 😄 А кормить нас там будут нормально? Если там будет свежая рыба и шашлык, то я может и соглашусь",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Vay, denize mi gidiyoruz? Bu havada gerçekten yüzmeyi düşünüyor musunuz, yoksa sahilde fok gibi uzanıp mı kalacaksınız? 😄 Orada yemek konusunda da iyi bir hizmet olacak mı? Taze balık ve şiş kebap varsa, belki ben de kabul ederim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1191,
+    "output_tokens": 133,
+    "elapsed_ms": 2205.693500000052,
+    "bot_input_tokens": 429,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "a",
+    "original": "ya yüzmesek de olur bea sahilde fok gibi yatarız zaten şiş kebap da balık da var oralarda dert etme karnımızı doyururuz 😄 sen sadece evet de gerisini ben ayarlarım",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Да можно и не плавать, чего ты! Полежим на берегу, как тюлени. Шашлык и рыба там есть, не парься, голодными не останемся 😄 Ты только скажи «да», остальное я организую",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1323,
+    "output_tokens": 76,
+    "elapsed_ms": 1528.5626249969937,
+    "bot_input_tokens": 533,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Ну лад, раз рыба и шашлык есть, то я в деле 😄 Тольео чур ты организатор, а я тюлень, мне тока жрать и лежать. Только не подведи с едой, а то я обидеьсь!",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Tamam, madem balık ve şiş kebap var, ben de katılıyorum 😄 Yalnız organizasyonu sen üstleneceksin; ben fok rolündeyim, yalnızca yemek yiyip uzanacağım. Yemek konusunda beni hayal kırıklığına uğratmamanı rica ederim, aksi takdirde alınırım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1499,
+    "output_tokens": 129,
+    "elapsed_ms": 2532.1256660099607,
+    "bot_input_tokens": 596,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "a",
+    "original": "oha tamam dedin ya süper 😄 organizasyon bende sen sadece yat ye yeter yemekte seni üzmem söz cumartesi sabah erkenden çıkarız yolda da çay simit yeriz",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ого, ты сказал «ок», класс! 😄 Организацию беру на себя, тебе только лежать и жрать. С едой не подведу, обещаю. В субботу выезжаем пораньше с утра, а по дороге чаю с симитом перекусим.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1580,
+    "output_tokens": 91,
+    "elapsed_ms": 1591.8606669874862,
+    "bot_input_tokens": 746,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "Отлично, значит договорилис! 😄 Тока симит это же вообще разминка, а не еда. Нармальный обед на берегу с рыбой всё равно с тебя, тюлень голодным не вывозит!",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Harika, o halde anlaştık! 😄 Ancak simit yalnızca bir ısınma sayılır, öğün yerine geçmez. Sahilde balıklı, düzgün bir öğle yemeği yine de senin sorumluluğunda; fok aç karnına yolculuk edemez.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1801,
+    "output_tokens": 105,
+    "elapsed_ms": 2184.153874986805,
+    "bot_input_tokens": 768,
+    "bot_output_tokens": 79
+   },
+   {
+    "side": "a",
+    "original": "tamam be fok efendi simit sadece ısınma turu öğlen balığı ekmek arası değil tabakta yedirtirim 😄 cumartesi 8 gibi sana uğrarım hazır ol yeter",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ладно, тюлень ты наш, симит — это просто разминка, а рыбу на обед я тебе не в булке, а на тарелке организую 😄 В субботу часов в 8 за тобой заеду, ты только будь готов",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1713,
+    "output_tokens": 80,
+    "elapsed_ms": 1389.9263750063255,
+    "bot_input_tokens": 929,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "b",
+    "original": "Договорились, в 8 буду как штык, тока не опаздывай, а то тюлень без завтрака звереет 😄 Рыбу на тарелке жду, и чтоб с лимончиком!",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Anlaştık, saat 8'de tam vaktinde hazır olacağım; yalnız lütfen geç kalma, çünkü fok kahvaltı yapmadığında hırçınlaşır 😄 Balığı tabakta, yanında limonla birlikte bekliyorum.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1779,
+    "output_tokens": 100,
+    "elapsed_ms": 1968.9650410145987,
+    "bot_input_tokens": 923,
+    "bot_output_tokens": 73
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Bu havada gerçekten yüzmeyi düşünüyor musunuz, yoksa sahilde fok gibi uzanıp mı kalacaksınız?",
+       "explanation": "В оригіналі звертання до одного друга на «ти», а тут ужито «ви» (siz). Це звучить як множина або надмірна офіційність. До того ж у наступних повідомленнях переклад переходить на «sen», тож звертання непослідовне.",
+       "better": "Bu havada gerçekten yüzmeyi düşünüyor musun, yoksa sahilde fok gibi uzanıp mı kalacaksın?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ого, ты сказал «ок», класс!",
+       "explanation": "«tamam dedin» означає «ти погодився». Буквальне «сказав «ок»» звучить трохи штучно.",
+       "better": "Ого, ты согласился, супер!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "fok aç karnına yolculuk edemez",
+       "explanation": "Сленгове «не вывозит» означає «не витримує, не справляється». Переклад зрозумів його буквально як «не може їхати», тож жарт змінив зміст.",
+       "better": "fok aç kalmaya dayanamaz"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклади з турецької на російську живі й розмовні, жарти та образ «тюленя» передано добре. Діловий стиль для турецьких перекладів витримано послідовно. Проте сленгове «не вывозит» перекладено буквально, а в одному повідомленні звертання непослідовно змінюється з «ти» на «ви»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4876,
+  "output_tokens": 2018,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

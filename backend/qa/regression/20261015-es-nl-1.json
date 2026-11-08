@@ -1,0 +1,258 @@
+{
+ "key": "20261015-es-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "es",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hola, buenas tardes, soy Laura, la candidata que quedó en tener la entrevista contigo esta semana, o eso creo, porque en el correo ponía jueves pero luego me pareció ver viernes, aunque igual me lío yo sola, y bueno, antes de confirmar la hora quería preguntarte un par de cosas, como el rango salarial del puesto y si existe la posibilidad de trabajar en remoto, que por mi situación (vivo algo lejos de la oficina) me importa bastante.",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Goedemiddag, ik ben Laura, de kandidaat die deze week een gesprek met jou heeft. In de e-mail stond donderdag, maar ik zag ook vrijdag. Bevestig de dag. Voordat ik de tijd bevestig, heb ik twee vragen. Wat is het salarisbereik voor deze functie? En kan ik op afstand werken? Ik woon ver van het kantoor, dus dat is voor mij belangrijk.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1254,
+    "output_tokens": 160,
+    "elapsed_ms": 2049.833332988783,
+    "bot_input_tokens": 341,
+    "bot_output_tokens": 176
+   },
+   {
+    "side": "b",
+    "original": "Goedemiddag, Laura, fijn dat u zo snel contact opneemt. Wat de dag betreft: het gesprek staat voor donderdag gepland; vrijdag was een mogelijk alternatief, maar donderdag is mijn voorkeur. Over het salarisbereik en de mogelijkheden voor thuiswerken kom ik graag tijdens het gesprek te spreken, zodat ik ze in de juiste context kan toelichten. Mag ik u alvast vragen om in een paar zinnen te schetsen welke ervaring u heeft die aansluit bij deze functie?",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Buenas tardes, Laura, me alegra que se haya puesto en contacto tan pronto. En cuanto al día: la entrevista está prevista para el jueves; el viernes era una posible alternativa, pero mi preferencia es el jueves. Del rango salarial y de las posibilidades de teletrabajo prefiero hablar durante la entrevista, para poder explicárselos en su contexto. ¿Puedo pedirle que, de antemano, describa en pocas frases qué experiencia tiene que encaje con este puesto?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1383,
+    "output_tokens": 181,
+    "elapsed_ms": 2591.8550420028623,
+    "bot_input_tokens": 466,
+    "bot_output_tokens": 205
+   },
+   {
+    "side": "a",
+    "original": "Vale, jueves entonces, perfecto, lo apunto ya mismo antes de que se me olvide y me lío otra vez, y sobre mi experiencia te cuento encantada, en resumen llevo unos cinco años en gestión de proyectos, los últimos tres coordinando equipos pequeños (que si te soy sincera es lo que más me gusta), pero antes de seguir, y no es por insistir, ¿no podrías adelantarme aunque sea una horquilla aproximada del salario y si el remoto es posible aunque sea a medias, porque si hay algo que no encaja prefiero saberlo ya y no hacerte perder el tiempo a ti ni a mí el jueves?",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Donderdag dus. Ik noteer het nu, anders vergeet ik het weer. Over mijn ervaring: ik werk ongeveer vijf jaar in projectmanagement. De laatste drie jaar coördineer ik kleine teams. Dat bevalt me eerlijk gezegd het best. Eerst iets anders. Geef me nu alvast een ruwe salarisschatting. Zeg ook of werken op afstand mogelijk is, al is het maar deels. Past er iets niet, dan wil ik dat nu weten. Dan verspillen we donderdag geen tijd, jij niet en ik niet.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1936,
+    "output_tokens": 213,
+    "elapsed_ms": 2633.9351250062464,
+    "bot_input_tokens": 698,
+    "bot_output_tokens": 235
+   },
+   {
+    "side": "b",
+    "original": "Dat is een redelijk verzoek, Laura, en ik begrijp dat u geen tijd wilt verspillen. Een ruwe indicatie: de functie zit ruwweg tussen de 4.200 en 5.000 euro bruto per maand, afhankelijk van ervaring. Thuiswerken is deels mogelijk; we gaan uit van twee dagen per week, al kijken we bij een grotere reisafstand graag naar een passende regeling.\n\nVijf jaar projectmanagement, waarvan drie jaar met teamcoördinatie, sluit goed aan. Welke tijd schikt u donderdag, 10.00 uur of 14.00 uur?",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Es una petición razonable, Laura, y entiendo que no quiera perder el tiempo. Como indicación aproximada: el puesto se sitúa más o menos entre 4.200 y 5.000 euros brutos al mes, según la experiencia. El teletrabajo es posible en parte; partimos de dos días por semana, aunque, si la distancia del desplazamiento es mayor, con gusto buscamos un acuerdo adecuado.\n\nCinco años de gestión de proyectos, de los cuales tres con coordinación de equipos, encajan bien. ¿Qué hora le viene mejor el jueves, a las 10.00 o a las 14.00?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2036,
+    "output_tokens": 223,
+    "elapsed_ms": 2424.7432080010185,
+    "bot_input_tokens": 884,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "a",
+    "original": "Pues muchísimas gracias por adelantármelo, de verdad, que con eso ya me hago una idea bastante clara (dos días en remoto me parece razonable, y lo de buscar un acuerdo por la distancia me tranquiliza, porque vivo a casi una hora y pico en tren), y en cuanto a la hora, mejor a las 10.00, que por la tarde siempre me pilla algo y luego llego con prisas, así que te veo el jueves a las 10.00, ¡y gracias otra vez por la paciencia!",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Bedankt voor de indicatie. Nu heb ik een duidelijk beeld. Twee dagen thuiswerken is redelijk. Een regeling voor de afstand stelt me gerust. Ik woon ruim een uur met de trein van het kantoor. Ik kies 10.00 uur. 's Middags komt er altijd iets tussen en dan kom ik gehaast aan. Tot donderdag om 10.00 uur.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2574,
+    "output_tokens": 150,
+    "elapsed_ms": 2198.6118749919115,
+    "bot_input_tokens": 1156,
+    "bot_output_tokens": 186
+   },
+   {
+    "side": "b",
+    "original": "Uitstekend, Laura, dan spreken wij elkaar donderdag om 10.00 uur. Een reis van ruim een uur is goed te begrijpen; daarover denken we donderdag graag met u mee. Mocht er vóór die tijd iets tussenkomen, laat het mij dan gerust weten. Tot donderdag!",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "Estupendo, Laura, entonces nos vemos el jueves a las 10.00. Un trayecto de más de una hora es muy comprensible; el jueves con gusto pensaremos juntos en ello. Si antes de esa fecha surge algún imprevisto, no dude en avisarme. ¡Hasta el jueves!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2580,
+    "output_tokens": 112,
+    "elapsed_ms": 1625.6022919988027,
+    "bot_input_tokens": 1265,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Perfecto, pues hasta el jueves a las 10.00, y si me surge algo (ojalá que no, que con mi suerte nunca se sabe) te aviso enseguida, y gracias de nuevo por todo, que me has aclarado justo lo que necesitaba antes de ir.",
+    "source_lang": "es",
+    "target_lang": "nl",
+    "translation": "Goed. Tot donderdag om 10.00 uur. Komt er iets tussen, dan meld ik het meteen. Ik hoop van niet, maar met mijn geluk weet je het nooit. Bedankt voor alles. Je hebt precies uitgelegd wat ik moest weten voordat ik kom.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2605,
+    "output_tokens": 109,
+    "elapsed_ms": 2240.5651659937575,
+    "bot_input_tokens": 1450,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Graag gedaan, Laura. Het was een prettige en duidelijke uitwisseling, en ik kijk ernaar uit u donderdag te ontmoeten. Mocht het toch tegenzitten, dan vinden we vast een oplossing. Tot donderdag om 10.00 uur!",
+    "source_lang": "nl",
+    "target_lang": "es",
+    "translation": "De nada, Laura. Ha sido un intercambio agradable y claro, y tengo ganas de conocerla el jueves. Si al final surge algún contratiempo, seguro que encontramos una solución. ¡Hasta el jueves a las 10.00!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2334,
+    "output_tokens": 88,
+    "elapsed_ms": 1808.488540991675,
+    "bot_input_tokens": 1491,
+    "bot_output_tokens": 107
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Bevestig de dag.",
+       "explanation": "Цього речення в оригіналі немає: Лаура лише висловила сумнів щодо дня, а не просила його підтвердити. Додана вимога звучить як наказ від себе.",
+       "better": "Misschien vergis ik me."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ik woon ver van het kantoor",
+       "explanation": "В оригіналі «algo lejos» — «досить далеко», а переклад робить відстань категоричнішою.",
+       "better": "Ik woon vrij ver van het kantoor"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ik werk ongeveer vijf jaar in projectmanagement",
+       "explanation": "Без «al» нідерландською звучить незграбно, коли йдеться про тривалість досвіду.",
+       "better": "ik werk al ongeveer vijf jaar in projectmanagement"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "een ruwe salarisschatting",
+       "explanation": "«Horquilla» означає діапазон зарплати, а не оцінку; відтінок трохи змінено.",
+       "better": "een ruwe salarisvork"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Eerst iets anders.",
+       "explanation": "«Antes de seguir» означає «перш ніж продовжити»; фраза «спершу дещо інше» звучить дивно.",
+       "better": "Voordat ik verder ga:"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, дні, години та суть запитань передано правильно, а прямий стиль Лаури послідовно витримано. Головна вада — у першому повідомленні додано наказ «Bevestig de dag», якого в оригіналі не було. Також трапляються дрібні незграбності в нідерландському тексті."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6112,
+  "output_tokens": 1613,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

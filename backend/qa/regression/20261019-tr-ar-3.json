@@ -1,0 +1,261 @@
+{
+ "key": "20261019-tr-ar-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Merhaba komşum! 👋😊 Seni rahatsız etmek istemem ama akşamları saat 22:00'den sonra gelen seslerden dolayı uyumakta biraz zorlanıyorum 😴🙈 Çok rica etsem o saatten sonra sesleri biraz kısabilir miyiz? 🙏💕 Birlikte bir çözüm buluruz eminim! 🌸✨",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "مرحبًا يا جاري! 👋😊 لا أريد أن أزعجك، لكنني أجد صعوبة في النوم بسبب الأصوات التي تصدر في المساء بعد الساعة العاشرة 😴🙈 هل يمكننا أن نخفّض الأصوات قليلًا بعد هذا الوقت، من فضلك؟ 🙏💕 أنا واثقة أننا سنجد حلًّا معًا! 🌸✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1270,
+    "output_tokens": 166,
+    "elapsed_ms": 1714.9811669951305,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "b",
+    "original": "أهلا يا جارتي، والله ما قصدت أزعجك، كانت الليلة عيد ميلاد وتأخرنا شوية عن العادة. بس بصراحه انتم ايضا صوتكم عالي احيانا وبنسمعه، فخلينا نتفاهم الطرفين ونحترم بعض.",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Merhaba komşum, sizi rahatsız etmek istemedim, gerçekten. Dün gece bir doğum günü vardı ve her zamankinden biraz fazla uzadı. Ancak açık söylemek gerekirse sizin tarafınızdan da zaman zaman yüksek sesler geliyor ve biz bunları duyuyoruz. Bu nedenle iki tarafın da anlaşması ve birbirine saygı göstermesi iyi olur.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1320,
+    "output_tokens": 164,
+    "elapsed_ms": 2442.3711659910623,
+    "bot_input_tokens": 540,
+    "bot_output_tokens": 117
+   },
+   {
+    "side": "a",
+    "original": "Haklısın komşum, doğum günleri öyle olur, hiç sorun değil! 🎂😊 Bizden de ses geliyorsa söyle lütfen, daha dikkatli olurum! 🙏✨ Hangi saatlerde duyuyorsun, bilmek isterim 👂💕 Anlaşalım: ikimiz de 22:00'den sonra sesleri kısalım, olur mu? 🤝🌙 Böylece herkes rahat uyur! 😴🌸",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "معك حق يا جاري، هكذا تكون أعياد الميلاد، لا بأس إطلاقًا! 🎂😊 وإن كانت تصدر منّا أصوات تزعجك فأخبرني من فضلك، وسأكون أكثر انتباهًا! 🙏✨ في أي ساعات تسمعها؟ أودّ أن أعرف 👂💕 فلنتفق على هذا: نخفّض كلانا الأصوات بعد الساعة العاشرة مساءً، هل يناسبك ذلك؟ 🤝🌙 وهكذا ينام الجميع مرتاحين! 😴🌸",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1814,
+    "output_tokens": 226,
+    "elapsed_ms": 2196.241458004806,
+    "bot_input_tokens": 650,
+    "bot_output_tokens": 173
+   },
+   {
+    "side": "b",
+    "original": "تمام يا جارتي، اتفقنا ان شاء الله. بعد العاشره نخفض الاصوات من الطرفين، وانا بتكلم مع اهل البيت. وبالنسبه لصوتكم، غالبا اسمعه حوالي الحادية عشر والنص يعنى لما يكون في تلفزيون او مشي بالبيت، بس مو مشكله كبيره اذا خففتوه شوي.",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam komşum, anlaştık inşallah. Saat 22:00'den sonra her iki taraf da sesleri kısacak, ben de evdekilerle konuşacağım. Sizden gelen sese gelince, genellikle saat 23:30 civarında duyuyorum; televizyon açıkken ya da evde yürürken oluyor. Ancak biraz kısarsanız bu büyük bir sorun olmaz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1814,
+    "output_tokens": 148,
+    "elapsed_ms": 2505.076875007944,
+    "bot_input_tokens": 883,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkür ederim komşum! 🥰🙏 Söyleyince çok iyi oldu, 23:30'daki televizyonun sesini hemen kısacağım! 📺🔉✨ Akşamları da terlikle yürümeye çalışırım! 🩴😄 Özel bir günün olursa önceden haber ver, sorun yapmam! 🎉💕 Böylece ikimiz de rahat ederiz! 🤝🌙😴",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "شكرًا جزيلًا يا جاري! 🥰🙏 كان من الجيد أنك أخبرتني، وسأخفّض صوت التلفاز في الحادية عشرة والنصف فورًا! 📺🔉✨ وسأحاول أيضًا أن أمشي في المساء بالنعال! 🩴😄 وإن كانت لديك مناسبة خاصة فأخبرني قبلها، ولن أعترض! 🎉💕 وهكذا نرتاح كلانا! 🤝🌙😴",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2362,
+    "output_tokens": 188,
+    "elapsed_ms": 2520.243292005034,
+    "bot_input_tokens": 971,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "تمام يا جارتي، كلامك جميل وانا بقدر هالشي كتير. وان شاء الله اذا صار عندي مناسبه بخبرك قبلها، وبرضو انتي لو ازعجك شي قوليلي علطول. الله يسعدك وتصبحي على خير 🌙",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Tamam komşum, söyledikleriniz çok hoş, bunu gerçekten takdir ediyorum. İnşallah bir davetim olursa önceden size haber veririm; siz de herhangi bir şey sizi rahatsız ederse lütfen hemen bana söyleyin. Allah sizi mutlu etsin, iyi geceler 🌙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2257,
+    "output_tokens": 125,
+    "elapsed_ms": 3022.257542004809,
+    "bot_input_tokens": 1224,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "a",
+    "original": "Sağ ol komşum, çok naziksin! 🥰🙏 Sen de her zaman rahatsız olursan bana söyle, olur mu? 💕 Allah razı olsun, iyi geceler, tatlı rüyalar! 🌙😴✨",
+    "source_lang": "tr",
+    "target_lang": "ar",
+    "translation": "شكرًا لك يا جاري، ما أطيب أخلاقك! 🥰🙏 وأنت أيضًا، متى ما أزعجك شيء فأخبرني دائمًا، اتفقنا؟ 💕 جزاك الله خيرًا، تصبح على خير، وأحلامًا سعيدة! 🌙😴✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2441,
+    "output_tokens": 124,
+    "elapsed_ms": 1647.7042909828015,
+    "bot_input_tokens": 1257,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "b",
+    "original": "شكرا يا جارتي، اتفقنا ان شاء الله. تصبحي على خير وبلاش نتاخر اكتر 🌙",
+    "source_lang": "ar",
+    "target_lang": "tr",
+    "translation": "Teşekkür ederim komşum, anlaştık inşallah. İyi geceler, daha fazla geç kalmayalım 🌙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2090,
+    "output_tokens": 49,
+    "elapsed_ms": 1667.411375005031,
+    "bot_input_tokens": 1458,
+    "bot_output_tokens": 57
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Dün gece bir doğum günü vardı",
+       "explanation": "«الليلة» тут означає «сьогодні ввечері», бо сварка відбувається тієї ж ночі; переклад переносить подію на «вчора ввечері».",
+       "better": "Bu gece bir doğum günü vardı"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Tamam komşum",
+       "explanation": "«Tamam» звучить розмовно для ділового стилю; у робочому листі краще нейтральніше слово.",
+       "better": "Peki komşum"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "أن أمشي في المساء بالنعال",
+       "explanation": "«Terlik» — це домашні капці; «النعال» можна зрозуміти як взуття чи сандалі, що не передає ідеї тихої ходи вдома.",
+       "better": "أن أمشي في المساء بالخُفّ المنزلي"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "bir davetim olursa",
+       "explanation": "«مناسبة» — це будь-яка особлива подія, а «davet» звужує значення до запрошення гостей.",
+       "better": "özel bir günüm olursa"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "daha fazla geç kalmayalım",
+       "explanation": "Турецьке «geç kalmak» означає «запізнюватися», а відправник мав на увазі «не засиджуватися допізна»; фраза звучить дивно й може збити з пантелику.",
+       "better": "artık daha fazla geç saate kalmayalım"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: зміст, час (22:00, 23:30), граматичний рід і тон обох сторін передано добре, а для B діловий стиль витримано. Слабкі місця — дрібні неточності в лексиці («dün gece», «النعال», «davet») та калька «geç kalmayalım» в останньому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5796,
+  "output_tokens": 1804,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

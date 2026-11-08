@@ -1,0 +1,341 @@
+{
+ "key": "20261019-nl-de-4",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "hey na wie sieht's aus am wochenende bist du wieder faul auf der couch oder hast du pläne ich hab hunger schon beim gedanken an samstag lol",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Goedendag, hoe ziet uw weekend eruit? Blijft u opnieuw rustig thuis op de bank, of heeft u plannen? Ik krijg nu al honger bij de gedachte aan zaterdag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1041,
+    "output_tokens": 79,
+    "elapsed_ms": 2192.9715419828426,
+    "bot_input_tokens": 347,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "a",
+    "original": "Haha wat ben jij ineens netjes bezig, \"goedendag\" en \"u\" 😂 Nee joh, geen bank dit weekend, ik wil naar zee! Zaterdag lekker naar het strand, daarna patatje of een visje eten, dan heb je meteen je honger opgelost. Ga je mee of ga je weer als een aardappel thuis liggen?",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Haha, du gibst dich ja plötzlich ganz förmlich, mit \"Guten Tag\" und \"Sie\" 😂 Nein, keine Couch an diesem Wochenende, ich möchte ans Meer! Am Samstag ganz gemütlich an den Strand, danach vielleicht Pommes oder ein bisschen Fisch essen, dann wäre auch dein Hunger gleich gestillt. Kommst du mit, oder willst du wieder wie eine Kartoffel zu Hause liegen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1290,
+    "output_tokens": 179,
+    "elapsed_ms": 2229.844709014287,
+    "bot_input_tokens": 407,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "häh wann hab ich bitte \"sie\" gesagt lol du siehst gespenster 😂 aber meer klingt gut und fisch noch besser, kartoffel bin ich nur wenn pommes dabei sind haha was für fisch denn so fischbrötchen oder richtig mit tisch und teller",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Wanneer heb ik in vredesnaam \"u\" gezegd? U ziet spoken, haha. Maar de zee klinkt goed en vis nog beter; een aardappel ben ik alleen als er friet bij is. Wat voor vis dan precies: een broodje vis, of een volledige maaltijd aan tafel met bord en bestek?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1436,
+    "output_tokens": 119,
+    "elapsed_ms": 2222.6382920052856,
+    "bot_input_tokens": 586,
+    "bot_output_tokens": 105
+   },
+   {
+    "side": "a",
+    "original": "Haha ja ja, nu ineens \"in vredesnaam\", je bent echt een ouwe opa vandaag 😂 Maar goed, ik zeg gewoon lekker kibbeling of lekker gebakken vis in een bakje, met bestek is mij te chique. Dus je gaat mee? Zaterdag rond een uurtje of 11 weg, dan zitten we er om 12 uur al!",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Haha ja ja, jetzt auf einmal \"um Himmels willen\", du bist heute echt ein alter Opa 😂 Aber gut, ich sage einfach ganz gern Kibbeling oder schön gebratenen Fisch in einer Schale, mit Besteck ist mir zu vornehm. Du kommst also mit? Könntest du am Samstag so gegen 11 Uhr losfahren? Dann sind wir schon um 12 Uhr da!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1721,
+    "output_tokens": 161,
+    "elapsed_ms": 1844.898707990069,
+    "bot_input_tokens": 655,
+    "bot_output_tokens": 139
+   },
+   {
+    "side": "b",
+    "original": "ey ich hab auch kein \"um himmels willen\" gesagt du erfindest hier sachen lol 😂 aber kibbeling klingt mega ok ich bin dabei wenn wir dort auch wirklich essen und nicht nur am strand rumsitzen und frieren haha 11 uhr geht klar aber ich brauch vorher kaffee sonst bin ich ne zombie",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Ik heb ook niet \"om Godswil\" gezegd; u verzint hier dingen, haha. Maar kibbeling klinkt uitstekend, ik ga mee, mits wij daar daadwerkelijk iets eten en niet alleen op het strand zitten en het koud hebben. Elf uur is akkoord, maar ik heb vooraf koffie nodig, anders ben ik niet aanspreekbaar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1831,
+    "output_tokens": 145,
+    "elapsed_ms": 2986.8933749967255,
+    "bot_input_tokens": 852,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "a",
+    "original": "Haha \"om Godswil\" zei je ook niet, nee, maar je klinkt wel als m'n opa 😂 Top dat je meegaat! Koffie kan, ik haal je om 11 uur op en we pakken onderweg een bakkie to go, deal? En joh, eerst kibbeling en dan pas koud strand, beloofd.",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Haha, \"um Gottes willen\" hast du auch nicht gesagt, stimmt, aber du klingst trotzdem ein bisschen wie mein Opa 😂 Schön, dass du mitkommst! Mit dem Kaffee geht das klar, ich hole dich um 11 Uhr ab und wir holen uns unterwegs einen Kaffee zum Mitnehmen, abgemacht? Und keine Sorge, erst gibt es Kibbeling und erst danach den kalten Strand, versprochen.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2163,
+    "output_tokens": 180,
+    "elapsed_ms": 2179.3955419852864,
+    "bot_input_tokens": 939,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "abgemacht lol aber opa is schon fies 😂 hauptsache kibbeling zuerst und große portion mit knoblauchsoße sonst bin ich raus haha bis samstag um elf dann",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Afgesproken. Maar die opmerking over opa vind ik toch wat kwetsend, haha. Het belangrijkste is dat wij eerst kibbeling eten, een grote portie met knoflooksaus, anders haak ik af. Tot zaterdag om elf uur dan.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2037,
+    "output_tokens": 99,
+    "elapsed_ms": 1824.5704169967212,
+    "bot_input_tokens": 1165,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "a",
+    "original": "Haha sorry maat, geen opa meer, je bent gewoon een foodie 😂 Grote portie kibbeling met knoflooksaus, komt goed, ik trakteer zelfs op de saus. Zaterdag 11 uur sta ik voor je deur, niet ppitten hè!",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Haha, tut mir leid, mein Lieber, kein Opa mehr, du bist einfach ein Feinschmecker 😂 Eine große Portion Kibbeling mit Knoblauchsoße, kommt in Ordnung, die Soße spendiere ich dir sogar. Am Samstag um 11 Uhr stehe ich vor deiner Tür, bitte nicht kneifen, ja!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2140,
+    "output_tokens": 141,
+    "elapsed_ms": 1964.1656250169035,
+    "bot_input_tokens": 1156,
+    "bot_output_tokens": 106
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Blijft u opnieuw rustig thuis op de bank",
+       "explanation": "У німецькому оригіналі дружнє кепкування «знову ледачий на дивані», а в перекладі «faul» пом'якшено до «rustig» («спокійно»), тож дражнилка зникла.",
+       "better": "Ligt u opnieuw lui op de bank"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Goedendag, hoe ziet uw weekend eruit?",
+       "explanation": "Діловий стиль між друзями не вимагає офіційного «u» та «goedendag»: це звучить штивно. Співрозмовник одразу помітив цю дивну офіційність і почав з неї жартувати.",
+       "better": "Hallo, hoe ziet je weekend eruit?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "danach vielleicht Pommes oder ein bisschen Fisch essen",
+       "explanation": "Слово «vielleicht» («можливо») додано: в оригіналі план упевнений.",
+       "better": "danach Pommes oder ein bisschen Fisch essen"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "U ziet spoken, haha.",
+       "explanation": "Відправниця заперечує, що казала «u», а переклад тут же знову вживає «u». Це суперечить сказаному і плутає читача.",
+       "better": "Je ziet spoken, haha."
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "in vredesnaam",
+       "explanation": "Просте «bitte» перекладено пафосним «in vredesnaam» («заради всього святого»). Через це співрозмовник висміяв її як «старого діда».",
+       "better": "Wanneer heb ik eigenlijk \"u\" gezegd?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "met bord en bestek",
+       "explanation": "Додано «столові прибори», хоча в оригіналі були лише «стіл і тарілка».",
+       "better": "aan tafel met een bord"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Könntest du am Samstag so gegen 11 Uhr losfahren?",
+       "explanation": "В оригіналі сказано «виїжджаємо близько 11» про обох, а переклад перетворив це на прохання, щоб виїжджала вона сама. Стиль «gentle» не повинен робити з твердження прохання.",
+       "better": "Am Samstag fahren wir so gegen 11 Uhr los"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ich sage einfach ganz gern Kibbeling",
+       "explanation": "Дослівна калька звучить незграбно, по-німецьки так не кажуть.",
+       "better": "ich bin einfach für Kibbeling"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mit Besteck ist mir zu vornehm",
+       "explanation": "У реченні бракує займенника «das», тому воно граматично неповне.",
+       "better": "mit Besteck ist mir das zu vornehm"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "minor",
+       "quote": "\"om Godswil\"",
+       "explanation": "Відправник сам написав «in vredesnaam», тож цитату варто було повернути саме цими словами, щоб він її впізнав.",
+       "better": "\"in vredesnaam\""
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Mit dem Kaffee geht das klar, ich hole dich um 11 Uhr ab und wir holen uns",
+       "explanation": "Дієслово «holen» повторюється двічі поспіль, а початок фрази громіздкий.",
+       "better": "Kaffee geht klar, ich hole dich um 11 Uhr ab und wir besorgen uns"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "vind ik toch wat kwetsend",
+       "explanation": "«Fies» тут жартівливе «підло», а «kwetsend» («образливо») звучить серйозніше, ніж мала на увазі відправниця.",
+       "better": "vind ik toch wat gemeen"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "mein Lieber",
+       "explanation": "Читачка — жінка, а звертання вжито в чоловічому роді.",
+       "better": "meine Liebe"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "ein Feinschmecker",
+       "explanation": "Про жінку слід сказати в жіночому роді.",
+       "better": "eine Feinschmeckerin"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "bitte nicht kneifen, ja!",
+       "explanation": "«Niet pitten» означає «не проспи», а «kneifen» — «не злякайся, не відмовся». Зміст спотворено.",
+       "better": "bitte nicht verschlafen, ja!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "kommt in Ordnung",
+       "explanation": "Дослівна калька з «komt goed», по-німецьки так не кажуть.",
+       "better": "geht klar"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом передає жартівливий тон розмови та деталі плану: час, кібелінг, соус, каву. Водночас діловий стиль у нідерландську перекладено надто штивно, з «u» та пафосними виразами, що породило ланцюжок непорозумінь. Також є помилки змісту: «виїжджаємо» перетворено на прохання, «не проспи» — на «не злякайся», а до жінки звертаються в чоловічому роді."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5625,
+  "output_tokens": 4073,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

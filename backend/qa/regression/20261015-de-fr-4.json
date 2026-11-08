@@ -1,0 +1,253 @@
+{
+ "key": "20261015-de-fr-4",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "de",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Salut ! Écoute, je dois te dire, le rapport, il va avoir un jour de retard, hein. Les chiffres de la compta sont arrivés tard hier soir, et y en avait la moitié qui collaient pas, du coup j'ai dû tout revérifier. Tu pourrais me lâcher jusqu'à demain midi, ça irait pour toi ? Je te promets, je te le sors aux petites heures, pas de souci.",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Hallo! Hör mal, ich muss dir sagen: Der Bericht wird einen Tag später fertig, ja. Die Zahlen aus der Buchhaltung sind gestern erst spät am Abend gekommen, und die Hälfte davon hat nicht gestimmt, deshalb musste ich alles noch mal nachprüfen. Kannst du mir bis morgen Mittag Luft lassen, wäre das für dich in Ordnung? Ich versprech's dir, ich liefere ihn dir ganz früh am Morgen, keine Sorge.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1043,
+    "output_tokens": 195,
+    "elapsed_ms": 2562.3716249974677,
+    "bot_input_tokens": 308,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "a",
+    "original": "Ach, hallo, na ja, das ist jetzt echt unglücklich, weil ich eigentlich, also du weißt ja, dass der Bericht morgen um 9 raus muss, und ich wollte heute Nachmittag noch mit meinen Zahlen draufschauen, damit alles zusammenpasst, und wenn du mir erst morgen Mittag was gibst, ist die Frist ja schon längst vorbei, ehrlich gesagt. Kannst du mir wenigstens deine Zahlen schon heute schicken, auch wenn der Rest noch nicht fertig ist, dann baue ich schon mal das Gerüst, und du ergänzt später?",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Ça ne passe pas. Le rapport doit sortir demain à 9 h, tu le sais. Je dois y intégrer mes chiffres cet après-midi pour que tout colle. Si tu me livres demain midi, le délai est déjà dépassé. Envoie-moi tes chiffres aujourd'hui, même si le reste n'est pas fini. Je monte la structure, tu complètes après.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1498,
+    "output_tokens": 138,
+    "elapsed_ms": 1853.6132500012172,
+    "bot_input_tokens": 514,
+    "bot_output_tokens": 231
+   },
+   {
+    "side": "b",
+    "original": "Ah ouais, d'accord, j'avais pas percuté pour le 9 h, ça change tout. Bon, écoute, je peux te filer ce soir vers 18 h les chiffres qui collent déjà, ceux de la compta que j'ai bien vérifiés, et je te marque clairement ceux qui restent en suspens. Le reste, je te le complète demain tôt, avant 8 h, comme ça t'as le temps de tout boucler pour 9 h. Ça te va, ça ?",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Ach so, okay, das mit 9 Uhr hatte ich nicht auf dem Schirm, das ändert alles. Also, hör mal, ich kann dir heute Abend gegen 18 Uhr die Zahlen schicken, die schon stimmen, also die aus der Buchhaltung, die ich gründlich geprüft habe, und ich markiere dir deutlich, welche noch offen sind. Den Rest ergänze ich dir morgen früh, noch vor 8 Uhr, dann hast du genug Zeit, alles bis 9 Uhr fertig zu machen. Passt dir das so?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1727,
+    "output_tokens": 210,
+    "elapsed_ms": 2121.829665993573,
+    "bot_input_tokens": 598,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "a",
+    "original": "Ja, also, 18 Uhr ist grundsätzlich okay, wobei ich, wenn ich ehrlich bin, lieber schon früher was hätte, weil ich heute Abend eigentlich um halb sieben los muss, mein Sohn hat da Training und ich bin dran mit Abholen, aber na ja, ich könnte danach auch noch von zu Hause aus reinschauen. Schaffst du es vielleicht, mir die geprüften Zahlen schon gegen 16 Uhr zu schicken, und den Rest dann wie gesagt morgen vor 8, und kannst du die offenen Zahlen wirklich so markieren, dass ich sie auf den ersten Blick sehe, zum Beispiel gelb?",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "18 h, ça passe. Mais je préfère les avoir plus tôt. Je dois partir à 18 h 30 : mon fils a entraînement et c'est moi qui vais le chercher. Je peux regarder de chez moi après. Envoie-moi les chiffres vérifiés vers 16 h. Le reste, demain avant 8 h, comme convenu. Marque les chiffres en suspens de façon visible au premier coup d'œil, en jaune par exemple.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2069,
+    "output_tokens": 161,
+    "elapsed_ms": 2582.414707998396,
+    "bot_input_tokens": 955,
+    "bot_output_tokens": 255
+   },
+   {
+    "side": "b",
+    "original": "Bon, 16 h, ça devrait le faire, je me mets là-dessus tout de suite. Je te les marque en jaune, les chiffres en suspens, comme ça tu les vois direct. Et demain avant 8 h, je te complète le reste, promis, tu seras pas dans le jus. Merci d'être arrangeant, hein, je te revaudrai ça !",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Okay, 16 Uhr, das sollte klappen, ich setze mich gleich dran. Die offenen Zahlen markiere ich dir gelb, dann siehst du sie sofort. Und morgen vor 8 Uhr ergänze ich dir den Rest, versprochen, du kommst nicht in Zeitnot. Danke, dass du so entgegenkommend bist, das revanchiere ich mich bei dir!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2333,
+    "output_tokens": 147,
+    "elapsed_ms": 2002.006957991398,
+    "bot_input_tokens": 929,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "a",
+    "original": "Super, danke dir, das ist echt eine Erleichterung, ich hatte schon ein bisschen Panik, weil morgen um 9 ja wirklich nichts mehr verschoben werden kann, und dann bin ich ja auch noch auf dich angewiesen, aber so klappt das, glaube ich. Schick sie mir einfach direkt per Mail, dann habe ich sie gleich im Postfach und muss nicht im Chat suchen, und wenn irgendwas unklar ist, schreib mich ruhig an, ich bin den Nachmittag über da, außer natürlich beim Abholen.",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Bien. Merci, ça me soulage. J'ai paniqué : demain à 9 h, on ne peut plus rien repousser, et je dépends de toi. Là, ça tient. Envoie-moi les chiffres directement par mail. Je les ai tout de suite dans ma boîte et je n'ai pas à chercher dans le chat. Si un point n'est pas clair, écris-moi. Je suis là tout l'après-midi, sauf pendant que je vais chercher mon fils.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2591,
+    "output_tokens": 167,
+    "elapsed_ms": 2297.3165000003064,
+    "bot_input_tokens": 1357,
+    "bot_output_tokens": 213
+   },
+   {
+    "side": "b",
+    "original": "Ça marche, je te les envoie par mail à 16 h, avec les chiffres en suspens en jaune. Si y a un truc qui cloche, je t'écris direct, t'inquiète. Va chercher ton gamin tranquille, on se retrouve demain avant 8 h pour le reste !",
+    "source_lang": "fr",
+    "target_lang": "de",
+    "translation": "Geht klar, ich schicke sie dir um 16 Uhr per Mail, mit den offenen Zahlen in Gelb. Wenn irgendwas nicht stimmt, schreibe ich dir sofort, keine Sorge. Hol deinen Sohn ganz in Ruhe ab, wir hören uns morgen vor 8 Uhr wegen des Rests!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2445,
+    "output_tokens": 131,
+    "elapsed_ms": 1854.905082989717,
+    "bot_input_tokens": 1223,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, dann sind wir uns einig, und ich bin ehrlich gesagt echt erleichtert, weil ich den Bericht sonst heute Nacht hätte zusammenbauen müssen, und das wäre bei mir, na ja, nicht besonders schön geworden. Also bis 16 Uhr per Mail, und morgen vor 8 der Rest, danke dir nochmal!",
+    "source_lang": "de",
+    "target_lang": "fr",
+    "translation": "Parfait. On est d'accord. Je suis soulagée : sinon, j'aurais dû monter le rapport cette nuit, et ça n'aurait pas été joli. Donc les chiffres par mail avant 16 h, le reste demain avant 8 h. Merci encore.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2475,
+    "output_tokens": 96,
+    "elapsed_ms": 1557.5457079976331,
+    "bot_input_tokens": 1697,
+    "bot_output_tokens": 142
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Kannst du mir bis morgen Mittag Luft lassen",
+       "explanation": "Вираз «Luft lassen» у такому значенні звучить незвично для німця. Природніше попросити дати час.",
+       "better": "Kannst du mir bis morgen Mittag Zeit geben"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ça ne passe pas.",
+       "explanation": "В оригіналі сказано «це дуже невдало», а не пряма відмова. Переклад звучить різкіше, ніж задумано навіть для прямого стилю.",
+       "better": "C'est un problème."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "das revanchiere ich mich bei dir!",
+       "explanation": "Граматична помилка: дієслово «sich revanchieren» не поєднується з «das». Носій мови помітить зламане речення.",
+       "better": "dafür revanchiere ich mich bei dir!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Là, ça tient.",
+       "explanation": "«Ça tient» тут звучить трохи дивно для значення «так усе вийде». Краще простіший вислів.",
+       "better": "Comme ça, ça marche."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, час і домовленості передано без втрат, прямий стиль для A витримано послідовно, жіночий рід відправниці враховано. Розмовний тон B у німецькій версії збережено. Головна вада — граматична помилка в рядку 5 («das revanchiere ich mich»), а також кілька дрібних незграбностей і надто різкий початок у рядку 2."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6129,
+  "output_tokens": 1850,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,290 @@
+{
+ "key": "20261008-uk-de-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий вечір! Вибачте шо турбую так пізно, я ваша сусідка знизу. Останнім часом після 22:00 в вас дуже чутно музику чи шум, і я не можу заснути. Може домовимося, шоб після цієї години було тихіше?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Guten Abend! Ich bin Ihre Nachbarin von unten. In letzter Zeit höre ich bei Ihnen nach 22:00 Uhr laut Musik und Lärm, und ich kann nicht schlafen. Nach 22:00 Uhr ist Ruhe. Sorgen Sie dafür.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 807,
+    "output_tokens": 114,
+    "elapsed_ms": 1567.2513749996142,
+    "bot_input_tokens": 394,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Guten Abend! Jo mei, gestern war halt der Geburtstag von meiner Schwester, da haben wir a bisserl gefeiert, des kommt doch net jeden Tag vor. Und ehrlich gsagt, bei Ihnen is es ja auch ned immer staad, i hör oft genug den Fernseher und Getrampel bis spät in d'Nacht.",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Добрий вечір! Ну, вчора ж було день народження моєї сестри, от ми трошки й погуляли, це ж не щодня буває. А якщо чесно, у вас теж не завжди тихо: я доволі часто чую і телевізор, і тупіт аж до пізньої ночі.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 858,
+    "output_tokens": 103,
+    "elapsed_ms": 2036.289832998591,
+    "bot_input_tokens": 436,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Ой, зрозуміла, день народження то святе діло, я не проти) А за телевізор і тупіт дякую шо сказали, я не знала шо так чутно. Спробую після 22:00 вмикати тихіше і ходити в м'яких капцях. Може тоді й ми з вами так домовимось, шоб обоє були тихіше після цієї години?",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Verstanden. Ein Geburtstag ist eine Ausnahme, dagegen habe ich nichts. Danke für den Hinweis zu Fernseher und Getrampel. Ich wusste nicht, dass man das so deutlich hört. Nach 22:00 Uhr stelle ich den Fernseher leiser und trage weiche Hausschuhe. Dann gilt für uns beide: Nach 22:00 Uhr ist Ruhe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1122,
+    "output_tokens": 158,
+    "elapsed_ms": 1994.4163750005828,
+    "bot_input_tokens": 592,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "Ja, des is doch a Wort! Dankschön, des find i fei ganz in Ordnung von Ihnen. Mir sagn Bescheid, wenn mal wieder was Größeres ansteht, und nach zehne dreh i die Musik dann runter. Dann passt des für uns beide, gell?",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Ну, це вже інша розмова! Дякую, мені це дуже подобається з вашого боку. Ми скажемо вам, коли знову буде щось більше, а після десятої я вимикатиму музику голосно. Тоді нам обом буде добре, правда ж?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1083,
+    "output_tokens": 93,
+    "elapsed_ms": 1864.318457999616,
+    "bot_input_tokens": 726,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "a",
+    "original": "Так, звісно, домовились) Дякую вам за розуміння, мені дуже приємно шо ми так спокійно все обговорили. І дякую, шо попередите наперед, тоді я хоч буду готова, може вуха затичками закрию))",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Ja, abgemacht. Danke für Ihr Verständnis. Es freut mich, dass wir das so ruhig geklärt haben. Sagen Sie mir vorher Bescheid, dann bin ich vorbereitet und stecke mir Ohrstöpsel rein.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1311,
+    "output_tokens": 98,
+    "elapsed_ms": 1974.9487080007384,
+    "bot_input_tokens": 808,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Perfekt, so machen mir's! Und wenn des nächste Mal a Feier is, klopf i vorher kurz bei Ihnen an, vielleicht mögen S' ja sogar auf a Stückerl Kuchen vorbeischaun. Dann wünsch i Ihnen jetzt a ruhige Nacht, schlafen S' gut!",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Чудово, так і зробимо! А наступного разу, як буде якесь свято, я перед тим коротко до вас постукаю, може, ви навіть захочете зайти на шматочок торта. Тож бажаю вам зараз спокійної ночі, добре виспіться!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1296,
+    "output_tokens": 94,
+    "elapsed_ms": 2062.7951249989565,
+    "bot_input_tokens": 930,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам, це дуже мило! Обовʼязково зайду на торт, якшо буде змога) Гарної вам ночі теж, і привіт сестрі з запізнілим днем народженя!",
+    "source_lang": "uk",
+    "target_lang": "de",
+    "translation": "Danke. Ich komme zum Kuchen, wenn ich Zeit habe. Ihnen auch eine gute Nacht. Grüßen Sie Ihre Schwester von mir, nachträglich alles Gute zum Geburtstag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1399,
+    "output_tokens": 86,
+    "elapsed_ms": 1388.6717080022208,
+    "bot_input_tokens": 987,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Des richt i ihr gern aus, da freut sie sich bestimmt! Vielen Dank und bis bald, gell. Gute Nacht!",
+    "source_lang": "de",
+    "target_lang": "uk",
+    "translation": "Обовʼязково передам їй, вона буде радіти! Велике спасибі і до скорої, гаразд. Гарної ночі!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 951,
+    "output_tokens": 49,
+    "elapsed_ms": 1165.4797500013956,
+    "bot_input_tokens": 1140,
+    "bot_output_tokens": 56
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "höre ich bei Ihnen nach 22:00 Uhr laut Musik und Lärm",
+       "explanation": "«laut Musik» граматично неправильно: потрібен прикметник «laute», інакше фраза звучить незграбно.",
+       "better": "höre ich bei Ihnen nach 22:00 Uhr laute Musik und Lärm"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "вчора ж було день народження",
+       "explanation": "«День» — чоловічого роду, тому має бути «був», а не «було». Це помітна граматична помилка.",
+       "better": "вчора ж був день народження"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "а після десятої я вимикатиму музику голосно",
+       "explanation": "В оригіналі сусідка обіцяє після десятої робити музику тихіше. Переклад каже «вимикатиму голосно», а це безглуздо і майже протилежне за змістом.",
+       "better": "а після десятої я робитиму музику тихіше"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "мені це дуже подобається з вашого боку",
+       "explanation": "Дослівна калька, українською так не кажуть. Мається на увазі «це дуже порядно з вашого боку».",
+       "better": "це дуже порядно з вашого боку"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "коли знову буде щось більше",
+       "explanation": "«Щось більше» звучить незграбно, природніше сказати «якесь більше свято».",
+       "better": "коли знову буде якесь більше свято"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Sagen Sie mir vorher Bescheid, dann bin ich vorbereitet",
+       "explanation": "Авторка дякувала за обіцянку попереджати, а переклад перетворив подяку на вимогу. Прямий стиль дозволяє прибрати люб'язності, але не має вигадувати наказ там, де його не було.",
+       "better": "Gut, dass Sie mir vorher Bescheid geben, dann bin ich vorbereitet"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "я перед тим коротко до вас постукаю",
+       "explanation": "«Коротко постукаю» — дослівна калька з німецької, звучить трохи штучно.",
+       "better": "я заздалегідь забіжу до вас попередити"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Велике спасибі і до скорої, гаразд.",
+       "explanation": "«Гаразд» у кінці як переклад баварського «gell» звучить дивно. Природніше «еге ж» або взагалі без нього.",
+       "better": "Велике спасибі, до зустрічі!"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "вона буде радіти",
+       "explanation": "Пропало «напевно» (bestimmt), до того ж фраза звучить незграбно.",
+       "better": "вона точно зрадіє"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади українською загалом передають живий розмовний тон німецької сусідки, а німецькі версії послідовно витримують прямий стиль. Проте в рядку 4 є критична помилка: обіцянку робити музику тихіше перекладено безглуздим «вимикатиму голосно». Трапляються також граматичні помилки й кальки, а в рядку 5 подяку перетворено на вимогу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5281,
+  "output_tokens": 2596,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,291 @@
+{
+ "key": "20261019-nl-ar-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "nl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hoi! 👋😊 Sorry dat ik je even lastigval, maar het rapport moet morgen om 9 uur ✅⏰ binnen zijn! 😅 Kun jij mij vandaag nog jouw cijfers 📊 sturen? 🙏✨ Dan kan ik alles op tijd afmaken! 💪🎉",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "مرحبًا! 👋 يجب تسليم التقرير غدًا في الساعة التاسعة ✅⏰. أرسل لي أرقامك 📊 اليوم. أحتاجها لإنهاء كل شيء في الوقت المحدد. 💪",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1508,
+    "output_tokens": 95,
+    "elapsed_ms": 2165.277916006744,
+    "bot_input_tokens": 317,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "b",
+    "original": "أهلاً أهلاً، والله كنت لسه بكتب لك بخصوص هذا الموضوع بالضبط، بس الحقيقة الأرقام ما اكتملت عندي اليوم، لأن قسم المبيعات أرسل لي ملف المنطقة الشرقية متأخر (وبعدين طلع فيه أعمدة ناقصة، يعني اضطريت أرجع لهم مرتين) وأنا ما أحب أعطيك شيء ما أنا متأكد منه، فهل ممكن تمنحني يوم زيادة وأرسلها لك غدًا الصبح بدري، قبل ما تحتاجها فعلاً؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hoi hoi! Ik zat je net te appen over precies dit, haha. Eerlijk gezegd zijn mijn cijfers vandaag niet af, want Sales heeft me het bestand van de regio Oost te laat gestuurd (en er bleken ook nog kolommen te ontbreken, dus ik moest twee keer bij ze terugkomen). Ik wil je liever niks geven waar ik niet zeker van ben. Kan ik een dagje extra krijgen? Dan stuur ik ze morgenochtend vroeg door, ruim voordat je ze echt nodig hebt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1486,
+    "output_tokens": 206,
+    "elapsed_ms": 2694.1011250019073,
+    "bot_input_tokens": 408,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Oei, balen van Sales! 😩 Snap ik helemaal dat je niks wilt sturen waar je niet zeker van bent 👍 Maar het rapport moet morgen om 9 uur ⏰ al binnen zijn, dus morgenochtend wordt echt krap! 😬 Kun je me vandaag al een tussenversie 📊 sturen met de regio's die wel af zijn? 🙏 Dan zet ik Oost er later bij zodra jij klaar bent! 💪✨",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "مشكلة المبيعات ليست شأني. لا ترسل ما لم تتأكد منه، هذا مفهوم. لكن التقرير مطلوب غدًا في الساعة التاسعة ⏰، ووقت الصباح لا يكفي. أرسل لي اليوم نسخة مبدئية 📊 بالمناطق المكتملة. أضيف المنطقة الشرقية بعد أن تنتهي منها.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2096,
+    "output_tokens": 154,
+    "elapsed_ms": 2116.9046660070308,
+    "bot_input_tokens": 645,
+    "bot_output_tokens": 174
+   },
+   {
+    "side": "b",
+    "original": "طيب والله فكرتك معقولة، وأنا أصلاً كنت خايف أقترح عليك شيء زي كذا لأني ما أحب أرسل نصف شغل (بس معك حق، النصف المضبوط أحسن من لا شيء)، فخلني أرسل لك المناطق المكتملة قبل نهاية اليوم، والشرقية، اللي أنا شخصيًا ما راح أنام قبل ما أخلصها حتى لو اضطريت أتصل بمدير المبيعات الليلة، أوصلها لك الساعة السابعة صباحًا بالكثير، فيبقى لك ساعتين قبل التسليم، يناسبك كذا؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Nou, je idee is eigenlijk best redelijk, hoor. Ik durfde zoiets zelf eerst niet voor te stellen, omdat ik niet graag half werk opstuur (maar je hebt gelijk, een half stuk dat klopt is beter dan niks). Dus ik stuur je de afgeronde regio's voor het einde van de dag. En Oost, waar ik persoonlijk niet van mijn stoel kom voordat het af is, zelfs als ik vanavond de salesmanager moet bellen, heb je uiterlijk om 7 uur 's ochtends. Dan houd je nog twee uur over voor de deadline. Past dat zo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2123,
+    "output_tokens": 230,
+    "elapsed_ms": 3071.250790992053,
+    "bot_input_tokens": 799,
+    "bot_output_tokens": 325
+   },
+   {
+    "side": "a",
+    "original": "Ja, dat past perfect! 🙌😍 Dank je wel, echt top van je! 🎉🙏 Dan verwerk ik vanmiddag de regio's die af zijn 📊✅ en zet ik Oost er morgen om 7 uur bij ⏰💪 Succes met Sales vanavond, hopelijk neemt de manager snel op! 📞😅✨",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "نعم، هذا يناسبني. سأعالج بعد الظهر المناطق المكتملة 📊✅، وأضيف المنطقة الشرقية غدًا في الساعة السابعة ⏰. حظًا موفقًا مع قسم المبيعات الليلة. أتمنى أن يرد المدير سريعًا 📞.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2641,
+    "output_tokens": 121,
+    "elapsed_ms": 2412.963832990499,
+    "bot_input_tokens": 1049,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "b",
+    "original": "تمام، يعطيك العافية والله على تفهمك (وأنا عارف إن وضعك ضيق وما كان لازم أوصلك لهذي النقطة أصلاً)، فأنا بإذن الله أرسل لك المناطق المكتملة قبل المغرب، والشرقية الساعة السابعة صباحًا بدون أي تأخير، وإذا المدير ما رد الليلة أرسل لك ما عندي وأوضح لك أي رقم لسه مو مؤكد.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Top, echt bedankt voor je begrip (en ik weet dat je het zelf ook krap hebt, ik had het eigenlijk nooit zo ver mogen laten komen). Als alles goed gaat stuur ik je de afgeronde regio's voor zonsondergang, en Oost om 7 uur 's ochtends, zonder vertraging. En als de manager vanavond niet terugbelt, stuur ik je gewoon wat ik heb en zeg ik erbij welk cijfer nog niet vaststaat.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2686,
+    "output_tokens": 179,
+    "elapsed_ms": 2493.7775409780443,
+    "bot_input_tokens": 1163,
+    "bot_output_tokens": 181
+   },
+   {
+    "side": "a",
+    "original": "Perfect, dat is een goed plan! 🙌😊 Dan weet ik precies waar ik aan toe ben ✅📊 Geen stress hoor, het komt goed! 💪🎉 Tot straks met de regio's, en succes vanavond! 🍀✨",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "الخطة جيدة ✅. هكذا أعرف ما ينتظرني 📊. لا داعي للتوتر، الأمور ستسير على ما يرام. أنتظر المناطق المكتملة لاحقًا. حظًا موفقًا الليلة 🍀.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2812,
+    "output_tokens": 99,
+    "elapsed_ms": 1794.8023750213906,
+    "bot_input_tokens": 1360,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "b",
+    "original": "الله يسعدك، كلامك هذا طمني فعلاً (وأنا كنت متوتر شوي، بصراحة، من أول الصباح)، فبإذن الله ما راح تنتظر كثير، أرسل لك المناطق المكتملة قبل المغرب وأنبهك لو صار أي تغيير، وبكرة الساعة السابعة تلاقي الشرقية عندك، وشكرًا على صبرك معي.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Fijn, dat stelt me echt gerust (ik was eerlijk gezegd al sinds vanochtend een beetje gespannen). Je hoeft niet lang te wachten: ik stuur je de afgeronde regio's voor zonsondergang en geef een seintje als er iets verandert. Morgen om 7 uur heb je Oost binnen. Bedankt voor je geduld met mij!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2543,
+    "output_tokens": 137,
+    "elapsed_ms": 2791.2454170000274,
+    "bot_input_tokens": 1439,
+    "bot_output_tokens": 160
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ik zat je net te appen over precies dit, haha.",
+       "explanation": "Додано «haha», якого в оригіналі немає; відправник не жартував, а просто зауважив збіг.",
+       "better": "Ik zat je net te appen over precies dit."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "مشكلة المبيعات ليست شأني.",
+       "explanation": "В оригіналі співчуття («шкода, що так вийшло з продажами»), а переклад каже «проблема продажів мене не стосується». Це звучить зневажливо й може образити колегу.",
+       "better": "مؤسف ما حدث مع المبيعات 😩."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "لا ترسل ما لم تتأكد منه، هذا مفهوم.",
+       "explanation": "Відправник казав «я розумію, що ти не хочеш надсилати неперевірене», а переклад перетворив це на наказ «не надсилай неперевірене».",
+       "better": "أفهم أنك لا تريد إرسال شيء لست متأكدًا منه 👍."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "waar ik persoonlijk niet van mijn stoel kom voordat het af is",
+       "explanation": "В оригіналі «не ляжу спати, доки не закінчу»; переклад замінив образ на «не встану зі стільця» — сенс близький, але не той самий.",
+       "better": "waarvoor ik persoonlijk niet ga slapen voordat het af is"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Past dat zo?",
+       "explanation": "Звучить трохи незграбно для нідерландської розмовної мови.",
+       "better": "Is dat goed zo?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "سأعالج بعد الظهر المناطق المكتملة",
+       "explanation": "«سأعالج» — дослівна калька з «verwerken»; природніше сказати «внесу/додам».",
+       "better": "سأدرج المناطق المكتملة بعد الظهر"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "voor zonsondergang",
+       "explanation": "«Перед заходом сонця» звучить для нідерландця дивно в робочому контексті; краще сказати «до кінця дня/до вечора».",
+       "better": "voor het eind van de middag"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "هكذا أعرف ما ينتظرني",
+       "explanation": "«Що на мене чекає» звучить трохи тривожно, тоді як оригінал означає «тепер я знаю, на чому стою».",
+       "better": "هكذا أعرف موقفي بالضبط"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "voor zonsondergang",
+       "explanation": "Для нідерландського читача «до заходу сонця» звучить незвично; природніше «до вечора».",
+       "better": "voor het eind van de middag"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точні, стиль casual для арабського відправника передано природно, а прямий стиль для нідерландського здебільшого витримано. Найсерйозніша помилка — у рядку 3, де співчуття перетворилося на грубе «проблема продажів мене не стосується», а розуміння — на наказ. Інші недоліки дрібні: «до заходу сонця» замість «до вечора» та окремі кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6141,
+  "output_tokens": 2320,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

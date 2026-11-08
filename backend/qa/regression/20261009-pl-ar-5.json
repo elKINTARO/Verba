@@ -1,0 +1,260 @@
+{
+ "key": "20261009-pl-ar-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry! Pozwalam sobie napisać w sprawie raportu, który, jak zapewne wiesz, musi być gotowy jutro do godziny dziewiątej. Czy mógłbyś przesłać mi swoje zestawienia liczbowe jeszcze dzisiaj? Bez nich nie zdołam domknąć całości.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "صباح الخير! أتشرّف بالكتابة إليك بشأن التقرير الذي يجب، كما تعلم على الأرجح، أن يكون جاهزًا غدًا قبل الساعة التاسعة. فهل يمكنك، لو تكرّمت، أن ترسل إليّ جداولك الرقمية اليوم؟ فبدونها لن أتمكّن من إتمام التقرير بأكمله. شكرًا جزيلًا لك.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1370,
+    "output_tokens": 166,
+    "elapsed_ms": 2617.8223749957397,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "b",
+    "original": "صباح النور! ☀️🌸 والله أعتذر منك كثيرًا 🙏😅 الأرقام ما اكتملت للأسف! 📊❌ في مشكلة بالبيانات من قسم المبيعات، وصلتني متأخرة وناقصة 😩📉 وأنا الآن أراجعها وأصحّحها! 💪🔧 هل ممكن تعطيني يومًا إضافيًا؟ 🙏⏰ أوعدك أرسلها لك غدًا الصبح بدري! 🌅✅ وإذا تحب أرسل لك اليوم نسخة أولية جزئية! 📎😊",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dzień dobry. Zestawienia nie są gotowe. Dane z działu sprzedaży mają błąd, dotarły do mnie późno i niekompletne. Sprawdzam je teraz i poprawiam. Daj mi jeden dodatkowy dzień. Prześlę je jutro wcześnie rano. Dziś mogę wysłać wersję wstępną, częściową. Daj znać, czy ją potrzebujesz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1285,
+    "output_tokens": 153,
+    "elapsed_ms": 2351.200709003024,
+    "bot_input_tokens": 483,
+    "bot_output_tokens": 228
+   },
+   {
+    "side": "a",
+    "original": "Dziękuję za szczerą odpowiedź i za informację o problemie z danymi. Niestety dodatkowy dzień jest niemożliwy, ponieważ raport musi trafić do odbiorców jutro o dziewiątej, a ja potrzebuję czasu, by wszystko scalić i sprawdzić. Wersję wstępną poproszę więc jak najbardziej, najlepiej jeszcze dzisiaj. Czy mógłbyś wskazać, które pozycje są pewne, a które wymagają jeszcze korekty? Dzięki temu będę mógł od razu zacząć pracę nad częścią wiarygodną.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أشكرك على ردّك الصريح وعلى إخبارك لي بمشكلة البيانات. للأسف، لا يمكن منحك يومًا إضافيًا، لأن التقرير يجب أن يصل إلى المستلمين غدًا في التاسعة، وأحتاج إلى وقت لدمج كل شيء ومراجعته. لذا أرجو منك أن ترسل لي النسخة الأولية، وبأسرع وقت ممكن، ويُفضَّل اليوم. وهل يمكنك أن تبيّن لي من فضلك أي البنود مؤكَّدة وأيّها ما زال يحتاج إلى تصحيح؟ بهذا أستطيع أن أبدأ فورًا العمل على الجزء الموثوق. شكرًا لك.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1884,
+    "output_tokens": 280,
+    "elapsed_ms": 3123.3036659978097,
+    "bot_input_tokens": 614,
+    "bot_output_tokens": 224
+   },
+   {
+    "side": "b",
+    "original": "تمام، معك حق! 👍😅 رح أرسل لك النسخة الأولية اليوم قبل الساعة الخامسة! 📎⏰ وأحدد لك فيها كل شيء بالألوان! 🎨 الأخضر ✅ للبنود المؤكدة، والأصفر ⚠️ للي لسا تحتاج مراجعة، والأحمر ❌ للناقص من المبيعات! 📊🙏 وإذا تحب، أرسل لك الأرقام النهائية للبنود الأصفر غدًا الساعة 7:30 صباحًا! 🌅💪 بهالطريقة تلحق تدمجها قبل التاسعة! 😊🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dobra, masz rację. 👍 Wersję wstępną wyślę dzisiaj przed 17:00. 📎 Oznaczę w niej wszystko kolorami. 🎨 Zielone ✅ to pozycje potwierdzone, żółte ⚠️ to te, które wymagają jeszcze sprawdzenia, czerwone ❌ to braki z działu sprzedaży. 📊 Ostateczne liczby dla żółtych pozycji wyślę jutro o 7:30 rano. 🌅 Zdążysz je scalić przed dziewiątą. 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1753,
+    "output_tokens": 206,
+    "elapsed_ms": 2524.4083750003483,
+    "bot_input_tokens": 991,
+    "bot_output_tokens": 246
+   },
+   {
+    "side": "a",
+    "original": "Serdecznie dziękuję, ten plan jest wzorowo przemyślany, a system kolorów bardzo ułatwi mi pracę. Zgadzam się na wersję wstępną do siedemnastej oraz na ostateczne liczby jutro o 7:30. Poproszę jedynie o to, abyś w razie jakichkolwiek opóźnień dał mi znać możliwie wcześnie, bym mógł odpowiednio zaplanować czas. Do usłyszenia wieczorem!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أشكرك جزيل الشكر، فهذه الخطة مدروسة دراسة نموذجية، ونظام الألوان سيسهّل عليّ العمل كثيرًا. أوافق على النسخة الأولية حتى الساعة الخامسة مساءً، وعلى الأرقام النهائية غدًا في الساعة 7:30. وكل ما أرجوه منك أن تُعلمني في أقرب وقت ممكن إن حدث أي تأخير، حتى أتمكن من تنظيم وقتي على النحو المناسب. إلى اللقاء مساءً!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2309,
+    "output_tokens": 208,
+    "elapsed_ms": 2574.7948749994976,
+    "bot_input_tokens": 1044,
+    "bot_output_tokens": 179
+   },
+   {
+    "side": "b",
+    "original": "تمام التمام! 🙌😍 أوعدك أبلغك فورًا إذا صار أي تأخير! 📲⚡ وبإذن الله ما رح يصير! 🤞😊 نشوفك مساءً مع النسخة الأولية! 📎🎨✅ شكرًا على تفهمك الكبير! 🙏💐",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Jasne. Jeśli wystąpi opóźnienie, od razu dam znać. Nie powinno być żadnego. Do zobaczenia wieczorem z wersją wstępną. Dzięki za wyrozumiałość.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2042,
+    "output_tokens": 81,
+    "elapsed_ms": 1618.5796659992775,
+    "bot_input_tokens": 1445,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Bardzo dziękuję za jasne ustalenia i za rzetelne podejście do sprawy. Będę czekał na wersję wstępną przed siedemnastą, a jutro rano na ostateczne liczby. Miłego popołudnia i do usłyszenia!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "أشكرك جزيل الشكر على الاتفاق الواضح وعلى جدّيتك في التعامل مع الأمر. سأنتظر النسخة الأولية قبل الساعة الخامسة مساءً، وصباح الغد الأرقام النهائية. أتمنى لك عصرًا طيبًا، وإلى اللقاء!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2389,
+    "output_tokens": 124,
+    "elapsed_ms": 2042.519666996668,
+    "bot_input_tokens": 1300,
+    "bot_output_tokens": 98
+   },
+   {
+    "side": "b",
+    "original": "شكرًا لك! 🙏😊 عصر طيب لك أيضًا! ☀️🌸 نتكلم مساءً مع النسخة الأولية! 📎🎨✅ وبكرة الصبح الأرقام النهائية بإذن الله! 💪🌅🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dzięki! 🙏😊 Tobie też miłego popołudnia! ☀️🌸 Rozmawiamy wieczorem przy wersji wstępnej! 📎🎨✅ A jutro rano ostateczne liczby, z Bożą pomocą! 💪🌅🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1893,
+    "output_tokens": 104,
+    "elapsed_ms": 1282.2938329991302,
+    "bot_input_tokens": 1691,
+    "bot_output_tokens": 106
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "وبأسرع وقت ممكن",
+       "explanation": "Польське «jak najbardziej» означає «охоче, звісно», а не «якнайшвидше». Переклад додає тиску, якого автор не вкладав.",
+       "better": "لذا يسعدني جدًّا أن أتلقّى النسخة الأولية، ويُفضَّل اليوم"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "مدروسة دراسة نموذجية",
+       "explanation": "Це дослівна калька польського «wzorowo przemyślany». Арабською так не кажуть, хоча зміст зрозумілий.",
+       "better": "مدروسة بعناية فائقة"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Do zobaczenia wieczorem z wersją wstępną.",
+       "explanation": "Конструкція звучить як калька. Природніше прямо сказати, що ввечері буде попередня версія.",
+       "better": "Wersja wstępna będzie wieczorem."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dzięki! 🙏😊 Tobie też miłego popołudnia! ☀️🌸 Rozmawiamy wieczorem przy wersji wstępnej! 📎🎨✅ A jutro rano ostateczne liczby, z Bożą pomocą! 💪🌅🤝",
+       "explanation": "Обрано прямий стиль, а переклад зберіг усі емодзі, знаки оклику та пом'якшення «z Bożą pomocą». Тому звучить зовсім не коротко й прямо, на відміну від попередніх реплік.",
+       "better": "Dzięki. Nawzajem. Wieczorem wersja wstępna, jutro rano ostateczne liczby."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Rozmawiamy wieczorem przy wersji wstępnej!",
+       "explanation": "«Przy wersji wstępnej» тут звучить незграбно, по-польськи так не говорять.",
+       "better": "Wieczorem odezwę się z wersją wstępną."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, години та домовленості передано правильно. Прямий стиль у більшості реплік B витримано добре, а ввічливий стиль A арабською звучить природно. Слабкі місця — неправильно прочитане «jak najbardziej» у третій репліці, кілька кальок і остання репліка, де прямий стиль не застосовано зовсім."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6122,
+  "output_tokens": 2451,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

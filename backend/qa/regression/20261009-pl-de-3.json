@@ -1,0 +1,283 @@
+{
+ "key": "20261009-pl-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry! 👋😊 Chciałabym umówić się na wizytę w tym tygodniu! 🙏 Mam ból, który wciąż wraca 😣🔁 i naprawdę nie mogę już z tym czekać! 🏥❗ Czy jest jakiś wolny termin? 📅🙏",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Guten Tag! 👋😊 Ich möchte gern einen Termin für diese Woche vereinbaren! 🙏 Ich habe Schmerzen, die immer wiederkehren 😣🔁, und ich kann damit wirklich nicht länger warten! 🏥❗ Gibt es noch einen freien Termin? 📅🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1011,
+    "output_tokens": 121,
+    "elapsed_ms": 1623.396374998265,
+    "bot_input_tokens": 318,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Grüß Gott! Na, da schauma mal, was sich machen lässt. 😊 Heut hätt ich noch was um 15:30 Uhr, oder morgen um 9 Uhr, was passt Ihnen besser? Und wo zwickt's Sie denn genau, und seit wann geht des schon so?",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! 😊 No to zobaczmy, co się da zrobić. Dziś mam jeszcze wolne o 15:30, albo jutro o 9:00, co Panu będzie lepiej pasować? I gdzie dokładnie Pana boli, i od kiedy to trwa?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1183,
+    "output_tokens": 104,
+    "elapsed_ms": 1907.2592500015162,
+    "bot_input_tokens": 446,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "a",
+    "original": "Dzień dobry! 😊 Ale proszę Panią, ja jestem kobietą! 🙋‍♀️😅 Poproszę jutro o 9:00! 📅👍 Boli mnie brzuch 🤕 po prawej stronie, od jakichś 3 tygodni, ciągle wraca! 😣🔁 Czy to wystarczy? 🙏",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Guten Tag! 😊 Ich muss Sie jedoch darauf hinweisen, dass ich eine Frau bin. 🙋‍♀️😅 Ich hätte gern morgen um 9:00 Uhr einen Termin. 📅👍 Ich habe seit etwa drei Wochen Bauchschmerzen auf der rechten Seite, die immer wieder auftreten. 😣🔁 Genügen diese Angaben? 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1317,
+    "output_tokens": 159,
+    "elapsed_ms": 1948.6717500039958,
+    "bot_input_tokens": 535,
+    "bot_output_tokens": 131
+   },
+   {
+    "side": "b",
+    "original": "Ja mei, des tut mir leid, da hab ich mich verlesen! 🙈 Dann ham S' morgen um 9 Uhr, des passt. Seit drei Wochen rechts im Bauch, des is nix, was man auf die lange Bank schieben soll. Auf welchen Namen darf ich den Termin eintragen, und wie ist Ihr Geburtsdatum?",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Ojej, przepraszam, źle przeczytałam! 🙈 Jutro o 9:00, pasuje. Ból po prawej stronie brzucha od trzech tygodni to nie jest nic, z czym warto zwlekać. Na jakie nazwisko mam wpisać wizytę i jaką ma Pani datę urodzenia?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1443,
+    "output_tokens": 120,
+    "elapsed_ms": 2053.253499994753,
+    "bot_input_tokens": 714,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "Nic się nie stało! 😊🙌 Bardzo dziękuję za termin! 📅💖 Proszę wpisać: Anna Kowalska 👩 data urodzenia: 14 maja 1988 🎂📝 Czy mam coś przynieść na wizytę? 📄🩺 Może jakieś wyniki badań albo listę leków? 💊🙏",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Das macht nichts. Vielen Dank für den Termin. Bitte tragen Sie ein: Anna Kowalska, Geburtsdatum: 14. Mai 1988. Soll ich zum Termin etwas mitbringen, etwa Untersuchungsergebnisse oder eine Liste meiner Medikamente?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1580,
+    "output_tokens": 114,
+    "elapsed_ms": 1952.0843330028583,
+    "bot_input_tokens": 786,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "Perfekt, Frau Kowalska, då hab i Sie eing'tragen: morgen um 9 Uhr. 😊 Bringen S' bitte Ihre Versichertenkarte mit, dazu a Lista von Ihre Medikamente und, wenn S' schon was ham, Befunde oder Laborwerte. Und wenn die Schmerzen heut stärker werden oder Fieber dazukommt, melden S' Ihnen glei bei uns oder gehen S' ins Krankenhaus, ja?",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Super, pani Kowalska, wpisałam panią: jutro na 9:00. 😊 Proszę wziąć ze sobą kartę ubezpieczenia, listę leków, a jak już coś pani ma, to też wyniki badań albo laboratoryjne. A jak ból się dzisiaj nasili albo dojdzie gorączka, to od razu proszę dać nam znać albo jechać do szpitala, dobrze?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1751,
+    "output_tokens": 149,
+    "elapsed_ms": 2363.1877079969854,
+    "bot_input_tokens": 963,
+    "bot_output_tokens": 184
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, bardzo dziękuję! 🙏😊 Wezmę kartę ubezpieczenia 💳, listę leków 💊 i wyniki badań 📄! Jeśli ból się nasili albo pojawi się gorączka 🤒🌡️, od razu dam znać albo pojadę do szpitala! 🏥🚑 Do zobaczenia jutro o 9:00! 📅👋✨",
+    "source_lang": "pl",
+    "target_lang": "de",
+    "translation": "Vielen Dank, das ist in Ordnung. Ich bringe meine Versichertenkarte, meine Medikamentenliste und meine Untersuchungsbefunde mit. Sollten die Schmerzen zunehmen oder Fieber auftreten, werde ich mich umgehend bei Ihnen melden oder in ein Krankenhaus fahren. Bis morgen um 9:00 Uhr.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1790,
+    "output_tokens": 143,
+    "elapsed_ms": 2030.6647079996765,
+    "bot_input_tokens": 1065,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "b",
+    "original": "Passt, Frau Kowalska, dann sehn ma uns morgen um 9 Uhr! 😊 Gute Besserung und schauns auf sich, gell?",
+    "source_lang": "de",
+    "target_lang": "pl",
+    "translation": "Pasuje, pani Kowalska, to do zobaczenia jutro o 9:00! 😊 Trzymaj się i dbaj o siebie, dobra?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1728,
+    "output_tokens": 58,
+    "elapsed_ms": 1030.9346659996663,
+    "bot_input_tokens": 1286,
+    "bot_output_tokens": 63
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ich möchte gern einen Termin für diese Woche vereinbaren! 🙏 Ich habe Schmerzen, die immer wiederkehren 😣🔁, und ich kann damit wirklich nicht länger warten! 🏥❗",
+       "explanation": "Обрано діловий стиль, але переклад зберіг усі емодзі та знаки оклику, тож звучить як емоційне повідомлення, а не діловий лист. У рядках 5 і 7 їх прибрано, тому тут це непослідовно.",
+       "better": "Ich möchte gern einen Termin in dieser Woche vereinbaren. Ich habe immer wiederkehrende Schmerzen und kann damit wirklich nicht länger warten."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "co Panu będzie lepiej pasować? I gdzie dokładnie Pana boli",
+       "explanation": "Пацієнтка вже в першому повідомленні писала про себе в жіночому роді («Chciałabym»), а переклад звертається до неї як до чоловіка. У німецькому «Ihnen/Sie» роду немає, тож цю помилку додав перекладач.",
+       "better": "co Pani będzie lepiej pasować? I gdzie dokładnie Panią boli"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "co Panu będzie lepiej pasować?",
+       "explanation": "Через чоловічий рід пацієнтка мусила поправляти реєстраторку («ja jestem kobietą»), а та вибачалася за помилку, якої не робила.",
+       "better": "co Pani będzie lepiej pasować?"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "🙋‍♀️😅",
+       "explanation": "Для ділового стилю емодзі зайві. Решта тексту оформлена бездоганно.",
+       "better": "Ich muss Sie jedoch darauf hinweisen, dass ich eine Frau bin."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "to nie jest nic, z czym warto zwlekać",
+       "explanation": "Конструкція з подвійним запереченням звучить незграбно, носій мови сказав би простіше.",
+       "better": "z tym naprawdę nie ma co zwlekać"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "wyniki badań albo laboratoryjne",
+       "explanation": "Слово «laboratoryjne» висить без іменника, тому фраза звучить обірвано.",
+       "better": "wyniki badań albo wyniki z laboratorium"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Trzymaj się i dbaj o siebie, dobra?",
+       "explanation": "Реєстраторка весь час зверталася до пацієнтки на «Ви» («pani Kowalska»), а тут переклад раптом переходить на «ти». Це звучить фамільярно й непослідовно.",
+       "better": "Zdrowia życzę i niech pani na siebie uważa, dobrze?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Trzymaj się",
+       "explanation": "Побажання одужання («Gute Besserung») передано загальним «тримайся», тож зміст побажання втрачено.",
+       "better": "Szybkiego powrotu do zdrowia"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час, ім'я та медичні подробиці передано правильно, а діловий стиль у рядках 5 і 7 витримано добре. Головна вада — чоловічий рід у звертанні до пацієнтки в рядку 2, через який виникло непорозуміння. Також трапляються непослідовності: емодзі в діловому стилі та раптовий перехід на «ти» в останньому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5489,
+  "output_tokens": 2823,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

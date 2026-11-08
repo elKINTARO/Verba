@@ -1,0 +1,290 @@
+{
+ "key": "20261008-uk-nl-4",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "uk",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Goedemiddag, en alvast bedankt dat je contact opneemt met onze klantenservice, want ik zag net in het systeem dat er bij jouw bestelling iets is misgegaan met de levering, een verkeerd product dus, als ik het goed begrijp, al weet ik niet precies wat er bij jou in de doos zat, dus misschien kun je me vertellen wat je hebt ontvangen?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Добрий день! Дякуємо, що звернулися до нашої служби підтримки клієнтів. Щойно я побачив у системі, що під час доставки вашого замовлення сталася помилка: наскільки я розумію, вам було надіслано невірний товар. Проте я не знаю точно, що саме було в коробці, тож прошу вас повідомити, що ви отримали.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 881,
+    "output_tokens": 129,
+    "elapsed_ms": 2090.5625419982243,
+    "bot_input_tokens": 314,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "a",
+    "original": "Добрий день! 😊 Дякую, що відповіли! 🙏 Я замовляла куртку, а мені привезли не той розмір! 😮 Замовляла M, а в коробці куртка розміру XL 📦👕 Тож хочу повернути гроші 💸 або обміняти на потрібний розмір! 🙏✨",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Goedemiddag! 😊 Bedankt voor je reactie! 🙏 Ik had een jas besteld, maar er is een verkeerde maat geleverd! 😮 Ik had maat M besteld, maar in de doos zat een jas in maat XL 📦👕 Daarom wil ik graag mijn geld terug 💸 of de jas ruilen voor de juiste maat! 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 880,
+    "output_tokens": 140,
+    "elapsed_ms": 2055.952791997697,
+    "bot_input_tokens": 463,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Oh wat vervelend zeg, een XL in plaats van een M, dat is natuurlijk precies het soort foutje waar niemand op zit te wachten, en ik snap dat je daar even van opkijkt, maar goed, laten we dit gewoon snel oplossen: ik stel voor dat ik meteen een jas in maat M voor je klaarzet als ruil (en dan sturen we een retourlabel mee voor de XL, dat kost jou dus niks), zou dat voor jou een fijne oplossing zijn?",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Мені дуже шкода, що так сталося: замість розміру M Вам надіслали розмір XL, і я розумію, що це неприємна ситуація. Пропоную вирішити її якнайшвидше: я одразу підготую для Вас куртку розміру M в обмін, а разом із нею ми надішлемо зворотну етикетку для повернення куртки розміру XL, тож для Вас це буде безкоштовно. Чи влаштовує Вас такий варіант?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1247,
+    "output_tokens": 162,
+    "elapsed_ms": 2548.5695420029515,
+    "bot_input_tokens": 595,
+    "bot_output_tokens": 180
+   },
+   {
+    "side": "a",
+    "original": "Так, такий варіант мене повністю влаштовує! 😍🙏 Дуже дякую за швидку допомогу! ✨ Підкажіть, будь ласка, коли приблизно мені чекати нову куртку розміру M? 📦🚚 І чи прийде зворотна етикетка на електронну пошту? 📧😊",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Ja, die oplossing past me helemaal! 😍🙏 Heel erg bedankt voor de snelle hulp! ✨ Kunt u mij alstublieft vertellen wanneer ik ongeveer de nieuwe jas in maat M kan verwachten? 📦🚚 En komt het retourlabel per e-mail binnen? 📧😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1178,
+    "output_tokens": 124,
+    "elapsed_ms": 1726.01491700334,
+    "bot_input_tokens": 741,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "b",
+    "original": "Fijn dat je er blij mee bent! Ik kan je helaas geen exacte dag beloven, want dat hangt een beetje af van de voorraad en van het moment waarop het magazijn hem inpakt (meestal is het binnen een paar werkdagen onderweg, al zou ik dat zelf nog even willen nakijken in het systeem voordat ik er iets te stellig over zeg), maar het retourlabel krijg je inderdaad per e-mail, en dat sturen we meteen mee met de bevestiging van de ruil, dus houd je inbox maar in de gaten, en kijk voor de zekerheid ook even in je spam.",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Раді, що це рішення Вас влаштовує. На жаль, не можу гарантувати точну дату доставки, оскільки вона залежить від наявності товару на складі та від того, коли склад його запакує. Зазвичай відправлення відбувається протягом кількох робочих днів, проте я хотів би спершу перевірити це в системі, щоб не давати Вам невірних відомостей. Зворотну етикетку Ви отримаєте на електронну пошту: ми надішлемо її разом із підтвердженням обміну. Прошу стежити за вхідними листами та, про всяк випадок, перевірити також папку «Спам».",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1577,
+    "output_tokens": 216,
+    "elapsed_ms": 2982.321374998719,
+    "bot_input_tokens": 899,
+    "bot_output_tokens": 220
+   },
+   {
+    "side": "a",
+    "original": "Зрозуміла, дякую за чесну відповідь! 😊🙏 Тоді чекатиму на лист із підтвердженням обміну 📧✨ Якщо за кілька днів нічого не прийде, я напишу вам ще раз! 😉 Гарного вам дня! 🌸👍",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Begrepen, bedankt voor het eerlijke antwoord! 😊🙏 Dan wacht ik op de mail met de bevestiging van de ruil 📧✨ Als er over een paar dagen niets binnen is, stuur ik jullie nog een berichtje! 😉 Een fijne dag verder! 🌸👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1497,
+    "output_tokens": 115,
+    "elapsed_ms": 1600.0912500021514,
+    "bot_input_tokens": 1073,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Dat lijkt me een prima plan, en mocht er over een paar dagen echt niets in je inbox zitten (of ook niet in je spam, want daar belanden dit soort mailtjes nog wel eens, helaas), stuur dan gerust een berichtje, dan kijk ik meteen even mee wat er is blijven haken, en verder bedankt voor je geduld en je vriendelijke woorden, een fijne dag ook voor jou!",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Це цілком прийнятний план. Якщо за кілька днів у Вашій поштовій скриньці справді нічого не з'явиться (зокрема й у теці «Спам», оскільки такі листи, на жаль, іноді потрапляють саме туди), будь ласка, напишіть мені. Я одразу перевірю, на якому етапі виникла затримка. Дякую Вам за терпіння та люб'язні слова. Гарного Вам дня!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1694,
+    "output_tokens": 156,
+    "elapsed_ms": 2168.1433330013533,
+    "bot_input_tokens": 1234,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "a",
+    "original": "Дякую вам величезне! 😊🙏 Усе зрозуміло, чекаю на лист! 📧✨ Гарного вам дня та легкої роботи! 🌸👍",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hartelijk dank! 😊🙏 Alles duidelijk, ik wacht op het mailtje! 📧✨ Een fijne dag en veel sterkte met het werk! 🌸👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1151,
+    "output_tokens": 58,
+    "elapsed_ms": 1055.908417001774,
+    "bot_input_tokens": 1334,
+    "bot_output_tokens": 69
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "вам було надіслано невірний товар",
+       "explanation": "«Невірний» в українській означає радше «неправдивий» чи «зрадливий»; про товар природніше сказати «неправильний» або «не той». Пасивна конструкція теж звучить канцелярськи.",
+       "better": "вам надіслали не той товар"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Щойно я побачив у системі",
+       "explanation": "Стать співробітника невідома, а переклад робить його чоловіком. Цього можна було уникнути, перебудувавши речення.",
+       "better": "Як видно з нашої системи"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "зворотну етикетку для повернення куртки розміру XL",
+       "explanation": "«Зворотна етикетка для повернення» — калька з повтором. Українською кажуть «етикетка для повернення» або «накладна для повернення».",
+       "better": "етикетку для повернення куртки розміру XL"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "die oplossing past me helemaal",
+       "explanation": "Вислів «past me» нідерландською звучить так, ніби йдеться про одяг, що пасує за розміром. Про рішення природніше сказати «bevalt me» або «komt me goed uit».",
+       "better": "die oplossing komt me helemaal goed uit"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Kunt u mij alstublieft vertellen",
+       "explanation": "У попередньому повідомленні переклад звертався на «je», а тут раптом на «u». Звертання до співрозмовника стає непослідовним.",
+       "better": "Kun je me alsjeblieft vertellen"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "щоб не давати Вам невірних відомостей",
+       "explanation": "«Невірних відомостей» звучить неприродно; краще сказати «неточної інформації».",
+       "better": "щоб не повідомити Вам неточну інформацію"
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я хотів би спершу перевірити",
+       "explanation": "Стать співробітника невідома, проте переклад знову робить його чоловіком.",
+       "better": "спершу варто перевірити"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Це цілком прийнятний план.",
+       "explanation": "В оригіналі план схвалюють щиро («чудовий план»). «Прийнятний» звучить прохолодно, ніби план ледве годиться.",
+       "better": "Це чудовий план."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "veel sterkte met het werk",
+       "explanation": "«Sterkte» нідерландською кажуть тому, хто переживає щось важке, тож побажання звучить як співчуття. Клієнтка ж хотіла побажати легкої, приємної роботи.",
+       "better": "en een prettige werkdag"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, розміри й умови обміну передано правильно, діловий стиль для українських реплік витримано, а емодзі клієнтки збережено. Слабкі місця — кальки на кшталт «невірний товар» і «зворотна етикетка» та прохолодне «прийнятний план». Також нідерландською звертання непослідовно змінюється з «je» на «u», а побажання «sterkte» звучить як співчуття."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5743,
+  "output_tokens": 2352,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

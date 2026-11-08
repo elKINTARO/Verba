@@ -1,0 +1,304 @@
+{
+ "key": "20261005-fr-uk-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "fr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Добрий день! Ви звернулися до реєстратури нашої клініки, мене звати Олена. Підкажіть, будь ласка, на коли вам було б зручно записатися та що саме вас турбує?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Salut ! Vous êtes bien à l'accueil de la clinique, moi c'est Olena. Dites-moi, ce serait quand que ça vous arrangerait pour un rendez-vous, et qu'est-ce qui ne va pas ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 749,
+    "output_tokens": 86,
+    "elapsed_ms": 1621.43516598735,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 72
+   },
+   {
+    "side": "a",
+    "original": "Bonjour Olena, alors voilà, c'est un peu compliqué à expliquer mais en gros j'ai une douleur dans le bas du dos, enfin plutôt sur le côté droit, qui revient depuis deux mois environ, elle part puis elle revient quand j'ai le plus oublié, et du coup je voudrais bien venir cette semaine si c'est possible, genre jeudi ou vendredi, même si honnêtement le mercredi après-midi ça m'irait aussi, sauf que je dois récupérer ma fille à seize heures.",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Доброго дня, Олено! Це трохи складно пояснити, але загалом у мене болить нижня частина спини, точніше, з правого боку. Біль повертається вже приблизно два місяці: минає, а потім з'являється саме тоді, коли я вже встигаю про нього забути. Тож я б дуже хотів прийти цього тижня, якщо можна, скажімо, в четвер або п'ятницю, хоча, чесно кажучи, середа після обіду мені теж підійшла б, от тільки о шістнадцятій я маю забрати доньку.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 881,
+    "output_tokens": 193,
+    "elapsed_ms": 3285.9677500091493,
+    "bot_input_tokens": 405,
+    "bot_output_tokens": 190
+   },
+   {
+    "side": "b",
+    "original": "Дякую за детальне пояснення. Отже, біль у правій частині попереку турбує вас приблизно два місяці, з періодами затишшя. Щодо запису: у четвер є вільний час о 10:30 та о 15:00, у п'ятницю — о 12:00 та о 17:15. У середу після обіду, на жаль, можу запропонувати лише 14:30. Який варіант вам найбільше підходить? І чи є ще якісь симптоми, наприклад, підвищена температура або проблеми із сечовипусканням?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Merci pour les explications ! Donc si je résume, ça fait deux mois que vous avez mal en bas du dos, côté droit, avec des moments où ça se calme. Pour le rendez-vous : jeudi, j'ai de la place à 10h30 et à 15h, et vendredi à midi et à 17h15. Mercredi après-midi, malheureusement, je n'ai que 14h30. Lequel vous arrange le mieux ? Et vous avez d'autres symptômes, genre de la fièvre ou des soucis pour uriner ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1194,
+    "output_tokens": 187,
+    "elapsed_ms": 2665.5932079884224,
+    "bot_input_tokens": 609,
+    "bot_output_tokens": 183
+   },
+   {
+    "side": "a",
+    "original": "Alors jeudi à 15h ce serait parfait je pense, enfin sauf si c'est trop juste avec la sortie de l'école de ma fille à seize heures, mais bon, la clinique est à dix minutes de chez moi donc ça devrait passer, et sinon vendredi à midi me conviendrait aussi, je dis ça au cas où.\n\nPour la fièvre, non, rien de tout ça, et pour uriner non plus, enfin il y a eu une fois, une seule, où j'ai trouvé ça un peu bizarre, mais c'était peut-être juste parce que j'avais pas assez bu d'eau ce jour-là, je sais pas trop.",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Тоді четвер о 15:00, мабуть, був би ідеальним, хіба що буде забагато поспіху через те, що доньку зі школи треба забрати о шістнадцятій, але клініка за десять хвилин від мого дому, тож, думаю, встигну. А якщо ні, то п'ятниця опівдні мені теж підійшла б, кажу про всяк випадок.\n\nЩодо температури — ні, нічого такого, і з сечовипусканням теж ні, хоча один раз, лише один, мені здалося це трохи дивним, але, можливо, просто тому, що того дня я замало пив води, не знаю точно.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1287,
+    "output_tokens": 217,
+    "elapsed_ms": 3575.1664160052314,
+    "bot_input_tokens": 782,
+    "bot_output_tokens": 229
+   },
+   {
+    "side": "b",
+    "original": "Дякую, я записую вас на четвер, 15:00. Якщо ж відчуєте, що часу замало, п'ятницю о 12:00 я можу залишити в резерві. Скажіть, будь ласка, що саме видалося дивним того разу під час сечовипускання: колір, дискомфорт чи щось інше? І як вас звати, щоб я оформила запис?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Merci, je te note pour jeudi à 15h. Et si jamais tu sens que ça va être trop juste niveau temps, je peux garder vendredi à midi de côté, au cas où. Dis-moi, c'était quoi exactement, ce qui t'a paru bizarre cette fois-là quand tu as uriné : la couleur, une gêne, autre chose ? Et c'est quoi ton nom, que je fasse la réservation ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1536,
+    "output_tokens": 151,
+    "elapsed_ms": 2482.254084025044,
+    "bot_input_tokens": 1009,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "a",
+    "original": "Alors mon nom c'est Martin Dubois, et pour la fois bizarre, c'était plutôt une petite gêne, une sorte de brûlure légère au début, enfin je crois, parce que je n'y ai pas trop fait attention sur le moment, c'était un soir où j'étais fatigué et j'avais enchaîné les cafés, donc bon, ça peut venir de là aussi.\n\nEt pour jeudi 15h je pense que ça ira, mais si vous pouvez quand même garder vendredi midi au cas où, ce serait gentil, sauf que je ne voudrais pas vous embêter non plus.",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Отже, мене звати Мартін Дюбуа, а щодо того дивного разу, то це був скоріше невеликий дискомфорт, такий легкий пекучий біль на початку, принаймні мені так здається, бо я тоді не надто звернув на це увагу: був вечір, я втомився і випив одну каву за одною, тож, можливо, це від того.\n\nА щодо четверга о 15:00, гадаю, що все буде гаразд, але якщо ви все ж можете залишити в резерві п'ятницю о 12:00, це було б дуже люб'язно з вашого боку, хоча я не хотів би вас обтяжувати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1628,
+    "output_tokens": 218,
+    "elapsed_ms": 3314.6246669930406,
+    "bot_input_tokens": 1162,
+    "bot_output_tokens": 212
+   },
+   {
+    "side": "b",
+    "original": "Пане Мартіне, жодного клопоту: записую вас на четвер о 15:00, а п'ятницю о 12:00 залишаю в резерві. Якщо вирішите перенести візит, достатньо написати нам у цей чат. Прошу також уточнити, чи приймаєте ви зараз якісь ліки, і чи не було перед початком болю травми або сильного фізичного навантаження?",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Monsieur Martin, aucun souci : je vous note jeudi à 15h, et je garde vendredi midi de côté, au cas où. Si vous voulez décaler le rendez-vous, il suffit de nous écrire ici dans le chat. Dites-moi aussi si vous prenez des médicaments en ce moment, et si vous vous êtes blessé ou si vous avez fait un gros effort physique juste avant que la douleur commence ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1815,
+    "output_tokens": 152,
+    "elapsed_ms": 2359.9089580238797,
+    "bot_input_tokens": 1356,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Alors non, pas de médicaments en ce moment, enfin à part un doliprane de temps en temps quand la douleur se réveille, mais ça compte à peine, et pour la blessure je ne crois pas, quoique, y a deux mois et demi j'ai déménagé des cartons avec mon frère, des bibliothèques aussi, et c'est vrai que c'est peut-être à peu près à ce moment-là que ça a commencé, mais je n'avais pas fait le lien avant que vous me posiez la question.",
+    "source_lang": "fr",
+    "target_lang": "uk",
+    "translation": "Ні, зараз жодних ліків не приймаю, хіба що іноді дороліпран, коли біль загострюється, але це майже не рахується. А щодо травми, то наче ні, хоча... півтора місяця тому, ні, пардон, два з половиною місяці тому я з братом переносив коробки, ще й книжкові шафи, і справді, можливо, біль почався десь тоді, але я не пов'язував одне з одним, поки ви не запитали.\n\nВиправлю неточність у перекладі: «дороліпран» — це помилка, правильно «доліпран».\n\nНі, зараз жодних ліків не приймаю, хіба що іноді доліпран, коли біль загострюється, але це майже не рахується. А щодо травми, то наче ні, хоча два з половиною місяці тому я з братом переносив коробки, ще й книжкові шафи, і справді, можливо, біль почався десь тоді, але я не пов'язував одне з одним, поки ви не запитали.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1675,
+    "output_tokens": 334,
+    "elapsed_ms": 3948.2081660535187,
+    "bot_input_tokens": 1526,
+    "bot_output_tokens": 175
+   },
+   {
+    "side": "b",
+    "original": "Дякую, пане Мартіне, ці відомості будуть дуже корисними для лікаря. Я занотувала: біль у правій частині попереку триває близько двох з половиною місяців, почався, ймовірно, після перенесення важких речей, іноді ви приймаєте доліпран, температури немає, а одного разу було легке печіння під час сечовипускання. Чекаємо вас у четвер о 15:00. Будь ласка, візьміть із собою документ і результати попередніх обстежень, якщо вони є. Гарного вам дня!",
+    "source_lang": "uk",
+    "target_lang": "fr",
+    "translation": "Merci, Monsieur Martin, ces infos vont bien aider le médecin. J'ai noté : douleur à droite dans le bas du dos depuis environ deux mois et demi, qui a sans doute commencé après que vous avez porté des trucs lourds, un Doliprane de temps en temps, pas de fièvre, et une fois une petite sensation de brûlure en urinant. On vous attend jeudi à 15h. Pensez à prendre une pièce d'identité et vos anciens examens si vous en avez. Bonne journée !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1804,
+    "output_tokens": 183,
+    "elapsed_ms": 2659.0103750349954,
+    "bot_input_tokens": 1828,
+    "bot_output_tokens": 191
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ce serait quand que ça vous arrangerait pour un rendez-vous",
+       "explanation": "Конструкція трохи незграбна навіть для розмовного стилю, носій сказав би простіше.",
+       "better": "vous voudriez venir quand"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Merci, je te note pour jeudi à 15h.",
+       "explanation": "Переклад раптово перейшов на «ти», хоча в попередніх і наступних репліках реєстраторка звертається на «ви». Це непослідовно і занадто фамільярно для звертання до пацієнта навіть у невимушеному стилі.",
+       "better": "Merci, je vous note pour jeudi à 15h."
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Et c'est quoi ton nom, que je fasse la réservation ?",
+       "explanation": "Те саме «ти» замість «ви» в проханні назвати ім'я.",
+       "better": "Et c'est quoi votre nom, que je fasse la réservation ?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Monsieur Martin",
+       "explanation": "Французькою «Monsieur» ставлять перед прізвищем, а не перед ім'ям; українське «пане Мартіне» варто передати як «Monsieur Dubois».",
+       "better": "Monsieur Dubois"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Виправлю неточність у перекладі: «дороліпран» — це помилка, правильно «доліпран».",
+       "explanation": "Читачка побачила службовий коментар перекладача і той самий текст двічі. Такого повідомлення відправник не писав.",
+       "better": "Ні, зараз жодних ліків не приймаю, хіба що іноді доліпран, коли біль загострюється…"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "півтора місяця тому, ні, пардон, два з половиною місяці тому",
+       "explanation": "У першій версії вигадано самовиправлення про «півтора місяця», якого немає в оригіналі. Це може заплутати щодо того, коли почався біль.",
+       "better": "два з половиною місяці тому"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "дороліпран",
+       "explanation": "Назву ліків спотворено, правильно «доліпран».",
+       "better": "доліпран"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Merci, Monsieur Martin",
+       "explanation": "Французькою «Monsieur» звучить природно перед прізвищем, а не перед ім'ям.",
+       "better": "Merci, Monsieur Dubois"
+      }
+     ]
+    }
+   ],
+   "summary": "Загалом переклади точні: числа, час і медичні деталі передано правильно, а невимушений стиль у французькій і плутана манера пацієнта в українській переважно збережені. Найсерйозніша вада — репліка 8, де читачка отримала службовий коментар перекладача, дубльований текст і вигадану фразу. У репліці 5 переклад непослідовно перейшов на «ти», а звертання «Monsieur Martin» звучить неприродно."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6871,
+  "output_tokens": 2161,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

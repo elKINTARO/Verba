@@ -1,0 +1,290 @@
+{
+ "key": "20261019-tr-fr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "tr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selam komşu, ben üst kattaki. Abi/abla kusura bakma yaa, akşamları saat 10'dan sonra ses biraz geliyor, uyuyamıyorum valla. Şöyle bi ayarlasak mı, 10'dan sonra biraz kıssak? Ters anlama hiç, sadece kafayı yastığa koyabilmek istiyorum 😅",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Salut voisine, c'est moi, celui du dessus. Excuse-moi, hein, mais après 10 heures du soir le bruit s'entend un peu, et franchement, je n'arrive pas à dormir. On pourrait peut-être s'arranger pour baisser un peu le son après 10 heures ? Ne le prends surtout pas mal, je voudrais juste pouvoir poser la tête sur l'oreiller 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1043,
+    "output_tokens": 148,
+    "elapsed_ms": 1754.131708003115,
+    "bot_input_tokens": 321,
+    "bot_output_tokens": 137
+   },
+   {
+    "side": "b",
+    "original": "Ah salut, oui je vois qui c'est, enfin je crois, celui du dessus, donc celui qui traîne les meubles le dimanche matin, mais bon passons, je ne dis pas ça pour te chercher non plus ! Écoute, hier soir c'était mon anniversaire, un truc qui n'arrive qu'une fois par an après tout, et franchement j'ai fait au mieux, la musique n'était pas si forte, enfin je trouve, et puis entre nous, toi aussi tu fais du bruit certains soirs, les pas, la télé, je ne sais quoi, et je n'ai jamais rien dit, donc voilà, on peut s'arranger mais ne me fais pas passer pour la voisine infernale 😅",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Selam, kim olduğunu biliyorum. Üst kattaki, pazar sabahları mobilya sürükleyen sensin. Neyse, konu o değil. Ben de seni kızdırmak için söylemiyorum. Dün akşam doğum günümdü. Yılda bir kere oluyor. Elimden geleni yaptım. Müzik o kadar yüksek değildi, bence. Üstelik sen de bazı akşamlar gürültü yapıyorsun. Ayak sesleri, televizyon, ne bileyim ne. Ben hiç bir şey demedim. Anlaşabiliriz. Ama beni cehennem komşu gibi gösterme 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1528,
+    "output_tokens": 236,
+    "elapsed_ms": 3006.352041993523,
+    "bot_input_tokens": 465,
+    "bot_output_tokens": 253
+   },
+   {
+    "side": "a",
+    "original": "Yaa ya, doğum günün miymiş, çok geçmiş olsun, nice senelere valla 😅 Cehennem komşu falan demedim ki, öyle bi niyetim yok zaten. Pazar sabahı mobilya meselesi de haklısın, ben de dikkat ederim, söz. Sadece 10'dan sonra müziği kısarsak ikimiz de rahat ederiz bence, ayak sesi tv işine de ben bakarım. Eyvallah mı?",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Ah, c'était ton anniversaire, alors ! Bon anniversaire en retard, que ça dure encore de nombreuses années, franchement 😅 Je n'ai jamais dit que tu étais la voisine infernale, ce n'est pas du tout mon idée. Et pour les meubles du dimanche matin, tu as raison, je ferai attention, promis. Si on baisse simplement la musique après 10 heures, on sera tranquilles tous les deux, je pense, et pour les bruits de pas et la télé, je m'en occupe. Ça marche, alors ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1685,
+    "output_tokens": 196,
+    "elapsed_ms": 3042.9968340031337,
+    "bot_input_tokens": 694,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "b",
+    "original": "Ah merci pour l'anniversaire, c'est gentil, ça me touche un peu même si on était en train de se chamailler, enfin chamailler c'est un grand mot 😅 Bon, ça marche pour 10 heures, sauf les soirs vraiment exceptionnels, tu vois, genre un anniversaire ou le réveillon, où je te préviens avant, parce que je préfère te prévenir plutôt que de te laisser deviner d'où ça vient, et en échange tu fais attention aux meubles, voilà, deal ?",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Doğum günü için sağ ol. Beni biraz duygulandırdı. Kavga etmiyorduk zaten, kavga demek büyük laf 😅 Saat 10 olur. Gerçekten istisnai akşamlar hariç. Doğum günü ya da yılbaşı gibi. O akşamlar önceden haber veririm. Sesin nereden geldiğini tahmin etmeni istemem. Sen de mobilyalara dikkat edersin. Anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2140,
+    "output_tokens": 171,
+    "elapsed_ms": 2325.8045830007177,
+    "bot_input_tokens": 914,
+    "bot_output_tokens": 185
+   },
+   {
+    "side": "a",
+    "original": "Anlaştık valla, süper oldu 😅 İstisnai günlerde önceden haber ver yeter, ben de sorun etmem, hatta gelip bi kutlarım belki. Mobilyaya da dikkat ederim, söz. Eyvallah komşu, kolay gelsin 🤝",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Marché conclu, franchement, c'est parfait 😅 Prévenez-moi... enfin, prévenez-moi simplement avant les jours exceptionnels, je n'en ferai pas un problème, je passerai peut-être même vous souhaiter bonne fête. Pour les meubles aussi, je ferai attention, promis. Merci, voisine, bon courage 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2192,
+    "output_tokens": 130,
+    "elapsed_ms": 1910.4351249989122,
+    "bot_input_tokens": 1036,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Parfait alors, marché conclu, et ne te sens pas obligé de passer pour me souhaiter quoi que ce soit, enfin si tu veux passer pour un verre un jour ça ne me dérange pas non plus, mais prévenir c'est la moindre des choses, et bonne nuit à toi, dors bien, tu l'as bien mérité après tout ça 😅🤝",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, anlaştık. Kutlamak için uğramak zorunda değilsin. Bir ara kadeh için gelmek istersen onda da sorun yok. Haber vermek zaten şart. İyi geceler, iyi uykular. Hak ettin 😅🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2561,
+    "output_tokens": 97,
+    "elapsed_ms": 2953.4149579994846,
+    "bot_input_tokens": 1229,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "Sağ ol valla, çok naziksin 😅 Bi ara kadeh muhabbeti yaparız o zaman, söz. İyi geceler komşu, rahat uykular sana da 🤝",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Merci vraiment, tu es très gentille 😅 On se fera un verre un de ces jours, promis. Bonne nuit, voisine, et de beaux rêves à toi aussi 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2247,
+    "output_tokens": 68,
+    "elapsed_ms": 1208.2397089980077,
+    "bot_input_tokens": 1239,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Merci à toi aussi, c'est sympa d'être venu en discuter plutôt que de taper au plafond avec un balai, comme certains que j'ai connus dans l'ancien immeuble, enfin passons 😅 Allez, bonne nuit, et à bientôt pour ce verre, je ferai même attention à ne pas mettre la musique trop fort ce soir-là !",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Sana da sağ ol. Tavana süpürgeyle vurmak yerine gelip konuşman iyi oldu. Eski binada tanıdığım bazıları öyle yapardı, neyse, boş ver 😅 İyi geceler. Kadeh için görüşürüz. O akşam müziği çok açmayacağım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2233,
+    "output_tokens": 115,
+    "elapsed_ms": 2138.3655829995405,
+    "bot_input_tokens": 1429,
+    "bot_output_tokens": 134
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "celui du dessus",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком («celui»). Можна було обійти це нейтральним формулюванням.",
+       "better": "c'est moi, du dessus"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "cehennem komşu",
+       "explanation": "Це дослівна калька з французької «voisine infernale». Турок сказав би «kabus komşu» або «çekilmez komşu».",
+       "better": "kabus gibi bir komşu"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "hiç bir şey",
+       "explanation": "Орфографічна помилка: турецькою це слово пишеться разом.",
+       "better": "hiçbir şey"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "que ça dure encore de nombreuses années",
+       "explanation": "Турецьке побажання «nice senelere» перекладено майже дослівно. Французькою так не кажуть, а сам рядок вийшов нейтральнішим за сленговий оригінал.",
+       "better": "et encore plein d'autres comme ça"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Kavga etmiyorduk zaten, kavga demek büyük laf",
+       "explanation": "В оригіналі вона каже, що її зворушило привітання, хоча вони щойно сперечалися. У перекладі вийшло категоричне «ми й не сварилися».",
+       "better": "Az önce atışıyor olsak da, gerçi atışma demek büyük laf"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Saat 10 olur.",
+       "explanation": "Фраза двозначна: її можна прочитати як «буде десята година», а не як згоду.",
+       "better": "Saat 10 tamam."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Prévenez-moi... enfin, prévenez-moi simplement",
+       "explanation": "Відправник раптом переходить з «ти» на «ви» і додає вагання, якого в оригіналі немає. Дружній сленговий тон через це збивається.",
+       "better": "Préviens-moi juste avant les jours exceptionnels"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "je passerai peut-être même vous souhaiter bonne fête",
+       "explanation": "В оригіналі він каже, що може зайти відсвяткувати разом. «Bonne fête» звучить як привітання з іменинами, і знову з'являється «ви».",
+       "better": "je passerai peut-être même fêter ça avec toi"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bir ara kadeh için gelmek istersen",
+       "explanation": "Звучить незграбно. Природніше сказати «зайти випити по келиху».",
+       "better": "Bir ara bir kadeh içmeye gelmek istersen"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст, а прямий стиль у турецьких повідомленнях B витримано добре: короткі рівні речення без пом'якшень. Слабкі місця — калька «cehennem komşu», кілька незграбних фраз і різкий перехід на «ви» в п'ятому повідомленні, через який збивається дружній тон."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5945,
+  "output_tokens": 3004,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,312 @@
+{
+ "key": "20261005-fr-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "fr",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Wesh, t'as prévu quoi ce week-end ? Dis pas \"rien\" j'te vois venir 😂 Moi j'ai grave envie d'aller à la mer, soleil, plage, glace, la vie quoi. Tu viens avec moi ?",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Ne yapıyorsun bu hafta sonu? \"Hiçbir şey\" deme, nereye varacağını biliyorum 😂 Ben denize gitmek istiyorum, çok istiyorum: güneş, plaj, dondurma, hayat işte. Benimle geliyorsun.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 735,
+    "output_tokens": 103,
+    "elapsed_ms": 2341.6660410002805,
+    "bot_input_tokens": 318,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "b",
+    "original": "ahaha beni tanıyosun ya hiçbir şey diyecektim tam 😂 deniz fena fikir değil ama dondurmayla geçiştirmek yok, yanında düzgün bi yemek lazım, balık ekmek mi olur yoksa meze rakı sofrası mı ne varsa plan bu mu yoksa sadece güneşlenip yanmak mı",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Vous me connaissez bien : j'allais justement répondre « rien ». L'idée d'aller à la mer n'est pas mauvaise, mais je ne me contenterai pas d'une simple glace ; il faudra y associer un véritable repas. Un sandwich au poisson ferait-il l'affaire, ou plutôt une table de mezzés accompagnés de raki ? Quel est le programme : cela, ou simplement rester à bronzer jusqu'à attraper un coup de soleil ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 913,
+    "output_tokens": 170,
+    "elapsed_ms": 2616.735959018115,
+    "bot_input_tokens": 436,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "a",
+    "original": "Haha \"vous me connaissez bien\" mdrr, tu me vouvoies maintenant ? T'es en mode costard ou quoi 😂 Bref, un vrai repas j'dis pas non, les mezzés avec le raki ça sonne trop bien ngl. On fait plage la journée, et le soir on se pose dans un resto face à la mer, ça te va ? Dis oui frérot, tu vas pas rester sur ton canap comme une loutre 😂",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Haha \"beni tanıyorsunuz\" ya, bana siz mi diyorsun şimdi? Takım elbiseye mi girdin 😂 Neyse, düzgün yemek olur, meze rakı kulağa süper geliyor açıkçası. Gün boyu plaj, akşam deniz manzaralı bir restoranda otururuz, tamam mı? Evet de kardeş, kanepede tembel tembel yatmayacaksın 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1081,
+    "output_tokens": 158,
+    "elapsed_ms": 2792.044000001624,
+    "bot_input_tokens": 579,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "b",
+    "original": "ahaha \"tanıyosun\" yazdım be \"tanıyorsunuz\" değil, sen yine gözlük tak 😂 neyse plan tamam, plaj gün boyu akşam deniz manzaralı meze rakı sofrası, bu kadar net olunca kanepeyi bırakırım evet 🙌 sadece yanık bi sırtla dönersem sorumlu sensin",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "J'ai bien écrit « tu me connais », et non « vous me connaissez » ; vous devriez peut-être remettre vos lunettes. Quoi qu'il en soit, le plan me convient : la plage pendant la journée, puis, le soir, une table de mezzés et de raki avec vue sur la mer. Le programme étant aussi clair, j'accepte de quitter mon canapé. Toutefois, si je rentre avec un dos brûlé par le soleil, je vous en tiendrai pour responsable.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1218,
+    "output_tokens": 175,
+    "elapsed_ms": 2716.6051249951124,
+    "bot_input_tokens": 727,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "Mdrr ok ok j'ai mal lu, c'est bon j'me suis fait griller par un mec qui écrit comme un notaire 😂 Et re-\"vous\" à la fin, tu fais exprès là ou quoi ? Bref, deal, t'inquiète j'te mets de la crème dans le dos moi-même, sinon t'as qu'à porter un t-shirt comme un daron 🤣 On part samedi matin tôt, ça roule ?",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Tamam, yanlış okumuşum. Notere benzeyen bi adam beni yakaladı 😂 Sonda yine \"siz\" demişsin, bile bile mi yapıyorsun? Neyse, anlaştık. Sırtına kremi ben sürerim, kafana takma. Sürmezsem tişört giy, baba gibi 🤣 Cumartesi sabah erkenden çıkıyoruz. Tamam mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1385,
+    "output_tokens": 153,
+    "elapsed_ms": 2864.9102090275846,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "b",
+    "original": "ahaha hangi \"siz\" kardeş ben yazmadım öyle bişey, bu sefer sen kendi kendine ekliyosun 😂 tamam cumartesi sabah erken çıkıyoruz ama erken derken 7 değil 9 olsun yoksa uyurken yolda ölürüm, krem de sürersin tişört de giymem söylüyorum 🤣 meze rakı sözü unutulmasın",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Je n'ai écrit aucun « vous » de cette manière, il me semble que vous l'ajoutez de vous-même cette fois-ci. Nous partons bien samedi matin, mais je propose 9 heures plutôt que 7 heures, car je ne tiendrais pas le trajet en m'endormant sur la route. Je vous laisse mettre la crème solaire, mais je précise que je ne porterai pas de t-shirt. Je tiens également à ce que la promesse du repas avec mezzés et raki soit respectée.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1522,
+    "output_tokens": 181,
+    "elapsed_ms": 2454.1254580253735,
+    "bot_input_tokens": 1016,
+    "bot_output_tokens": 152
+   },
+   {
+    "side": "a",
+    "original": "Mdrr mais si t'as écrit \"je vous en tiendrai pour responsable\" et \"je vous laisse mettre la crème\", relis frérot, c'est écrit noir sur blanc 😂 Bref 9h ça passe, j'vais pas te traîner du lit à 7h comme un sac, t'es pas un légume. Promis les mezzés et le raki c'est sacré, j'te fais pas ça. Samedi 9h devant chez toi, sois à l'heure hein, pas de \"j'arrive\" alors que t'es encore en caleçon 🤣",
+    "source_lang": "fr",
+    "target_lang": "tr",
+    "translation": "Ya yazdın, yazdın. \"Je vous en tiendrai pour responsable\" da yazıyor, \"je vous laisse mettre la crème\" da. Tekrar oku kardeş, siyah beyaz orada duruyor 😂 Neyse, 9 tamam. Seni 7'de yataktan çuval gibi sürüklemeyeceğim, sebze değilsin. Meze rakı sözü kutsal, o sözü bozmam. Cumartesi saat 9'da kapının önündeyim. Zamanında hazır ol. Hâlâ donla dolaşırken \"geliyorum\" deme 🤣",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1636,
+    "output_tokens": 215,
+    "elapsed_ms": 3145.944709016476,
+    "bot_input_tokens": 1252,
+    "bot_output_tokens": 197
+   },
+   {
+    "side": "b",
+    "original": "ahaha ne fransızcası kardeş ben öyle bişey yazmadım, sen güneş çarpmadan hayal görmeye başlamışsın 😂 bi dur gerçekten anlamadım, \"je vous\" mu dedin sen bana ne alaka. neyse 9 tamam kapıda hazır olacam, don muhabbeti de ayıp ama cumartesi görüşürüz meze rakı unutma 🙌",
+    "source_lang": "tr",
+    "target_lang": "fr",
+    "translation": "Ha ha, de quel français parlez-vous, mon frère ? Je n'ai rien écrit de tel ; vous commencez à avoir des visions avant même d'avoir pris un coup de soleil. Attendez un instant, je ne comprends vraiment pas : avez-vous écrit « je vous » ? Quel rapport avec moi ? Quoi qu'il en soit, 9 heures me convient, je serai prêt devant la porte. Votre remarque sur le caleçon est déplacée, mais je vous dis à samedi. N'oubliez pas les mezzés et le raki.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1636,
+    "output_tokens": 201,
+    "elapsed_ms": 3066.314124967903,
+    "bot_input_tokens": 1379,
+    "bot_output_tokens": 155
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ben denize gitmek istiyorum, çok istiyorum:",
+       "explanation": "Повтор «istiyorum» звучить незграбно; «grave envie» турецькою передають природніше одним виразом.",
+       "better": "Denize gitmeyi çok istiyorum:"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Vous me connaissez bien",
+       "explanation": "Між друзями перекладач ужив «vous». Ділова манера цього не вимагає, адже колеги у Франції часто на «ти». Друг здивувався: «ти мені тепер викаєш?».",
+       "better": "Tu me connais bien"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "J'ai bien écrit « tu me connais », et non « vous me connaissez » ; vous devriez peut-être remettre vos lunettes.",
+       "explanation": "Відправник пише, що не вживав «vous», а переклад одразу ж знову звертається на «vous». Повідомлення суперечить саме собі, і співрозмовник далі плутається.",
+       "better": "J'ai bien écrit « tu me connais », et non « vous me connaissez » ; tu devrais peut-être remettre tes lunettes."
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "je vous en tiendrai pour responsable",
+       "explanation": "Знову «vous». Саме цей фрагмент друг потім цитує як доказ.",
+       "better": "je te tiendrai pour responsable"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Notere benzeyen bi adam beni yakaladı",
+       "explanation": "В оригіналі мова про хлопця, який «пише як нотаріус», а не «схожий на нотаріуса». Втрачено суть жарту про офіційний стиль.",
+       "better": "Noter gibi yazan bi adama yakalandım"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Sürmezsem tişört giy, baba gibi",
+       "explanation": "В оригіналі «інакше просто вдягни футболку», без умови «якщо я не намажу».",
+       "better": "Yoksa tişört giyersin, baba gibi"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "il me semble que vous l'ajoutez de vous-même cette fois-ci",
+       "explanation": "Відправник заперечує, що вживав «vous», але переклад знову викає. Плутанина триває, і друг цитує ці фрази у відповідь.",
+       "better": "il me semble que tu l'ajoutes toi-même cette fois-ci"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "Je vous laisse mettre la crème solaire",
+       "explanation": "Знову «vous». Друг потім наводить саме цю фразу як доказ.",
+       "better": "Je te laisse mettre la crème solaire"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "je ne tiendrais pas le trajet en m'endormant sur la route",
+       "explanation": "Фраза громіздка і звучить неприродно.",
+       "better": "sinon je risque de m'endormir pendant le trajet"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sebze değilsin",
+       "explanation": "Французьке «légume» (про лежня) турецькою дослівно не працює.",
+       "better": "patates çuvalı değilsin"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ha ha, de quel français parlez-vous, mon frère ?",
+       "explanation": "«Ha ha» і «mon frère» не відповідають діловому стилю, ще й поєднані з «vous».",
+       "better": "De quelle phrase en français parles-tu ?"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Votre remarque sur le caleçon est déplacée",
+       "explanation": "В оригіналі жартівливе «ayıp», а переклад звучить як серйозний докір і може образити.",
+       "better": "La remarque sur le caleçon était un peu limite"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади турецькою для A загалом точні й природні, сленг передано вдало. Головна вада у французьких перекладах для B: між друзями постійно вжито «vous», навіть там, де B заперечує, що так писав. Через це в розмові виникла плутанина на кілька реплік, а подекуди жартівливий тон став надто суворим."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6031,
+  "output_tokens": 3568,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

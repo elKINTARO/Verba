@@ -1,0 +1,299 @@
+{
+ "key": "20261009-ru-de-4",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hallo! Also, du hattest ja neulich gefragt wegen der Aufenthaltserlaubnis, und ich wollte eigentlich schon früher schreiben, aber bei uns im Amt war diese Woche so viel los, dass ich kaum zum Essen gekommen bin, na ja, jedenfalls: Magst du mir kurz sagen, um welche Art von Aufenthaltstitel es bei dir geht, also Arbeit, Familie, Studium oder was ganz anderes, denn davon hängt ab, welche Unterlagen du überhaupt brauchst, und dann erkläre ich dir auch gleich die Fristen?",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Привет! Ты недавно спрашивал про вид на жительство. Я хотел написать раньше, но на работе всю неделю завал, даже поесть толком некогда. Ответь коротко: какой вид на жительство тебе нужен — по работе, по семье, по учёбе или какой-то другой? От этого зависит, какие документы тебе понадобятся. Потом сразу объясню сроки.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1074,
+    "output_tokens": 136,
+    "elapsed_ms": 1816.957540999283,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 224
+   },
+   {
+    "side": "a",
+    "original": "Привет! Да норм, без напряга, понимаю этот завал) Мне по работе нужен, я сейчас по рабочей визе тут сижу, а хочу уже на ВНЖ перейти. Скажи плиз, какие доки собирать и сколько это вообще по времени занимает?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Guten Tag! Das ist völlig in Ordnung, ich habe Verständnis dafür, dass bei Ihnen viel zu tun war. Ich benötige den Aufenthaltstitel aus beruflichen Gründen. Derzeit halte ich mich mit einem Arbeitsvisum hier auf und möchte nun zu einer Aufenthaltserlaubnis wechseln. Könnten Sie mir bitte mitteilen, welche Unterlagen ich zusammenstellen muss und wie lange das Verfahren insgesamt dauert?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1218,
+    "output_tokens": 195,
+    "elapsed_ms": 2167.058832994371,
+    "bot_input_tokens": 440,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Ach, du kannst ruhig \"du\" sagen, wir kennen uns ja schon ein bisschen, und das \"Sie\" macht mich im Chat immer so alt, aber gut, zur Sache: Für den Wechsel vom Arbeitsvisum zur Aufenthaltserlaubnis brauchst du in der Regel den Reisepass, ein biometrisches Foto, den Arbeitsvertrag mit einer Tätigkeitsbeschreibung, die Meldebescheinigung, den Nachweis über deine Krankenversicherung und den Mietvertrag, und bei manchen Behörden wollen sie auch noch die letzten Gehaltsabrechnungen sehen, was man vorher am besten auf der Website der zuständigen Stelle nachschaut, weil das von Ort zu Ort ein bisschen schwankt.",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Говори мне «ты». Мы уже знакомы, а «вы» в чате меня старит. Теперь по делу. Для перехода с рабочей визы на вид на жительство обычно нужны: паспорт, биометрическое фото, трудовой договор с описанием должностных обязанностей, справка о регистрации по месту жительства, подтверждение медицинской страховки и договор аренды жилья. Некоторые ведомства требуют ещё последние расчётные листки. Список проверь заранее на сайте компетентного ведомства: от места к месту он немного отличается.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1532,
+    "output_tokens": 193,
+    "elapsed_ms": 2864.0343330043834,
+    "bot_input_tokens": 734,
+    "bot_output_tokens": 292
+   },
+   {
+    "side": "a",
+    "original": "Ща, я вроде и так на «ты» писал) Ну ладно, лады, без вопросов. Спасибо за список, прям выручил! А по срокам че? Сколько обычно ждать после подачи, пара недель или месяцами тянется?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Ich hatte ohnehin schon die ganze Zeit das „Du\" verwendet. Aber gut, dann bleiben wir dabei, das ist kein Problem. Vielen Dank für die Liste, sie hat mir sehr geholfen. Wie sieht es mit den Bearbeitungszeiten aus? Wie lange muss man nach der Antragstellung üblicherweise warten: einige Wochen oder mehrere Monate?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1595,
+    "output_tokens": 153,
+    "elapsed_ms": 3124.4914999988396,
+    "bot_input_tokens": 733,
+    "bot_output_tokens": 85
+   },
+   {
+    "side": "b",
+    "original": "Hm, also du hattest eben \"Sie\" und \"Ihnen\" geschrieben, aber egal, vielleicht habe ich mich verlesen, hauptsache wir sind uns jetzt einig. Zur Dauer: Das schwankt wirklich stark je nach Stadt, in manchen Ausländerbehörden sind es vier bis sechs Wochen, in anderen eher zwei, drei Monate, und deshalb ist der Fehler, den fast alle machen, dass sie den Antrag erst kurz vor Ablauf des Visums stellen, wobei man den Termin am besten schon sechs bis acht Wochen vorher bucht, denn wenn dein Visum abläuft, bevor du den Antrag gestellt hast, bekommst du keine Übergangsbescheinigung (die sogenannte Fiktionsbescheinigung), und dann wird es richtig unangenehm, auch für den Arbeitgeber.",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Ты написал «вы» и «вам», но ладно, возможно, я неправильно прочитал, главное, что мы теперь договорились. По срокам: везде по-разному. В одних ведомствах по делам иностранцев это четыре-шесть недель, в других два-три месяца. Почти все ошибаются одинаково: подают заявление перед самым окончанием визы. Записывайся на приём за шесть-восемь недель до этого. Если виза истечёт до подачи заявления, ты не получишь временного подтверждения (так называемой Fiktionsbescheinigung). Тогда начнутся серьёзные проблемы, в том числе у работодателя.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1938,
+    "output_tokens": 223,
+    "elapsed_ms": 2865.3937080016476,
+    "bot_input_tokens": 1179,
+    "bot_output_tokens": 522
+   },
+   {
+    "side": "a",
+    "original": "Понял, спасибо, прям по полочкам разложил) Щас гляну, когда у меня виза кончается, и сразу запишусь на приём, чтобы не тянуть. Если ещё че всплывёт по докам, можно будет тебе черкануть?",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Verstanden, vielen Dank für die übersichtliche Erklärung. Ich werde jetzt prüfen, wann mein Visum abläuft, und mir umgehend einen Termin geben lassen, um keine Zeit zu verlieren. Falls sich zu den Unterlagen noch Fragen ergeben, darf ich mich dann noch einmal bei dir melden?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2001,
+    "output_tokens": 131,
+    "elapsed_ms": 1951.1459169953014,
+    "bot_input_tokens": 1041,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Ja klar, melde dich ruhig jederzeit, ich bin zwar tagsüber oft in Besprechungen oder sitze an irgendeinem Fall fest, aber abends schaue ich meistens aufs Handy, und dann antworte ich dir, sobald ich kann. Und noch ein kleiner Tipp am Rande, falls du beim Termin buchen merkst, dass überall nichts mehr frei ist: Schreib der Behörde trotzdem eine kurze Mail mit deinem Ablaufdatum, denn manchmal gibt es dann doch noch einen Notfalltermin, und dann hast du wenigstens etwas Schriftliches in der Hand. Viel Erfolg dir!",
+    "source_lang": "de",
+    "target_lang": "ru",
+    "translation": "Пиши в любое время. Днём я часто на совещаниях или застреваю на каком-нибудь деле. Вечером обычно смотрю телефон и отвечаю, как только смогу. И ещё совет. Если при записи на приём увидишь, что свободных мест нигде нет, всё равно напиши в ведомство короткое письмо с датой окончания визы. Иногда экстренный приём всё-таки находится, а у тебя хотя бы будет бумага на руках. Удачи!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2043,
+    "output_tokens": 167,
+    "elapsed_ms": 2429.867375001777,
+    "bot_input_tokens": 1631,
+    "bot_output_tokens": 251
+   },
+   {
+    "side": "a",
+    "original": "Огонь, спасибо за совет про письмо, так и сделаю) Ты реально выручил, с меня кофе или пиво, как получится) Давай, не пропадай, удачи тебе на этом завале!",
+    "source_lang": "ru",
+    "target_lang": "de",
+    "translation": "Vielen Dank für den Hinweis mit der E-Mail, ich werde es genau so umsetzen. Sie haben mir wirklich sehr geholfen. Gerne lade ich Sie bei Gelegenheit zu einem Kaffee oder einem Bier ein. Bleiben Sie weiterhin erreichbar, und ich wünsche Ihnen viel Erfolg bei der vielen Arbeit, die gerade bei Ihnen anfällt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1996,
+    "output_tokens": 163,
+    "elapsed_ms": 1931.5158749959664,
+    "bot_input_tokens": 1297,
+    "bot_output_tokens": 76
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Ты недавно спрашивал про вид на жительство. Я хотел написать раньше",
+       "explanation": "Пол обоих собеседников неизвестен, а переклад без потреби обирає чоловічий рід для обох. Можна було перебудувати речення й уникнути роду.",
+       "better": "Ты недавно задавал вопрос про вид на жительство. Собиралась/собирался написать раньше"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "ich habe Verständnis dafür, dass bei Ihnen viel zu tun war",
+       "explanation": "Відправник звертався на «ти» («скажи плиз»), а переклад перейшов на «Sie». Через це B двічі просить перейти на «du», а A не розуміє, у чому справа.",
+       "better": "ich habe Verständnis dafür, dass bei dir viel zu tun war"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Könnten Sie mir bitte mitteilen",
+       "explanation": "Тут знову звернення на «Ви», хоча в оригіналі «ти». Діловий стиль цього не вимагає.",
+       "better": "Könntest du mir bitte mitteilen"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "на сайте компетентного ведомства",
+       "explanation": "«Компетентное ведомство» звучить як дослівна калька з німецької. Природніше сказати «того ведомства, куда подаёшь».",
+       "better": "на сайте ведомства, куда будешь подавать"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ich hatte ohnehin schon die ganze Zeit das „Du\" verwendet.",
+       "explanation": "Загубилося «вроде»: відправник не був упевнений, а переклад звучить як тверде твердження.",
+       "better": "Ich dachte eigentlich, ich hätte bereits das „Du\" verwendet."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "Ты написал «вы» и «вам», но ладно, возможно, я неправильно прочитал",
+       "explanation": "Пол обох невідомий, а переклад вжив чоловічий рід для обох. Краще уникнути роду.",
+       "better": "У тебя было «вы» и «вам», но ладно, возможно, мне показалось"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mir umgehend einen Termin geben lassen",
+       "explanation": "Для запису на прийом німці кажуть «einen Termin vereinbaren/buchen». «Geben lassen» звучить незграбно.",
+       "better": "umgehend einen Termin vereinbaren"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "застреваю на каком-нибудь деле",
+       "explanation": "Це дослівна калька з німецької. Російською природніше сказати «зависаю над каким-нибудь делом».",
+       "better": "зависаю над каким-нибудь делом"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Sie haben mir wirklich sehr geholfen.",
+       "explanation": "Співрозмовники щойно домовилися бути на «ти», а переклад знову звертається на «Sie». Це звучить холодно й суперечить домовленості.",
+       "better": "Du hast mir wirklich sehr geholfen."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bleiben Sie weiterhin erreichbar",
+       "explanation": "«Не пропадай» — це дружнє прощання, а не прохання бути на зв'язку. Німецькою так не прощаються.",
+       "better": "Lass uns in Kontakt bleiben"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з німецької на російську точні й справді відтворюють прямий стиль: короткі речення, без зайвих пом'якшень. Головна вада — переклад з російської на німецьку вживає «Sie» замість «du», що прямо спричинило плутанину між співрозмовниками і повернулося навіть після домовленості про «ти». Решта — дрібні кальки й вибір чоловічого роду за невідомої статі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6247,
+  "output_tokens": 3087,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

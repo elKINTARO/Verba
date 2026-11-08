@@ -1,0 +1,245 @@
+{
+ "key": "20261009-ru-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "female",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здравствуйте! 👋😊 Это по поводу квартиры! 🏠 Я хочу съехать 📦🚚 30-го числа этого месяца! 📅✅ Давайте договоримся о времени, когда вы придёте принять квартиру 🔑👀, и о возврате полного залога 💰🙏! Как вам удобно? 😊✨",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Goedendag! 👋😊 Het gaat om het appartement! 🏠 Ik wil graag op de 30e van deze maand verhuizen 📦🚚! 📅✅ Zouden we een tijdstip kunnen afspreken waarop u langskomt om het appartement op te nemen 🔑👀, en ook afspraken kunnen maken over de terugbetaling van de volledige borg 💰🙏? Wanneer komt het u het beste uit? 😊✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1112,
+    "output_tokens": 164,
+    "elapsed_ms": 2153.0574999997043,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 125
+   },
+   {
+    "side": "b",
+    "original": "hoi ok prima de 30e is goed, ik kan die dag rond 14u langskomen voor de oplevering. over de borg kunnen we praten na de inspectie, er zit een vlek in het tapijt in de woonkamer dus daar houd ik waarschijnlijk een deel voor in, kijk ik dan even wat de schade is",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Здравствуйте. Хорошо, 30-е число меня устраивает. В этот день я смогу прийти примерно в 14:00 для приёмки квартиры. Вопрос о залоге мы сможем обсудить после осмотра: на ковре в гостиной есть пятно, поэтому я, вероятно, удержу часть суммы. Тогда я оценю размер ущерба.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1223,
+    "output_tokens": 132,
+    "elapsed_ms": 3379.462375000003,
+    "bot_input_tokens": 480,
+    "bot_output_tokens": 116
+   },
+   {
+    "side": "a",
+    "original": "Хорошо, 30-го в 14:00 мне подходит! 👍⏰ Но про пятно давайте уточним 🤔📋: оно было на ковре ещё до моего заезда или появилось позже? 🧐 Я постараюсь его отчистить до приёмки 🧽✨, у меня есть хороший пятновыводитель! 💪 И хотелось бы получить залог полностью 💰🙏, а удержание — только если будет реальный ущерб и по документам! 📄😊",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Prima, de 30e om 14:00 uur komt mij goed uit! 👍⏰ Zouden we het over de vlek nog even kunnen verduidelijken? 🤔📋 Zat die al in het tapijt voordat ik introk, of is hij er later bijgekomen? 🧐 Ik probeer hem vóór de oplevering schoon te maken 🧽✨, ik heb een goed vlekkenmiddel! 💪 En ik zou graag de volledige borg terugkrijgen 💰🙏, en alleen als er echt sprake is van schade en dat ook met documenten kan worden aangetoond, zou er iets ingehouden mogen worden! 📄😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1469,
+    "output_tokens": 235,
+    "elapsed_ms": 2914.135958002589,
+    "bot_input_tokens": 600,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "b",
+    "original": "volgens mij zat die er niet in toen je introk, stond ook niet in de lijst van toen. maar proberen schoon te maken is prima, kijk maar of hij eruit gaat. als hij weg is hou ik niks in, zo niet dan kijk ik wat een reiniging kost en trek dat af, foto's maak ik sowieso tijdens de oplevering",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "По моим сведениям, этого пятна не было на момент вашего заезда, и в тогдашнем перечне оно также не значилось. Тем не менее попытка почистить ковёр вполне допустима, посмотрите, удастся ли его вывести. Если пятно исчезнет, я не буду производить никаких удержаний. Если же нет, я выясню стоимость чистки и вычту эту сумму из залога. В любом случае в ходе приёмки квартиры я сделаю фотографии.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1512,
+    "output_tokens": 167,
+    "elapsed_ms": 2397.5866659966414,
+    "bot_input_tokens": 831,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Отлично, договорились! 🙌😊 Я почищу ковёр до 30-го 🧽✨, а если не получится — закажу профессиональную химчистку сама 🧼🏠 и покажу вам чек! 🧾👍 Тогда удерживать ничего не придётся 💰✅ Фотографии — это хорошо! 📸👌 Я тоже сделаю фото ковра после чистки 📷😊 Давайте зафиксируем здесь в чате: 30-е, 14:00, залог возвращается полностью, если пятна не будет! 📝🔑💯",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Fijn, dan zijn we het eens! Ik maak het tapijt schoon vóór de 30e, en als dat niet lukt, laat ik zelf een professionele reiniging uitvoeren en laat ik u de bon zien. Dan hoeft u niets in te houden. Foto's zijn een goed idee. Ik maak na het schoonmaken ook foto's van het tapijt. Zouden we hier in de chat even vastleggen: de 30e, 14:00 uur, en de borg komt volledig terug als de vlek weg is?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1788,
+    "output_tokens": 185,
+    "elapsed_ms": 2467.9180000021006,
+    "bot_input_tokens": 936,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "b",
+    "original": "ja prima dat kan, 30e om 14u en als de vlek weg is krijg je alles terug. als je zelf een professionele reiniging laat doen en ik zie de bon en het resultaat is goed dan hou ik ook niks in. wel graag de bon voor de 30e even sturen of meenemen, dan kan ik het meteen checken bij de oplevering",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Да, это подходит: 30-го в 14:00. Если пятно будет выведено, вы получите весь залог обратно. Если вы самостоятельно закажете профессиональную чистку, а я увижу чек и результат окажется хорошим, я также ничего не буду удерживать. Прошу вас прислать чек до 30-го или привезти его с собой, чтобы я мог сразу проверить его при приёмке квартиры.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1831,
+    "output_tokens": 145,
+    "elapsed_ms": 1976.1610420027864,
+    "bot_input_tokens": 1142,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Договорились! 🙌😊 Чек пришлю заранее или привезу с собой 🧾🚚✅ Итого: 30-е, 14:00 ⏰🔑, ковёр почищу 🧽✨, залог вернётся полностью 💰🎉 Спасибо вам большое за понимание! 🙏😊 До встречи 30-го! 👋🏠",
+    "source_lang": "ru",
+    "target_lang": "nl",
+    "translation": "Afgesproken! 🙌😊 Ik stuur de bon van tevoren of neem hem mee 🧾🚚✅ Dus samengevat: de 30e om 14:00 ⏰🔑, ik maak het tapijt schoon 🧽✨ en de borg komt volledig terug 💰🎉 Hartelijk dank voor uw begrip! 🙏😊 Tot de 30e! 👋🏠",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1917,
+    "output_tokens": 147,
+    "elapsed_ms": 2045.430584003043,
+    "bot_input_tokens": 1280,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "b",
+    "original": "top afgesproken dan, tot de 30e om 14u 👍",
+    "source_lang": "nl",
+    "target_lang": "ru",
+    "translation": "Договорились. До встречи 30-го числа в 14:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1741,
+    "output_tokens": 23,
+    "elapsed_ms": 1293.9552499956335,
+    "bot_input_tokens": 1413,
+    "bot_output_tokens": 28
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "en alleen als er echt sprake is van schade en dat ook met documenten kan worden aangetoond, zou er iets ingehouden mogen worden!",
+       "explanation": "Останнє речення задовге й важке. Нідерландець сказав би це коротше й природніше.",
+       "better": "en alleen iets inhouden als er echt schade is en dat met documenten onderbouwd kan worden!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Fijn, dan zijn we het eens! Ik maak het tapijt schoon vóór de 30e, en als dat niet lukt, laat ik zelf een professionele reiniging uitvoeren en laat ik u de bon zien.",
+       "explanation": "У перекладі зникли всі емодзі (🙌😊🧽✨🧾📸📝 тощо) і більшість знаків оклику. Тому повідомлення звучить сухо й не схоже на манеру відправниці, хоча в інших репліках емодзі збережено.",
+       "better": "Fijn, dan zijn we het eens! 🙌😊 Ik maak het tapijt schoon vóór de 30e 🧽✨, en als dat niet lukt, laat ik zelf een professionele reiniging doen 🧼🏠 en laat ik u de bon zien! 🧾👍"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "чтобы я мог сразу проверить его",
+       "explanation": "Стать орендодавця невідома, але переклад зробив його чоловіком через форму «мог». Краще обійтися нейтральною конструкцією.",
+       "better": "чтобы сразу проверить его"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, час, умови щодо застави та чистки передано правильно. Діловий стиль для орендодавця витримано добре. Найбільша вада: у п'ятій репліці зникли всі емодзі орендарки, і повідомлення стало сухим. Крім того, у шостій репліці орендодавцю безпідставно надано чоловічий рід, а одне речення в третій репліці звучить громіздко."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5770,
+  "output_tokens": 1754,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

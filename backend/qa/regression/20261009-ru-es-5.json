@@ -1,0 +1,268 @@
+{
+ "key": "20261009-ru-es-5",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "ru",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Здраствуйте! Хотела бы записатся на прием на этой неделе, у меня переодически возвращаеться боль в пояснице",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "¡Buenos días! Quiero pedir cita esta semana. Tengo dolor de espalda baja que vuelve de vez en cuando.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 970,
+    "output_tokens": 50,
+    "elapsed_ms": 1021.1128340015421,
+    "bot_input_tokens": 394,
+    "bot_output_tokens": 48
+   },
+   {
+    "side": "b",
+    "original": "¡Buenos días! Claro que sí, con gusto lo atiendo. Mire, déjeme ver la agenda... ¿Usted qué días puede venir, en la mañana o en la tarde? Y cuénteme, ¿desde cuándo le viene molestando ese dolor de espalda?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Доброе утро! Конечно, запишу вас с удовольствием. Сейчас гляну расписание... Вы в какие дни можете подойти, утром или после обеда? И расскажите, как давно вас беспокоит эта боль в спине?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1128,
+    "output_tokens": 84,
+    "elapsed_ms": 1880.7092499991995,
+    "bot_input_tokens": 354,
+    "bot_output_tokens": 102
+   },
+   {
+    "side": "a",
+    "original": "Доброе утро! Мне удобнее после обеда, лучше ближе к вечеру. Боль беспокоит уже месяца три, то пройдет то опять вернеться",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "Buenos días. Me viene mejor después del mediodía, preferiblemente cerca de la noche. El dolor me molesta desde hace unos tres meses. Se me quita, pero luego vuelve.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1192,
+    "output_tokens": 70,
+    "elapsed_ms": 857.1497079974506,
+    "bot_input_tokens": 526,
+    "bot_output_tokens": 60
+   },
+   {
+    "side": "b",
+    "original": "Perfecto, ya me anoto lo de los tres meses. Mire, en la tarde me quedan libres el miércoles a las 5:30 y el jueves a las 6:00, ¿cuál le queda mejor? Y dígame, ¿me regala su nombre completo para dejarle la cita apuntada?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Отлично, про три месяца я запишу. Смотрите, во второй половине дня у меня свободно в среду в 17:30 и в четверг в 18:00, что вам удобнее? И скажите, пожалуйста, ваше полное имя, чтобы я записала вас на прием.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1288,
+    "output_tokens": 97,
+    "elapsed_ms": 1780.1631659967825,
+    "bot_input_tokens": 526,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Лучше в среду в 17:30, спасибо. Меня зовут Ирина Соколова, а к какому врачу эта запись, к неврологу?",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "Mejor el miércoles a las 17:30. Soy Irina Sokolova. ¿Esta cita es con el neurólogo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1345,
+    "output_tokens": 47,
+    "elapsed_ms": 996.9809589965735,
+    "bot_input_tokens": 683,
+    "bot_output_tokens": 57
+   },
+   {
+    "side": "b",
+    "original": "Listo, doña Irina, le dejo apuntada la cita del miércoles a las 5:30 de la tarde. Mire, ahorita le confirmo con quién queda, porque yo la agendé en medicina general para que el doctor la revise primero y, si hace falta, él mismo la remite con el neurólogo. ¿Le parece bien así o prefiere directamente con el neurólogo?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Готово, Ирина, записал вас на среду, на полшестого вечера. Сейчас уточню, к кому именно попадёте: я записал вас к терапевту, чтобы он сначала вас посмотрел, а если понадобится, сам направит вас к неврологу. Вас так устроит или лучше сразу к неврологу?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1470,
+    "output_tokens": 113,
+    "elapsed_ms": 1984.9905840019346,
+    "bot_input_tokens": 679,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "a",
+    "original": "Да, к терапевту тоже нормально, пусть сначала посмотрит. Подскажите только, нужно ли что то взять с собой, полис или старые снимки, если есть?",
+    "source_lang": "ru",
+    "target_lang": "es",
+    "translation": "Sí, con el médico general está bien. Que me revise primero. Dígame qué debo llevar: el seguro y, si los hay, los estudios anteriores.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1493,
+    "output_tokens": 55,
+    "elapsed_ms": 1575.6854159990326,
+    "bot_input_tokens": 849,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Sí, doña Irina, lleve su carné del seguro y su cédula o documento de identidad. Y si tiene radiografías, resonancias o exámenes anteriores de la espalda, tráigalos también, que le ayudan harto al doctor. Si está tomando alguna pastilla para el dolor, anótela o traiga la cajita. Y si puede, llegue unos diez minuticos antes para el registro. ¿Algo más en que le pueda colaborar?",
+    "source_lang": "es",
+    "target_lang": "ru",
+    "translation": "Да, Ирина, возьмите с собой страховой полис и паспорт или другой документ, удостоверяющий личность. И если есть рентгены, МРТ или какие-то старые обследования спины, захватите и их, врачу они сильно помогут. Если принимаете какие-то таблетки от боли, запишите название или возьмите упаковку. И по возможности приходите минут на десять пораньше, чтобы успеть оформиться. Могу еще чем-нибудь помочь?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1540,
+    "output_tokens": 164,
+    "elapsed_ms": 2658.1850000002305,
+    "bot_input_tokens": 867,
+    "bot_output_tokens": 162
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Tengo dolor de espalda baja que vuelve de vez en cuando.",
+       "explanation": "«Dolor de espalda baja» звучить як калька; іспаномовні частіше кажуть «dolor lumbar» або «dolor en la parte baja de la espalda».",
+       "better": "Tengo un dolor lumbar que vuelve de vez en cuando."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "preferiblemente cerca de la noche",
+       "explanation": "«Cerca de la noche» звучить незграбно; природніше сказати «ближче до кінця дня» іншими словами.",
+       "better": "mejor hacia el final de la tarde"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "чтобы я записала вас на прием",
+       "explanation": "Стать адміністратора невідома, а переклад робить її жінкою; до того ж у рядку 6 вже вжито чоловічий рід, тож читачка бачить непослідовність.",
+       "better": "чтобы я внесла вас в запись"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "записал вас на среду, на полшестого вечера",
+       "explanation": "Стать відправника невідома, але переклад вживає чоловічий рід, хоча в рядку 4 був жіночий; варто уникати родових форм.",
+       "better": "ваша запись — на среду, на полшестого вечера"
+      },
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "я записал вас к терапевту",
+       "explanation": "Знову чоловічий рід без підстав, що суперечить попередньому повідомленню.",
+       "better": "запись у вас к терапевту"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Dígame qué debo llevar: el seguro y, si los hay, los estudios anteriores.",
+       "explanation": "Пацієнтка питала, ЧИ потрібно щось брати, наприклад поліс або старі знімки, а переклад подає це як готовий перелік, ніби вона вже знає, що їх треба взяти.",
+       "better": "Dígame si tengo que llevar algo: la tarjeta del seguro o radiografías anteriores, si tengo."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний і добре передає зміст: дати, час і ім'я збережено, різкий стиль пацієнтки та розмовний стиль адміністратора витримано. Головна вада — довільний і непослідовний граматичний рід адміністратора в російських перекладах (то жіночий, то чоловічий), хоча його стать невідома. Є й кілька незграбних кальок в іспанських перекладах."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5009,
+  "output_tokens": 1898,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

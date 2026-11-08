@@ -1,0 +1,275 @@
+{
+ "key": "20261019-tr-ro-1",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "tr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selam! 👋😊 Yarınki rapor için rakamlarına bugün ihtiyacım var! 📊⏰ Sabah 9'da teslim etmem gerekiyor, bugün içinde gönderebilir misin? 🙏✨",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Salut! 👋😊 Am nevoie de cifrele tale pentru raportul de mâine chiar azi! 📊⏰ Trebuie să-l predau mâine la 9 dimineața, mi le poți trimite până diseară? 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1162,
+    "output_tokens": 89,
+    "elapsed_ms": 2198.2394169899635,
+    "bot_input_tokens": 317,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "b",
+    "original": "Salut! Băi, te rog nu mă omorî, da' nu le termin până diseară 😅 Mi-au picat datele de la financiar abia azi la prânz și sunt pline de erori, trebuie să le refac pe jumate. Mă lași să ți le dau mâine pe la 12? Știu că tu predai la 9, dar mă zbat să-ți dau măcar o variantă preliminară diseară, ok?",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Merhaba, rica ederim bana kızmayın, ancak rakamları bu akşama kadar tamamlayamayacağım. Mali işler biriminden gelen veriler bana ancak bugün öğlen ulaştı ve çok sayıda hata içeriyor; yarısını yeniden hazırlamam gerekiyor. Rakamları size yarın saat 12:00 civarında iletmeme izin verir misiniz? Sizin sunumu saat 9:00'da yapacağınızı biliyorum; yine de bu akşam en azından bir ön versiyon göndermeye çalışacağım. Uygun mudur?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1370,
+    "output_tokens": 217,
+    "elapsed_ms": 2717.0745840121526,
+    "bot_input_tokens": 411,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Anladım, mali işlerden gelen veriler zor durumda bırakmış seni! 😟 Kızmak yok, hiç merak etme! 🙌 Ama yarın 12:00 benim için çok geç kalıyor, çünkü rapor 9'da teslim! ⏰😬 Ön versiyon harika bir fikir! 👍✨ Hatalı olmayan kısımları şimdi gönderebilir misin? 📊 Akşama da düzelttiğin kısımları ekleriz, saat kaçta gönderebilirsin? 🕖🙏",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Am înțeles, datele de la financiar te-au băgat în belea! 😟 Nicio supărare, stai liniștit! 🙌 Dar mâine la 12:00 e prea târziu pentru mine, că raportul se predă la 9! ⏰😬 Varianta preliminară e o idee super! 👍✨ Poți să-mi trimiți acum părțile fără erori? 📊 Seara adăugăm și ce ai corectat între timp, pe la ce oră poți să le trimiți? 🕖🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1688,
+    "output_tokens": 180,
+    "elapsed_ms": 3004.480750008952,
+    "bot_input_tokens": 622,
+    "bot_output_tokens": 198
+   },
+   {
+    "side": "b",
+    "original": "Ok, deal, îți trimit acu' ce e curat, vreo jumate din tabel 👍 Restul le bag la corectat și ți le dau pe la 21:30, maxim 22:00, să ai timp să le lipești în raport. Dacă mai găsesc vreo aiureală pe parcurs, te anunț direct, să nu te prind pe nepregătite. Merge așa?",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Anlaştık. Şu ana kadar hatasız olan kısımları, yani tablonun yaklaşık yarısını hemen size gönderiyorum 👍 Kalan kısımları düzeltip saat 21:30 civarında, en geç 22:00'de ileteceğim; böylece rapora ekleyecek vaktiniz olur. Düzeltme sırasında başka bir tutarsızlık fark edersem, hazırlıksız yakalanmamanız için doğrudan size bildireceğim. Bu plan uygun mudur?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1941,
+    "output_tokens": 188,
+    "elapsed_ms": 2289.6645829896443,
+    "bot_input_tokens": 736,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "a",
+    "original": "Harika, çok teşekkürler! 🎉🙏 Plan benim için tam uygun! 👍✨ Hatasız yarısını bekliyorum, 21:30-22:00 arası da kalan kısmı gönderirsen çok rahat ederim! 📊⏰ Tutarsızlık görürsen haber vermen de süper olur! 💪😊 Kolay gelsin! 🍀",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Super, mersi mult! 🎉🙏 Planul mi se potrivește perfect! 👍✨ Aștept jumătatea fără erori, iar dacă îmi trimiți restul între 21:30 și 22:00, sunt liniștit! 📊⏰ Și dacă dai peste vreo neconcordanță, mă bucur să mă anunți! 💪😊 Spor la treabă! 🍀",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2144,
+    "output_tokens": 143,
+    "elapsed_ms": 2576.6456660057884,
+    "bot_input_tokens": 1008,
+    "bot_output_tokens": 144
+   },
+   {
+    "side": "b",
+    "original": "Perfect, mersi că ești înțelegător, chiar îmi salvezi pielea 🙏 Ți-o trimit acu' pe prima, și pe seară bag restul fără stres. Dacă se complică ceva, îți dau un semn din timp, promit 🤝",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Harika, anlayışlı davrandığınız için teşekkür ederim; bu gerçekten büyük bir kolaylık sağladı 🙏 İlk bölümü şimdi size gönderiyorum, kalan kısmı da akşam içinde sorunsuz bir şekilde tamamlayacağım. Süreçte bir aksilik olursa size zamanında haber vereceğimden emin olabilirsiniz 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2370,
+    "output_tokens": 150,
+    "elapsed_ms": 2972.1159169857856,
+    "bot_input_tokens": 1013,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "a",
+    "original": "Çok teşekkürler, sağ ol! 🙏😊 Böyle olunca içim çok rahatladı! 🎉 İlk bölümü bekliyorum, akşam da kalan kısım gelince rapora ekleriz! 📊✅ Kolay gelsin! 💪🍀",
+    "source_lang": "tr",
+    "target_lang": "ro",
+    "translation": "Mersi mult, ești de treabă! 🙏😊 M-am liniștit de tot acum! 🎉 Aștept prima parte, iar când vine și restul diseară, le băgăm în raport! 📊✅ Spor la treabă! 💪🍀",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2322,
+    "output_tokens": 91,
+    "elapsed_ms": 2042.9776670061983,
+    "bot_input_tokens": 1298,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "b",
+    "original": "Nicio problemă, bro, te las să respiri 😄 Îți dau semn când trimit și restul, sper să nu mai pice vreo aiureală pe drum. Ne auzim diseară 🤙",
+    "source_lang": "ro",
+    "target_lang": "tr",
+    "translation": "Sorun değil, size çalışma imkânı tanıyorum 😄 Geri kalan kısmı da gönderdiğimde haber vereceğim; umarım süreçte başka bir tutarsızlık çıkmaz. Akşam tekrar görüşürüz 🤙",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2248,
+    "output_tokens": 98,
+    "elapsed_ms": 1990.1927500031888,
+    "bot_input_tokens": 1199,
+    "bot_output_tokens": 76
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Sizin sunumu saat 9:00'da yapacağınızı biliyorum",
+       "explanation": "В оригіналі «predai» означає «здаєш звіт», а не «робиш презентацію». Читач отримує неточну інформацію про те, що відбувається о 9:00.",
+       "better": "Raporu saat 9:00'da teslim etmeniz gerektiğini biliyorum"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "rica ederim bana kızmayın",
+       "explanation": "«Rica ederim» у турецькій мові зазвичай означає «будь ласка» у відповідь на подяку. Як прохання на початку речення це звучить двозначно.",
+       "better": "lütfen bana kızmayın"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "sunt liniștit",
+       "explanation": "Стать відправника невідома, а перекладач обрав чоловічий рід. Краще було б сформулювати нейтрально.",
+       "better": "mă liniștește mult"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "mă bucur să mă anunți",
+       "explanation": "Вираз звучить трохи незграбно: в оригіналі сказано «було б супер, якщо повідомиш».",
+       "better": "ar fi super să mă anunți"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "bu gerçekten büyük bir kolaylık sağladı",
+       "explanation": "«Îmi salvezi pielea» (ти мене рятуєш) вийшло помітно слабшим, ніж «це дуже полегшило справу». Емоційний зміст подяки частково втрачено.",
+       "better": "bu beni gerçekten büyük bir sıkıntıdan kurtarıyor"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ești de treabă",
+       "explanation": "«Sağ ol» — це просто «дякую», а перекладач додав оцінку «ти хороший хлопець».",
+       "better": "mersi!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "size çalışma imkânı tanıyorum",
+       "explanation": "«Te las să respiri» означає «даю тобі перепочити, не заважатиму». У перекладі вийшло «надаю вам можливість працювати», що звучить дивно і навіть зверхньо.",
+       "better": "sizi daha fazla meşgul etmeyeyim"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади на румунську в casual-стилі живі й природні, а переклади на турецьку послідовно витримують діловий стиль. Водночас у турецьких перекладах є смислові неточності: «здати звіт» перетворилося на «презентацію», а «даю перепочити» — на дивне «надаю можливість працювати». Подекуди послаблено експресію оригіналу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5683,
+  "output_tokens": 2103,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

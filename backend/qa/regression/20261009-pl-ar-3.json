@@ -1,0 +1,244 @@
+{
+ "key": "20261009-pl-ar-3",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "pl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "male",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Dzień dobry, pisze w sprawie mieszkania przy Lipowej. Chciałbym wyprowadzić się 30 go czerwca i umówić odbiór kluczy. Czy pasuje Panu ten temin? Prosiłbym też o zwrot calej kaucji w dniu przekazania mieszkania.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "صباح الخير، أكتب إليك بشأن الشقة الواقعة في شارع ليبوفا. أودّ أن أنتقل من الشقة في 30 يونيو، وأن نتفق على موعد لتسليم المفاتيح. هل يناسبك هذا الموعد؟ كما أرجو، إن أمكن، أن تعيد إليّ مبلغ التأمين كاملًا يوم تسليم الشقة. شكرًا جزيلًا لك.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1361,
+    "output_tokens": 169,
+    "elapsed_ms": 1989.8139590004575,
+    "bot_input_tokens": 393,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "b",
+    "original": "صباح النور والرضا! ☀️😊 تمام، 30 يونيو مناسب لي 👍🔑 نحدد موعد تسليم المفاتيح بالاتفاق، وأنا أقترح الساعة 5 مساءً 🕔\n\nبخصوص التأمين 💰 للأسف ما أقدر أرجعه كاملًا ❌ لأن في بقعة واضحة على السجادة 😕🧽 راح أخصم جزءًا منها، ونشوف المبلغ يوم المعاينة 🏠🔍 إن شاء الله يكون الخصم بسيط! 🙏✨",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dzień dobry! ☀️😊 Termin 30 czerwca mi odpowiada 👍🔑 Termin przekazania kluczy ustalimy wspólnie; proponuję godzinę 17:00 🕔\n\nW sprawie kaucji 💰 niestety nie będę mógł zwrócić jej w całości ❌, ponieważ na dywanie znajduje się wyraźna plama 😕🧽 Potrącę z kaucji część kwoty, a jej wysokość ustalimy w dniu oględzin mieszkania 🏠🔍 Mam nadzieję, że potrącenie będzie niewielkie! 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1259,
+    "output_tokens": 225,
+    "elapsed_ms": 2679.7986250021495,
+    "bot_input_tokens": 496,
+    "bot_output_tokens": 218
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, 30 czerwca o 17:00 mi pasuje. Co do kaucji, to plama na dywanie to chyba zwykłe zużycie, a nie zniszczenie. Dywan już byl nie nowy jak sie wprowadzałem. Spróbuję ją wyczyścić przed oddaniem, a w dniu odbioru proszę o zwrot całej kaucji, jeśli będzie czysto.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "حسنًا، يوم 30 يونيو الساعة 17:00 مناسب لي. أما بخصوص التأمين، فأظن أن البقعة على السجادة من الاستهلاك العادي وليست تلفًا. فالسجادة لم تكن جديدة أصلًا حين انتقلت إلى الشقة. سأحاول تنظيفها قبل التسليم، وأرجو منك، لو سمحت، إعادة التأمين كاملًا يوم الاستلام إن كانت نظيفة.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1792,
+    "output_tokens": 182,
+    "elapsed_ms": 2416.3201249975828,
+    "bot_input_tokens": 732,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "b",
+    "original": "تمام، الساعة 5 مساءً يوم 30 يونيو مثبّتة عندي 👍🔑✅\n\nوأقدّر أنك راح تحاول تنظيف السجادة 🧽✨ لكن البقعة واضحة وما هي استهلاك عادي 😕❌ لو نظفتها وطلعت تمامًا، ما في مشكلة وأرجع لك التأمين كاملًا 💰🙏 وإذا ظلّ أثر، راح أخصم جزءًا بسيطًا يغطي التنظيف المتخصص 🏠🔍 نتفق على كذا؟ 😊🤝",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Dobrze, termin 30 czerwca o godzinie 17:00 jest potwierdzony.\n\nDoceniam, że spróbuje Pan wyczyścić dywan. Plama jest jednak wyraźna i nie uważam jej za zwykłe zużycie. Jeżeli po czyszczeniu całkowicie zniknie, nie będzie żadnego problemu i zwrócę kaucję w całości. Jeśli pozostanie ślad, potrącę niewielką kwotę, która pokryje koszt specjalistycznego czyszczenia. Czy możemy się tak umówić?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1623,
+    "output_tokens": 206,
+    "elapsed_ms": 2296.3096250023227,
+    "bot_input_tokens": 896,
+    "bot_output_tokens": 223
+   },
+   {
+    "side": "a",
+    "original": "Dobrze, tak się umówmy. Wyczyszczę dywan przed 30 tym. A jeśli coś zostanie, to proszę o rachunek albo wycenę czyszczenia, żeby kwota była jasna. Zrobię też zdjęcia dywanu przed oddaniem.",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "حسنًا، لنتفق على ذلك. سأنظّف السجادة قبل يوم الثلاثين. وإن بقي أثر، فهل لك أن تزوّدني بفاتورة أو بتقدير لتكلفة التنظيف، كي يكون المبلغ واضحًا؟ وسألتقط أيضًا صورًا للسجادة قبل التسليم.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2119,
+    "output_tokens": 136,
+    "elapsed_ms": 2101.411959003599,
+    "bot_input_tokens": 1087,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "b",
+    "original": "طبعًا، طلبك معقول جدًا 👍😊 إذا بقي أثر، راح أعطيك فاتورة أو تقدير من شركة التنظيف 🧾✨ حتى يكون المبلغ واضح لك 💰🤝\n\nوالصور فكرة ممتازة 📸👌 أنا بعد راح أصوّر السجادة يوم المعاينة 🏠🔍 نتفق على كذا! 🙏😄",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "Oczywiście, Pana prośba jest w pełni uzasadniona. Jeśli pozostanie jakikolwiek ślad, przekażę Panu fakturę lub wycenę od firmy sprzątającej, aby kwota była dla Pana jasna.\n\nZdjęcia to doskonały pomysł. Ja również sfotografuję dywan w dniu odbioru mieszkania. Zatem jesteśmy umówieni.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1877,
+    "output_tokens": 152,
+    "elapsed_ms": 4114.330332995451,
+    "bot_input_tokens": 1255,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "Super, dziekuję. Zatem widzimy się 30 czerwca o 17:00 na Lipowej, oddam klucze i dywan postaram sie wyczyścić jak najlepiej. Do zobaczenia!",
+    "source_lang": "pl",
+    "target_lang": "ar",
+    "translation": "رائع، شكرًا لك. إذًا نلتقي يوم 30 يونيو عند الساعة 5 مساءً في شارع ليبوفا، وسأسلّمك المفاتيح، وسأبذل جهدي لتنظيف السجادة على أفضل وجه ممكن. إلى اللقاء!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2246,
+    "output_tokens": 114,
+    "elapsed_ms": 2042.4524159971043,
+    "bot_input_tokens": 1343,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "تمام، نلتقي يوم 30 يونيو الساعة 5 مساءً في شارع ليبوفا 🏠🔑✅ إن شاء الله يطلع كل شي نظيف وأرجع لك التأمين بدون أي مشكلة 😊💰🙏 إلى اللقاء! 👋✨",
+    "source_lang": "ar",
+    "target_lang": "pl",
+    "translation": "W porządku, spotykamy się 30 czerwca o godzinie 17:00 przy ulicy Lipowej. Mam nadzieję, że wszystko będzie czyste, a wtedy zwrócę Panu kaucję bez żadnych problemów. Do zobaczenia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1754,
+    "output_tokens": 99,
+    "elapsed_ms": 1899.384041003941,
+    "bot_input_tokens": 1527,
+    "bot_output_tokens": 119
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "صباح الخير",
+       "explanation": "Польське «Dzień dobry» — це звичайне привітання, не прив’язане до ранку. «Доброго ранку» звужує зміст, хоча ніхто на цьому не спіткнеться.",
+       "better": "مرحبًا"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dzień dobry! ☀️😊 Termin 30 czerwca mi odpowiada 👍🔑",
+       "explanation": "Діловий стиль вимагає листа, як колезі на роботу, а переклад залишив усі емодзі та знаки оклику. У наступних повідомленнях емодзі прибрано, тож тут стиль непослідовний.",
+       "better": "Dzień dobry. Termin 30 czerwca mi odpowiada."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Termin przekazania kluczy ustalimy wspólnie",
+       "explanation": "Слово «termin» повторюється у двох сусідніх реченнях, і це звучить незграбно.",
+       "better": "Godzinę przekazania kluczy ustalimy wspólnie"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає дати, час, суми та домовленості, а м’який і діловий стилі здебільшого витримані добре. Головна вада — у другому повідомленні діловий переклад зберіг купу емодзі й оклики, хоча далі їх прибрано. Є також дрібна неточність у привітанні першого повідомлення."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6136,
+  "output_tokens": 1299,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

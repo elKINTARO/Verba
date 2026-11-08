@@ -1,0 +1,253 @@
+{
+ "key": "20261009-ru-pl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "ru",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Cześć! 👋😊 Słyszałam, że pytałeś o kartę pobytu! 🏠📄 Chętnie pomogę! 💪 Najpierw dokumenty: 📝 wniosek, 4 zdjęcia 📸, paszport 🛂, umowa o pracę albo inny dowód źródła dochodu 💶, ubezpieczenie zdrowotne 🏥 i potwierdzenie adresu 🏡! ✨ Złóż wszystko minimum 45 dni przed końcem legalnego pobytu! ⏰ Chcesz, żebym opowiedziała, w czym ludzie najczęściej się mylą? 🤔❗",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Привет! 👋😊 Я слышала, что ты спрашивал про карту побыту! 🏠📄 Буду рада помочь! 💪 Сначала документы: 📝 заявление, 4 фотографии 📸, паспорт 🛂, трудовой договор или другое подтверждение источника дохода 💶, медицинская страховка 🏥 и подтверждение адреса проживания 🏡! ✨ Не могла бы ты подать всё минимум за 45 дней до окончания срока легального пребывания? ⏰ Хочешь, я расскажу, в чём люди чаще всего ошибаются? 🤔❗",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1227,
+    "output_tokens": 217,
+    "elapsed_ms": 2584.6106249955483,
+    "bot_input_tokens": 321,
+    "bot_output_tokens": 235
+   },
+   {
+    "side": "a",
+    "original": "привет) спасибо большое что написала\n\nда расскажи пожалуйста че чаще всего косячат\nи еще сколько по времени рассматривают обычно сама карта а то я не знаю че планировать</otextClaim>",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, bardzo dziękuję za wiadomość.\n\nChętnie dowiem się, jakie błędy popełnia się najczęściej. Chciałabym też zapytać, jak długo zazwyczaj trwa rozpatrywanie samego wniosku o kartę pobytu, ponieważ nie wiem, jak mam to zaplanować.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1277,
+    "output_tokens": 126,
+    "elapsed_ms": 1944.0326660042047,
+    "bot_input_tokens": 551,
+    "bot_output_tokens": 78
+   },
+   {
+    "side": "b",
+    "original": "Dzień dobry! 😊🙌 Najczęstszy błąd: ludzie składają wniosek ZA PÓŹNO! ⏰❌ Ważne, żeby zrobić to jeszcze w trakcie legalnego pobytu 🛂✅, bo wtedy możesz zostać w kraju do decyzji! 🏠✨ A sam czas? 🤔 Zwykle kilka miesięcy 📅, czasem nawet 6 albo więcej! 😮 Lepiej zacząć wcześniej i zebrać komplet dokumentów! 📄💪",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Здравствуйте! 😊🙌 Чаще всего ошибаются в одном: подают заявление СЛИШКОМ ПОЗДНО! ⏰❌ Очень важно подать его ещё в период законного пребывания 🛂✅, потому что тогда вы сможете оставаться в стране до принятия решения! 🏠✨ А сколько это занимает по времени? 🤔 Обычно несколько месяцев 📅, а иногда и 6 или даже больше! 😮 Лучше начать заранее и собрать полный комплект документов! 📄💪",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1565,
+    "output_tokens": 196,
+    "elapsed_ms": 2665.182958000514,
+    "bot_input_tokens": 682,
+    "bot_output_tokens": 203
+   },
+   {
+    "side": "a",
+    "original": "ой ясно спасибо то есть главное не опоздать с подачей а ждать потом может и полгода получается\n\nа по документам есть что-то что дольше всего собирать или надо заранее заказывать типа справки или переводы",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Rozumiem, dziękuję. Zatem najważniejsze jest, aby nie spóźnić się ze złożeniem wniosku, a późniejsze oczekiwanie na decyzję może trwać nawet pół roku.\n\nCzy któreś z dokumentów trzeba zbierać najdłużej albo zamawiać z wyprzedzeniem, na przykład zaświadczenia lub tłumaczenia?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1557,
+    "output_tokens": 145,
+    "elapsed_ms": 5146.87491699442,
+    "bot_input_tokens": 822,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Tak! 😊📄 Najdłużej zwykle trwa zdobycie dokumentów z zagranicy 🌍⏳ i ich tłumaczenia przysięgłe ✍️🇵🇱, więc zamów je jak najwcześniej! 🚀 Do tego zaświadczenie od pracodawcy 💼 i umowa najmu 🏡 też potrafią się ciągnąć! 😅 Ubezpieczenie 🏥 wykup z wyprzedzeniem, bo bez niego wniosek nie przejdzie! ❗✨ Dobrze zacząć zbierać papiery minimum 2–3 miesiące przed terminem! 📅💪",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Да! 😊📄 Дольше всего обычно занимает получение документов из-за границы 🌍⏳ и их присяжный перевод ✍️🇵🇱, так что, пожалуйста, закажи их как можно раньше! 🚀 Справка от работодателя 💼 и договор аренды 🏡 тоже иногда оформляются долго! 😅 Страховку 🏥 лучше купить заранее, потому что без неё заявление не примут! ❗✨ Собирать бумаги хорошо начать минимум за 2–3 месяца до срока! 📅💪",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1880,
+    "output_tokens": 198,
+    "elapsed_ms": 2267.5707090020296,
+    "bot_input_tokens": 1030,
+    "bot_output_tokens": 238
+   },
+   {
+    "side": "a",
+    "original": "поняла спасибо большое очень помогла\n\nтогда начну собирать заранее и переводы закажу сразу а то правда долго\nесли что еще появится вопрос напишу можно",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Zrozumiałam, bardzo dziękuję, to była dla mnie duża pomoc.\n\nW takim razie zacznę zbierać dokumenty z wyprzedzeniem i od razu zamówię tłumaczenia, ponieważ rzeczywiście zajmują dużo czasu.\nJeżeli pojawią się kolejne pytania, napiszę do Pani, o ile będzie to możliwe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1857,
+    "output_tokens": 144,
+    "elapsed_ms": 1970.023959001992,
+    "bot_input_tokens": 1095,
+    "bot_output_tokens": 64
+   },
+   {
+    "side": "b",
+    "original": "Oczywiście, że tak! 😊🙌 Pisz śmiało, jak tylko coś się pojawi! 💬✨ Powodzenia ze zbieraniem papierów! 📄💪 I pamiętaj: złóż wniosek jeszcze w czasie legalnego pobytu! ⏰🛂 Trzymam kciuki! 🤞🍀😊",
+    "source_lang": "pl",
+    "target_lang": "ru",
+    "translation": "Конечно, можно! 😊🙌 Пиши без стеснения, как только что-нибудь появится! 💬✨ Удачи со сбором бумаг! 📄💪 И не забудь, пожалуйста: подай заявление, пока твоё пребывание ещё легально! ⏰🛂 Держу за тебя кулачки! 🤞🍀😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1836,
+    "output_tokens": 126,
+    "elapsed_ms": 2026.893000002019,
+    "bot_input_tokens": 1412,
+    "bot_output_tokens": 136
+   },
+   {
+    "side": "a",
+    "original": "спасибо огромное) обязательно подам вовремя\n\nнапишу если что появится хорошего дня тебе",
+    "source_lang": "ru",
+    "target_lang": "pl",
+    "translation": "Bardzo dziękuję. Z pewnością złożę wniosek w terminie.\n\nOdezwę się, jeśli pojawią się dalsze pytania. Życzę miłego dnia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1696,
+    "output_tokens": 67,
+    "elapsed_ms": 1634.6757499995874,
+    "bot_input_tokens": 1281,
+    "bot_output_tokens": 41
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "Я слышала, что ты спрашивал про карту побыту!",
+       "explanation": "Читательница — жінка, але до неї звернулися в чоловічому роді. Далі в тому ж повідомленні вже стоїть «не могла бы ты», тож рід змінюється посеред тексту.",
+       "better": "Я слышала, что ты спрашивала про карту побыту!"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "потому что тогда вы сможете оставаться в стране до принятия решения!",
+       "explanation": "В оригіналі звертання на «ти» (możesz), і в інших повідомленнях переклад теж на «ти». Тут переклад раптово переходить на «ви», і тон розмови стрибає.",
+       "better": "потому что тогда ты сможешь оставаться в стране до принятия решения!"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Собирать бумаги хорошо начать минимум за 2–3 месяца до срока!",
+       "explanation": "Порядок слів незграбний, носій мови сказав би інакше.",
+       "better": "Начинать собирать бумаги лучше минимум за 2–3 месяца до срока!"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Jeżeli pojawią się kolejne pytania, napiszę do Pani, o ile będzie to możliwe.",
+       "explanation": "В оригіналі це запитання-прохання про дозвіл («можно?»). У перекладі воно стало твердженням з невиразним застереженням.",
+       "better": "Jeżeli pojawią się kolejne pytania, czy mogę wtedy do Pani napisać?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає зміст: перелік документів, строки та головну пораду. Діловий стиль для польської сторони витримано добре. Слабкі місця — непослідовність у звертанні до читачки: спершу чоловічий рід, потім перехід з «ти» на «ви». Крім того, прохання про дозвіл у шостому повідомленні перетворилося на твердження."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5821,
+  "output_tokens": 2494,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

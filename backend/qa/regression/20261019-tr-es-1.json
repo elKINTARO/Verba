@@ -1,0 +1,268 @@
+{
+ "key": "20261019-tr-es-1",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "tr",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Selamün aleyküm kardeşim, ben bu hafta içinde bi muayene olmak istiyodum. Belimde bi ağrı var, gidip gidip geri geliyo, bi türlü geçmedi gari. Müsait bi saat var mıdır acep?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Esalamu aleikum, hermana. Quisiera hacerme una revisión médica esta misma semana, si fuera posible. Tengo un dolor en la zona lumbar que va y viene, y por más que pasa el tiempo no se me quita del todo. ¿Tendría usted algún horario disponible, por favor?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1149,
+    "output_tokens": 109,
+    "elapsed_ms": 1662.4003749748226,
+    "bot_input_tokens": 342,
+    "bot_output_tokens": 95
+   },
+   {
+    "side": "b",
+    "original": "Wa aleikum salam! Claro que sí, tranqui, te ayudo. Mira, esta semana me quedan hueco el jueves a las 10:30 o el viernes a las 17:00, ¿cuál te viene mejor? Y cuéntame, ¿desde cuándo tienes ese dolor en la lumbar?",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Aleyküm selam! Tabii ki, bakarım. Bu hafta perşembe 10.30 veya cuma 17.00 boş. Hangisi uygunsa söyle. Bel ağrın ne zamandır var?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1266,
+    "output_tokens": 80,
+    "elapsed_ms": 2042.5486250023823,
+    "bot_input_tokens": 441,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "a",
+    "original": "Eyvallah kardeşim, perşembe 10.30 bana uyar, onu yazıver. Bel ağrısı bi iki aydır var, hem gidiyo hem geliyo, bazen de bacağıma vuruyo. Bi de randevuya ne getirmem lazım, bi tahlil filan mı?",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Muchas gracias, hermana. El jueves a las 10:30 me viene bien, ¿serías tan amable de apuntármelo? El dolor lumbar lo tengo desde hace un par de meses; va y viene, y a veces me baja hacia la pierna. Y una cosa más: ¿qué tendría que llevar a la cita? ¿Hace falta algún análisis o algo así?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1568,
+    "output_tokens": 134,
+    "elapsed_ms": 2711.180708021857,
+    "bot_input_tokens": 517,
+    "bot_output_tokens": 111
+   },
+   {
+    "side": "b",
+    "original": "Listo, te lo apunto para el jueves a las 10:30, ¡ya está! Anótalo que no se te pase jaja. Trae tu DNI o tarjeta sanitaria y, si tienes, radiografías, resonancias o análisis de antes, que al doctor le vienen de lujo. Si no tienes nada, no pasa nada, no hace falta que te hagas nada antes. Por cierto, eso de que te baja a la pierna se lo comentas al doctor sí o sí, ¿vale? ¿Me dices tu nombre completo pa dejarlo bien apuntado?",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Perşembe 10.30'a yazdım. Sen de not al, unutma. Kimliğini veya sağlık kartını getir. Elinde eski röntgen, MR ya da tahlil varsa onları da getir, doktora çok lazım. Yoksa sorun değil, öncesinde bir şey yaptırmana gerek yok. Bacağına vuran ağrıyı doktora mutlaka söyle. Tam adını yaz, kaydı düzgün yapayım.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1669,
+    "output_tokens": 165,
+    "elapsed_ms": 2273.757916991599,
+    "bot_input_tokens": 688,
+    "bot_output_tokens": 202
+   },
+   {
+    "side": "a",
+    "original": "Sağ ol kardeşim, Allah razı olsun. Adım Mehmet Yıldırım. Perşembe 10.30 diye not aldım, kimliği de yanıma alıp gelirim. Eski bi film var elimde, onu da getiriveririm, bacağa vuran ağrıyı da doktora söylerim inşallah.",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Muchas gracias, hermana, que Dios te lo pague. Me llamo Mehmet Yıldırım. Lo he apuntado para el jueves a las 10:30 y vendré con mi documento de identidad. Tengo una radiografía antigua; si no te importa, también la traeré, y el dolor que me baja a la pierna se lo comentaré al doctor, si Dios quiere.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2041,
+    "output_tokens": 134,
+    "elapsed_ms": 1789.6584160043858,
+    "bot_input_tokens": 793,
+    "bot_output_tokens": 119
+   },
+   {
+    "side": "b",
+    "original": "Perfecto, Mehmet, ya te dejé apuntado: jueves a las 10:30 con nombre completo y todo. Sí, trae la radiografía antigua, que seguro que le sirve al doctor. Llega unos 10 minutitos antes pa los papeleos y ya está. ¡Cualquier cosa me escribes por aquí, cuídate mucho!",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Tamam Mehmet, kaydını yaptım: perşembe 10.30, tam adınla. Eski röntgeni getir, doktora lazım olur. Evrak işleri için 10 dakika erken gel. Bir şey olursa buradan yaz. Kendine iyi bak.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2095,
+    "output_tokens": 100,
+    "elapsed_ms": 1660.172167001292,
+    "bot_input_tokens": 1024,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Sağ ol kardeşim, Allah razı olsun. On dakika erken gelirim inşallah, eksik olma. Hayırlı işler, kolay gelsin.",
+    "source_lang": "tr",
+    "target_lang": "es",
+    "translation": "Muchas gracias, hermana, que Dios te lo pague. Llegaré diez minutos antes, si Dios quiere, no te preocupes. Que tengas un buen día, y gracias por tu ayuda.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2153,
+    "output_tokens": 74,
+    "elapsed_ms": 1163.6137080204207,
+    "bot_input_tokens": 1012,
+    "bot_output_tokens": 65
+   },
+   {
+    "side": "b",
+    "original": "¡De nada, Mehmet! Un placer ayudarte, nos vemos el jueves. ¡Que tengas un buen día tú también, cuídate esa espalda!",
+    "source_lang": "es",
+    "target_lang": "tr",
+    "translation": "Rica ederim Mehmet. Perşembe görüşürüz. Sen de iyi bir gün geçir, o sırtına dikkat et.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2026,
+    "output_tokens": 52,
+    "elapsed_ms": 1008.9450840023346,
+    "bot_input_tokens": 1226,
+    "bot_output_tokens": 64
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "¿Tendría usted algún horario disponible, por favor?",
+       "explanation": "Спершу відправник звертається на «ти» («hermana»), а потім переходить на «usted». Таке змішування форм звертання звучить непослідовно.",
+       "better": "¿Tendrías algún hueco libre, por favor?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "doktora çok lazım",
+       "explanation": "В оригіналі сказано «лікарю це дуже стане в пригоді», а переклад звучить як «лікарю це конче потрібно». Це трохи посилює зміст, хоча далі одразу сказано, що можна й без цього.",
+       "better": "doktora çok faydalı olur"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "si no te importa, también la traeré",
+       "explanation": "Пацієнт просто каже, що принесе знімок. Додане «якщо ви не проти» перетворює звичайне твердження на прохання дозволу, а лагідний стиль цього не передбачає.",
+       "better": "también la traeré"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "no te preocupes",
+       "explanation": "Турецьке «eksik olma» — це подяка на кшталт «дай Боже вам здоров'я», а не «не хвилюйтеся». У перекладі з'явився зайвий і недоречний зміст.",
+       "better": "mil gracias"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Que tengas un buen día, y gracias por tu ayuda.",
+       "explanation": "Побажання «Hayırlı işler, kolay gelsin» стосується роботи співрозмовниці («легкої вам роботи»). Його звели до загального «гарного дня».",
+       "better": "Que te vaya bien el trabajo y que se te haga ligero."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "o sırtına dikkat et",
+       "explanation": "Біль у пацієнта в попереку («bel»), а «sırt» по-турецьки означає верхню частину спини. До того ж «o» — дослівна калька іспанського «esa».",
+       "better": "beline dikkat et"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: розмовні та регіональні вирази зрозумілі правильно, дати, час і медичні деталі передано без помилок, а прямий і лагідний стилі здебільшого витримано. Слабші місця: у рядку 7 турецьку подяку «eksik olma» передано як «не хвилюйтеся», а в рядку 8 поперек названо «спиною». Трапляються й дрібні непослідовності у звертанні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5405,
+  "output_tokens": 2414,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

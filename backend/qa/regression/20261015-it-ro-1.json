@@ -1,0 +1,319 @@
+{
+ "key": "20261015-it-ro-1",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "ro",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Ciao! Scusa il disturbo, ma tu che lavori in ufficio ne sai qualcosa di permesso di soggiorno? Mi servirebbe capire che documenti vogliono e quanto ci mette, che sto nel panico totale 😅",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Bună! Îmi pare rău că te deranjez, dar tu, care lucrezi la birou, știi cumva ceva despre permisul de ședere? Aș vrea să înțeleg ce documente se cer și cât durează, pentru că sunt complet panicat 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1225,
+    "output_tokens": 94,
+    "elapsed_ms": 8962.909834008315,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 89
+   },
+   {
+    "side": "b",
+    "original": "Salut! Nu te streseza, nu m deranjezi deloc 🙂 Depinde de tipul de permis (munca, studii, reunificare familiala), dar in general se cer pasaport valabil, dovada spatiului de locuit, asigurare medicala si dovada veniturilor. Tu pentru ce motiv ceri permisul?",
+    "source_lang": "ro",
+    "target_lang": "it",
+    "translation": "Ciao! Non agitarti, non mi disturbi per niente 🙂 Dipende dal tipo di permesso (lavoro, studio, ricongiungimento familiare), ma di solito servono passaporto valido, prova dell'alloggio, assicurazione sanitaria e prova del reddito. Per quale motivo chiedi il permesso?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1336,
+    "output_tokens": 120,
+    "elapsed_ms": 2081.601750003756,
+    "bot_input_tokens": 453,
+    "bot_output_tokens": 118
+   },
+   {
+    "side": "a",
+    "original": "Graziee mi hai salvato 😅 Allora è per lavoro, ho trovato un posto da un mesetto. Ma tipo la prova dell'alloggio che sarebbe, il contratto d'affitto va bene o serve altro? E quanto ci mette di solito, due settimane, mesi? Che boh, ho sentito di tutto 😭",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Mulțumesc mult, m-ai salvat 😅 Deci e pentru muncă, am găsit un loc de muncă acum vreo lună. Dar dovada spațiului de locuit ce anume ar fi, e suficient contractul de închiriere sau mai trebuie și altceva? Și cât durează de obicei, două săptămâni, luni de zile? Pentru că am auzit de toate 😭",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1644,
+    "output_tokens": 140,
+    "elapsed_ms": 2061.862000002293,
+    "bot_input_tokens": 528,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "b",
+    "original": "Contractul de inchiriere e de obicei ok, dar trebuie sa fie inregistrat la fisc si sa ai si acordul proprietarului, uneori cer si extras de carte funciara. Ca durata, legal e cam 30 de zile de la depunerea dosarului, dar in practica poate ajunge si la 2 luni, deci nu panica daca trece putin. Si ceva important: depune dosarul cu cel putin 45-60 de zile inainte sa expire sederea actuala, ca multi asteapta ultima saptamana si pica.",
+    "source_lang": "ro",
+    "target_lang": "it",
+    "translation": "Il contratto d'affitto di solito va bene, ma deve essere registrato al fisco e ci vuole anche il consenso del proprietario. A volte chiedono anche la visura catastale. Per i tempi, per legge sono circa 30 giorni dal deposito della pratica, ma in realtà possono arrivare a 2 mesi. Se passa qualche giorno in più, è normale. Una cosa importante: presenta la pratica almeno 45-60 giorni prima della scadenza del soggiorno attuale. Tanti aspettano l'ultima settimana e restano fregati.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1780,
+    "output_tokens": 199,
+    "elapsed_ms": 2406.299125010264,
+    "bot_input_tokens": 711,
+    "bot_output_tokens": 189
+   },
+   {
+    "side": "a",
+    "original": "Ma daii, 30 giorni per legge e poi magari 2 mesi, che ansia 😭 Il mio scade tipo tra un mese e mezzo, quindi sono già un po' tirato col tempo, bella lì. Ma se non faccio in tempo e scade mentre aspetto, che succede? Rischio qualcosa o con la ricevuta posso stare tranquillo? E il contratto di lavoro serve pure o basta la busta paga?",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Vai, 30 de zile prin lege și apoi poate și 2 luni, ce stres 😭 Al meu expiră cam peste o lună și jumătate, deci sunt deja destul de la limită cu timpul, ce să-i faci. Dar dacă nu apuc și expiră cât aștept, ce se întâmplă? Risc ceva sau pot sta liniștit cu chitanța? Și contractul de muncă mai e necesar sau ajunge fluturașul de salariu?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2147,
+    "output_tokens": 168,
+    "elapsed_ms": 2603.8659580081003,
+    "bot_input_tokens": 848,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "b",
+    "original": "Daca depui dosarul INAINTE sa expire sederea, de obicei stai legal pe perioada procesarii, iti dau o dovada de depunere si cu ea nu ai probleme. Dar daca expira inainte sa depui, atunci esti ilegal si risti amenda sau chiar interdictie, de asta contez pe ce ti-am zis cu termenul. Contractul de munca e necesar, fluturasul singur nu ajunge, ca de obicei cer contract inregistrat in Revisal plus adeverinta de la angajator. Deci pune-te pe treaba saptamana asta si intreaba si HR-ul de la firma, ca ei de obicei stiu exact lista.",
+    "source_lang": "ro",
+    "target_lang": "it",
+    "translation": "Se presenti la pratica PRIMA che il soggiorno scada, di solito resti in regola durante l'iter: ti danno una ricevuta di presentazione e con quella non hai problemi. Se scade prima che la presenti, sei irregolare e rischi una multa o anche un divieto di ingresso. Per questo ti ho detto di rispettare i tempi. Il contratto di lavoro serve, la busta paga da sola non basta: di solito vogliono un contratto registrato nel Revisal più un'attestazione del datore di lavoro. Mettiti al lavoro questa settimana e chiedi anche all'HR dell'azienda, di solito sanno esattamente la lista.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2394,
+    "output_tokens": 233,
+    "elapsed_ms": 2672.5680840027053,
+    "bot_input_tokens": 1068,
+    "bot_output_tokens": 237
+   },
+   {
+    "side": "a",
+    "original": "Ah ok, quindi la ricevuta mi salva, meno male 😅 Aspè però, Revisal? Quello è tipo il registro dei contratti in Romania, no? Ma qui non siamo in Italia? Boh, mi sono perso, tu parli di che paese esattamente?",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Ah, bine, deci chitanța mă salvează, ce noroc 😅 Dar așteaptă puțin, Revisal? Acela e registrul contractelor din România, nu? Dar noi nu suntem în Italia? Mă tem că m-am pierdut, ți-ar fi greu să-mi spui despre ce țară vorbești de fapt?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2472,
+    "output_tokens": 123,
+    "elapsed_ms": 2372.5761249952484,
+    "bot_input_tokens": 1237,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Ai dreptate, scuze! 😅 Eu m-am gandit automat la Romania si am zis de Revisal, dar nu mi-ai spus tara. Daca esti in Italia, e alta procedura, se face prin Questura/poste cu kit-ul si se numeste permesso di soggiorno. Termenele si actele difera, deci ignora ce-am zis cu Revisal. Confirma-mi te rog tara, ca sa nu te induc in eroare.",
+    "source_lang": "ro",
+    "target_lang": "it",
+    "translation": "Hai ragione. Io ho pensato subito alla Romania e ho parlato di Revisal, ma tu non mi avevi detto il paese. Se sei in Italia, la procedura è un'altra: si fa tramite Questura e poste con il kit e si chiama permesso di soggiorno. Tempi e documenti cambiano, quindi ignora quello che ho detto sul Revisal. Confermami il paese, così non ti do indicazioni sbagliate.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2561,
+    "output_tokens": 158,
+    "elapsed_ms": 1869.1967920021852,
+    "bot_input_tokens": 1428,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "a",
+    "original": "Eh ecco, mi stavo giusto confondendo 😅 Sì, sono in Italia, quindi Questura e kit delle poste, giusto? Allora rifacciamo: per un permesso per lavoro qui che documenti servono di preciso? Contratto di soggiorno, marca da bollo, fotocopia passaporto... e i tempi in Italia quanto sono, che mi sa che pure lì non scherzano 😭",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Ah, uite, tocmai mă încurcam 😅 Da, sunt în Italia, deci Questura și kitul de la poștă, corect? Atunci hai s-o luăm de la capăt: pentru un permis de ședere pentru muncă aici, ce documente sunt necesare exact? Contract de ședere, timbru fiscal, copie după pașaport... iar cât durează în Italia, că mă tem că nici acolo nu se glumește 😭 Dacă ai ocazia, mi-ar fi de mare ajutor să-mi spui.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2529,
+    "output_tokens": 190,
+    "elapsed_ms": 3213.629417004995,
+    "bot_input_tokens": 1495,
+    "bot_output_tokens": 148
+   },
+   {
+    "side": "b",
+    "original": "Da, kitul se ia de la poștă si il trimiti de acolo. Pentru muncă pui copie pasaport, permesso actual, contract de lucru, ultimele buste paga, marca da bollo de 16€ si plata contributului. Eu lucrez cu acte, dar nu sunt expert pe Italia, deci verifica pe site-ul Questurei. Legal sunt 60 de zile, in practica mai mult, iar ricevuta de la poștă te acopera. Greseala frecventa e ca uita de programarea la Questura pentru amprente, deci nu o pierde!",
+    "source_lang": "ro",
+    "target_lang": "it",
+    "translation": "Sì, il kit si ritira alle poste e si spedisce da lì. Per il lavoro allega: copia del passaporto, permesso attuale, contratto di lavoro, ultime buste paga, marca da bollo da 16€ e ricevuta del pagamento del contributo. Io lavoro con le pratiche, ma non sono esperto dell'Italia: controlla sul sito della Questura. Per legge sono 60 giorni, in pratica di più, e la ricevuta delle poste ti copre. L'errore più comune è dimenticare l'appuntamento in Questura per le impronte: non perderlo!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2565,
+    "output_tokens": 208,
+    "elapsed_ms": 2803.364999999758,
+    "bot_input_tokens": 1779,
+    "bot_output_tokens": 653
+   },
+   {
+    "side": "a",
+    "original": "Ok perfetto, grazie mille davvero 🙏 Quindi kit alle poste, marca da bollo da 16€, contributo, contratto e buste paga, e poi l'appuntamento in Questura per le impronte. 60 giorni per legge ma in pratica di più, vabbè, almeno la ricevuta mi copre. Vado a vedere il sito della Questura e chiedo pure in azienda, sei stato gentilissimo, alla prossima bella! 😄",
+    "source_lang": "it",
+    "target_lang": "ro",
+    "translation": "Bine, perfect, îți mulțumesc din suflet 🙏 Deci kitul de la poștă, timbrul fiscal de 16 €, contribuția, contractul și fluturașii de salariu, iar apoi programarea la Questura pentru amprente. 60 de zile conform legii, dar în practică mai mult, na, măcar chitanța mă acoperă. Voi arunca o privire pe site-ul Questurei și voi întreba și la firmă. Ai fost foarte amabil, pe curând! 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2566,
+    "output_tokens": 179,
+    "elapsed_ms": 2328.1820839911234,
+    "bot_input_tokens": 1851,
+    "bot_output_tokens": 167
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "di solito sanno esattamente la lista",
+       "explanation": "Італійською так не кажуть: «sapere la lista» звучить незграбно, природніше «conoscono l'elenco».",
+       "better": "di solito conoscono l'elenco preciso"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Mă tem că m-am pierdut, ți-ar fi greu să-mi spui despre ce țară vorbești de fapt?",
+       "explanation": "«m-am pierdut» — дослівна калька з італійської; румуни скажуть «m-am încurcat». А питання «тобі було б важко сказати» звучить дивно й штучно, а не м'яко.",
+       "better": "M-am cam încurcat. Îmi poți spune, te rog, despre ce țară vorbești, de fapt?"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Dacă ai ocazia, mi-ar fi de mare ajutor să-mi spui.",
+       "explanation": "Перекладач додав ціле речення-прохання, якого в оригіналі немає. М'який стиль не дозволяє додавати власні речення.",
+       "better": ""
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "non sono esperto dell'Italia",
+       "explanation": "Стать B невідома, а переклад обрав чоловічий рід. Нейтральне формулювання уникнуло б цього.",
+       "better": "non ho esperienza specifica sull'Italia"
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: цифри, назви документів і терміни передано правильно, а «visura catastale» вдало адаптує румунське поняття. Різкий стиль B витримано добре. Слабкі місця — кілька незграбних кальок у румунських рядках A і зайве речення-прохання, додане в рядку 9."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 7627,
+  "output_tokens": 2202,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

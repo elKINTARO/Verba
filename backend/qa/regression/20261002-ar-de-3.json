@@ -1,0 +1,305 @@
+{
+ "key": "20261002-ar-de-3",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "ar",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "de",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "صباح الخير، ارجو انك بخيير. التقرير مطلوب بكرا الساعة 9 وانا لسا ما استلمت ارقامك، ممكن ترسلها لي اليوم؟",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Guten Morgen, hoffentlich geht es dir gut. Der Bericht ist morgen um 9 Uhr fällig und ich habe deine Zahlen noch nicht erhalten. Schick sie mir heute.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 541,
+    "output_tokens": 57,
+    "elapsed_ms": 1782.9307909705676,
+    "bot_input_tokens": 369,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Moin! Ja, sorry, ehrlich gesagt hänge ich da voll in der Klemme. Die Zahlen aus dem Vertrieb kamen erst gestern Abend und sind teilweise komplett im Eimer, ich muss die nochmal checken. Heute Abend schaff ich's echt nicht safe, kann ich dir die bis morgen früh um 8 schicken? Dann hast du noch genug Zeit vorm Termin.",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "صباح الخير! آه، آسفة، بصراحة أنا حاليًا بموقف صعب. الأرقام من قسم المبيعات وصلتني بالأمس بالليل بس، وبعضها فيه فوضى كبيرة، لازم أراجعها من جديد. مش حاسة إني رح أخلص الليلة بشكل مضمون، ممكن أرسلها لك بكرا الصبح الساعة 8؟ بهيك بيضلّ معك وقت كافي قبل الموعد.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 785,
+    "output_tokens": 181,
+    "elapsed_ms": 2886.6512500098906,
+    "bot_input_tokens": 399,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "a",
+    "original": "بس الساعة 8 صعبة عليي كتير، لانو لسا لازم أدمجها بالتقرير وأراجعه قبل ال9. ممكن ترسلي لي اللي خلصتيه منها اليوم حتى لو مش كلها، وبعدين تكملي الباقي؟",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "8 Uhr ist zu knapp für mich. Ich muss die Zahlen noch in den Bericht einbauen und vor 9 Uhr alles prüfen. Schick mir heute, was du schon fertig hast, auch wenn es nicht komplett ist. Den Rest schickst du dann nach.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1034,
+    "output_tokens": 106,
+    "elapsed_ms": 1626.0902089998126,
+    "bot_input_tokens": 625,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "b",
+    "original": "Okay, fair, das macht Sinn. Ich schick dir heute bis 17 Uhr alles, was schon sauber ist, dann kannst du schon mal basteln. Den Rest, also die kaputten Vertriebszahlen, kriegst du dann morgen früh um 8, versprochen. Wär das für dich so okay?",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "طيب، معك حق، هاد منطقي. رح أرسلك اليوم لغاية الساعة 5 كل اللي خلص وصار تمام، تقدري تشتغلي عليه. والباقي، يعني أرقام المبيعات المعطوبة، رح توصلك بكرا الصبح الساعة 8، وعدًا مني. شو رأيك، يناسبك هيك؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1003,
+    "output_tokens": 140,
+    "elapsed_ms": 2320.753749983851,
+    "bot_input_tokens": 662,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "تمام، هيك بيناسبني كتير، شكرا الك! بس ممكن تحطي علامة على الارقام الليي لسا مش مراجعة، حتى اعرف شو لازم انتبه عليه؟",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Perfekt, passt mir ausgezeichnet, danke dir! Markier mir aber die Zahlen, die noch nicht geprüft sind, damit ich weiß, worauf ich achten muss.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 969,
+    "output_tokens": 52,
+    "elapsed_ms": 1269.798124965746,
+    "bot_input_tokens": 872,
+    "bot_output_tokens": 83
+   },
+   {
+    "side": "b",
+    "original": "Klar, mach ich! Ich markier dir die ungeprüften Sachen gelb, dann siehst du direkt, wo noch Luft nach oben ist. Danke dir fürs Verständnis, du rettest mir echt den Tag! 🙌",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "أكيد، رح أعمل هيك! رح أحدد لك الأشياء اللي لسا مش مراجعة باللون الأصفر، هيك بتشوفي فورا وين لسا في مجال للتحسين. شكرا الك على تفهمك، صراحة انتي منقذة يومي! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1166,
+    "output_tokens": 111,
+    "elapsed_ms": 2457.5984589755535,
+    "bot_input_tokens": 848,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "تسلمي كتير! اذا صار أي شي قبل الساعة 5 خبريني بس، عشان اقدر ارتب وقتي. بستنى ارقامك 🙏",
+    "source_lang": "ar",
+    "target_lang": "de",
+    "translation": "Danke dir! Wenn sich was vor 17 Uhr ändert, sag mir Bescheid, damit ich meine Zeit neu einteilen kann. Warte auf deine Zahlen 🙏",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1027,
+    "output_tokens": 54,
+    "elapsed_ms": 1293.5341660049744,
+    "bot_input_tokens": 1062,
+    "bot_output_tokens": 70
+   },
+   {
+    "side": "b",
+    "original": "Auf jeden Fall, ich gebe dir sofort Bescheid, falls was hakt. Bis später, ich hau jetzt rein! 💪",
+    "source_lang": "de",
+    "target_lang": "ar",
+    "translation": "بالتأكيد، رح أخبّرك فوراً إذا صار أي مشكلة. إلى الفيديو، رح أشتغل بجد هلق! 💪",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 834,
+    "output_tokens": 62,
+    "elapsed_ms": 1326.1320420424454,
+    "bot_input_tokens": 1009,
+    "bot_output_tokens": 58
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Guten Morgen, hoffentlich geht es dir gut.",
+       "explanation": "У стилі «blunt» ввічливі формули треба прибирати, а тут залишено привітання й побажання «сподіваюся, у тебе все добре».",
+       "better": "Der Bericht ist morgen um 9 Uhr fällig."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "مش حاسة إني رح أخلص الليلة بشكل مضمون",
+       "explanation": "В оригіналі вона прямо каже, що сьогодні ввечері точно не встигне, а в перекладі це звучить як непевне «не відчуваю, що встигну напевно».",
+       "better": "الليلة أكيد مش رح أقدر أخلص"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "وصلتني بالأمس بالليل بس",
+       "explanation": "Книжне «بالأمس» дивно змішане з розмовною левантійською, звучить незграбно.",
+       "better": "وصلتني مبارح بالليل بس"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "تقدري تشتغلي عليه",
+       "explanation": "Стать співрозмовника A невідома, а переклад звертається до нього в жіночому роді.",
+       "better": "بتقدر/بتقدري تبلّش تشتغل عليه"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "أرقام المبيعات المعطوبة",
+       "explanation": "«المعطوبة» вживають про зламані речі, про цифри так не кажуть.",
+       "better": "أرقام المبيعات اللي فيها مشاكل"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Perfekt, passt mir ausgezeichnet, danke dir!",
+       "explanation": "Для стилю «blunt» це надто емоційно й ввічливо: подяку й підсилення варто прибрати.",
+       "better": "Passt."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "صراحة انتي منقذة يومي",
+       "explanation": "Співрозмовник A може бути чоловіком, але до нього звертаються в жіночому роді (також «بتشوفي»).",
+       "better": "صراحة ريّحتني كتير"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "منقذة يومي",
+       "explanation": "Це дослівна калька німецького виразу, арабською так не говорять.",
+       "better": "أنقذتني اليوم"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Danke dir!",
+       "explanation": "У стилі «blunt» подяки зазвичай прибирають.",
+       "better": "Wenn sich vor 17 Uhr was ändert, sag Bescheid."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "إلى الفيديو",
+       "explanation": "«Bis später» («до зустрічі») перекладено безглуздим «до відео», і читач не зрозуміє, що це прощання.",
+       "better": "منحكي بعدين"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "إذا صار أي مشكلة",
+       "explanation": "Тут граматична неузгодженість: «مشكلة» жіночого роду, тож дієслово має бути «صارت».",
+       "better": "إذا صارت أي مشكلة"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає цифри, час і суть домовленостей, а розмовна левантійська добре відтворює неформальний тон B. Водночас у стилі «blunt» часто лишаються ввічливі формули, до A кілька разів звертаються в жіночому роді без підстав, а в останньому повідомленні є грубий збій: «до відео» замість «до зустрічі»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4919,
+  "output_tokens": 2587,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

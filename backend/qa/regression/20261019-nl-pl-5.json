@@ -1,0 +1,267 @@
+{
+ "key": "20261019-nl-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hoi, ik wil graag de uitrijdatum afspreken, ik dacht 30 juni voor de sleuteloverdracht, past dat jou en kunnen we dan ook meteen even de borg regelen",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Cześć. Ustalmy datę wyprowadzki. Proponuję 30 czerwca na przekazanie kluczy. Czy ta data ci pasuje? Wtedy od razu załatwimy też kaucję.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1135,
+    "output_tokens": 78,
+    "elapsed_ms": 1552.4331670021638,
+    "bot_input_tokens": 331,
+    "bot_output_tokens": 73
+   },
+   {
+    "side": "b",
+    "original": "Witam, witam! 30 czerwca to mi pasuje, nie ma sprawy. Ino com jeszcze chciał powiedzieć, że przy odbiorze obejrzymy mieszkanie, bo na dywanie w pokoju jest plama, i z kaucji część będę musioł zatrzymać. Jak przyjdziesz z kluczami, to se razem na to spojrzymy.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Hoi, hoi! 30 juni past me prima, geen probleem. Ik wilde alleen nog even zeggen dat we bij de oplevering het appartement samen bekijken, want er zit een vlek op het tapijt in de kamer en ik zal een deel van de borg moeten inhouden. Als je met de sleutels komt, kijken we er samen naar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1182,
+    "output_tokens": 125,
+    "elapsed_ms": 1808.5129170212895,
+    "bot_input_tokens": 383,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "ok 30 juni dan, top. maar die vlek op het tapijt zat er al toen ik erin kwam denk ik, stond ook in de overdrachtslijst van toen volgens mij, ik zoek het even op. ik wil de volle borg terug dus laten we dat eerst checken voor je iets inhoudt",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dobra, 30 czerwca. Ta plama na dywanie była już, kiedy się wprowadziłem. Jest też w protokole zdawczo-odbiorczym z tamtego czasu. Znajdę go. Chcę pełną kaucję z powrotem. Najpierw to sprawdzamy, potem coś zatrzymujesz.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1544,
+    "output_tokens": 121,
+    "elapsed_ms": 2318.925500003388,
+    "bot_input_tokens": 529,
+    "bot_output_tokens": 109
+   },
+   {
+    "side": "b",
+    "original": "Ano, jak jest w protokole, to pokaż go, bo ja tego nie pamiętom. Jak znajdziesz, to przynieś na 30 czerwca i se obejrzymy razem, jedna plama z drugą. Ale jak to będzie nowo plama, a nie ta stara, to nie ma co gadać, część kaucji zostanie u mnie.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Ja, als het in het protocol staat, laat het dan maar zien, want ik weet het niet meer. Als je het vindt, neem het dan mee op 30 juni en dan kijken we er samen naar, de ene vlek naast de andere. Maar als het een nieuwe vlek is en niet die oude, valt er niets te bespreken: dan blijft een deel van de borg bij mij.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1553,
+    "output_tokens": 133,
+    "elapsed_ms": 1623.0410000134725,
+    "bot_input_tokens": 642,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "a",
+    "original": "prima dat is eerlijk, ik zoek het protocol op en stuur je alvast een foto van die pagina zodat je het ook kunt zien, en neem de papieren versie mee op 30 juni. ik maak ook nog foto's van het tapijt zoals het nu is, kunnen we dan op 30 juni samen vergelijken en als het dezelfde vlek is krijg ik de hele borg terug toch",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Dobra, uczciwie. Znajdę protokół i wyślę ci od razu zdjęcie tej strony, żebyś też ją zobaczył. Papierową wersję przyniosę 30 czerwca. Zrobię też zdjęcia dywanu w obecnym stanie. 30 czerwca porównamy je razem. Jeśli to ta sama plama, dostaję całą kaucję z powrotem.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1939,
+    "output_tokens": 144,
+    "elapsed_ms": 1867.5957079976797,
+    "bot_input_tokens": 771,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "b",
+    "original": "Ano, niech będzie, wyślij to zdjęcie, jak znajdziesz. Jak to ta sama plama, co była, to nie bede się czepioł, oddam ci całą kaucję. Ale jak się okaże, że jest większo albo inno, to część zostanie u mnie, na czyszczenie. Zgoda?",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Ja, goed, stuur die foto maar als je het gevonden hebt. Als het dezelfde vlek is die er al zat, ga ik niet moeilijk doen en krijg je de hele borg terug. Maar als blijkt dat de vlek groter is of anders, dan houd ik een deel in voor de reiniging. Afgesproken?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1960,
+    "output_tokens": 118,
+    "elapsed_ms": 2256.3605420000385,
+    "bot_input_tokens": 913,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "afgesproken, als het dezelfde vlek is en niet groter krijg ik alles terug en anders praten we over de reinigingskosten op basis van een echte offerte of factuur. ik stuur de foto zodra ik het protocol heb gevonden, en zie je 30 juni voor de sleutels",
+    "source_lang": "nl",
+    "target_lang": "pl",
+    "translation": "Umowa. Jeśli plama jest ta sama i nie jest większa, dostaję wszystko z powrotem. Jeśli nie, rozmawiamy o kosztach czyszczenia na podstawie prawdziwej oferty albo faktury. Wyślę zdjęcie, jak tylko znajdę protokół. Widzimy się 30 czerwca w sprawie kluczy.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2165,
+    "output_tokens": 136,
+    "elapsed_ms": 2101.9149999774527,
+    "bot_input_tokens": 1030,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "b",
+    "original": "Ano, umowa stoi. Jak będzie to samo, to oddam wszystko, a jak nie, to się rozliczymy po fakturze albo z ofertom z czyszczalni, żeby było uczciwie. To widzimy się 30 czerwca, czekom na to zdjęcie z protokołu.",
+    "source_lang": "pl",
+    "target_lang": "nl",
+    "translation": "Ja, de afspraak staat. Als het dezelfde vlek is, krijg je alles terug, en zo niet, dan rekenen we af op basis van een factuur of een offerte van de stomerij, zodat het eerlijk blijft. Dan zien we elkaar op 30 juni, ik wacht op die foto van het protocol.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1956,
+    "output_tokens": 115,
+    "elapsed_ms": 2366.4195419987664,
+    "bot_input_tokens": 1164,
+    "bot_output_tokens": 111
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ta plama na dywanie była już, kiedy się wprowadziłem. Jest też w protokole zdawczo-odbiorczym z tamtego czasu.",
+       "explanation": "Орендар писав «здається» і «наскільки пам'ятаю», тобто не був певен. У перекладі це подано як беззаперечний факт. Стиль «blunt» прибирає пом'якшення, але не повинен змінювати міру впевненості.",
+       "better": "Ta plama na dywanie chyba była już przy wprowadzce. Chyba jest też w protokole zdawczo-odbiorczym."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Najpierw to sprawdzamy, potem coś zatrzymujesz.",
+       "explanation": "В оригіналі сказано «перевірмо це, перш ніж ти щось утримаєш». Переклад звучить так, ніби утримання після перевірки вже вирішене.",
+       "better": "Najpierw to sprawdzamy, zanim cokolwiek zatrzymasz."
+      },
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "kiedy się wprowadziłem",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Можна обійтися без родової форми.",
+       "better": "przy mojej wprowadzce"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "żebyś też ją zobaczył",
+       "explanation": "Стать орендодавця невідома, а переклад звертається до нього в чоловічому роді.",
+       "better": "żeby było widać"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Widzimy się 30 czerwca w sprawie kluczy.",
+       "explanation": "Вислів «w sprawie kluczy» звучить канцелярськи й трохи незграбно. Природніше сказати «при передачі ключів».",
+       "better": "Widzimy się 30 czerwca przy przekazaniu kluczy."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "een offerte van de stomerij",
+       "explanation": "«Stomerij» — це хімчистка одягу. Для чищення килима природніше сказати «reinigingsbedrijf» (клінінгова фірма).",
+       "better": "een offerte van een reinigingsbedrijf"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: дати, умови щодо застави й домовленості передано правильно, а стиль «blunt» витримано короткими реченнями. Головні вади — у рядку 3: прибрано сумніви орендаря, а фразу про утримання застави викривлено. Трапляються також необґрунтовані чоловічі форми та кілька дрібних незграбностей."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5386,
+  "output_tokens": 2251,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

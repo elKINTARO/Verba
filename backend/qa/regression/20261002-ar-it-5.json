@@ -1,0 +1,289 @@
+{
+ "key": "20261002-ar-it-5",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ar",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "السلام عليكم يا جاري العزيز، آسف إني أكتب لك بهذه الطريقة وفي هذا الوقت تحديداً، يعني كنت أفكر أطرق الباب بدل الرسالة لكن قلت لعل ذلك يحرجك أكثر، المهم إني سمعت أمس وقبل أمس أيضاً، وربما حتى الأسبوع الماضي إن لم تخنّي ذاكرتي، أصواتاً عالية نوعاً ما بعد العاشرة ليلاً، موسيقى أو شيئاً يشبه نقل أثاث، ما أدري بالضبط، وأنا والله لا أريد مشكلة معك أبداً، بس صرت أصحى متعب على الشغل، فهل ممكن نتفاهم على أن يهدأ الصوت بعد العاشرة؟",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Salve caro vicino, mi scuso se ti scrivo in questo modo e proprio in questo momento, nel senso che avevo pensato di bussare alla porta invece di mandare un messaggio, ma ho pensato che forse ti avrebbe messo più a disagio. Comunque, ieri e anche l'altro ieri, e forse persino la settimana scorsa se la memoria non mi inganna, ho sentito dei rumori abbastanza forti dopo le dieci di sera, musica o qualcosa che sembrava lo spostamento di mobili, non saprei dire esattamente. Ti giuro che non voglio assolutamente avere problemi con te, solo che mi sveglio stanco per andare al lavoro. Quindi, possiamo metterci d'accordo che dopo le dieci si abbassi un po' il volume?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 785,
+    "output_tokens": 283,
+    "elapsed_ms": 3954.6714579919353,
+    "bot_input_tokens": 334,
+    "bot_output_tokens": 302
+   },
+   {
+    "side": "b",
+    "original": "ciao tranquillo nessun problema a scrivere ma ieri era il compleanno di un amico quindi un po di casino c era e vabbè capita una volta ogni tanto  l altro ieri e la settimana scorsa non so proprio, mobili non ne sposto di sera  poi scusa eh ma anche da voi si sente parecchio a volte tipo tv e gente che cammina con le scarpe sul parquet  comunque ok per abbassare dopo le dieci ma vale per tutti e due",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "أهلاً، لا تقلق أبداً، ما في مشكلة إنك تكتب. بس أمس كان عيد ميلاد صديق، فصار في شوية ضجة، ويصير هذا مرة كل فترة. أما بخصوص أول أمس والأسبوع الماضي فوالله ما أعرف، أنا ما أنقل أثاث بالليل. وبعدين، لو سمحت لي، بصراحة حتى من عندكم يوصلنا صوت كثير أحياناً، متل التلفزيون وصوت مشي الناس بالأحذية على الباركيه. على كل، ماشي، نخفف الصوت بعد العاشرة، بس على شرط إنه هذا ينطبق علينا الاثنين.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1255,
+    "output_tokens": 262,
+    "elapsed_ms": 4291.864291997626,
+    "bot_input_tokens": 593,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "a",
+    "original": "حياك الله يا جاري، وشكراً على ردك الطيب، وبصراحة معك حق تماماً في موضوع الأحذية والباركيه، فأنا ما انتبهت إن صوت المشي يوصل لعندكم بهذا الشكل، وربما كان التلفزيون أيضاً عالي شوي في بعض الأيام وأنا ما أدري، فأنا موافق على الشرط من كل قلبي، بعد العاشرة أخفف التلفزيون وأمشي في البيت بشراب أو نعال خفيفة، ولو حصل أي إزعاج مني تكفى قل لي مباشرة وبدون حرج، وبالنسبة لعيد ميلاد صديقك فما عندي مشكلة أبداً بين فترة وأخرى، بس لو تنبهني قبلها بيوم أكون مستعد وما أنزعج، وربما أتفاجأ بنفسي أنضم لكم بقطعة كيك، مزحة طبعاً.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Ciao vicino, grazie per la risposta gentile, e sinceramente hai ragione su tutta la linea per quanto riguarda le scarpe e il parquet, non mi ero reso conto che il rumore dei passi arrivasse da voi in questo modo, e forse anche la tv era un po' troppo alta in certi giorni, non lo so. Comunque sono d'accordo con la regola, con tutto il cuore: dopo le dieci abbasso la tv e cammino in casa con calzini o pantofole leggere, e se dovessi dare fastidio in qualche modo, per favore dimmelo direttamente, senza problemi. Per quanto riguarda il compleanno del tuo amico, non c'è alcun problema, ogni tanto capita, basta che mi avvisi un giorno prima così sono preparato e non mi dà fastidio, magari mi sorprendo pure io e mi unisco a voi con una fetta di torta, scherzo ovviamente.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1366,
+    "output_tokens": 329,
+    "elapsed_ms": 4508.571417012718,
+    "bot_input_tokens": 898,
+    "bot_output_tokens": 350
+   },
+   {
+    "side": "b",
+    "original": "ahah la torta te la porto volentieri se avanza  ok per l avviso il giorno prima quando faccio qualcosa te lo dico e anche tu se senti che passo il limite scrivimi pure senza problemi  allora siamo a posto buona serata",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "هههه، لو فضلت قطعة من الكيك فبكل سرور أجيبها لك. وتمام بالنسبة للتنبيه قبل يوم، إذا راح أسوي شي بخبرك مسبقاً، وإنت أيضاً لو حسيت إني تجاوزت الحد، تكفى اكتب لي من غير أي حرج. طيب نكون متفاهمين، أتمنى لك مساءً طيباً.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1687,
+    "output_tokens": 157,
+    "elapsed_ms": 2821.293792047072,
+    "bot_input_tokens": 1093,
+    "bot_output_tokens": 92
+   },
+   {
+    "side": "a",
+    "original": "تمام يا جاري، اتفاقنا ممتاز وأنا مرتاح جداً لهذا التفاهم، وبصراحة كنت متوتر شوي قبل ما أرسل لك الرسالة الأولى، يعني قعدت أعيد صياغتها كم مرة وأقول لنفسي لعله يفهمني غلط، لكن طلعت أنت إنسان طيب وكريم، وإن شاء الله لو فضلت قطعة كيك أكون أول المستفيدين، تصبح على خير ومساءك سعيد أنت وأهل بيتك.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Perfetto vicino, il nostro accordo mi soddisfa pienamente e sono davvero contento di questa intesa, e sinceramente ero un po' teso prima di mandarti il primo messaggio, cioè ho riscritto la frase diverse volte pensando che forse l'avresti fraintesa, ma sei venuto fuori come una persona gentile e generosa, e se Dio vuole, se avanza una fetta di torta sarò il primo a beneficiarne. Buonanotte e buona serata a te e alla tua famiglia.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1667,
+    "output_tokens": 185,
+    "elapsed_ms": 3065.266249992419,
+    "bot_input_tokens": 1405,
+    "bot_output_tokens": 211
+   },
+   {
+    "side": "b",
+    "original": "figurati anche io ero un po sulla difensiva all inizio ma meglio parlarne cosi  buonanotte anche a te e alla tua famiglia a presto",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "لا داعي للأسف يا جاري، فأنا أيضاً كنت متحفظاً شوي في البداية، لكن كان من الأفضل أن نتحدث في الموضوع بهذه الطريقة. تصبح على خير أنت وأهل بيتك، ونلتقي قريباً إن شاء الله.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1949,
+    "output_tokens": 114,
+    "elapsed_ms": 1824.5039579924196,
+    "bot_input_tokens": 1366,
+    "bot_output_tokens": 61
+   },
+   {
+    "side": "a",
+    "original": "الله يسلمك يا جاري، وصدقني كلامك هذا أراحني أكثر مما تتصور، يعني أنا أصلاً كنت أخشى أن تفهمني غلط وتقول في نفسك \"هذا جاي من أول يوم يشتكي\"، وطلع العكس والحمد لله، وإن شاء الله نلتقي قريباً على الدرج أو عند المصعد ونشرب قهوة مع بعض، وتصبح على خير مرة ثانية.",
+    "source_lang": "ar",
+    "target_lang": "it",
+    "translation": "Grazie di cuore vicino mio, e credimi queste tue parole mi hanno tranquillizzato più di quanto immagini, perché in realtà avevo paura che mi fraintendessi e pensassi \"questo appena arrivato e già si lamenta\", invece è successo il contrario, meno male. Spero ci incontriamo presto sulle scale o all'ascensore e beviamo un caffè insieme, e di nuovo buonanotte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1595,
+    "output_tokens": 152,
+    "elapsed_ms": 2706.1589999939315,
+    "bot_input_tokens": 1726,
+    "bot_output_tokens": 178
+   },
+   {
+    "side": "b",
+    "original": "dai volentieri un caffè sulle scale o dove capita  ci vediamo presto buonanotte",
+    "source_lang": "it",
+    "target_lang": "ar",
+    "translation": "بكل سرور، فنجان قهوة على الدرج أو أينما تيسر. نتراكم قريباً، تصبح على خير.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1424,
+    "output_tokens": 51,
+    "elapsed_ms": 1620.504999998957,
+    "bot_input_tokens": 1575,
+    "bot_output_tokens": 40
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "non lo so",
+       "explanation": "В оригіналі «وأنا ما أدري» означає «а я й не помічав», а не «не знаю». Відтінок дещо змінено.",
+       "better": "senza che me ne accorgessi"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "magari mi sorprendo pure io e mi unisco a voi",
+       "explanation": "«Mi sorprendo e mi unisco» звучить італійською незграбно, бо це дослівна калька.",
+       "better": "magari mi ritrovo pure io a unirmi a voi"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "طيب نكون متفاهمين",
+       "explanation": "Конструкція звучить дещо незграбно. Природніше сказати «отже, домовилися».",
+       "better": "يعني اتفقنا"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "sei venuto fuori come una persona gentile e generosa",
+       "explanation": "Це дослівна калька з арабського «طلعت أنت», і італієць так не скаже.",
+       "better": "invece ti sei dimostrato una persona gentile e generosa"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sarò il primo a beneficiarne",
+       "explanation": "Слово «beneficiarne» надто канцелярське для жартівливої фрази.",
+       "better": "sarò il primo ad approfittarne"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ho riscritto la frase diverse volte",
+       "explanation": "Відправник переписував усе повідомлення, а не одну фразу.",
+       "better": "ho riscritto il messaggio diverse volte"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "كنت متحفظاً شوي",
+       "explanation": "«Sulla difensiva» означає «тримався в обороні», а «متحفظ» значить «стриманий». Відтінок самозахисту втрачено.",
+       "better": "كنت في موقف دفاعي شوي"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "لا داعي للأسف يا جاري",
+       "explanation": "«Figurati» означає «та нема за що / пусте». Сусід не вибачався, тож «не треба шкодувати» трохи не на місці.",
+       "better": "ولا يهمك يا جاري"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "critical",
+       "quote": "نتراكم قريباً",
+       "explanation": "«نتراكم» означає «накопичуємося, громадимося», а не «побачимося». Читач отримує дивне, незрозуміле слово.",
+       "better": "نشوفك قريباً"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і доброзичливий тон обох сусідів, а для B вдало пом'якшено формулювання. Недоліки — кальки в італійських репліках A та кілька неточних відтінків. Найсерйозніша помилка — безглузде слово «نتراكم» в останньому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6309,
+  "output_tokens": 2683,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

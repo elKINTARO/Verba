@@ -1,0 +1,289 @@
+{
+ "key": "20261009-en-pl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "en",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hi its me from flat 12 wanted to settle my move out date, planning to leave on the 30th of next month and i'd like to book a time for handing over keys and the deposit back in full, ok?",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dzień dobry, tu Pan z mieszkania nr 12. Chciałbym ustalić termin wyprowadzki: planuję opuścić mieszkanie 30. dnia przyszłego miesiąca i chciałbym umówić się na dogodną godzinę na przekazanie kluczy oraz zwrot kaucji w pełnej wysokości. Czy mógłby Pan to potwierdzić?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1153,
+    "output_tokens": 143,
+    "elapsed_ms": 2673.91850000422,
+    "bot_input_tokens": 350,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Dzień dobry! Spoko, 30. mi pasuje, to się umówimy na klucze, np. koło 17? Co do kaucji to nie obiecuję całości, bo ta wykładzina w salonie jest mocno zaplamiona, więc coś odliczę. Obczaję to na miejscu przy odbiorze.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Good day. The 30th suits me, so let us arrange the handover of the keys, for example at around 5 p.m. As for the deposit, I cannot promise to return it in full, because the carpet in the living room is heavily stained, so I will deduct something. I will assess the condition on site at the handover.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1256,
+    "output_tokens": 96,
+    "elapsed_ms": 2023.7682500010123,
+    "bot_input_tokens": 452,
+    "bot_output_tokens": 114
+   },
+   {
+    "side": "a",
+    "original": "ok 30th at 5pm works for me. about the carpet tho, how much are u thinking of deducting? normal wear n tear shouldnt come out of the deposit, and i can try cleaning it myself before the 30th, got photos from when i moved in too so we can compare",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dobrze, 30. o 17:00 mi odpowiada. Co do wykładziny, czy mógłby Pan powiedzieć, jaką kwotę zamierza Pan potrącić? Zwykłe zużycie nie powinno być potrącane z kaucji, a ja mogę spróbować sam ją wyczyścić przed 30. Mam też zdjęcia z czasu, kiedy się wprowadzałem, więc moglibyśmy je porównać.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1580,
+    "output_tokens": 162,
+    "elapsed_ms": 2133.791457999905,
+    "bot_input_tokens": 509,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "b",
+    "original": "No spoko, zdjęcia z wprowadzki wrzuć, to zerknę i porównam. Jak to wyczyścisz porządnie przed 30., to luz, ale jak plama zostanie, to coś odliczę, pewnie jakieś 300-400 zł. Konkretną kwotę ci powiem po obejrzeniu na miejscu, bo nie chcę strzelać w ciemno.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "That is fine. Please send the photos from when you moved in, and I will review them and compare them with the current condition. If you clean the carpet thoroughly before the 30th, there will be no problem. However, if the stain remains, I will deduct something, probably around 300 to 400 zloty. I will give you the exact amount after inspecting it on site, as I do not wish to give a figure without having seen it.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1590,
+    "output_tokens": 126,
+    "elapsed_ms": 1985.2147920028074,
+    "bot_input_tokens": 728,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "a",
+    "original": "ok sending the photos in a sec. i'll get the carpet professionally cleaned before the 30th n keep the receipt so u can see it was done. if its clean then full deposit back right? just want to be sure we agree on that before i pay for the cleaning",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dobrze, za chwilę wyślę zdjęcia. Zlecę profesjonalne czyszczenie wykładziny przed 30. i zachowam paragon, żeby mógł Pan zobaczyć, że zostało zrobione. Jeśli wykładzina będzie czysta, to otrzymam kaucję w pełnej wysokości, tak? Chciałbym się co do tego upewnić, że jesteśmy zgodni, zanim zapłacę za czyszczenie.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1980,
+    "output_tokens": 169,
+    "elapsed_ms": 2226.184999999532,
+    "bot_input_tokens": 723,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "b",
+    "original": "Jak będzie czysta i bez śladu plam, to spoko, oddaję całą kaucję, nie ma problemu. Ale jak po czyszczeniu coś jeszcze będzie widać albo wykładzina będzie uszkodzona, to wtedy odliczę proporcjonalnie. Wrzuć te fotki i paragon, to będę miał jak porównać na miejscu.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "If the carpet is clean and free of any stains, I will return the full deposit without any problem. However, if anything is still visible after the cleaning, or if the carpet is damaged, I will make a proportionate deduction. Please send the photos and the receipt, so that I have something to compare against on site.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1949,
+    "output_tokens": 93,
+    "elapsed_ms": 1614.192291002837,
+    "bot_input_tokens": 1037,
+    "bot_output_tokens": 135
+   },
+   {
+    "side": "a",
+    "original": "ok deal, full deposit if the carpet is clean, sending photos now and ill send the receipt after the cleaning. can u also confirm in writing here that its 30th at 5pm n full deposit back if no stains, just so we both have it",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dobrze, umowa stoi: pełna kaucja, jeśli wykładzina będzie czysta. Zdjęcia już wysyłam, a paragon prześlę po czyszczeniu. Czy mógłby Pan potwierdzić tutaj na piśmie, że klucze odbieramy 30. o 17:00 i że kaucja zostanie zwrócona w całości, jeśli nie będzie plam? Chodzi o to, żebyśmy obaj mieli to zapisane. Z góry dziękuję.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2158,
+    "output_tokens": 181,
+    "elapsed_ms": 2446.320167000522,
+    "bot_input_tokens": 898,
+    "bot_output_tokens": 77
+   },
+   {
+    "side": "b",
+    "original": "Jasne, potwierdzam: klucze 30. o 17:00, a jak wykładzina będzie czysta i bez plam, to oddaję całą kaucję. Jak coś zostanie albo będzie uszkodzona, to odliczę proporcjonalnie, tak jak pisałem. Wrzucaj fotki i paragon, to będzie git.",
+    "source_lang": "pl",
+    "target_lang": "en",
+    "translation": "Certainly, I confirm the following: the key handover is on the 30th at 5:00 p.m., and if the carpet is clean and free of stains, I will return the full deposit. If anything remains or the carpet is damaged, I will make a proportionate deduction, as I stated earlier. Please send the photos and the receipt, and that will be sufficient.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1973,
+    "output_tokens": 114,
+    "elapsed_ms": 1641.6786670015426,
+    "bot_input_tokens": 1353,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "thx that works, got it in writing. ill send the photos n receipt soon, see u on the 30th at 5",
+    "source_lang": "en",
+    "target_lang": "pl",
+    "translation": "Dziękuję, to mi odpowiada, mam to na piśmie. Zdjęcia i paragon prześlę wkrótce. Do zobaczenia 30. o 17:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2140,
+    "output_tokens": 65,
+    "elapsed_ms": 1351.079457999731,
+    "bot_input_tokens": 1089,
+    "bot_output_tokens": 40
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "tu Pan z mieszkania nr 12",
+       "explanation": "Po polsku nikt nie mówi o sobie „Pan” – brzmi to dziwnie i nadęto. Naturalnie byłoby przedstawić się jako lokator.",
+       "better": "tu lokator z mieszkania nr 12"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "umówić się na dogodną godzinę",
+       "explanation": "Słowo „dogodną” zostało dodane, w oryginale go nie ma. Nie zmienia sensu, ale jest zbędne.",
+       "better": "umówić się na godzinę"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "for example at around 5 p.m.",
+       "explanation": "W oryginale to pytanie („np. koło 17?”), a w tłumaczeniu stało się stwierdzeniem. Przez to zginęła propozycja, na którą najemca ma odpowiedzieć.",
+       "better": "for example at around 5 p.m.?"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Good day.",
+       "explanation": "Po angielsku „Good day” w wiadomości brzmi staroświecko. W stylu biznesowym naturalniejsze jest „Hello”.",
+       "better": "Hello."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Chciałbym się co do tego upewnić, że jesteśmy zgodni",
+       "explanation": "Zdanie ma niezręczną, podwójną konstrukcję („co do tego… że”), co brzmi nienaturalnie.",
+       "better": "Chciałbym się upewnić, że jesteśmy co do tego zgodni"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "and that will be sufficient",
+       "explanation": "„Będzie git” znaczy „wszystko będzie w porządku”, a nie „to wystarczy”. Odcień znaczenia lekko się przesunął.",
+       "better": "and everything will be in order"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Тлумачення загалом точне: дати, час, суми й умови повернення застави передано правильно. Обрані стилі витримано добре: м'який польський і діловий англійський. Недоліки дрібні: незграбне самопредставлення «tu Pan» у першому повідомленні, втрачене питання про час у другому та кілька неприродних конструкцій."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5634,
+  "output_tokens": 1830,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

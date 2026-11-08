@@ -1,0 +1,260 @@
+{
+ "key": "20261009-ru-tr-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "ru",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрый вечер! Простите, что беспокою вас в мессенджере: я ваша соседка снизу. Последние несколько вечеров после десяти из вашей квартиры доносится громкая музыка, и мне, к сожалению, трудно уснуть. Не могли бы мы с вами договориться, чтобы после 22:00 было потише? Буду вам очень благодарна.",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "İyi akşamlar! Mesajla rahatsız ettiğim için kusura bakma, ben alt kat komşunum. Son birkaç akşamdır saat ondan sonra evinden yüksek sesle müzik geliyor, maalesef uyumakta zorlanıyorum. Saat 22.00'den sonra sesi biraz kısabilir misin? Çok sevinirim.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 982,
+    "output_tokens": 135,
+    "elapsed_ms": 2449.7549169973354,
+    "bot_input_tokens": 339,
+    "bot_output_tokens": 130
+   },
+   {
+    "side": "b",
+    "original": "iyi akşamlar kusura bakma ya dün doğum günüydü onun için biraz geç oldu her gün böyle değil yani ama sizin evden de bazen ses geliyor bence karşılıklı idare etmek lazım",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Добрый вечер! Извини, пожалуйста, вчера был день рождения, поэтому немного затянулось. Обычно у нас так не бывает. Но и от вас тоже иногда шум слышно, так что, по-моему, надо друг друга понимать и терпеть.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1123,
+    "output_tokens": 95,
+    "elapsed_ms": 3071.95408300322,
+    "bot_input_tokens": 468,
+    "bot_output_tokens": 81
+   },
+   {
+    "side": "a",
+    "original": "Благодарю вас за объяснение и за извинения: день рождения — дело понятное, и я совсем не в обиде. Если же и от меня бывает шум, скажите, пожалуйста, что именно вас беспокоит, и я постараюсь это исправить. Мне только хотелось бы, чтобы после 22:00 в нашем доме была тишина для нас обоих. Договорились?",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Açıklaman ve özrün için sağ ol, doğum günü anlaşılır bir şey, hiç alınmadım. Benden de ses geliyorsa, ne seni rahatsız ediyor söyle lütfen, düzeltmeye çalışırım. Ben sadece saat 22.00'den sonra evde ikimiz için de sessizlik olsun istiyorum. Anlaştık mı?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1269,
+    "output_tokens": 141,
+    "elapsed_ms": 1865.534625001601,
+    "bot_input_tokens": 564,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "b",
+    "original": "tamam anlaştık 22den sonra kısarım ben de özellikle hafta içi dikkat ederim sizin taraftan da bazen akşam geç saatte koşturma gibi sesler geliyor onu da bi bakarsan iyi olur ama kavga etmeyelim derdim yok",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ладно, договорились: после десяти буду делать потише, особенно в будни. У вас вечером тоже иногда слышно, как кто-то бегает, когда уже поздно, — было бы здорово, если бы ты это тоже учла. Но давай без ссор, я ни на что не в обиде.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1364,
+    "output_tokens": 102,
+    "elapsed_ms": 1970.0338750044466,
+    "bot_input_tokens": 690,
+    "bot_output_tokens": 103
+   },
+   {
+    "side": "a",
+    "original": "Спасибо вам огромное, мне очень приятно, что мы так легко нашли общий язык. Про беготню я обязательно скажу домашним: после десяти будем ходить потише. Если же что-то вдруг снова окажется слишком громким, давайте просто писать друг другу без обид. Хорошего вам вечера!",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "Çok sağ ol, böyle kolayca anlaşabildiğimize çok sevindim. Koşturma meselesini evdekilere mutlaka söylerim, saat ondan sonra daha sessiz yürürüz. Yine bir şey fazla gürültülü gelirse alınmadan birbirimize yazalım yeter. İyi akşamlar!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1479,
+    "output_tokens": 125,
+    "elapsed_ms": 2325.0836250008433,
+    "bot_input_tokens": 798,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "tamamdır kesinlikle yazarız birbirimize alınmadan olur mu iyi akşamlar sana da kolay gelsin",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Ладно, договорились, будем друг другу писать, без обид. Спокойной ночи, и пусть вечер будет лёгким!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1522,
+    "output_tokens": 47,
+    "elapsed_ms": 1160.8569169984548,
+    "bot_input_tokens": 918,
+    "bot_output_tokens": 53
+   },
+   {
+    "side": "a",
+    "original": "Спокойной ночи! Благодарю вас за понимание и за доброе слово. Приятных вам снов!",
+    "source_lang": "ru",
+    "target_lang": "tr",
+    "translation": "İyi geceler! Anlayışın ve güzel sözün için sağ ol. Tatlı rüyalar!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1434,
+    "output_tokens": 41,
+    "elapsed_ms": 911.0937910008943,
+    "bot_input_tokens": 956,
+    "bot_output_tokens": 43
+   },
+   {
+    "side": "b",
+    "original": "sağ ol sana da iyi geceler rahat uyu bugün",
+    "source_lang": "tr",
+    "target_lang": "ru",
+    "translation": "Спасибо, и тебе спокойной ночи! Отдыхай сегодня хорошенько.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1369,
+    "output_tokens": 36,
+    "elapsed_ms": 862.4976249993779,
+    "bot_input_tokens": 1008,
+    "bot_output_tokens": 28
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Saat 22.00'den sonra sesi biraz kısabilir misin?",
+       "explanation": "В оригіналі сусідка пропонує домовитися разом («чи не могли б ми з вами домовитися»). У перекладі лишилося тільки пряме прохання, і відтінок спільної домовленості зник.",
+       "better": "Saat 22.00'den sonra biraz sessiz olsun diye anlaşabilir miyiz?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ne seni rahatsız ediyor söyle lütfen",
+       "explanation": "Порядок слів трохи незграбний, турецькою природніше сказати інакше.",
+       "better": "seni ne rahatsız ediyor, söyle lütfen"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "evde ikimiz için de sessizlik olsun",
+       "explanation": "«У нашому домі» означає весь будинок. «Evde» звучить як одна квартира, тому для двох сусідів це трохи дивно.",
+       "better": "binada ikimiz için de sessizlik olsun"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Спокойной ночи, и пусть вечер будет лёгким!",
+       "explanation": "Турецький вираз «kolay gelsin» перекладено дослівно, і російською це звучить дивно. Крім того, «iyi akşamlar» означає «добрий вечір», а не «на добраніч», і загубилося «sana da» («і тобі»).",
+       "better": "И тебе хорошего вечера!"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Отдыхай сегодня хорошенько.",
+       "explanation": "Оригінал «rahat uyu bugün» означає «спи сьогодні спокійно». Це легкий натяк, що сьогодні буде тихо, а в перекладі він загубився.",
+       "better": "Спи сегодня спокойно."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний, розмовний стиль витримано, рід співрозмовниці передано правильно. Слабкі місця — дослівна передача турецьких формул ввічливості («kolay gelsin») і дрібні втрати відтінків у побажаннях та пропозиціях домовитися."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5012,
+  "output_tokens": 1827,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

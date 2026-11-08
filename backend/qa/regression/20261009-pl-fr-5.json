@@ -1,0 +1,291 @@
+{
+ "key": "20261009-pl-fr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "fr",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Siema! Słuchaj, raport mamy na jutro na 9, a ja dalej czekam na Twoje liczby. Dasz radę mi je dzisiaj podesłać? Bez nich totalnie stoję w miejscu 😅",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Salut ! Écoute, on a le rapport pour demain à 9h et j'attends toujours tes chiffres. Tu pourras me les envoyer aujourd'hui ? Sans eux, je suis complètement bloqué 😅",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 908,
+    "output_tokens": 81,
+    "elapsed_ms": 1541.161249995639,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 84
+   },
+   {
+    "side": "b",
+    "original": "Salut ! 😊 Oh là là, je suis désolée !! 🙏 J'ai un petit souci : les données du service compta sont arrivées en retard 📉⏰ et il y a des écarts que je dois vérifier 🔍 pour ne pas te donner des chiffres faux ! 😱 Est-ce que tu pourrais m'accorder un jour de plus ? 🥺 Je te les envoie demain à 9h pile, promis ! 🤞✨",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Cześć! 😊 Dane z księgowości przyszły z opóźnieniem 📉⏰ i są w nich rozbieżności, które muszę sprawdzić 🔍. Nie dam ci błędnych liczb! 😱 Potrzebuję jednego dnia więcej. Wyślę ci je jutro dokładnie o 9:00. 🤞✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1175,
+    "output_tokens": 129,
+    "elapsed_ms": 1955.3522919959505,
+    "bot_input_tokens": 397,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "a",
+    "original": "Ej, jutro o 9 to już za późno, bo wtedy raport ma być oddany 😅 Wrzuć mi chociaż to, co już masz, nawet robocze, z dopiskiem że do sprawdzenia. Ja to wrzucę do tabelki i jak coś się zmieni, to szybko poprawię. Da radę dziś wieczorem?",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Eh, demain à 9h, c'est déjà trop tard, vu que c'est l'heure à laquelle le rapport doit être rendu 😅 Envoie-moi au moins ce que tu as déjà, même en version brouillon, avec une note « à vérifier ». Je le mets dans le tableau et si quelque chose change, je corrige vite fait. Tu peux me l'envoyer ce soir ?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1264,
+    "output_tokens": 140,
+    "elapsed_ms": 1989.144209001097,
+    "bot_input_tokens": 556,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "b",
+    "original": "Oups, tu as tout à fait raison, 9h c'est trop tard ! 😅🙈 Bonne idée pour le brouillon ! 👍✨ Je t'envoie ce soir vers 18h une version provisoire 📊 avec la mention « à vérifier » ⚠️ sur les chiffres douteux 🔍 Et les chiffres définitifs demain matin à 8h, ça te va ? 🙏😊 Ça te laisse le temps de corriger avant 9h ! 🤞🎉",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Masz rację, 9:00 to za późno. Wersję roboczą wyślę dziś wieczorem około 18:00. Przy wątpliwych liczbach dopiszę „do sprawdzenia\". Ostateczne liczby dostaniesz jutro rano o 8:00. Będziesz miał czas na poprawki przed 9:00.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1479,
+    "output_tokens": 119,
+    "elapsed_ms": 1832.4109169989242,
+    "bot_input_tokens": 698,
+    "bot_output_tokens": 177
+   },
+   {
+    "side": "a",
+    "original": "Spoko, git, to mi styka 👍 Czyli roboczą wersję czekam o 18:00 z dopiskami, a finalne o 8:00 rano. Tylko błagam, jak się coś ruszy z tą księgowością, to daj znać wcześniej, żebym nie siedział do nocy jak ten ogarniacz 😅 Dzięki, ratujesz mi tyłek!",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Ok, nickel, ça me va 👍 Donc j'attends la version provisoire à 18h avec tes remarques, et la finale demain à 8h. Par contre, je t'en supplie, si ça bouge du côté de la compta, préviens-moi avant, que je ne me retrouve pas à bosser jusqu'au milieu de la nuit comme un forcené 😅 Merci, tu me sauves la mise !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1575,
+    "output_tokens": 143,
+    "elapsed_ms": 2154.709082999034,
+    "bot_input_tokens": 802,
+    "bot_output_tokens": 142
+   },
+   {
+    "side": "b",
+    "original": "Promis, je te préviens dès que la compta bouge, même pour un petit changement ! 🙏📞 Tu n'auras pas à bosser jusqu'au milieu de la nuit, je m'en occupe ! 💪😄 À 18h tu as le brouillon, demain 8h la version finale ! ✅🎉 Merci pour ta patience, vraiment ! 🥰✨",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Dam znać, jak tylko księgowość się ruszy, nawet przy drobnej zmianie. Nie będziesz siedział do środka nocy, zajmę się tym. O 18:00 dostajesz wersję roboczą, jutro o 8:00 finalną. Dzięki za cierpliwość.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1747,
+    "output_tokens": 107,
+    "elapsed_ms": 1810.197833001439,
+    "bot_input_tokens": 1018,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "a",
+    "original": "Elegancko, to się trzymamy planu 👌 Dzięki wielkie, jak coś, to pisz śmiało. Do usłyszenia o 18:00!",
+    "source_lang": "pl",
+    "target_lang": "fr",
+    "translation": "Parfait, on suit le plan 👌 Merci mille fois, n'hésite pas si besoin. À tout à l'heure vers 18h !",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1687,
+    "output_tokens": 51,
+    "elapsed_ms": 1194.9581250009942,
+    "bot_input_tokens": 1047,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "À tout à l'heure, 18h pile ! 🕕✅ Merci encore pour ta compréhension, tu es un amour ! 🥰🙏 Bon après-midi ! ☀️😄",
+    "source_lang": "fr",
+    "target_lang": "pl",
+    "translation": "Do zobaczenia o 18:00, co do minuty! 🕕✅ Dzięki jeszcze raz za wyrozumiałość, jesteś super! 🥰🙏 Miłego popołudnia! ☀️😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1633,
+    "output_tokens": 81,
+    "elapsed_ms": 980.5506250049802,
+    "bot_input_tokens": 1203,
+    "bot_output_tokens": 74
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Wyślę ci je jutro dokładnie o 9:00. 🤞✨",
+       "explanation": "Пропало «promis» — тверда обіцянка відправниці. Прямий стиль дозволяє прибирати пом'якшення, але не саму обіцянку.",
+       "better": "Wyślę ci je jutro dokładnie o 9:00, obiecuję. 🤞✨"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Nie dam ci błędnych liczb!",
+       "explanation": "Окреме речення звучить як відмова, хоча в оригіналі йдеться про мету перевірки: щоб не дати хибних цифр.",
+       "better": "Nie chcę ci dać błędnych liczb!"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "vu que c'est l'heure à laquelle le rapport doit être rendu",
+       "explanation": "Конструкція громіздка й книжна як для невимушеного стилю.",
+       "better": "vu que le rapport doit être rendu à cette heure-là"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ostateczne liczby dostaniesz jutro rano o 8:00.",
+       "explanation": "Пропало запитання «ça te va ?»: це була пропозиція на погодження, а тепер вона звучить як уже ухвалене рішення.",
+       "better": "Ostateczne liczby jutro rano o 8:00. Pasuje?"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "avec tes remarques",
+       "explanation": "«Dopiski» — це конкретні позначки «до перевірки», а не будь-які зауваження.",
+       "better": "avec les annotations « à vérifier »"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "jusqu'au milieu de la nuit",
+       "explanation": "В оригіналі сказано «do nocy», тобто «до ночі». Переклад трохи перебільшує.",
+       "better": "jusqu'à pas d'heure"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "do środka nocy",
+       "explanation": "Дослівна калька з французької, поляки так не кажуть.",
+       "better": "do późnej nocy"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "À tout à l'heure vers 18h !",
+       "explanation": "Додано «vers» (приблизно), хоча в оригіналі вказано точний час 18:00.",
+       "better": "À tout à l'heure, à 18h !"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dzięki jeszcze raz za wyrozumiałość, jesteś super! 🥰🙏 Miłego popołudnia! ☀️😄",
+       "explanation": "Відправниця обрала прямий стиль, а переклад зберіг усі люб'язності й емоції. Це суперечить стилю і не узгоджується з попередніми її рядками.",
+       "better": "Dzięki za wyrozumiałość."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади точно передають цифри, час і суть домовленості, а невимушений польсько-французький напрямок звучить живо і природно. Прямий стиль для відправниці B витримано непослідовно: в останньому рядку збережено всі люб'язності, а в інших місцях загубилися обіцянки та запитання. Трапляються й дрібні неточності, як-от «vers 18h» чи калька «do środka nocy»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5261,
+  "output_tokens": 2913,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

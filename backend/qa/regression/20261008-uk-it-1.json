@@ -1,0 +1,312 @@
+{
+ "key": "20261008-uk-it-1",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "uk",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Слухай, друже, а шо ти на вихідних робиш? Го на море махнемо, га? Погода буде файна, а я вже так скучив за хвилями, аж пече!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Ehi, ma che fai nel weekend? Andiamo al mare, che dici? Il tempo sarà bellissimo e a me le onde mancano da morire!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 781,
+    "output_tokens": 57,
+    "elapsed_ms": 1637.0934170008695,
+    "bot_input_tokens": 319,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Ahah ma dai, già in modalità sirena tu! 😂 Il mare mi gasa pure a me, però dimmi una cosa: si mangia bene o ci tocca il panino sabbioso col prosciutto triste? Perché se c'è il pesce fresco o una frittura come si deve, io ci sto, altrimenti resto a letto con Netflix, eh!",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Ха-ха, невже? Ви вже налаштувалися на морський лад! 😂 Море мене теж надихає, проте скажіть, будь ласка, чи там можна нормально поїсти, чи доведеться обходитися бутербродом із піском і нехитрою шинкою? Якщо буде свіжа риба або добра смажена морепродукція, я охоче поїду, а якщо ні, залишуся вдома і дивитимусь Netflix.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 980,
+    "output_tokens": 156,
+    "elapsed_ms": 2799.3139589998464,
+    "bot_input_tokens": 385,
+    "bot_output_tokens": 128
+   },
+   {
+    "side": "a",
+    "original": "Та ну, який бутерброд із піском, ти шо! 😄 Там на набережній така рибка смажена, шо пальчики оближеш, і креветки гарячі, і мідії. Я знаю одне місце, де хазяйка сама коптить, ніц не бракує. А Netflix нікуди не втече, він і в неділю буде, не бійся. Ну шо, їдемо?",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Ma dai, che panino con la sabbia, che dici! 😄 Sul lungomare c'è un pesce fritto da leccarsi i baffi, poi gamberi caldi e cozze. Conosco un posto dove la titolare affumica il pesce da sé, non manca niente. E Netflix mica scappa, ci sarà anche domenica, tranquillo. Allora, si va?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1106,
+    "output_tokens": 133,
+    "elapsed_ms": 1882.9755830010981,
+    "bot_input_tokens": 537,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "b",
+    "original": "Vabbè, mi hai convinta con la frittura, ma sappi che se il pesce è una fregatura ti mollo in spiaggia a piedi! 😂 Comunque \"tranquillo\" a chi, scusa? Io sono una lei, eh! Dai però, ci sto: sabato mattina presto così becchiamo pure meno casino? E il pesce affumicato dalla titolare lo voglio assaggiare per forza, me lo giuro!",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Добре, ви мене переконали смаженою рибою, але маю попередити: якщо риба виявиться обманом, я залишу вас на пляжі без транспорту. 😂 До речі, до кого саме було звернене слово «спокійно»? Я, між іншим, жінка. Проте я погоджуюся: пропоную вирушити в суботу зранку, щоб застати менше людей. І копчену рибу від господині я неодмінно хочу скуштувати, це моє тверде рішення!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1276,
+    "output_tokens": 168,
+    "elapsed_ms": 2615.1777080012835,
+    "bot_input_tokens": 646,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Ой, перепрошую, подруго! 😅 Я ж не знав, а слово «друже» само вилетіло, по-нашому так кажуть усім. А «спокійно» я нікому не казав, то тобі, мабуть, щось причулося, ха! Субота зранку – ідеально, виїжджаймо десь о сьомій, шоб без заторів. І рибою не обманю, слово даю, хазяйка в мене перевірена, ще й додому з собою зав'яже!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Ops, scusa, amica! 😅 Non lo sapevo, \"друже\" mi è scappato così, da noi lo si dice a tutti. E \"tranquillo\" non l'ho detto a nessuno, ti sarai sentita male, ahah! Sabato mattina è perfetto, partiamo verso le sette così non becchiamo coda. E col pesce non ti frego, parola mia, la titolare è sicura, e ti incarta pure qualcosa da portare a casa!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1428,
+    "output_tokens": 163,
+    "elapsed_ms": 2374.079665998579,
+    "bot_input_tokens": 838,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "b",
+    "original": "Ahah ma \"друже\"?? 😂 E che è, mi parli in cirillico adesso? Comunque \"tranquillo\" l'hai scritto eccome, rileggiti, scrollando su in chat! Però ti perdono perché mi hai già comprata col pesce da portare a casa. Le sette è un'ora disumana, ma vabbè, per la frittura questo e altro. Sabato alle sette, e se non porti i gamberi ti butto in acqua vestito! 😂",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Ха-ха, але «друже»?? 😂 Ви що, тепер зі мною кирилицею розмовляєте? Утім, «спокійно» ви все-таки написали, перегляньте листування вище! Проте я вам це вибачаю, бо ви вже купили мене рибою, яку можна забрати додому. Сім ранку — година нелюдська, але що вдієш, заради смаженої риби на таке можна піти. Субота, сьома ранку, і якщо ви не привезете креветок, я вас у воду кину просто в одязі! 😂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1594,
+    "output_tokens": 190,
+    "elapsed_ms": 2809.1436670001713,
+    "bot_input_tokens": 964,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "a",
+    "original": "Ха-ха, та кирилицею, а чим же ще, ми ж по-українськи пишемо! 😄 І слова «спокійно» я там не бачу, ти мене не плутай, я собі ще раз перечитав. Але добре, не сперечаємось, бо в мене вже слина тече на ті креветки. Будуть тобі креветки, й мідії, й риба, а у воду кидати мене не треба, я і так сам у неї стрибну. Субота, сьома, я по тебе заїду!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Ahah in cirillico, e con cos'altro, scusa, se scriviamo in ucraino! 😄 E quel \"spokijno\" io non lo vedo, non confondermi, me lo sono riletto pure io. Vabbè, non litighiamo, che mi sta già venendo l'acquolina per quei gamberi. Avrai i tuoi gamberi, e le cozze, e il pesce, e a buttarmi in acqua non serve, ci salto dentro da solo. Sabato, alle sette, passo a prenderti io!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1702,
+    "output_tokens": 182,
+    "elapsed_ms": 2831.438083998364,
+    "bot_input_tokens": 1193,
+    "bot_output_tokens": 172
+   },
+   {
+    "side": "b",
+    "original": "Ahah ma quale \"spokijno\", guarda che sopra c'è scritto \"tranquillo\" nero su bianco, vai a rileggere! 😂 Vabbè, lasciamo stare, tanto ormai mi hai corrotta coi gamberi. Sabato alle sette sotto casa mia, ma sappi che se arrivi in ritardo parto da sola e mi mangio tutto io! Ci vediamo, e porta pure l'ombrellone che sennò mi cuocio come le cozze! 🦐",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Яке ще «спокійно»? У повідомленні вище чорним по білому написано «tranquillo», перечитайте. Втім, облишмо цю суперечку, адже креветками мене вже підкупили. Субота, сьома година, біля мого під'їзду. Прошу не запізнюватися, інакше я поїду сама й з'їм усе без вас. До зустрічі. Будь ласка, візьміть із собою парасолю від сонця, інакше я засмажуся, як ті мідії. 🦐",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1748,
+    "output_tokens": 174,
+    "elapsed_ms": 2873.1916249998903,
+    "bot_input_tokens": 1311,
+    "bot_output_tokens": 182
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ehi, ma che fai nel weekend?",
+       "explanation": "Пропущено звертання «друже». Пізніше A згадує це слово, а B його так і не побачила.",
+       "better": "Ehi, amico, che fai nel weekend?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "добра смажена морепродукція",
+       "explanation": "«Морепродукція» в такому значенні — штучне слово, так не говорять. До того ж frittura — це просто смажене, не лише морепродукти.",
+       "better": "добре смажене асорті з риби"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "нехитрою шинкою",
+       "explanation": "«Prosciutto triste» — це жалюгідна, сумна шинка, а не проста. Зміст жарту трохи втрачено.",
+       "better": "жалюгідною шинкою"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "tranquillo",
+       "explanation": "В оригіналі нейтральне «не бійся», а переклад додав чоловічий рід, хоча співрозмовниця — жінка.",
+       "better": "tranquilla"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "ci sarà anche domenica, tranquillo",
+       "explanation": "Через чоловічий рід B образилася («tranquillo» a chi?). Почалася суперечка, бо A цього слова не писав.",
+       "better": "ci sarà anche domenica, tranquilla"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "ti sarai sentita male",
+       "explanation": "«Sentirsi male» італійською означає «погано почуватися, захворіти», а не «причулося».",
+       "better": "te lo sarai immaginato"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "\"друже\" mi è scappato così",
+       "explanation": "Слово залишили кирилицею без перекладу, тож B не зрозуміла, про що йдеться, і запитала, чи з нею говорять кирилицею.",
+       "better": "\"amico\" (in ucraino \"друже\") mi è scappato così"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "la titolare è sicura",
+       "explanation": "«Перевірена» про людину краще передати як «надійна». «Sicura» звучить двозначно.",
+       "better": "la titolare è una garanzia"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ви вже купили мене рибою",
+       "explanation": "Дослівна калька з італійської. Українською природніше «підкупили».",
+       "better": "ви вже підкупили мене рибою"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "E quel \"spokijno\" io non lo vedo",
+       "explanation": "B бачила слово «tranquillo», а транслітерація «spokijno» її збила з пантелику («ma quale spokijno»).",
+       "better": "E quel \"tranquillo\" io non lo vedo"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "quel \"spokijno\"",
+       "explanation": "Перед s+приголосний італійською має бути «quello», а не «quel».",
+       "better": "quello \"spokijno\""
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "У повідомленні вище чорним по білому написано «tranquillo»",
+       "explanation": "A бачив у листуванні лише українські слова, тож італійське «tranquillo» без пояснення йому мало що каже.",
+       "better": "У повідомленні вище чорним по білому написано «tranquillo», тобто «спокійно»"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий: італійські ідіоми та жарти передано вдало, діловий стиль для B витримано послідовно. Головна вада — чоловічий рід «tranquillo» у рядку 3 для співрозмовниці-жінки, через який спалахнула суперечка. Її підсилили неперекладені «друже» та «spokijno» і хибне «ti sarai sentita male»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5973,
+  "output_tokens": 3483,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

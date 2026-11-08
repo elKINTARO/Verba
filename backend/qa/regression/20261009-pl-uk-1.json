@@ -1,0 +1,267 @@
+{
+ "key": "20261009-pl-uk-1",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "pl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "business",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hej, sorki że piszę o takiej porze, ale u Ciebie od paru dni po 22 jest konkretna balanga, a ja rano zapieprzam do roboty i ledwo ogarniam 😅 Dałoby radę ściszyć się po 22? Wiem, że każdy chce pożyć, nie mam beef-u, po prostu padam na twarz.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Добрий вечір! Перепрошую, що турбую Вас так пізно. Упродовж кількох днів у Вас після 22:00 лунає гучна музика, а я зранку рано їду на роботу і почуваюся дуже втомленою. Чи могли б Ви, будь ласка, після 22:00 зменшувати гучність? Я розумію, що кожен має право на відпочинок, і не маю жодних претензій до Вас, просто вже зовсім не маю сил.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1016,
+    "output_tokens": 164,
+    "elapsed_ms": 2589.963792001072,
+    "bot_input_tokens": 344,
+    "bot_output_tokens": 129
+   },
+   {
+    "side": "b",
+    "original": "добрий вечір ну вибачте якщо заважали в мене був день народження це разово було а не кілька днів тим більше у вас теж часом чути і телевізор і якісь гості по вихідних так що не всі так вже й ідеально тихі але добре буду мати на увазі",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dobry wieczór, no sorki, jeśli przeszkadzałam, miałam urodziny, to było jednorazowo, a nie kilka dni z rzędu. Zresztą u Ciebie też czasem słychać i telewizor, i jakichś gości w weekendy, więc nie wszyscy są tacy idealnie cisi, ale dobra, będę o tym pamiętać.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1138,
+    "output_tokens": 135,
+    "elapsed_ms": 1971.4472920022672,
+    "bot_input_tokens": 501,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "a",
+    "original": "Ooo, to wszystko jasne, wszystkiego najlepszego spóźnione! 🎉 Jak to jednorazowo, to luzik, po prostu myślałam, że to jakiś nowy standard u Ciebie. I masz rację, u mnie też bywa głośniej, serio nie czepiam się na siłę. Jak coś będzie Ci przeszkadzać z mojej strony, wal śmiało, ogarniemy. Daj tylko znać przy większej imprezie, to będę przygotowana albo wbiję z ciastem 😄",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Зрозуміло, дякую за пояснення. Прийміть мої запізнілі вітання з днем народження! 🎉 Якщо це був одноразовий випадок, жодних питань: я просто припустила, що відтепер так буде завжди. Ви також маєте рацію: у мене теж буває гучніше, тож я не маю наміру до чогось прискіпуватися. Якщо вас щось турбуватиме з мого боку, будь ласка, скажіть прямо, і ми це владнаємо. Прошу лише попередити мене про більший захід, щоб я була до нього готова, а можливо, я навіть зайду до вас із тортом. 😄",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1372,
+    "output_tokens": 224,
+    "elapsed_ms": 3398.2356670021545,
+    "bot_input_tokens": 608,
+    "bot_output_tokens": 192
+   },
+   {
+    "side": "b",
+    "original": "дякую за вітання 😄 добре якщо буде щось велике то попереджу обовязково і торт це ідея))) а ви теж якщо що кажіть не стукайте одразу в стіну а напишіть як зараз і все нормально буде гарного вечора і легкого ранку",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Dzięki za życzenia 😄 Jak będzie coś większego, to na pewno dam znać, a ciasto to świetny pomysł))) A Ty też, jak coś, mów, nie wal od razu w ścianę, tylko napisz jak teraz i będzie okej. Miłego wieczoru i lekkiego poranka!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1426,
+    "output_tokens": 116,
+    "elapsed_ms": 2009.6248750051018,
+    "bot_input_tokens": 819,
+    "bot_output_tokens": 99
+   },
+   {
+    "side": "a",
+    "original": "Deal, bez walenia w ścianę, tylko pisanko 😄 Dzięki, że to tak na luzie ogarnęłaś, serio doceniam. Miłego wieczoru i do usłyszenia, a raczej do nie-usłyszenia po 22 😂",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Domовились: жодного стуку в стіну, лише повідомлення. Дякую, що Ви поставилися до цього з розумінням, я це справді ціную. Гарного Вам вечора і до зв'язку, а точніше, до того, щоб після 22:00 мене не було чути.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1560,
+    "output_tokens": 98,
+    "elapsed_ms": 2040.0045420028619,
+    "bot_input_tokens": 916,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "ахах добре домовились))) на добраніч і гарного вам ранку без будильника 😄",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Haha, to ustalone 😄 Dobranoc i miłego poranka, oby bez budzika!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1549,
+    "output_tokens": 37,
+    "elapsed_ms": 1235.8079999976326,
+    "bot_input_tokens": 1013,
+    "bot_output_tokens": 37
+   },
+   {
+    "side": "a",
+    "original": "Haha, bez budzika to chyba tylko w snach 😂 Dobranoc, śpij dobrze!",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ха-ха, ранок без будильника — це, мабуть, можливо лише уві сні 😂 На добраніч, гарного відпочинку!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 52,
+    "elapsed_ms": 1728.2486669937498,
+    "bot_input_tokens": 1049,
+    "bot_output_tokens": 44
+   },
+   {
+    "side": "b",
+    "original": "ахах так тільки уві сні)) на добраніч 😄",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Haha, tylko w śnie 😂 Dobranoc!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1399,
+    "output_tokens": 24,
+    "elapsed_ms": 1002.478374997736,
+    "bot_input_tokens": 1098,
+    "bot_output_tokens": 27
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "лунає гучна музика",
+       "explanation": "В оригіналі йдеться про гучну вечірку загалом, а не лише про музику.",
+       "better": "відбуваються гучні вечірки"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "кожен має право на відпочинок",
+       "explanation": "«Pożyć» означає «пожити для себе, розважитися», а «відпочинок» можна зрозуміти як сон чи тишу. Через це зміст речення трохи зсувається.",
+       "better": "кожен хоче інколи розважитися"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Якщо вас щось турбуватиме з мого боку",
+       "explanation": "У тому самому листі звертання «Ви» пишеться то з великої, то з малої літери. Для ділового тону це виглядає неохайно.",
+       "better": "Якщо Вас щось турбуватиме з мого боку"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Domовились",
+       "explanation": "Слово набране сумішшю латинських і кириличних літер, тому виглядає як технічний збій.",
+       "better": "Домовилися"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "до зв'язку, а точніше, до того, щоб після 22:00 мене не було чути",
+       "explanation": "Гра слів «до почутого / до непочутого» перекладена громіздко. Жарт втрачено, а фраза звучить незграбно.",
+       "better": "до зв'язку, а точніше, до тиші після 22:00"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "tylko w śnie",
+       "explanation": "Польською правильно кажуть «we śnie», а «w śnie» звучить як помилка.",
+       "better": "tylko we śnie"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точно передає зміст і дотримується обраних стилів: сленг сусідки-полячки впевнено переписано в діловий тон, а скорочені повідомлення українки — у невимушений польський. Головні вади — технічний збій у слові «Domовились», незграбна передача гри слів і кілька дрібних змістових зсувів та граматичних огріхів."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5128,
+  "output_tokens": 1698,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

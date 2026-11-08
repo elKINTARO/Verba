@@ -1,0 +1,267 @@
+{
+ "key": "20261019-nl-ar-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "nl",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "صباح الخير يا جارتي، حسّيت إنك زعلانة من دوشة امبارح. ده كان عيد ميلاد بنتي وخلّصنا بدري على قد ما قدرت، وبصراحة إنتو كمان صوتكو بيعلى كتير وأنا ساكتة ومقولتش حاجة.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Goedemorgen, buurvrouw. Je was boos over het lawaai van gisteren, dat voelde ik. Het was de verjaardag van mijn dochter en we waren zo vroeg klaar als ik kon. Eerlijk is eerlijk: jullie zijn zelf ook vaak luid. Ik zeg daar niets van en heb nooit iets gezegd.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1192,
+    "output_tokens": 131,
+    "elapsed_ms": 1973.7288749893196,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 241
+   },
+   {
+    "side": "a",
+    "original": "Goedemorgen! Ja sorry, ik was inderdaad wat gepikeerd gidteren, maar ik snap het helemaal als het om de verjaardag van je dochter gaat. Gefeliciteerd met haar trouwens! Ik wil er ook geen ruzie van maken hoor. Mag ik alleen vragen of we afspreken dat het na 22:00 wat rustiger wordt, aan beide kanten? Dan let ik ook beter op onze eigen geluid.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "صباح الخير! نعم، أعتذر، فقد كنتُ منزعجًا قليلًا أمس، لكنني أتفهّم الأمر تمامًا ما دام يتعلق بعيد ميلاد ابنتكِ. وبالمناسبة، كل عام وهي بخير! ولا أرغب في أن يتحول الأمر إلى خلاف أبدًا. هل لي فقط أن أسألكِ إن كان بإمكاننا الاتفاق على أن يكون الهدوء أكبر بعد العاشرة مساءً، من الجانبين؟ وسأنتبه أنا أيضًا إلى مستوى الصوت عندنا بصورة أفضل.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1808,
+    "output_tokens": 246,
+    "elapsed_ms": 2956.8121659976896,
+    "bot_input_tokens": 484,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "b",
+    "original": "تسلم يا جاري، وألف شكر على الكلمة الحلوة، بنتي هتفرح أوي لما أقولها. ماشي، اتفقنا، بعد العشرة الهدوء من الناحيتين، وأنا هاخد بالي إن شاء الله. ولو في أي حاجة تانية ضايقتك قولّي على طول وأنا أوعدك مفيش زعل بينّا.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Bedankt. Je felicitatie is aangekomen, mijn dochter wordt er blij van als ik het haar vertel. Akkoord: na 22:00 is het rustig, aan beide kanten. Ik let erop, als God het wil. Hindert iets anders je, zeg het meteen. Dan is er geen ruzie tussen ons.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1719,
+    "output_tokens": 119,
+    "elapsed_ms": 3012.517957977252,
+    "bot_input_tokens": 706,
+    "bot_output_tokens": 151
+   },
+   {
+    "side": "a",
+    "original": "Dank je wel, dat waardeer ik echt! Nee hoor, verder hindert er niks, het was alleen die avond na tienen. Als er ooit iets bij ons te hard is, kloppo gerust even aan of app me, dan regel ik het meteen. Fijne dag nog en groetjes aan je dochter!",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "شكرًا لكِ، أقدّر ذلك حقًّا! لا، لا يوجد شيء آخر يزعجني، فقد كان الأمر مقتصرًا على تلك الليلة بعد العاشرة. وإن كان في بيتنا يومًا ما صوتٌ مرتفع أكثر من اللازم، فلا تترددي في أن تطرقي الباب أو تراسليني، وسأعالج الأمر فورًا. أتمنى لكِ يومًا سعيدًا، وأرجو أن تبلّغي ابنتكِ تحياتي!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2342,
+    "output_tokens": 206,
+    "elapsed_ms": 3802.7717910008505,
+    "bot_input_tokens": 772,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "b",
+    "original": "يوصل يا جاري، ربنا يخليك. وأنا كمان لو في حاجة هاخبّط عليك على طول. يومك سعيد إنت كمان، ويارب دايمًا نبقى جيران حلوين على بعض.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Ik geef het door. Als er iets is, klop ik meteen bij je aan. Fijne dag. Laten we goede buren blijven.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2056,
+    "output_tokens": 49,
+    "elapsed_ms": 1597.7569590031635,
+    "bot_input_tokens": 1059,
+    "bot_output_tokens": 91
+   },
+   {
+    "side": "a",
+    "original": "Zeker, goede buren blijven we! Fijne dag ook en bedakt voor het fijne gesprek.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "بالتأكيد، سنظل جيرانًا طيبين! أتمنى لكِ يومًا سعيدًا، وشكرًا على هذا الحديث اللطيف.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2683,
+    "output_tokens": 65,
+    "elapsed_ms": 1086.725708009908,
+    "bot_input_tokens": 932,
+    "bot_output_tokens": 44
+   },
+   {
+    "side": "b",
+    "original": "وإنت كمان يا جاري، شكرًا على ذوقك وتفهّمك. مع السلامة يا رب يوم جميل عليك.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Jij ook, buurman, bedankt voor je beleefdheid en begrip. Tot ziens, ik wens je een fijne dag.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1955,
+    "output_tokens": 49,
+    "elapsed_ms": 1278.6145829886664,
+    "bot_input_tokens": 1211,
+    "bot_output_tokens": 58
+   },
+   {
+    "side": "a",
+    "original": "Haha, buurman, ik ben een buurvrouw hoor, maar geen probleem! Tot ziens en fijne dag nog, we spreken elkaar snel weeer.",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "ههه، يا جارتي، أنا جارة وليس جارًا، لكن لا بأس! إلى اللقاء ويومكِ سعيد، ونلتقي قريبًا إن شاء الله.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2333,
+    "output_tokens": 74,
+    "elapsed_ms": 1441.377334005665,
+    "bot_input_tokens": 1021,
+    "bot_output_tokens": 66
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Ik zeg daar niets van en heb nooit iets gezegd.",
+       "explanation": "В оригіналі сказано лише «я мовчала й нічого не казала»; слово «nooit» (ніколи) трохи посилює докір.",
+       "better": "Ik zei niets en heb er niets van gezegd."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "كنتُ منزعجًا",
+       "explanation": "Форма чоловічого роду, хоча співрозмовниця вже звернулася до А як до жінки («جارتي»), а сама А — жінка.",
+       "better": "كنتُ منزعجةً"
+      },
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "كنتُ منزعجًا",
+       "explanation": "Через чоловічий рід B далі звертається до А «يا جاري» (сусіде), і А мусить наприкінці виправляти, що вона сусідка.",
+       "better": "كنتُ منزعجةً قليلًا"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Je felicitatie is aangekomen",
+       "explanation": "Нідерландською це звучить дивно, буквально «привітання прибуло»; і губиться подяка за добрі слова.",
+       "better": "Bedankt voor de felicitatie"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "يا جارتي",
+       "explanation": "А жартома цитує звертання «сусіде», яким її назвали; переклад замінив його на «сусідко», тож жарт трохи втрачає сенс.",
+       "better": "«يا جاري»؟"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ونلتقي قريبًا إن شاء الله",
+       "explanation": "Додано «إن شاء الله», якого немає в оригіналі.",
+       "better": "ونتحدث قريبًا مرة أخرى"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний, стилі «м'який» і «прямий» витримано, друкарські помилки й діалект зрозуміло правильно. Головна вада — чоловічий рід для А в другому повідомленні, через що B далі називала її «сусідом». Є дрібні неприродні звороти та невеликі додавання."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5284,
+  "output_tokens": 2477,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

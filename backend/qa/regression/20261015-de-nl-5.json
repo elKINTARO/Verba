@@ -1,0 +1,275 @@
+{
+ "key": "20261015-de-nl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "rent",
+   "brief": "A tenant and a landlord settle the move-out date and the deposit.",
+   "a": {
+    "lang": "de",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "blunt",
+    "gender": "unspecified",
+    "goal": "As the tenant, fix a move-out date and get the full deposit back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "As the landlord, keep part of the deposit for a stained carpet."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hallo! 👋😊 Ich wollte mit Ihnen den Auszugstermin für meine Wohnung 🏠 besprechen! Passt es Ihnen, wenn ich zum 31. des Monats 📅 ausziehe? 📦🚚 Und wegen der Kaution 💶 – ich würde mich freuen, wenn wir kurz klären könnten, wann ich sie komplett zurückbekomme! 🙏✨",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Ik trek op de 31e van de maand uit mijn woning 🏠. Dat moet passen. Over de borg 💶: zeg me wanneer ik die volledig terugkrijg.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1240,
+    "output_tokens": 66,
+    "elapsed_ms": 2425.9271250048187,
+    "bot_input_tokens": 317,
+    "bot_output_tokens": 155
+   },
+   {
+    "side": "b",
+    "original": "ok 31e is prima, dan doen we de oplevering die dag even samen. over de borg: volledig terug kan alleen als alles netjes is en helaas zit er een vlek in het tapijt in de woonkamer, dus daar hou ik een deel van in. hoeveel precies kijk ik na de oplevering en ik stuur je dan een specificatie",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Okay, der 31. ist prima, dann machen wir an dem Tag die Übergabe gemeinsam. Zur Kaution: Eine vollständige Rückzahlung gibt es nur, wenn alles in ordentlichem Zustand ist, und leider ist im Teppich im Wohnzimmer ein Fleck, deshalb behalte ich einen Teil davon ein. Wie viel genau, schaue ich mir nach der Übergabe an und schicke dir dann eine Aufstellung.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1235,
+    "output_tokens": 174,
+    "elapsed_ms": 2666.237582991016,
+    "bot_input_tokens": 406,
+    "bot_output_tokens": 121
+   },
+   {
+    "side": "a",
+    "original": "Super, dann steht der 31. fest! 🎉📅 Danke! 😊\n\nAber beim Teppich 🧽😮 bin ich nicht ganz einverstanden! ❌ Der Fleck ist ja normale Abnutzung 🏠 und der Teppich ist schon etliche Jahre alt 👣! Können wir uns bei der Übergabe 🔑 den Fleck zusammen anschauen 👀 und ein Protokoll 📝 machen? 🙏\n\nIch würde gerne die komplette Kaution 💶 zurückbekommen – bis wann kann ich denn damit rechnen? 🤔✨",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "De 31e staat vast. 🎉📅\n\nIk ga niet akkoord met de tapijtkwestie. ❌ De vlek is normale slijtage 🏠. Het tapijt is al jaren oud 👣. Bekijk de vlek bij de oplevering 🔑 samen met mij 👀 en maak een protocol 📝.\n\nIk wil de volledige borg 💶 terug. Zeg me tot wanneer ik die kan verwachten. 🤔",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1741,
+    "output_tokens": 162,
+    "elapsed_ms": 2053.714791996754,
+    "bot_input_tokens": 646,
+    "bot_output_tokens": 220
+   },
+   {
+    "side": "b",
+    "original": "prima dan bekijken we de vlek samen op de 31e en maken we een protocol op, dat vind ik ook netjes. of het slijtage is of schade beoordeel ik ter plekke, een vlek is voor mij geen normale slijtage maar goed we zien het dan. termijn voor de borg is binnen 14 dagen na oplevering, met specificatie als ik iets inhoud",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Prima, dann schauen wir uns den Fleck am 31. gemeinsam an und erstellen ein Protokoll, das finde ich auch ordentlich. Ob es Abnutzung oder ein Schaden ist, beurteile ich vor Ort; ein Fleck ist für mich keine normale Abnutzung, aber gut, wir werden es dann sehen. Die Frist für die Kaution beträgt 14 Tage nach der Übergabe, mit Aufstellung, falls ich etwas einbehalte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1760,
+    "output_tokens": 180,
+    "elapsed_ms": 2000.8805419929558,
+    "bot_input_tokens": 689,
+    "bot_output_tokens": 133
+   },
+   {
+    "side": "a",
+    "original": "Alles klar, danke! 🙏😊 Dann treffen wir uns am 31. 📅🔑 zur Übergabe und machen das Protokoll 📝 zusammen!\n\nIch bringe gern Fotos 📸 vom Teppich mit, falls er schon vorher so war! 🧽👀 Und wenn es nur ein normaler Gebrauchsfleck ist 🏠👣, hoffe ich sehr, dass ich dann die volle Kaution 💶 in 14 Tagen ✅ zurückbekomme! 🤞✨\n\nKönnen wir kurz festhalten 📝, dass das Datum und die Frist so gelten? 😊👍",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Akkoord. 🙏 We zien elkaar op de 31e 📅🔑 voor de oplevering en maken samen het protocol 📝.\n\nIk neem foto's 📸 van het tapijt mee. Daarop is te zien dat de vlek er al eerder was. 🧽👀 Is het alleen een gewone gebruiksvlek 🏠👣, dan krijg ik de volledige borg 💶 binnen 14 dagen terug. ✅\n\nLeg vast 📝 dat deze datum en deze termijn gelden.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2278,
+    "output_tokens": 185,
+    "elapsed_ms": 2224.956874997588,
+    "bot_input_tokens": 1046,
+    "bot_output_tokens": 230
+   },
+   {
+    "side": "b",
+    "original": "ok noteer ik: oplevering 31e, borg binnen 14 dagen na oplevering terug en met specificatie als ik iets inhoud. als het echt een gewone gebruiksvlek is kijk ik er redelijk naar maar ik beslis dat bij de oplevering samen met jou en de foto's. tot de 31e dan",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Okay, notiert: Übergabe am 31., Kaution innerhalb von 14 Tagen nach der Übergabe zurück, mit Aufstellung, falls ich etwas einbehalte. Wenn es wirklich ein gewöhnlicher Gebrauchsfleck ist, sehe ich das mit Augenmaß, aber das entscheide ich bei der Übergabe gemeinsam mit dir und anhand der Fotos. Bis zum 31. dann!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2318,
+    "output_tokens": 165,
+    "elapsed_ms": 2827.308332998655,
+    "bot_input_tokens": 1007,
+    "bot_output_tokens": 120
+   },
+   {
+    "side": "a",
+    "original": "Perfekt, vielen Dank! 🙏😊 Dann bis zum 31. 📅🔑 – ich bringe die Fotos 📸 und alles Nötige mit! 📦✨ Ich freue mich, dass wir das so fair klären! 🤝🎉 Bis dann! 👋😄",
+    "source_lang": "de",
+    "target_lang": "nl",
+    "translation": "Goed. 🙏 Tot de 31e 📅🔑. Ik neem de foto's 📸 en alles wat nodig is mee. 📦 Zo regelen we het eerlijk. 🤝 Tot dan. 👋",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2469,
+    "output_tokens": 82,
+    "elapsed_ms": 1642.6485840056557,
+    "bot_input_tokens": 1441,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "tot de 31e dan, fijne dag en succes met inpakken",
+    "source_lang": "nl",
+    "target_lang": "de",
+    "translation": "Bis zum 31. dann, schönen Tag noch und viel Erfolg beim Einpacken!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2155,
+    "output_tokens": 37,
+    "elapsed_ms": 1148.4269170032348,
+    "bot_input_tokens": 1205,
+    "bot_output_tokens": 28
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Dat moet passen.",
+       "explanation": "Орендар запитував, чи підходить орендодавиці 31-ше число, а переклад робить із цього вимогу «це має підійти». Стиль «blunt» дозволяє прибрати ввічливість, але не дозволяє додавати тиск, якого не було в оригіналі.",
+       "better": "Past de 31e van de maand?"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Zeg me tot wanneer ik die kan verwachten.",
+       "explanation": "«tot wanneer» — це дослівна калька німецького «bis wann». Нідерландською природніше спитати просто «коли» або «найпізніше коли».",
+       "better": "Zeg me wanneer ik die uiterlijk kan verwachten."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "maak een protocol",
+       "explanation": "Для акта при здачі житла нідерландською кажуть «opleveringsrapport». Слово «protocol» звучить як калька, хоча зрозуміле.",
+       "better": "stel een opleveringsrapport op"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "das finde ich auch ordentlich",
+       "explanation": "Нідерландське «netjes» тут означає «чесно, коректно». Німецьке «ordentlich» у такому звороті звучить дивно.",
+       "better": "das finde ich auch fair"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Daarop is te zien dat de vlek er al eerder was.",
+       "explanation": "В оригіналі орендар лише пропонує принести фото на випадок, якщо пляма була раніше. Переклад стверджує, що фото це доводять, тобто вигадує доказ.",
+       "better": "Ik neem foto's van het tapijt mee, voor het geval de vlek er al eerder was."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "dan krijg ik de volledige borg 💶 binnen 14 dagen terug.",
+       "explanation": "Орендар висловлював надію повернути всю заставу, а переклад подає це як готовий факт. Зміст змінено, а не лише тон.",
+       "better": "dan verwacht ik de volledige borg binnen 14 dagen terug."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "viel Erfolg beim Einpacken",
+       "explanation": "Німецькою так не бажають. Природніше сказати «viel Glück» або «gutes Gelingen beim Packen».",
+       "better": "viel Glück beim Packen"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади з нідерландської точні й природні, вони добре передають зміст і невимушений тон орендодавиці. Переклади німецьких повідомлень послідовно витримують різкий стиль, але подекуди перекручують зміст. Пропозицію в них перетворено на вимогу, а умовне «якщо пляма була раніше» — на твердження, що фото це доводять, що особливо небезпечно в суперечці про заставу."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5801,
+  "output_tokens": 2529,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

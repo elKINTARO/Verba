@@ -1,0 +1,326 @@
+{
+ "key": "20261009-pl-it-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "business",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hej! 😄 Mam genialny pomysł na weekend! 🌊☀️ Jedziemy nad morze!!! 🏖️🎉 Spakuj się, bo będzie super! 😎🍦",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Buongiorno, ho una proposta per il fine settimana: andare al mare. Le chiedo di preparare le valigie, poiché sono certo che sarà un'ottima occasione.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 987,
+    "output_tokens": 64,
+    "elapsed_ms": 1537.6297920010984,
+    "bot_input_tokens": 315,
+    "bot_output_tokens": 75
+   },
+   {
+    "side": "b",
+    "original": "Ahò, ma che è 'sto \"Le chiedo\" e \"poiché\"? Sembri un notaio, mica un amico! 😂 Comunque il mare mi piace, eh, ma dimmi 'na cosa: se magna bene? Perché se mi porti a fare il panino triste con la sabbia dentro, le valigie le prepari tu e pure le mie!",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Co to ma być to \"Zwracam się z prośbą\" i \"ponieważ\"? Gadasz jak notariusz, nie jak kumpel! 😂 Morze lubię, ale mów od razu: dobrze się tam je? Jak mnie wywieziesz na smutną kanapkę z piaskiem w środku, to walizki pakujesz ty, i moje też!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1169,
+    "output_tokens": 128,
+    "elapsed_ms": 2250.1426249946235,
+    "bot_input_tokens": 388,
+    "bot_output_tokens": 126
+   },
+   {
+    "side": "a",
+    "original": "Haha, jakie notariusz?! 😂 Ale dobra, już gadam po ludzku! 🤣 Jedzenie będzie TOP! 🐟🍤 Smażona rybka, gofry z bitą śmietaną 🧇🍓 i lody na deptaku 🍦!!! Żadnych kanapek z piaskiem, słowo! 🤝😎 To jak, jedziemy?! 🌊🚗",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Come, un notaio? Mi dispiace che il mio tono Le sia sembrato eccessivamente formale. Adopererò uno stile più colloquiale. Il cibo sarà di ottima qualità: pesce fritto, waffle con panna montata e fragole, e gelato sul lungomare. Posso assicurarLe che non sono previsti panini con la sabbia. Allora, partiamo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1327,
+    "output_tokens": 137,
+    "elapsed_ms": 2147.8009579950594,
+    "bot_input_tokens": 518,
+    "bot_output_tokens": 150
+   },
+   {
+    "side": "b",
+    "original": "Anvedi, ancora col \"Le\"! 😂 Ma sei serio o me stai a prende in giro? Vabbè, però il pesce fritto e il gelato sul lungomare me stanno già facendo venì l'acquolina. Il waffle pure, va', ti perdono. Ci sto, daje! Ma il pesce fritto lo famo subito appena arrivati, eh, che io senza mangià so' una belva.",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Patrz go, znowu z \"Pan\"! 😂 Mówisz serio czy sobie ze mnie żartujesz? No dobra, smażona ryba i lody na promenadzie już mi ślinkę ciekną. Gofry też, ech, wybaczam ci. Jadę, ruszamy! Ale smażoną rybę jemy od razu, jak tylko dojedziemy, bo bez jedzenia jestem bestią.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1468,
+    "output_tokens": 151,
+    "elapsed_ms": 2581.108749996929,
+    "bot_input_tokens": 651,
+    "bot_output_tokens": 149
+   },
+   {
+    "side": "a",
+    "original": "Hahaha, serio serio, żadnych żartów! 😂🙌 Żadnego \"Pan\", przysięgam! 🤞😎 Ryba od razu po dojechaniu, zanim bestia się obudzi! 🐟🍽️🦁 Wyruszamy w sobotę rano, ok? 🚗☀️🌊 Będzie epicko!!! 🎉🏖️",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Certamente, parlo sul serio, nessuno scherzo. Le assicuro che non userò più il \"Lei\". Il pesce lo mangeremo subito dopo l'arrivo, prima che la belva si risvegli. Partiremmo sabato mattina, se per Lei va bene. Sarà un'esperienza memorabile.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1605,
+    "output_tokens": 114,
+    "elapsed_ms": 2213.876625006378,
+    "bot_input_tokens": 819,
+    "bot_output_tokens": 141
+   },
+   {
+    "side": "b",
+    "original": "Ahahah ma l'hai detto n'altra volta! \"Non userò più il Lei\" e poi \"se per Lei va bene\"... 😂 Me sa che sei un robot, o un maggiordomo scappato da 'na villa! Vabbè, sabato mattina va benissimo, basta che nun partiamo all'alba, eh, che io de mattina presto so' 'na zombie. Pesce fritto appena arrivati, patto è patto, daje!",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Ahahah, znowu to powiedziałeś! \"Nie będę już mówić per Pan\", a potem \"jeśli Panu pasuje\"... 😂 Chyba jesteś robotem albo kamerdynerem, który uciekł z jakiejś willi! Dobra, sobota rano pasuje, ale nie jedziemy o świcie. Rano jestem zombie. Smażona ryba zaraz po przyjeździe, umowa to umowa, jedziemy!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1758,
+    "output_tokens": 163,
+    "elapsed_ms": 2566.295333002927,
+    "bot_input_tokens": 910,
+    "bot_output_tokens": 159
+   },
+   {
+    "side": "a",
+    "original": "Hahaha, kamerdyner z uciekinierskiej willi! 🤵😂🏃 Dobra, bez świtu, zombie zostaje w łóżku! 🧟💤 Wyjeżdżamy koło 10, ok? 🚗☀️ Ryba zaraz po przyjeździe, umowa to umowa! 🤝🐟🍤 Sobota, morze, jedziemy!!! 🌊🎉😎",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Un maggiordomo scappato da una villa: la battuta mi è piaciuta. D'accordo, niente alba: partiremo verso le 10, se per Lei va bene. Il pesce verrà servito subito dopo l'arrivo, i patti vanno rispettati. Sabato, mare, si parte.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1841,
+    "output_tokens": 106,
+    "elapsed_ms": 2177.0767499983776,
+    "bot_input_tokens": 1119,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "Ahahah e due! \"Se per Lei va bene\" n'altra volta, sei incorreggibile! 😂 Vabbè, le 10 va benissimo, so' già sveglia e pure affamata. Allora è deciso: sabato, mare, pesce fritto e waffle, e io me porto pure l'ombrellone. Daje, nun vedo l'ora!",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Haha, i dwa! Znowu \"czy Pan się zgodzi\". Nie da się ciebie naprawić! 😂 Dobra, 10 jest w porządku. Jestem już obudzona i głodna. Decyzja zapadła: sobota, morze, smażona ryba i gofry. Biorę też parasol plażowy. Jedziemy, nie mogę się doczekać!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1838,
+    "output_tokens": 134,
+    "elapsed_ms": 2291.721667003003,
+    "bot_input_tokens": 1171,
+    "bot_output_tokens": 130
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "notable",
+       "quote": "sono certo",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Цього можна було уникнути безособовою конструкцією.",
+       "better": "sarà sicuramente un'ottima occasione"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Le chiedo di preparare le valigie",
+       "explanation": "Діловий стиль мав звучати як лист колезі, але звертання на «Lei» до подруги звучить як до незнайомої людини, надто сухо й офіційно. Саме це B одразу висміює.",
+       "better": "Ti chiedo di preparare le valigie"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "ho una proposta per il fine settimana",
+       "explanation": "Загубилося «геніальна» ідея, і пропозиція звучить блідіше, ніж в оригіналі.",
+       "better": "ho un'ottima idea per il fine settimana"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Mi dispiace che il mio tono Le sia sembrato eccessivamente formale.",
+       "explanation": "В оригіналі немає вибачення, є лише жартівливе «добре, вже говорю по-людськи». Переклад додав вибачення.",
+       "better": "D'accordo, d'ora in poi userò un tono più semplice."
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Posso assicurarLe",
+       "explanation": "Відправник обіцяє говорити простіше, а переклад і далі звертається на «Lei». Діловий стиль між колегами цього не вимагає, тому повідомлення виглядає безглуздо.",
+       "better": "Ti assicuro"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "smażona ryba i lody na promenadzie już mi ślinkę ciekną",
+       "explanation": "Граматично зламане речення: ніби риба й морозиво самі «течуть слинкою». Поляк так не скаже.",
+       "better": "na samą myśl o smażonej rybie i lodach na promenadzie już mi ślinka cieknie"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "Le assicuro che non userò più il \"Lei\".",
+       "explanation": "Відправник обіцяє більше не звертатися офіційно, а переклад порушує цю обіцянку в тому самому реченні та ще раз у «se per Lei va bene». Через це B висміює його як робота.",
+       "better": "Ti assicuro che non userò più il \"Lei\"."
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "se per Lei va bene",
+       "explanation": "Діловий стиль не вимагає «Lei» між друзями, а тут воно прямо суперечить сказаному.",
+       "better": "se per te va bene"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Rano jestem zombie.",
+       "explanation": "В оригіналі «рано-вранці» (de mattina presto), а переклад каже просто «вранці». Це трохи суперечить згоді на суботній ранок.",
+       "better": "Wcześnie rano jestem zombie."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "notable",
+       "quote": "se per Lei va bene",
+       "explanation": "Після обіцянки відмовитися від «Lei» переклад знову його вживає, і B у відповіді рахує це як «другий раз».",
+       "better": "se per te va bene"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "D'accordo, niente alba:",
+       "explanation": "Пропущено жарт «зомбі залишається в ліжку».",
+       "better": "D'accordo, niente alba, lo zombie resta a letto:"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Il pesce verrà servito subito dopo l'arrivo",
+       "explanation": "Пасив «буде подано» звучить як меню ресторану, а не як обіцянка поїсти рибу одразу після приїзду.",
+       "better": "Mangeremo il pesce subito dopo l'arrivo"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Haha, i dwa!",
+       "explanation": "Дослівна калька з італійського «e due»; польською це не означає «вже вдруге».",
+       "better": "Haha, i to już drugi raz!"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Nie da się ciebie naprawić!",
+       "explanation": "Калька з «incorreggibile», звучить ніби про зламану річ.",
+       "better": "Jesteś niereformowalny!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади італійською дотримуються ділового стилю, але безпідставно звертаються до подруги на «Lei». Навіть після прямої обіцянки відправника більше так не робити переклад суперечить сам собі, і B кілька разів висміює це. Переклади польською загалом точні й прямі, проте трапляються кальки та граматично незграбні фрази."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5661,
+  "output_tokens": 4334,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

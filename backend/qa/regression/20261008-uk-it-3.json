@@ -1,0 +1,269 @@
+{
+ "key": "20261008-uk-it-3",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "uk",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Добрий вечір! Це ваш сусід із сусідньої квартири. Пробачте, що turbую вас так пізно, але мене непокоїть шум, який останнім часом долинає від вас після десятої вечора. Чи не могли б ми про це спокійно поговорити?",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Buonasera! Sono il vicino del appartamento accanto. Mi scusi se la disturbo a quest'ora così tarda, ma negli ultimi tempi mi preoccupa il rumore che arriva da casa sua dopo le dieci di sera. Potremmo parlarne con calma, se per lei va bene?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 759,
+    "output_tokens": 110,
+    "elapsed_ms": 1825.4652919968066,
+    "bot_input_tokens": 318,
+    "bot_output_tokens": 96
+   },
+   {
+    "side": "b",
+    "original": "Buonasera! Ma certo, ne parliamo con calma. Sabato scorso era il compleanno di mio fratelo e abbiamo fatto un po di festa, ma non era mica una cosa che succde tutte le sere. E poi scusi eh, anche da casa sua si sente parecchio rumore, tipo la tv o i passi la sera tardi.",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Добрий вечір! Та звісно, давайте спокійно все обговоримо. У суботу в мого брата був день народження, ми трохи погуляли, але ж це не те, що в нас щовечора буває. А ще, вибачте, але від вас теж чути чимало шуму, то телевізор, то кроки пізно ввечері.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 864,
+    "output_tokens": 114,
+    "elapsed_ms": 2256.2012920025154,
+    "bot_input_tokens": 461,
+    "bot_output_tokens": 123
+   },
+   {
+    "side": "a",
+    "original": "Дякую за розуміння, і вітаю вашого брата з днем народження: така подія цілком заслуговує на святкування. Щодо мого телевізора та кроків ви маєте рацію, я не помічав, що вони так чутно, тож неодмінно зверну на це увагу. Може, домовимося обопільно: після 22:00 обидва дотримуємося тиші, а якщо раптом щось заважатиме, просто напишемо один одному в месенджері?",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Grazie per la comprensione, e tanti auguri a suo fratello per il compleanno: un'occasione così merita senz'altro di essere festeggiata. Per quanto riguarda la mia tv e i passi, ha ragione lei: non mi ero accorto che si sentissero così bene, quindi ci farò sicuramente attenzione. Che ne dice se ci mettessimo d'accordo reciprocamente: dopo le 22:00 entrambi rispettiamo il silenzio e, se mai qualcosa dovesse disturbare, ci scriviamo semplicemente un messaggio?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1108,
+    "output_tokens": 204,
+    "elapsed_ms": 2958.713916999841,
+    "bot_input_tokens": 528,
+    "bot_output_tokens": 255
+   },
+   {
+    "side": "b",
+    "original": "Va bene, mi sembra una proposta ragionevole. Però se capita qualche volta una festa o una cena con amici, mi avvisi prima e io faccio lo stesso con lei, cosi nessuno si sorprende. Per il resto d'accordo, dopo le 22 abbassiamo tutto.",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Гаразд, мені здається, це розумна пропозиція. Але якщо раптом буде вечірка чи вечеря з друзями, то попередьте мене заздалегідь, а я так само попереджу вас, щоб ніхто не дивувався. А так я згоден, після 22:00 все притишуємо.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1136,
+    "output_tokens": 106,
+    "elapsed_ms": 2047.4224999998114,
+    "bot_input_tokens": 788,
+    "bot_output_tokens": 106
+   },
+   {
+    "side": "a",
+    "original": "Чудово, домовилися! Попередження заздалегідь — слушна думка, я так і робитиму, і буду вдячний за те саме. Дякую вам за доброзичливу розмову, приємно, що ми порозумілися без непорозумінь. На добраніч і гарного вам вечора!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Perfetto, siamo d'accordo! Avvisarsi per tempo è un'ottima idea: farò così e le sarei grato se facesse altrettanto. La ringrazio per la cordialità con cui abbiamo parlato; mi fa piacere che ci siamo capiti senza incomprensioni. Buonanotte e buona serata!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1311,
+    "output_tokens": 118,
+    "elapsed_ms": 2038.9039170004253,
+    "bot_input_tokens": 792,
+    "bot_output_tokens": 105
+   },
+   {
+    "side": "b",
+    "original": "Grazie a lei, anche a me ha fatto piacere parlarne con calam. Allora siamo daccordo, buonanotte e a presto!",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Дякую, мені теж було приємно поговорити спокійно. Отже, домовилися, спокійної ночі й до скорого!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1021,
+    "output_tokens": 47,
+    "elapsed_ms": 1298.1799999979557,
+    "bot_input_tokens": 1012,
+    "bot_output_tokens": 55
+   },
+   {
+    "side": "a",
+    "original": "Взаємно, спокійної вам ночі! Хай сусідство в нас буде добре й тихе. До зустрічі!",
+    "source_lang": "uk",
+    "target_lang": "it",
+    "translation": "Altrettanto, buonanotte a lei! Che la nostra vicinanza sia serena e tranquilla. Arrivederci!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1033,
+    "output_tokens": 37,
+    "elapsed_ms": 1034.8445839990745,
+    "bot_input_tokens": 939,
+    "bot_output_tokens": 48
+   },
+   {
+    "side": "b",
+    "original": "Grazie, altrettanto! Buonanotte e a presto, ci vediamo sulle scale.",
+    "source_lang": "it",
+    "target_lang": "uk",
+    "translation": "Спасибі, тобі теж! Спокійної ночі й до скорого, побачимося на сходах.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 901,
+    "output_tokens": 38,
+    "elapsed_ms": 1081.0802079977293,
+    "bot_input_tokens": 1110,
+    "bot_output_tokens": 40
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Sono il vicino del appartamento accanto.",
+       "explanation": "В італійській перед словом, що починається з голосної, потрібне скорочення «dell'». Форма «del appartamento» — граматична помилка, яку носій одразу помітить.",
+       "better": "Sono il vicino dell'appartamento accanto."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "У суботу в мого брата був день народження",
+       "explanation": "Загубилося уточнення «минулої» (sabato scorso). Без нього не зовсім ясно, про яку суботу йдеться.",
+       "better": "Минулої суботи в мого брата був день народження"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Che ne dice se ci mettessimo d'accordo reciprocamente",
+       "explanation": "Слово «reciprocamente» поруч із «mettersi d'accordo» звучить зайво й трохи незграбно. Італієць сказав би простіше.",
+       "better": "Che ne dice se ci mettessimo d'accordo così"
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "А так я згоден",
+       "explanation": "Стать відправника невідома, а переклад вжив чоловічий рід, хоча в оригіналі роду немає. Безпечніше обійтися нейтральним формулюванням.",
+       "better": "А так домовилися"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Che la nostra vicinanza sia serena e tranquilla.",
+       "explanation": "«Vicinanza» означає радше фізичну близькість, а не сусідські стосунки. Природніше сказати «rapporto di vicinato».",
+       "better": "Che il nostro rapporto di vicinato sia sereno e tranquillo."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Спасибі, тобі теж!",
+       "explanation": "Відправник увесь час звертається на «Ви» (lei), і раніше переклад теж тримав «ви». Раптовий перехід на «ти» до малознайомого сусіда звучить фамільярно і непослідовно.",
+       "better": "Дякую, вам теж!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і плавний: ввічливий тон українського сусіда добре переданий італійською, а розмовні репліки італійця звучать природно українською. Трапляються дрібні огріхи: граматична помилка «del appartamento», незграбні «reciprocamente» та «vicinanza», втрачене «минулої». Найпомітніше — раптовий перехід на «ти» в останній репліці."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5152,
+  "output_tokens": 1678,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,334 @@
+{
+ "key": "20261008-uk-es-3",
+ "conversation": {
+  "setup": {
+   "scenario": "friends",
+   "brief": "Two friends chat about the weekend, with jokes and teasing.",
+   "a": {
+    "lang": "uk",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "casual",
+    "gender": "unspecified",
+    "goal": "Talk the friend into a trip to the sea this weekend."
+   },
+   "b": {
+    "lang": "es",
+    "manner": "Regional: words and turns of phrase from one specific region or dialect of your language, in every message.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "Joke around, then agree only if the plan includes good food."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "шо робиш на вихідних їдемо на море давай я вже не можу в цьому місті сидіти там тепло і можна просто лежати і нічо не робити",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¿Qué haces el finde? Vámonos a la playa, venga, que ya no aguanto más en esta ciudad. Allí hace calor y puedes tirarte ahí a no hacer nada.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 780,
+    "output_tokens": 69,
+    "elapsed_ms": 1695.3744169986749,
+    "bot_input_tokens": 329,
+    "bot_output_tokens": 55
+   },
+   {
+    "side": "b",
+    "original": "Ay, mira tú qué ocurrente, \"tirarme ahí a no hacer nada\"... si eso ya lo hago aquí gratis, compadre jaja. Pero bueno, la playa me tienta, no te voy a mentir. ¿Y qué se come por allá? Porque si es para comer un bocata de tortilla seco en la arena, me quedo en casa. Yo quiero un buen pescaíto frito y unas cañas, ¿eh?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "О, ну ти даєш, \"поваляться там і нічо не робити\"... та я це й тут задарма вмію, друже, хаха. Але ладно, на море мене тягне, не буду брехати. А шо там їсти? Бо якщо сидіти на піску з сухим бутербродом з омлетом, то я краще вдома залишуся. Я хочу нормальної смаженої рибки і пивка, ага?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 995,
+    "output_tokens": 140,
+    "elapsed_ms": 2518.100458000845,
+    "bot_input_tokens": 392,
+    "bot_output_tokens": 156
+   },
+   {
+    "side": "a",
+    "original": "та буде тобі і рибка і пивко там на набережній повно кафешок де смажать свіжу рибу прямо при тобі і пиво холодне ще й з видом на воду а не на сусідський балкон хаха",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Que sí, hombre, tendrás tu pescaíto y tu cervecita. En el paseo marítimo hay un montón de chiringuitos donde te fríen el pescado fresco ahí mismo, delante de ti, y la cerveza bien fría, ¡y con vistas al mar en vez de al balcón del vecino! jaja",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1076,
+    "output_tokens": 115,
+    "elapsed_ms": 1837.2367500014661,
+    "bot_input_tokens": 524,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Jajaja, ¡ahí sí que me has convencido, picha! Pescaíto fresco, cerveza fría y el mar de fondo, que ya me veo yo con el cartucho de calamares en la mano. Cuenta conmigo, pero que conste que el primero que diga \"vámonos ya\" antes de la fritura paga las cañas, ¿eh? Y tú llévate la crema, que luego te me pones como un cangrejo y me toca aguantarte las quejas.",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Хаха, оце вже інша справа, друже! Свіжа рибка, холодне пиво і море перед очима, я вже уявляю себе з кульком кальмарів у руках. Я з тобою, але чур, хто перший скаже \"та давай уже поїдемо\" ще до смаженої риби, той платить за пиво, ага? І крем не забудь, а то потім будеш червоний як рак, а мені твоє скиглення слухати.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1234,
+    "output_tokens": 150,
+    "elapsed_ms": 2810.9742919987184,
+    "bot_input_tokens": 663,
+    "bot_output_tokens": 167
+   },
+   {
+    "side": "a",
+    "original": "ну все домовились їдемо тоді хаха а за крем не парся я візьму навіть на двох бо ти сам як той рак будеш якщо без нього залишишся і не скигли потім\n\nтільки скажи куди їдемо в одесу чи може кудись ближче бо я вже готовий хоч завтра зірватись",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Bueno, pues trato hecho, ¡nos vamos entonces, jaja! Y de la crema no te preocupes, que llevo hasta para los dos, porque tú solito te pones como un cangrejo si te quedas sin ella, y luego no te quejes.\n\nSolo dime adónde vamos, ¿a Odesa o a algún sitio más cerca? Que yo ya estoy listo para salir mañana mismo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1338,
+    "output_tokens": 145,
+    "elapsed_ms": 2252.2996249972493,
+    "bot_input_tokens": 748,
+    "bot_output_tokens": 113
+   },
+   {
+    "side": "b",
+    "original": "Jajaja, ¿a Odesa? ¡Pero tú de dónde sales, hombre! Yo hablaba de pescaíto frito y chiringuitos, y no sé si en Odesa se fríe igual, que eso suena más a borsch que a calamares. Mejor algo más cerca, que a mí me gusta el sur: Cádiz, Conil o por ahí, que allí el pescaíto es religión. ¿Tú desde dónde sales, o es que ya tienes el billete a Ucrania en el bolsillo?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Хахаха, в Одесу? Ти шо, звідки ти взявся! Я ж про смажену рибку і чірінгіто казав, і не знаю, чи в Одесі так смажать, воно більше на борщ схоже, ніж на кальмарів. Краще кудись ближче, я люблю південь: Кадіс, Коніль чи десь там, там рибка смажена як релігія. А ти звідки виїжджаєш, чи в тебе вже квиток до України в кишені?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1513,
+    "output_tokens": 167,
+    "elapsed_ms": 2819.4728339985886,
+    "bot_input_tokens": 971,
+    "bot_output_tokens": 182
+   },
+   {
+    "side": "a",
+    "original": "шо кадіс і коніль це ж іспанія я думав ми про наше море говоримо хаха а ти вже в андалусію зібрався 😄 я взагалі з україни виїжджаю тож якщо ти там то скажи де ти зараз бо я трохи загубився",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "¡Qué dices, Cádiz y Conil son España, yo pensaba que hablábamos de nuestro mar, jaja! ¿Y tú ya con la cabeza en Andalucía? 😄 Yo es que de Ucrania ni me muevo, así que si tú estás por allá, dime dónde andas ahora mismo, que me he perdido un poco.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1564,
+    "output_tokens": 125,
+    "elapsed_ms": 1907.790290999401,
+    "bot_input_tokens": 1024,
+    "bot_output_tokens": 94
+   },
+   {
+    "side": "b",
+    "original": "¡Ay, mare mía, que me he liado yo solo, jaja! Yo estoy en España, picha, en Andalucía, y daba por hecho que tú también, con lo del pescaíto y el \"venga\". 😅 Si tú estás en Ucrania, la cosa cambia, que de Cádiz a Odesa hay un buen palizón. Pero oye, si en Odesa hay buen pescado frito y algo rico que echarse al gaznate, me lo pienso. ¿Qué se come allí en la playa, a ver?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Ой, мамо, сам себе заплутав, хаха! Я в Іспанії, друже, в Андалусії, і був певен, що ти теж тут, з усім цим «пескаїто» і «давай». 😅 Якщо ти в Україні, то все міняється, бо від Кадіса до Одеси то ще той шлях. Але слухай, якщо в Одесі є файна смажена рибка і щось смачненьке, шоб залити в горлянку, я подумаю. А шо там їдять на пляжі, ану розкажи?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1585,
+    "output_tokens": 183,
+    "elapsed_ms": 2963.363708000543,
+    "bot_input_tokens": 1278,
+    "bot_output_tokens": 374
+   },
+   {
+    "side": "a",
+    "original": "ну от і розібрались хаха ти в іспанії а я тут мариную себе в місті 😄\n\nв одесі на пляжі їдять смажену хамсу і бичків ще креветки варені з пивом беруть і кукурудзу з відра і чебуреки хай і не дуже по-морськи але смачно\n\nможе тоді як будеш в україні то рванемо разом а цими вихідними я сам щось придумаю бо ти трохи далеко від одеси хаха",
+    "source_lang": "uk",
+    "target_lang": "es",
+    "translation": "Pues ya está, ya nos hemos aclarado, jaja. Tú en España y yo aquí, asándome en la ciudad 😄\n\nEn Odesa, en la playa, se come anchoa frita y chicharros (los bichki, unos pescaditos pequeños fritos), también gambas cocidas con cerveza, mazorca de maíz sacada de un cubo y chebureki (unas empanadillas fritas de carne). No son muy de mar que digamos, pero están buenísimos.\n\nA lo mejor, cuando vengas a Ucrania, nos pegamos la escapada juntos. Este finde ya me busco yo algo, que tú me pillas un pelín lejos de Odesa, jaja.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1678,
+    "output_tokens": 239,
+    "elapsed_ms": 3073.124041999108,
+    "bot_input_tokens": 1301,
+    "bot_output_tokens": 157
+   },
+   {
+    "side": "b",
+    "original": "Jajaja, pues mira, anchoa frita, gambas con cerveza y chebureki, ¡eso ya me suena a gloria bendita, compadre! Con eso me has ganado, que lo de la mazorca me lo salto, pero lo demás me lo meto entre pecho y espalda sin pestañear. 😄 Cuando vaya a Ucrania, nos pegamos la escapada a Odesa y pagas tú las cañas, que para eso eres el anfitrión. Este finde yo me voy al pescaíto a Conil y te mando una foto, pa que te mueras de envidia, ¿eh?",
+    "source_lang": "es",
+    "target_lang": "uk",
+    "translation": "Хахаха, ну дивись, смажена хамса, креветки з пивом і чебуреки, оце вже звучить як щось неймовірне, друже! Цим ти мене купив, кукурудзу з відра я пас, а решту зметаю не кліпнувши. 😄 Як приїду в Україну, зробимо ривок в Одесу, і пиво за тобою, ти ж господар. Цими вихідними я їду на смажену рибку в Коніль, скину тобі фотку, щоб ти аж позеленів від заздрощів, га?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1715,
+    "output_tokens": 187,
+    "elapsed_ms": 3222.22800000236,
+    "bot_input_tokens": 1698,
+    "bot_output_tokens": 214
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "поваляться там і нічо не робити",
+       "explanation": "«Поваляться» — неправильна форма дієслова, тут потрібен інфінітив.",
+       "better": "повалятися там і нічо не робити"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "чірінгіто",
+       "explanation": "Іспанське слово просто транслітероване, українському читачеві воно незрозуміле.",
+       "better": "пляжні кафешки"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "там рибка смажена як релігія",
+       "explanation": "Фраза звучить незграбно, по-українськи так не кажуть.",
+       "better": "там смажена рибка — це святе"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "Yo es que de Ucrania ni me muevo",
+       "explanation": "В оригіналі «я виїжджаю з України», тобто стартую звідти. Переклад каже «я з України нікуди не рушаю», а це спотворює сенс.",
+       "better": "Yo es que salgo desde Ucrania"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "сам себе заплутав",
+       "explanation": "Природніше сказати «сам заплутався».",
+       "better": "сам заплутався"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "з усім цим «пескаїто»",
+       "explanation": "Транслітерація «пескаїто» читачеві незрозуміла, краще просто написати «рибка».",
+       "better": "з усією цією рибкою"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "chicharros (los bichki, unos pescaditos pequeños fritos)",
+       "explanation": "Бички — це не «chicharros» (ставрида), а бичок-риба (gobio).",
+       "better": "gobios (los bichki, unos pescaditos pequeños fritos)"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "asándome en la ciudad",
+       "explanation": "«Мариную себе» означає «нудьгую, застряг», а не «смажуся від спеки».",
+       "better": "aquí amuermado en la ciudad"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "зробимо ривок в Одесу",
+       "explanation": "Це калька, по-розмовному кажуть «рванемо в Одесу».",
+       "better": "рванемо в Одесу"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом живий і розмовний, добре передає жарти, іспанські регіональні слівця та побутові реалії («cartucho», «chiringuitos», «позеленів від заздрощів»). Найсерйозніша помилка — у рядку 7: фразу «виїжджаю з України» перекладено як «нікуди не рушаю з України». Трапляються також дрібні неточності з назвами риб, транслітерації та незграбні кальки."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6662,
+  "output_tokens": 2577,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

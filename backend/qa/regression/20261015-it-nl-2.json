@@ -1,0 +1,289 @@
+{
+ "key": "20261015-it-nl-2",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "it",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "gentle",
+    "gender": "unspecified",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "casual",
+    "gender": "male",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Hallo! 👋😊 Welkom bij de praktijk! 🏥 Ik help je graag met een afspraak! 📅 Waar kan ik je mee helpen en sinds wanneer heb je er last van? 🤒❓",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ciao! 👋😊 Benvenuto allo studio! 🏥 Ti do una mano volentieri con un appuntamento! 📅 Cosa ti serve e da quando hai questo problema? 🤒❓",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1131,
+    "output_tokens": 77,
+    "elapsed_ms": 1528.9776249992428,
+    "bot_input_tokens": 340,
+    "bot_output_tokens": 82
+   },
+   {
+    "side": "a",
+    "original": "Ciao, sì grazie, allora, io avrei questo dolore che mi viene e poi va via, tipo alla schiena in basso ma a volte anche un po' sul fianco, non so se è la schiena o altro, comunque è da circa tre settimane che va e viene e vorrei riuscire a vedere qualcuno questa settimana, se possibile, perché poi la prossima sono fuori per lavoro.",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Hallo, ja graag. Ik heb last van een pijn die komt en gaat, ongeveer onderaan in mijn rug, maar soms ook een beetje in mijn zij. Ik weet niet zeker of het mijn rug is of iets anders. In ieder geval gaat het nu zo'n drie weken aan en uit, en ik zou graag deze week iemand kunnen zien, als dat mogelijk is, want volgende week ben ik voor werk weg.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1460,
+    "output_tokens": 160,
+    "elapsed_ms": 7658.512082998641,
+    "bot_input_tokens": 376,
+    "bot_output_tokens": 140
+   },
+   {
+    "side": "b",
+    "original": "Oei, dat klinkt vervelend! 😟 Drie weken is best lang, dus fijn dat je even langskomt! 💪 Ik kijk meteen even voor je naar een plekje deze week! 📅✨ Past het jou beter in de ochtend ☀️ of in de middag 🌆, en zijn er dagen waarop je echt niet kunt? 🙏😊",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Ahi, che fastidio! 😟 Tre settimane sono parecchie, meno male che passi a farti vedere! 💪 Guardo subito se c'è un buco per te questa settimana! 📅✨ Ti va meglio la mattina ☀️ o il pomeriggio 🌆, e ci sono giorni in cui proprio non puoi? 🙏😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1556,
+    "output_tokens": 128,
+    "elapsed_ms": 1887.9762500000652,
+    "bot_input_tokens": 582,
+    "bot_output_tokens": 132
+   },
+   {
+    "side": "a",
+    "original": "Allora, la mattina in teoria sarebbe meglio, anche se se c'è solo il pomeriggio mi adatto, basta che non sia troppo tardi tipo dopo le sei perché devo recuperare mio figlio da calcio, e poi giorni... mah, il giovedì ho una riunione fissa tutto il giorno, quindi quello proprio no, ma gli altri direi di sì.",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Eigenlijk zou de ochtend het fijnst zijn, maar als er alleen 's middags plek is, kan ik me daar ook op aanpassen. Als het maar niet te laat is, bijvoorbeeld na zessen, want dan moet ik mijn zoon van voetbal ophalen. Wat de dagen betreft, daar zou ik niet te veel op vastgepind willen worden: op donderdag heb ik een vaste vergadering die de hele dag duurt, dus dat lukt echt niet, maar de andere dagen zouden in principe moeten kunnen, als het u past.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1896,
+    "output_tokens": 204,
+    "elapsed_ms": 9917.57558300742,
+    "bot_input_tokens": 644,
+    "bot_output_tokens": 138
+   },
+   {
+    "side": "b",
+    "original": "Helemaal goed, dank je wel! 🙌 Donderdag laat ik dus links liggen 🚫 en ik zoek een ochtendplekje op 🌅 maandag, dinsdag, woensdag of vrijdag! 📅 Even checken: is er iets wat de pijn erger maakt, zoals bewegen 🏃, lang zitten 🪑 of plassen 🚽? En heb je ook koorts 🌡️ of bloed in je urine? 🩸 Dan kan ik het goed doorgeven aan de dokter! 👨‍⚕️😊",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Perfetto, grazie mille! 🙌 Quindi giovedì lo salto 🚫 e cerco un posticino al mattino 🌅 lunedì, martedì, mercoledì o venerdì! 📅 Solo un controllo: c'è qualcosa che peggiora il dolore, tipo muoversi 🏃, stare seduto a lungo 🪑 o fare pipì? 🚽 E hai anche la febbre 🌡️ o sangue nelle urine? 🩸 Così lo passo bene al dottore! 👨‍⚕️😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2046,
+    "output_tokens": 195,
+    "elapsed_ms": 2300.529333995655,
+    "bot_input_tokens": 918,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "a",
+    "original": "Ah ok, allora, la febbre no, quella non l'ho avuta, e sangue nelle urine nemmeno che io abbia visto, anche se devo dire che non ci faccio mica tanto caso, comunque il dolore mi sembra che peggiori quando sto seduto tanto, tipo in macchina o alla scrivania, mentre quando cammino un po' mi passa quasi, boh, per la pipì non saprei dirti, non ho notato niente di strano.",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Oh oké, nou, koorts heb ik niet gehad, en bloed in mijn urine heb ik ook niet gezien, al moet ik zeggen dat ik daar eigenlijk niet zo op let. In ieder geval lijkt de pijn erger te worden als ik lang zit, bijvoorbeeld in de auto of aan mijn bureau, terwijl het bijna weggaat als ik even loop. Over het plassen kan ik je niets zeggen, ik heb niets vreemds gemerkt.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2481,
+    "output_tokens": 177,
+    "elapsed_ms": 2294.0248340019025,
+    "bot_input_tokens": 977,
+    "bot_output_tokens": 161
+   },
+   {
+    "side": "b",
+    "original": "Dank je, dat is heel duidelijke info! 🙏😊 Ik noteer: pijn onderin de rug en zij, sinds ongeveer 3 weken, erger bij lang zitten 🪑 en beter bij lopen 🚶, geen koorts en niets geks met plassen! 📝✅ Ik heb woensdag om 9:30 ☀️ nog een plekje vrij bij de dokter! 👨‍⚕️📅 Past dat voor jou? 😊👍",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Grazie, info chiarissima! 🙏😊 Mi segno: dolore in basso alla schiena e al fianco, da circa 3 settimane, peggiora stando seduti a lungo 🪑 e migliora camminando 🚶, niente febbre e niente di strano con la pipì! 📝✅ Mercoledì alle 9:30 ☀️ ho ancora un posto libero dal dottore! 👨‍⚕️📅 Ti va bene? 😊👍",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2422,
+    "output_tokens": 165,
+    "elapsed_ms": 2748.225541989086,
+    "bot_input_tokens": 1295,
+    "bot_output_tokens": 170
+   },
+   {
+    "side": "a",
+    "original": "Mercoledì alle 9:30 direi che va benissimo, sì, anche perché così ho tutto il tempo di fare con calma e poi andare in ufficio dopo, che tanto mercoledì non ho niente di fisso, quindi lo prendo volentieri, grazie davvero, ma senti, per caso devo portare qualcosa, tipo la tessera sanitaria o degli esami vecchi che ho fatto l'anno scorso per altre cose?",
+    "source_lang": "it",
+    "target_lang": "nl",
+    "translation": "Woensdag om 9:30 komt me eigenlijk heel goed uit, ook omdat ik dan alles rustig kan doen en daarna naar kantoor kan gaan, want op woensdag heb ik toch niets vast staan, dus die afspraak neem ik graag. Hartelijk dank! Mag ik je nog even iets vragen: moet ik misschien iets meenemen, zoals mijn zorgpas of oude onderzoeksuitslagen van vorig jaar, die ik voor andere klachten heb laten doen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2608,
+    "output_tokens": 184,
+    "elapsed_ms": 2230.996333004441,
+    "bot_input_tokens": 1303,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "b",
+    "original": "Top, dan zet ik je vast in voor woensdag om 9:30! ✅📅🎉 Neem zeker je zorgpas 💳 en een geldig legitimatiebewijs 🪪 mee! 😊 Oude uitslagen 📄🔬 mogen ook mee, dan kan de dokter ze meteen bekijken! 👨‍⚕️👍 Kom het liefst 5 minuutjes eerder, dan is alles rustig geregeld! ⏰🙌 Fijn dat het gelukt is, en beterschap alvast! 🍀💪😊",
+    "source_lang": "nl",
+    "target_lang": "it",
+    "translation": "Perfetto, allora ti segno per mercoledì alle 9:30! ✅📅🎉 Porta la tessera sanitaria 💳 e un documento d'identità valido 🪪! 😊 Se hai degli esami vecchi 📄🔬 portali pure, così il dottore li guarda subito! 👨‍⚕️👍 Se riesci, arriva 5 minuti prima, così fai tutto con calma! ⏰🙌 Bene che siamo riusciti a incastrarlo, e intanto guarisci presto! 🍀💪😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2542,
+    "output_tokens": 193,
+    "elapsed_ms": 2257.787416994688,
+    "bot_input_tokens": 1649,
+    "bot_output_tokens": 205
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "In ieder geval gaat het nu zo'n drie weken aan en uit",
+       "explanation": "«Aan en uit gaan» kun je eerder van een lamp zeggen dan van pijn. Klinkt een beetje onhandig.",
+       "better": "In ieder geval komt en gaat het nu al zo'n drie weken"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "daar zou ik niet te veel op vastgepind willen worden",
+       "explanation": "Цієї думки в оригіналі немає. Там лише вагання «mah…», а переклад додає, ніби пацієнт не хоче, щоб його прив'язували до конкретних днів.",
+       "better": "Wat de dagen betreft... hm,"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "als het u past",
+       "explanation": "Цю ввічливу фразу додано від себе, в оригіналі її немає. До того ж вона раптом переходить на «u», хоча в усій розмові звертаються на «je».",
+       "better": "(weglaten)"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "stare seduto a lungo",
+       "explanation": "Стать пацієнта невідома, а в оригіналі сказано безособово. Тут без потреби вжито чоловічий рід.",
+       "better": "stare seduti a lungo"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Solo un controllo:",
+       "explanation": "Це дослівна калька з нідерландського «even checken». Італієць сказав би інакше.",
+       "better": "Una domanda veloce:"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Bene che siamo riusciti a incastrarlo, e intanto guarisci presto!",
+       "explanation": "Фраза звучить незграбно, а «intanto guarisci presto» є дослівною калькою побажання одужання.",
+       "better": "Che bello che ci siamo riusciti, e intanto rimettiti presto!"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний і природний. Емодзі та розмовний тон рецепціоніста передано добре, а плутані фрази пацієнта акуратно впорядковано м'якою мовою. Головна вада трапляється в рядку 4: туди додано думку і ввічливу фразу на «u», яких в оригіналі немає. Решта зауважень дрібні: кальки та зайвий чоловічий рід."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6578,
+  "output_tokens": 1921,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

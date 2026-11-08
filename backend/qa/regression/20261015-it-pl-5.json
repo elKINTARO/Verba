@@ -1,0 +1,282 @@
+{
+ "key": "20261015-it-pl-5",
+ "conversation": {
+  "setup": {
+   "scenario": "paperwork",
+   "brief": "Someone asks an acquaintance who works in an office about a residence permit.",
+   "a": {
+    "lang": "it",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "female",
+    "goal": "Find out which documents are needed and how long it takes."
+   },
+   "b": {
+    "lang": "pl",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Explain the documents, the deadlines and one step people usually get wrong."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "ciao scusa il disturbo so che lavori in ufficio e volevo chiederti una cosa sul permesso di soggiorno, sai quali documenti servono e quanto ci mette ad arrivare?",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Cześć, przepraszam, że przeszkadzam. Wiem, że pracujesz w biurze i chciałam cię o coś zapytać w sprawie karty pobytu: wiesz, jakie dokumenty są potrzebne i jak długo trzeba czekać na jej wydanie?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 883,
+    "output_tokens": 102,
+    "elapsed_ms": 9383.107166999253,
+    "bot_input_tokens": 349,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "b",
+    "original": "Cześć, wcale nie przeszkadzasz, chętnie pomogę. Najpierw musiałabym jednak wiedzieć, o jaki rodzaj karty pobytu chodzi: czasowy pobyt w celu pracy, nauki, połączenia z rodziną, a może coś innego? Od tego zależy zestaw dokumentów, więc zanim wymienię cokolwiek konkretnego, wolę się upewnić, żeby cię nie wprowadzić w błąd.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Ciao, non disturbi affatto, ti aiuto volentieri. Prima devo sapere che tipo di permesso di soggiorno ti serve: soggiorno temporaneo per lavoro, per studio, per ricongiungimento familiare o altro? I documenti dipendono da questo. Prima di elencarti qualcosa di preciso, voglio esserne sicura, così non ti do informazioni sbagliate.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1290,
+    "output_tokens": 144,
+    "elapsed_ms": 1947.0252079918282,
+    "bot_input_tokens": 432,
+    "bot_output_tokens": 171
+   },
+   {
+    "side": "a",
+    "original": "ah ok grazie mille, è per lavoro subordinato, ho già un contratto ma sono qui da poco con visto d'ingresso quindi credo sia il primo rilascio</Reasoning_effort>",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Ach, okej, dziękuję bardzo, chodzi o pracę najemną, mam już umowę, ale jestem tu od niedawna na podstawie wizy wjazdowej, więc myślę, że to będzie pierwsze wydanie.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1314,
+    "output_tokens": 86,
+    "elapsed_ms": 1772.387292003259,
+    "bot_input_tokens": 564,
+    "bot_output_tokens": 74
+   },
+   {
+    "side": "b",
+    "original": "Dziękuję, to wiele wyjaśnia. W takim razie podstawą jest wniosek o zezwolenie na pobyt czasowy i pracę, który trzeba złożyć osobiście w urzędzie wojewódzkim, i to jeszcze w czasie legalnego pobytu, czyli przed wygaśnięciem wizy. Do wniosku dołącza się zwykle: ważny paszport, cztery aktualne fotografie, załącznik nr 1 od pracodawcy, umowę, dokument potwierdzający ubezpieczenie zdrowotne, a także dowód wniesienia opłaty.\n\nCzas oczekiwania bywa bardzo różny w zależności od województwa, często to kilka miesięcy, a nierzadko dłużej. Najczęstszy błąd polega na tym, że ludzie zwlekają ze złożeniem wniosku i dopiero tuż przed końcem wizy orientują się, że nie zdążą, a przecież tylko w terminie wniosek zapewnia im legalny pobyt na czas rozpatrywania. Czy wiesz, do kiedy ważna jest twoja wiza?",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Ok, ecco come stanno le cose. Serve la domanda di permesso di soggiorno temporaneo per lavoro. Va presentata di persona all'ufficio del voivodato, e solo mentre il soggiorno è ancora legale, cioè prima che il visto scada. Alla domanda si allegano di solito: passaporto valido, quattro fotografie recenti, allegato n. 1 del datore di lavoro, contratto, documento che attesta l'assicurazione sanitaria e ricevuta del pagamento della tassa.\n\nI tempi di attesa cambiano molto da voivodato a voivodato. Spesso passano diversi mesi, e non di rado di più. L'errore più comune è rimandare la domanda. La gente se ne accorge solo poco prima della scadenza del visto, quando ormai non fa più in tempo. Solo una domanda presentata entro i termini garantisce il soggiorno legale durante l'esame della pratica. Fino a quando è valido il tuo visto?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1918,
+    "output_tokens": 339,
+    "elapsed_ms": 3339.6517079963814,
+    "bot_input_tokens": 689,
+    "bot_output_tokens": 396
+   },
+   {
+    "side": "a",
+    "original": "ah ok grazie chiarissimo, il visto scade a fine mese quindi devo muovermi subito\n\nma l'allegato n 1 lo compila il datore di lavoro vero? e le foto devono avere qualche formato particolare, e per la tassa quanto è e dove si paga</Reasoning_effort>",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Ach, okej, dziękuję, bardzo jasno wyjaśnione. Wiza wygasa z końcem miesiąca, więc muszę się od razu za to zabrać.\n\nAle załącznik nr 1 wypełnia pracodawca, prawda? Czy zdjęcia muszą mieć jakiś szczególny format? I ile wynosi opłata i gdzie ją wnieść?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1911,
+    "output_tokens": 139,
+    "elapsed_ms": 1869.8017500137212,
+    "bot_input_tokens": 975,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "b",
+    "original": "Tak, załącznik nr 1 wypełnia pracodawca, a ty tylko go dołączasz do wniosku, więc poproś o niego jeszcze dziś, bo firmy bywają z tym powolne. Zdjęcia mają mieć wymiary 35 × 45 mm, kolorowe, na jasnym tle, wykonane en face, z widocznymi oczami i bez nakrycia głowy. Najlepiej zrobić je u fotografa, który wie, o co chodzi, bo urzędnicy potrafią odrzucić zdjęcie niewłaściwej jakości.\n\nOpłata wynosi 440 zł i wnosi się ją przelewem na rachunek właściwego urzędu wojewódzkiego, którego numer znajdziesz na jego stronie internetowej, a potwierdzenie dołączasz do wniosku. Radziłabym jednak, abyś przed wizytą sprawdziła aktualne wymagania w swoim urzędzie, ponieważ szczegóły czasem się zmieniają.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Sì, l'allegato n. 1 lo compila il datore di lavoro. Tu lo allegni soltanto alla domanda. Chiedilo oggi stesso, perché le aziende sono lente. Le foto devono misurare 35 × 45 mm, a colori, su sfondo chiaro, di fronte, con gli occhi ben visibili e a capo scoperto. Falle fare da un fotografo che sa come si fanno, perché i funzionari respingono le foto di qualità sbagliata.\n\nLa tassa è di 440 zloty. Si paga con bonifico sul conto dell'ufficio del voivodato competente. Il numero lo trovi sul suo sito. La ricevuta la allegni alla domanda. Prima di andare in ufficio, controlla i requisiti aggiornati: i dettagli a volte cambiano.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2739,
+    "output_tokens": 285,
+    "elapsed_ms": 2977.2062499978347,
+    "bot_input_tokens": 1224,
+    "bot_output_tokens": 357
+   },
+   {
+    "side": "a",
+    "original": "perfetto grazie mille, mi hai salvata davvero\n\nchiedo l'allegato al datore oggi e prenoto il fotografo, poi guardo il sito del voivodato per il conto e se serve prenotare l'appuntamento\n\ngrazie ancora e scusa il disturbo",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Idealnie, dziękuję bardzo, naprawdę uratowałaś mnie.\n\nPoproszę dziś pracodawcę o załącznik i umówię się do fotografa, potem sprawdzę na stronie urzędu wojewódzkiego numer rachunku i to, czy trzeba umówić wizytę.\n\nJeszcze raz dziękuję i przepraszam za kłopot.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2334,
+    "output_tokens": 137,
+    "elapsed_ms": 2945.2837919961894,
+    "bot_input_tokens": 1367,
+    "bot_output_tokens": 100
+   },
+   {
+    "side": "b",
+    "original": "Nie ma za co, żaden kłopot, cieszę się, że mogłam pomóc. Jedno jeszcze dodam: złożony wniosek zachowaj w kopii razem z potwierdzeniem jego przyjęcia, bo właśnie ten dokument, ze stemplem urzędu, będzie dowodem twojego legalnego pobytu w czasie oczekiwania. Powodzenia, a gdyby coś się komplikowało, śmiało pisz.",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Di niente. Ho aiutato volentieri. Un'ultima cosa: conserva una copia della domanda presentata, insieme alla conferma di ricezione. Quel documento, con il timbro dell'ufficio, prova che il tuo soggiorno è legale mentre aspetti. Buona fortuna. Se ci sono complicazioni, scrivimi.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2887,
+    "output_tokens": 125,
+    "elapsed_ms": 2774.857583004632,
+    "bot_input_tokens": 1718,
+    "bot_output_tokens": 168
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Prima di elencarti qualcosa di preciso, voglio esserne sicura, così non ti do informazioni sbagliate.",
+       "explanation": "Для прямого стилю тут забагато пояснень і перестраховки. Досить коротко сказати, що від цього залежить список документів.",
+       "better": "Senza saperlo non posso elencarti i documenti."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Serve la domanda di permesso di soggiorno temporaneo per lavoro.",
+       "explanation": "В оригіналі йдеться про єдиний дозвіл на тимчасове перебування і роботу. У перекладі «і на роботу» стиснуто до «для роботи».",
+       "better": "Serve la domanda di permesso di soggiorno temporaneo e di lavoro."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Tu lo allegni soltanto alla domanda.",
+       "explanation": "Слова «allegni» в італійській немає, правильна форма дієслова — «alleghi».",
+       "better": "Tu lo alleghi soltanto alla domanda."
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "perché le aziende sono lente",
+       "explanation": "В оригіналі сказано, що фірми «бувають» повільними. Переклад перетворює це на загальне твердження про всі компанії.",
+       "better": "perché le aziende spesso sono lente"
+      },
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "perché i funzionari respingono le foto di qualità sbagliata",
+       "explanation": "В оригіналі сказано, що службовці «можуть» відхилити фото, а не роблять це завжди.",
+       "better": "perché i funzionari possono respingere le foto di qualità sbagliata"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "umówię się do fotografa",
+       "explanation": "Польською природніше сказати «запишуся до фотографа» через «u fotografa» або «na zdjęcia».",
+       "better": "umówię się u fotografa"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "naprawdę uratowałaś mnie",
+       "explanation": "Займенник у польській природніше ставити перед дієсловом.",
+       "better": "naprawdę mnie uratowałaś"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ho aiutato volentieri.",
+       "explanation": "Без додатка фраза звучить незграбно, італієць так не скаже.",
+       "better": "Ti ho aiutata volentieri."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад точно передає всі факти: документи, розміри фото, суму 440 злотих і строки. Розмовний тон італійських повідомлень у польській збережено. Головна вада — неіснуюче слово «allegni» в рядку 6. Також подекуди пом'якшувальні формулювання оригіналу перетворено на категоричні твердження, а місцями прямий стиль витримано не до кінця."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6311,
+  "output_tokens": 2050,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

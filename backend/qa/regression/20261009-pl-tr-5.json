@@ -1,0 +1,253 @@
+{
+ "key": "20261009-pl-tr-5",
+ "conversation": {
+  "setup": {
+   "scenario": "deadline",
+   "brief": "Two colleagues deal with a report that is late.",
+   "a": {
+    "lang": "pl",
+    "manner": "Emoji: lots of emoji, some standing in for words, plus exclamation marks.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Get the colleague's numbers today, because the report is due tomorrow at 9."
+   },
+   "b": {
+    "lang": "tr",
+    "manner": "Literary: careful, complete sentences, rich vocabulary, correct punctuation.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "Explain why the numbers are late and negotiate one more day."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Cześć! 👋 Słuchaj, raport jest na jutro na 9:00 ⏰😬 Dasz radę wrzucić mi dziś swoje liczby? 📊🙏 Bez nich jestem w lesie 🌲😅 Daj znać, o której będziesz miał gotowe! 💪✨",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Merhaba! 👋 Bak, rapor yarın sabah 9:00'a kadar lazım ⏰😬 Bugün rakamlarını bana gönderebilir misin? 📊🙏 Onlar olmadan hiçbir şey yapamıyorum, resmen çaresizim 🌲😅 Ne zaman hazır olacağını haber ver! 💪✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 817,
+    "output_tokens": 133,
+    "elapsed_ms": 1983.0076660000486,
+    "bot_input_tokens": 338,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "b",
+    "original": "Merhaba! Haklısın, rakamları bugün iletmem gerekiyordu; gecikme için gerçekten özür dilerim. Maalesef, muhasebeden gelecek son verilerde tutarsızlıklar çıktı ve bunları düzeltmeden sana yanlış bir tablo göndermek istemedim. Bugün elimdeki kısmı kontrol edip sana taslak olarak iletebilirim; nihai ve doğrulanmış rakamlar için ise yarın öğlene kadar bir gün daha süre tanırsan çok minnettar olurum. Bu sana uyar mı?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Masz rację, liczby miałem przekazać dziś. Spóźniłem się. W ostatnich danych z księgowości wyszły niezgodności. Nie wyślę ci błędnej tabeli, dopóki ich nie poprawię. Dziś sprawdzę to, co mam, i wyślę ci szkic. Ostateczne, zweryfikowane liczby dostaniesz jutro do południa. Potrzebuję jeszcze jednego dnia. Pasuje ci to?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1266,
+    "output_tokens": 170,
+    "elapsed_ms": 2461.6072500066366,
+    "bot_input_tokens": 450,
+    "bot_output_tokens": 214
+   },
+   {
+    "side": "a",
+    "original": "Hmm, jutro do południa to niestety za późno 😬⏰ Raport muszę oddać jutro o 9:00 rano! 😱 Szkic dziś bardzo mi pomoże 🙏📊 Możesz go wrzucić jeszcze dziś, np. do wieczora? 🕕✨ Oznaczę w raporcie, że dane są wstępne, a Ty dasz znać, co się zmieni po korekcie 💪😊 Dasz radę? 🤝",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Hmm, yarın öğlene kadar maalesef çok geç 😬⏰ Raporu yarın sabah saat 9:00'da teslim etmem gerekiyor! 😱 Taslak bugün bana çok yardımcı olur 🙏📊 Onu bugün, mesela akşama kadar gönderebilir misin? 🕕✨ Raporda verilerin ön veri olduğunu belirteceğim, sen de düzeltmeden sonra neyin değiştiğini bana bildirirsin 💪😊 Yetiştirebilir misin? 🤝",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1264,
+    "output_tokens": 200,
+    "elapsed_ms": 2716.7230829945765,
+    "bot_input_tokens": 620,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "b",
+    "original": "Elbette, bu çözüm bana da çok makul geliyor; anlayışın için teşekkür ederim. Taslak rakamları bugün saat 18:00'e kadar sana göndereceğim ve raporda ön veri olarak belirtmen konusunda hemen hemfikirim. Düzeltmeler tamamlanır tamamlanmaz da neyin değiştiğini ayrıntılı biçimde sana ileteceğim; böylece raporunu sabah 9:00'dan önce güncelleyebilirsin. Bu düzenle ilerleyelim mi?",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Zgoda. Szkic liczb wyślę dziś do 18:00. Oznacz je w raporcie jako dane wstępne. Gdy tylko skończę korekty, opiszę ci dokładnie, co się zmieniło, i zdążysz zaktualizować raport przed 9:00 rano. Działamy tak.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1627,
+    "output_tokens": 113,
+    "elapsed_ms": 2031.9049999961862,
+    "bot_input_tokens": 864,
+    "bot_output_tokens": 200
+   },
+   {
+    "side": "a",
+    "original": "Super, dzięki! 🙌🎉 Czekam na szkic do 18:00 ⏰📊 Oznaczę wszystko jako dane wstępne ✅ i dam znać, jak tylko coś wpadnie! 💪😊 Jakby coś wyszło po drodze, pisz śmiało! 📲👍 Jesteś wielki! 🙏✨",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Harika, teşekkürler! 🙌🎉 Taslağı saat 18:00'e kadar bekliyorum ⏰📊 Her şeyi ön veri olarak işaretleyeceğim ✅ ve herhangi bir şey gelir gelmez sana haber vereceğim! 💪😊 Yol boyunca bir sorun çıkarsa çekinmeden yaz! 📲👍 Harikasın, sağ ol! 🙏✨",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1590,
+    "output_tokens": 161,
+    "elapsed_ms": 2220.6140420021256,
+    "bot_input_tokens": 902,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Rica ederim, ben teşekkür ederim; bu esnekliğin için gerçekten minnettarım. Taslağı saat 18:00'e kadar mutlaka iletmiş olacağım, bir aksilik çıkarsa da seni önceden haberdar ederim. Düzeltilmiş rakamlar da elime ulaşır ulaşmaz sana ulaşacak. Kolay gelsin, akşama görüşürüz!",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Nie ma za co. Dzięki za elastyczność. Szkic wyślę najpóźniej do 18:00. Jeśli coś pójdzie nie tak, dam Ci znać wcześniej. Poprawione liczby dostaniesz, jak tylko do mnie trafią. Powodzenia, do wieczora.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1913,
+    "output_tokens": 113,
+    "elapsed_ms": 1944.2138330050511,
+    "bot_input_tokens": 1225,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "Dzięki wielkie! 🙏🎉 Do wieczora, trzymam kciuki! 🤞📊 Powodzenia z korektami! 💪😊",
+    "source_lang": "pl",
+    "target_lang": "tr",
+    "translation": "Çok teşekkürler! 🙏🎉 Akşama kadar, parmaklarımı çapraz tutuyorum! 🤞📊 Düzeltmelerde bol şans! 💪😊",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1688,
+    "output_tokens": 72,
+    "elapsed_ms": 905.1071659996524,
+    "bot_input_tokens": 1145,
+    "bot_output_tokens": 63
+   },
+   {
+    "side": "b",
+    "original": "Teşekkür ederim, bol şans dileğin beni de rahatlattı. Akşam görüşmek üzere, kolay gelsin!",
+    "source_lang": "tr",
+    "target_lang": "pl",
+    "translation": "Dziękuję, twoje życzenia powodzenia też mnie uspokoiły. Do zobaczenia wieczorem, powodzenia!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1689,
+    "output_tokens": 52,
+    "elapsed_ms": 903.5019160000957,
+    "bot_input_tokens": 1451,
+    "bot_output_tokens": 55
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Oznacz je w raporcie jako dane wstępne.",
+       "explanation": "Відправник лише погоджується з ідеєю колеги позначити дані як попередні. Переклад перетворює це на наказ, хоча колега сам це запропонував.",
+       "better": "Oznaczenie ich w raporcie jako dane wstępne pasuje."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Yol boyunca bir sorun çıkarsa",
+       "explanation": "«Po drodze» перекладено дослівно як «по дорозі». Турецькою це звучить неприродно, тут ідеться про «тим часом».",
+       "better": "Bu arada bir sorun çıkarsa"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 7,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "Akşama kadar, parmaklarımı çapraz tutuyorum!",
+       "explanation": "«Do wieczora» означає «до зустрічі ввечері», а не «до вечора». «Тримати кулаки» передано калькою про схрещені пальці, яка в турецькій не є живим висловом.",
+       "better": "Akşam görüşürüz, şimdiden kolay gelsin!"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Dziękuję, twoje życzenia powodzenia też mnie uspokoiły.",
+       "explanation": "Обрано прямий стиль, але переклад зберіг теплу, розлогу ввічливість оригіналу. Слід було скоротити до сухої короткої фрази.",
+       "better": "Dzięki."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад точно передає числа, час і домовленості, а прямий стиль у більшості реплік B витримано добре. Слабкі місця: дослівні кальки в турецькій («Akşama kadar», схрещені пальці, «yol boyunca») і остання репліка B, яка не переписана в прямому стилі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5680,
+  "output_tokens": 2245,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

@@ -1,0 +1,296 @@
+{
+ "key": "20261009-pl-uk-4",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "pl",
+    "manner": "Rambling: long tangled sentences that change direction halfway, with asides.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Привіт! Це підтримка магазину 👋 Бачу, що тобі привезли не те замовлення, от капєц, сорі за це! Давай я тобі швиденько замінимо на правильний товар, ок? Скинь, будь ласка, номер замовлення і що саме прийшло 🙌",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Hej! Tu wsparcie sklepu 👋 Widzę, że dostałaś nie to zamówienie, no szok, sorki za to! Wymienimy ci to szybciutko na właściwy towar, ok? Podeślij mi, proszę, numer zamówienia i co dokładnie przyszło 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 954,
+    "output_tokens": 111,
+    "elapsed_ms": 1987.720208002429,
+    "bot_input_tokens": 349,
+    "bot_output_tokens": 104
+   },
+   {
+    "side": "a",
+    "original": "Cześć, no właśnie, dobrze że się odezwałaś, bo już myślałam, że będę musiała pisać na tę skrzynkę mailową, która nigdy nie odpisuje, ale mniejsza z tym. Numer zamówienia to 48213, zamawiałam czarną kurtkę przejściową w rozmiarze M, a przyszła mi dokładnie ta sama, tylko w XL, więc w sumie nie wiem, czy to pomyłka magazynu, czy ktoś się pomylił przy pakowaniu, w każdym razie w tym rozmiarze mogę się w niej zmieścić razem z kocem, he he.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Привіт. Добре, що ти написала. Я вже думала, що доведеться писати на ту поштову скриньку, яка ніколи не відповідає, але це неважливо. Номер замовлення — 48213. Я замовила чорну куртку на міжсезоння, розмір M. Прийшла така сама, тільки XL. Не знаю, чи це помилка складу, чи хтось помилився під час пакування. У цьому розмірі я вміщуся в неї разом із ковдрою, хе-хе.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1293,
+    "output_tokens": 173,
+    "elapsed_ms": 2478.558124996198,
+    "bot_input_tokens": 438,
+    "bot_output_tokens": 226
+   },
+   {
+    "side": "b",
+    "original": "Хахах, ковдра в комплекті — це вже бонус, але ні, так не піде 😄 Дякую, що скинула номер! Тоді робимо так: я відправляю тобі правильну M-ку, а XL-ку ти потім просто віддаси кур'єру або на пошті, все за наш рахунок. Норм такий варіант? І підкажи, будь ласка, чи та сама адреса доставки лишається?",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Hahah, koc w zestawie to już bonus, ale nie, tak się nie da 😄 Dzięki, że podesłałaś numer! To robimy tak: wysyłam ci właściwą M-kę, a XL-kę potem po prostu oddasz kurierowi albo na poczcie, wszystko na nasz koszt. Pasuje ci taka opcja? I daj znać, czy adres dostawy zostaje ten sam?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1393,
+    "output_tokens": 151,
+    "elapsed_ms": 2190.7365410006605,
+    "bot_input_tokens": 626,
+    "bot_output_tokens": 145
+   },
+   {
+    "side": "a",
+    "original": "Tak, w sumie pasuje mi taka opcja, wymiana na M-kę jest dokładnie tym, o co mi chodziło od początku, tylko mam jedno małe pytanie, bo kiedyś w innym sklepie wysłali mi nową rzecz, a potem i tak kazali czekać na zwrot tej starej, więc wolę się upewnić: czy tę M-kę wyślecie od razu, jeszcze zanim oddam XL-kę, czy dopiero jak paczka do was dojedzie? Adres zostaje ten sam, ten co przy zamówieniu, na Kwiatowej, chociaż jakbyś mogła zerknąć, czy tam na pewno jest numer mieszkania, bo ostatnio kurier dzwonił do mnie z klatki obok i trochę się zgubił.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Так, цей варіант мені підходить. Заміна на M — це саме те, чого я хотіла з самого початку. Одне питання. В іншому магазині мені колись надіслали нову річ, а потім усе одно змусили чекати, поки повернуть стару. Тому уточнюю: M-ку ви відправите одразу, до того як я віддам XL-ку, чи тільки коли посилка дійде до вас? Адреса та сама, що в замовленні, на Квітковій. Перевір, чи там точно є номер квартири. Минулого разу кур'єр зателефонував мені з сусіднього під'їзду і загубився.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1725,
+    "output_tokens": 215,
+    "elapsed_ms": 2839.9403750008787,
+    "bot_input_tokens": 815,
+    "bot_output_tokens": 285
+   },
+   {
+    "side": "b",
+    "original": "Розумію, після такого стрімаюсь теж була б напружена 😅 Тепер по суті: M-ку відправляємо одразу, чекати на XL-ку не треба, це точно, жодних заморочок. Зараз гляну адресу в замовленні, щоб квартира була на місці. Підтверди, будь ласка, номер квартири і під'їзд, щоб кур'єр вдруге не заблукав 🙌",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Rozumiem, po takiej historii też byłabym spięta 😅 A teraz do rzeczy: M-kę wysyłamy od razu, na XL-kę nie trzeba czekać, to na pewno, żadnych komplikacji. Zaraz zerknę na adres w zamówieniu, czy jest tam numer mieszkania. Potwierdź mi, proszę, numer mieszkania i klatkę, żeby kurier drugi raz się nie zgubił 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1826,
+    "output_tokens": 166,
+    "elapsed_ms": 2097.4938750005094,
+    "bot_input_tokens": 986,
+    "bot_output_tokens": 146
+   },
+   {
+    "side": "a",
+    "original": "Jasne, już podaję, tylko muszę sobie przypomnieć, bo zawsze mi się mieszają, że niby klatka B, ale w sumie na domofonie jest to oznaczone inaczej, no więc: Kwiatowa 12, klatka B, mieszkanie 27, a jakby kurier znowu się zgubił, to niech dzwoni do mnie, a nie do sąsiadów, bo pani spod dwudziestki ósemki już dwa razy odbierała moje paczki i chyba ma mnie trochę dość, he he.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Адреса: Квіткова, 12, під'їзд B, квартира 27. На домофоні під'їзд позначений інакше, але це він. Якщо кур'єр знову заблудиться, хай дзвонить мені, не сусідам. Жінка з двадцять восьмої вже двічі приймала мої посилки і, схоже, їй це вже обридло, хе-хе.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2058,
+    "output_tokens": 130,
+    "elapsed_ms": 2420.9878749970812,
+    "bot_input_tokens": 1266,
+    "bot_output_tokens": 191
+   },
+   {
+    "side": "b",
+    "original": "Записала: Квіткова, 12, під'їзд B, кв. 27, і окремо дописала кур'єру, що на домофоні під'їзд позначений інакше і що дзвонити треба тобі, а не сусідам 😄 Бідна жінка з 28-ї, їй уже пора медаль давати хахах. Нову M-ку відправляємо одразу, я скину тобі трек-номер, як тільки він з'явиться. Ще щось підказати чи на цьому все? 🙌",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Zapisałam: Kwiatowa 12, klatka B, m. 27, i osobno dopisałam kurierowi, że na domofonie klatka jest oznaczona inaczej i że ma dzwonić do ciebie, a nie do sąsiadów 😄 Biedna pani z 28 już by powinna dostać medal, haha. Nową M-kę wysyłamy od razu, podeślę ci numer przesyłki, jak tylko się pojawi. Podpowiedzieć ci coś jeszcze, czy to już wszystko? 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2067,
+    "output_tokens": 191,
+    "elapsed_ms": 2474.240000003192,
+    "bot_input_tokens": 1262,
+    "bot_output_tokens": 169
+   },
+   {
+    "side": "a",
+    "original": "Nie, to chyba już wszystko, no może jeszcze jedno, bo tak sobie pomyślałam, że ta XL-ka jest już u mnie w domu i nikt mi nie powiedział, kiedy dokładnie mam ją oddać ani czy muszę ją jakoś specjalnie zapakować, bo oryginalny karton trochę mi się rozerwał przy otwieraniu, ale metki są wszystkie na miejscu, więc chyba nie powinno być problemu, prawda? A tak poza tym bardzo dziękuję za pomoc, naprawdę miła z ciebie osoba, i przepraszam, że tyle gadam, ale lepiej dopytać niż potem się martwić.",
+    "source_lang": "pl",
+    "target_lang": "uk",
+    "translation": "Ні, це все. Ще одне. XL-ка вже в мене вдома, а коли саме її віддавати і чи треба якось особливо пакувати — мені ніхто не сказала. Оригінальна коробка порвалася, коли я відкривала її. Бирки всі на місці, тож проблем не буде. Так? Дякую за допомогу. Ви добра людина. Вибач, що так багато пишу, але краще перепитати, ніж потім хвилюватися.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2140,
+    "output_tokens": 161,
+    "elapsed_ms": 2524.995209001645,
+    "bot_input_tokens": 1648,
+    "bot_output_tokens": 247
+   },
+   {
+    "side": "b",
+    "original": "Та ти що, пиши скільки треба, мені не складно 😄 Бирки на місці, то взагалі супер, з цим проблем не буде. Коробка порвалася — не страшно, просто запакуй куртку в щільний пакет або будь-яку коробку, яка є вдома. Віддаси кур'єру, коли він привезе M-ку, або занесеш на пошту, як тобі зручніше, поспіху нема. Чекай на трек, і гарного тобі дня! 🙌",
+    "source_lang": "uk",
+    "target_lang": "pl",
+    "translation": "Ależ co ty, pisz ile trzeba, nie mam z tym problemu 😄 Metki na miejscu, to w ogóle super, z tym nie będzie problemu. Pudełko się podarło? Spokojnie, zapakuj kurtkę w porządną folię albo w jakiś karton, który masz w domu. Oddasz kurierowi, jak przywiezie M-kę, albo zaniesiesz na pocztę, jak ci wygodniej, nigdzie się nie spieszy. Czekaj na numer przesyłki i miłego dnia! 🙌",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2112,
+    "output_tokens": 199,
+    "elapsed_ms": 2685.4842500033556,
+    "bot_input_tokens": 1592,
+    "bot_output_tokens": 173
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "змусили чекати, поки повернуть стару",
+       "explanation": "В оригіналі магазин чекав, поки клієнтка поверне стару річ. У перекладі незрозуміло, хто й кому її повертає.",
+       "better": "змусили чекати, поки стару річ отримають назад"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "кур'єр зателефонував мені з сусіднього під'їзду і загубився",
+       "explanation": "Порядок дій вийшов дивний: «зателефонував, а потім загубився». Крім того, про людину кажуть «заблукав», а не «загубився».",
+       "better": "кур'єр дзвонив мені з сусіднього під'їзду, бо трохи заблукав"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "знову заблудиться",
+       "explanation": "«Заблудиться» — русизм. Українською природно сказати «заблукає».",
+       "better": "знову заблукає"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "мені ніхто не сказала",
+       "explanation": "Граматична помилка: «ніхто» вимагає дієслова чоловічого роду.",
+       "better": "мені ніхто не сказав"
+      },
+      {
+       "criterion": "style",
+       "severity": "notable",
+       "quote": "Ви добра людина.",
+       "explanation": "Усю розмову співрозмовниці на «ти», а тут раптом з'являється «Ви». У тому ж повідомленні далі знову «вибач», тож звертання непослідовне.",
+       "better": "Ти добра людина."
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "w porządną folię",
+       "explanation": "В оригіналі йдеться про щільний пакет, а «folia» означає плівку для обгортання. Це трохи інша порада.",
+       "better": "w mocną torbę foliową"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Ależ co ty, pisz ile trzeba, nie mam z tym problemu",
+       "explanation": "«Ależ co ty» звучить книжно для дружнього тону. Крім того, слово «problem» повторюється в сусідніх реченнях.",
+       "better": "No coś ty, pisz ile chcesz, żaden kłopot"
+      }
+     ]
+    }
+   ],
+   "summary": "Переклад загалом точний: числа, адреси й розміри передано правильно, а дружній тон польською і стислий тон українською витримано добре. Трапляються граматичні та лексичні огріхи в українських репліках («ніхто не сказала», «заблудиться») і непослідовне звертання «Ви» замість «ти». Подекуди злегка зміщено зміст, наприклад, хто кому повертає річ і що саме означає «щільний пакет»."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 6846,
+  "output_tokens": 2163,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

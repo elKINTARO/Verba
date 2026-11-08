@@ -1,0 +1,320 @@
+{
+ "key": "20261002-ar-nl-1",
+ "conversation": {
+  "setup": {
+   "scenario": "interview",
+   "brief": "A job candidate and a hiring manager arrange and discuss an interview.",
+   "a": {
+    "lang": "ar",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "blunt",
+    "gender": "male",
+    "goal": "As the candidate, learn the salary range and whether remote work is possible."
+   },
+   "b": {
+    "lang": "nl",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the manager, check the candidate's experience and agree on an interview time."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "السلام عليكم استاذ، معك احمد، شكرا علي دعوتك لي للمقابلة. قبل ما نحدد الموعد حبيت اسال عن نطاق الراتب للوظيفه وهل ممكن العمل عن بعد؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Hoi, met Ahmed. Bedankt voor de uitnodiging voor het gesprek. Voor we een afspraak vastleggen: wat is de salarisrange voor de functie? En is werken op afstand mogelijk?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 798,
+    "output_tokens": 80,
+    "elapsed_ms": 1928.3576249727048,
+    "bot_input_tokens": 395,
+    "bot_output_tokens": 93
+   },
+   {
+    "side": "b",
+    "original": "Hey Ahmed, goed dat je reageert! Qua salaris hangt het echt af van je ervaring, maar we zitten ergens tussen de 3500 en 4500 bruto per maand, dus best netjes. Thuiswerken kan gewoon 2 dagen per week, de rest komen we lekker op kantoor. Wat heb je eigenlijk de laatste jaren gedaan qua werk, dan kan ik inschatten waar je zou uitkomen?",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "أهلاً أحمد، سعيد بتواصلك معي! بخصوص الراتب، الأمر يعتمد فعلاً على خبرتك، لكن بشكل عام يتراوح بين 3500 و4500 يورو إجمالي شهرياً، وهو مبلغ لا بأس به. بخصوص العمل عن بعد، يمكن العمل من المنزل يومين في الأسبوع، وباقي الأيام نكون في المكتب. ولو تكرمت، حبيت أعرف ما الذي عملت عليه في السنوات الأخيرة من حيث الخبرة العملية، حتى أتمكن من تقدير الفئة التي تناسبك من الراتب.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1098,
+    "output_tokens": 272,
+    "elapsed_ms": 3422.920292010531,
+    "bot_input_tokens": 413,
+    "bot_output_tokens": 162
+   },
+   {
+    "side": "a",
+    "original": "تمام شكرا جزيلا علي التوضيح. يعني الراتب بين 3500 و4500 يورو والعمل عن بعد يومين فالاسبوع، كده واضح. انا اشتغلت حوالي خمس سنوات فمجال التسويق الرقمي، وادرت حملات اعلانيه وفريق صغير من ثلاثه اشخاص.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Oké, bedankt voor de toelichting. Dus salaris tussen 3500 en 4500 euro, en 2 dagen per week thuiswerken, dat is duidelijk. Ik heb ongeveer vijf jaar in digitale marketing gewerkt, advertentiecampagnes geleid en een klein team van drie mensen aangestuurd.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1160,
+    "output_tokens": 123,
+    "elapsed_ms": 2020.1641249586828,
+    "bot_input_tokens": 733,
+    "bot_output_tokens": 134
+   },
+   {
+    "side": "b",
+    "original": "Nice, dat klinkt als precies wat we zoeken, vooral dat je al een team hebt aangestuurd. Met welke tools en kanalen werkte je het meest, Google Ads, Meta, of meer iets anders? En heb je ook budgetten beheerd, ongeveer hoeveel per maand?",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "جميل، هذا يبدو تمامًا كما نبحث عنه، خصوصًا أنك أدرت فريقًا من قبل. لو تكرمت، ما هي الأدوات والقنوات التي عملت بها أكثر، مثل Google Ads أو Meta، أم شيء آخر؟ وهل سبق لك أن أدرت ميزانيات أيضًا؟ وإذا أمكن، كم كانت تقريبًا شهريًا؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1346,
+    "output_tokens": 165,
+    "elapsed_ms": 2677.633208979387,
+    "bot_input_tokens": 698,
+    "bot_output_tokens": 108
+   },
+   {
+    "side": "a",
+    "original": "اشتغلت اكتر علي Google Ads و Meta، وكمان شويه علي تيك توك. ايوه ادرت ميزانيات، تقريبا من 20 الف ل 30 الف يورو فالشهر. وبالنسبه للموعد، متي يناسبك نحدد المقابله؟",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Ik heb vooral met Google Ads en Meta gewerkt, en ook wat met TikTok. Ja, ik heb budgetten beheerd, ongeveer tussen de 20.000 en 30.000 euro per maand. En wat betreft de afspraak, wanneer komt het je uit om de sollicitatie in te plannen?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1378,
+    "output_tokens": 116,
+    "elapsed_ms": 2249.0917919785716,
+    "bot_input_tokens": 1032,
+    "bot_output_tokens": 110
+   },
+   {
+    "side": "b",
+    "original": "Top, dat is precies wat we nodig hebben, mooie budgetten ook man. Ik zit donderdag of vrijdag nog open, bijvoorbeeld donderdag om 14:00 of vrijdag om 10:00. Wat past jou het best?",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "ممتاز، هذا بالضبط اللي محتاجينه، وميزانيات جميلة كمان ماشاء الله. عندي وقت فاضي يوم الخميس أو الجمعة، مثلا الخميس الساعة 2 الضهر أو الجمعة الساعة 10 الصبح. أي وقت يناسبك أكتر، لو تكرمت؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1530,
+    "output_tokens": 134,
+    "elapsed_ms": 2455.66695794696,
+    "bot_input_tokens": 922,
+    "bot_output_tokens": 90
+   },
+   {
+    "side": "a",
+    "original": "الخميس الساعه 2 يناسبني تمام، وهل المقابله ستكون اونلاين ولا فالمكتب؟ وكمان لو ممكن تاكد لي ان العمل عن بعد يومين فالاسبوع مكتوب فالعقد.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Business:\nDonderdag om 14:00 past mij prima. Is het gesprek online of op kantoor? Bevestig ook graag dat de twee dagen thuiswerken per week in het contract wordt opgenomen.\n\nCasual:\nDonderdag 14:00 is top voor mij. Is het gesprek online of op kantoor? En check even of die twee dagen thuiswerken ook echt in het contract komt te staan.\n\nBlunt:\nDonderdag 14:00 is goed. Online of op kantoor? Bevestig dat de twee dagen thuiswerken in het contract staat.\n\nGentle:\nDonderdag om 14:00 komt heel goed uit. Mag ik vragen of het gesprek online is of op kantoor? En zou je ook kunnen checken of de twee dagen thuiswerken per week in het contract wordt vastgelegd?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1477,
+    "output_tokens": 291,
+    "elapsed_ms": 3706.9867909885943,
+    "bot_input_tokens": 1276,
+    "bot_output_tokens": 97
+   },
+   {
+    "side": "b",
+    "original": "Haha, je stuurde er nogal wat versies tegelijk, maar ik snap je vraag wel. Donderdag 14:00 staat dan, we doen het gewoon op kantoor, dan kun je meteen het team ontmoeten. Die 2 dagen thuiswerken kan ik niet nu al beloven voor het contract, dat bespreken we in het gesprek zelf en dan kijken we wat we kunnen vastleggen. Chill zo?",
+    "source_lang": "nl",
+    "target_lang": "ar",
+    "translation": "ههه، بعت كذا نسخة مرة واحدة، بس فاهم قصدك. خلاص يبقى الخميس الساعة 2، وهنعملها في المكتب عشان كده تقدر تتعرف علي الفريق على طول. بالنسبة ليومين الشغل من البيت، مش هقدر أأكدهم دلوقتي في العقد، هنتكلم عن ده في المقابلة نفسها ونشوف هنقدر نثبت إيه بالظبط. تمام كده؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5",
+    "input_tokens": 1542,
+    "output_tokens": 181,
+    "elapsed_ms": 3630.3537919884548,
+    "bot_input_tokens": 1303,
+    "bot_output_tokens": 158
+   },
+   {
+    "side": "a",
+    "original": "تمام، مفيش مشكله، نتكلم فيه وقت المقابله. بس ياريت بس تبعت لي العنوان بالظبط وانا هكون هناك الخميس الساعه 2 ان شاء الله.",
+    "source_lang": "ar",
+    "target_lang": "nl",
+    "translation": "Prima, geen probleem, we bespreken het tijdens het gesprek. Stuur me alleen het exacte adres en ik ben donderdag om 14:00 daar.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-4-5",
+    "input_tokens": 1090,
+    "output_tokens": 44,
+    "elapsed_ms": 1386.129540973343,
+    "bot_input_tokens": 1554,
+    "bot_output_tokens": 86
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "وهو مبلغ لا بأس به",
+       "explanation": "«best netjes» означає «цілком пристойно», а «لا بأس به» звучить як «непогано, терпимо», тобто оцінку трохи занижено.",
+       "better": "وهو مبلغ جيد جداً"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ولو تكرمت، حبيت أعرف",
+       "explanation": "Розмовне «حبيت» вклинено в літературне речення, через що стиль звучить змішано.",
+       "better": "ولو تكرمت، أود أن أعرف"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "هذا يبدو تمامًا كما نبحث عنه",
+       "explanation": "Конструкція «يبدو تمامًا كما» скалькована й звучить трохи незграбно.",
+       "better": "يبدو هذا تمامًا ما نبحث عنه"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "om de sollicitatie in te plannen",
+       "explanation": "«Sollicitatie» означає саму заявку на роботу, а не співбесіду. Носій мови сказав би «gesprek» або «sollicitatiegesprek».",
+       "better": "om het gesprek in te plannen"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "wanneer komt het je uit",
+       "explanation": "Для прямого стилю формулювання надто ввічливе. Тут потрібне коротке пряме питання.",
+       "better": "Wanneer plannen we het gesprek?"
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "وميزانيات جميلة كمان ماشاء الله",
+       "explanation": "Релігійний вислів «ماشاء الله» додано від себе, в оригіналі було лише фамільярне «man».",
+       "better": "وميزانيات حلوة كمان يا صاحبي"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "misunderstanding",
+       "severity": "critical",
+       "quote": "Business:\nDonderdag om 14:00 past mij prima.",
+       "explanation": "Замість одного перекладу отримувач побачив чотири варіанти в різних стилях разом зі службовими заголовками. Це його здивувало, і він прямо про це написав.",
+       "better": "Donderdag 14:00 is goed. Online of op kantoor? Bevestig dat de twee dagen thuiswerken per week in het contract komen."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "in het contract staat",
+       "explanation": "Підмет «de twee dagen» стоїть у множині, тому дієслово теж має бути в множині.",
+       "better": "in het contract staan"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "عشان كده تقدر تتعرف علي الفريق",
+       "explanation": "«عشان كده» означає «саме тому», а тут потрібна мета «щоб». Через це речення звучить криво.",
+       "better": "عشان تقدر تتعرف على الفريق"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Stuur me alleen het exacte adres",
+       "explanation": "Пом'якшувальне «alleen» («просто») прямий стиль мав би прибрати.",
+       "better": "Stuur me het exacte adres."
+      }
+     ]
+    }
+   ],
+   "summary": "Переклади загалом точні: суми, дні, години й досвід передано без спотворень, а м'який і прямий стилі здебільшого витримано. Найсерйозніша вада — у рядку 7 отримувач побачив чотири стильові варіанти одночасно, що збило його з пантелику. Трапляються й дрібні неточності: «sollicitatie» замість «gesprek», додане «ماشاء الله» та подекуди змішаний регістр в арабській."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5948,
+  "output_tokens": 2819,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

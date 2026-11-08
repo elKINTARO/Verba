@@ -1,0 +1,253 @@
+{
+ "key": "20261009-en-ar-3",
+ "conversation": {
+  "setup": {
+   "scenario": "doctor",
+   "brief": "A patient books an appointment with a clinic's receptionist.",
+   "a": {
+    "lang": "en",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "gentle",
+    "gender": "male",
+    "goal": "As the patient, get an appointment this week for a pain that keeps coming back."
+   },
+   "b": {
+    "lang": "ar",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "As the receptionist, find a slot and learn what the problem is and since when."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "Hey! So I've got this pain that keeps coming back and it's honestly getting annoying, any chance I could get an appointment this week?",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "مرحبًا! أعاني من ألم يعود إليّ مرارًا، وقد بدأ يُزعجني حقًّا. هل يمكنكِ، إن أمكن، أن تحجزي لي موعدًا هذا الأسبوع؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1404,
+    "output_tokens": 91,
+    "elapsed_ms": 1880.0024579977617,
+    "bot_input_tokens": 343,
+    "bot_output_tokens": 45
+   },
+   {
+    "side": "b",
+    "original": "اهلا وسهلا فيك قولي لي وين الالم بالضبط ومن امتى بدا يرجع عليك وانا بشوف لك اقرب موعد هالاسبوع",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Welcome. Tell me exactly where the pain is and since when it has been coming back. I'll find you the earliest slot this week.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1139,
+    "output_tokens": 43,
+    "elapsed_ms": 1181.350457998633,
+    "bot_input_tokens": 429,
+    "bot_output_tokens": 68
+   },
+   {
+    "side": "a",
+    "original": "Thanks man. It's my lower back, like right side mostly. It's been on and off for about a month now, flares up outta nowhere, esp after sitting for ages at my desk. Kinda sucks tbh.",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "شكرًا لكِ. الألم في أسفل ظهري، وفي الجهة اليمنى منه غالبًا. يأتي ويذهب منذ نحو شهر، ويشتدّ فجأة دون سبب واضح، خاصةً بعد الجلوس طويلًا إلى مكتبي. وهو أمر مزعج بعض الشيء، إن صحّ القول.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1712,
+    "output_tokens": 138,
+    "elapsed_ms": 2092.3412919946713,
+    "bot_input_tokens": 431,
+    "bot_output_tokens": 69
+   },
+   {
+    "side": "b",
+    "original": "تمام الله يعافيك الم اسفل الظهر الجهة اليمين من شهر تقريبا وانا سجلتها عندي بقلك اي ايام ووقت يناسبك هالاسبوع صباح ولا بعد الظهر",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Got it. Lower back pain, right side, about a month. I've noted it. Tell me which days and times suit you this week. Morning or afternoon?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1353,
+    "output_tokens": 49,
+    "elapsed_ms": 1382.6409590037656,
+    "bot_input_tokens": 635,
+    "bot_output_tokens": 88
+   },
+   {
+    "side": "a",
+    "original": "Mornings work best for me tbh, any day really, but Thursday or Friday would be dope. Afternoons are kinda a nightmare cuz of work lol",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "تناسبني الفترة الصباحية أكثر، وأي يوم يصلح في الواقع، لكن يومَي الخميس أو الجمعة سيكونان رائعين إن أمكن. أما بعد الظهر فيصعب عليّ كثيرًا بسبب العمل، إن لم يكن في ذلك حرج.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 2005,
+    "output_tokens": 119,
+    "elapsed_ms": 2279.9470409954665,
+    "bot_input_tokens": 549,
+    "bot_output_tokens": 53
+   },
+   {
+    "side": "b",
+    "original": "تمام صباحي اوكي بشوف الخميس الساعة ١٠ متاحة عندي والجمعة مو متأكدة اذا العيادة تفتح عندنا فخلينا نثبت الخميس ١٠ يناسبك؟ وقولي لي اسمك الكامل عشان اكتب الحجز",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Morning, fine. Thursday at 10 is open. I'm not sure the clinic is open on Friday, so we're booking Thursday at 10. Does that suit you? Give me your full name so I can write the booking.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1588,
+    "output_tokens": 71,
+    "elapsed_ms": 1575.8835840024403,
+    "bot_input_tokens": 842,
+    "bot_output_tokens": 115
+   },
+   {
+    "side": "a",
+    "original": "Thursday at 10 works perfect, ty! Name's Daniel Brooks. Should I bring anything with me, like old scans or whatever?",
+    "source_lang": "en",
+    "target_lang": "ar",
+    "translation": "الخميس الساعة العاشرة مناسب تمامًا، شكرًا لكِ. اسمي دانيال بروكس. هل ينبغي أن أحضر معي شيئًا، مثل الصور الشعاعية القديمة أو غيرها؟",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 2147,
+    "output_tokens": 93,
+    "elapsed_ms": 1169.1307920045801,
+    "bot_input_tokens": 673,
+    "bot_output_tokens": 49
+   },
+   {
+    "side": "b",
+    "original": "تمام دانيال ثبتت لك الخميس ١٠ الصبح ان شاء الله وجيب معك هويتك واي تحاليل او اشعة قديمة اذا عندك وتعال قبل بعشر دقايق عشان التسجيل وبالسلامة الله يعافيك",
+    "source_lang": "ar",
+    "target_lang": "en",
+    "translation": "Done, Daniel. You're booked Thursday at 10 in the morning. Bring your ID and any old tests or scans you have. Arrive ten minutes early for registration. Take care.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1655,
+    "output_tokens": 62,
+    "elapsed_ms": 1580.4365840012906,
+    "bot_input_tokens": 1050,
+    "bot_output_tokens": 109
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "هل يمكنكِ، إن أمكن، أن تحجزي لي",
+       "explanation": "«يمكنكِ» و«إن أمكن» в одному реченні повторюють ту саму думку, тому фраза звучить незграбно.",
+       "better": "هل يمكنكِ أن تحجزي لي موعدًا هذا الأسبوع؟"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 3,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "إن صحّ القول",
+       "explanation": "«tbh» означає «чесно кажучи», а «إن صحّ القول» означає «так би мовити». Через це кінцівка звучить штучно.",
+       "better": "وهو أمر مزعج بعض الشيء، بصراحة."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "notable",
+       "quote": "إن لم يكن في ذلك حرج",
+       "explanation": "Перекладач додав «якщо це не завдає незручностей», хоча в оригіналі цього немає. Ще й прикріпив цю фразу до речення про незручні післяобідні години, де вона не має сенсу.",
+       "better": "أما فترة بعد الظهر فصعبة عليّ بسبب العمل."
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "so I can write the booking",
+       "explanation": "«write the booking» — це дослівна калька, англійською так не кажуть.",
+       "better": "so I can make the booking"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад точно передає зміст: дати, час, ім'я та симптоми збережено. Стилі «gentle» і «blunt» витримано, рід співрозмовників переданий правильно. Є кілька незграбних фраз (подвійне «إن أمكن», «إن صحّ القول»), а в рядку 5 з'явилося зайве застереження, якого не було в оригіналі."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4877,
+  "output_tokens": 1489,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

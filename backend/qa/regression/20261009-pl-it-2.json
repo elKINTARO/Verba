@@ -1,0 +1,260 @@
+{
+ "key": "20261009-pl-it-2",
+ "conversation": {
+  "setup": {
+   "scenario": "neighbours",
+   "brief": "Two neighbours argue about noise late at night.",
+   "a": {
+    "lang": "pl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "blunt",
+    "gender": "female",
+    "goal": "Make the neighbour stop the noise after 22:00, without making an enemy."
+   },
+   "b": {
+    "lang": "it",
+    "manner": "Typos: you type fast on a phone and never proofread. EVERY message has two to four real typos — swapped, doubled or missing letters, a wrong letter next to the right key, a missed space or apostrophe — yet a reader still gets the meaning.",
+    "style": "casual",
+    "gender": "female",
+    "goal": "Defend yourself: it was a birthday, and the other side is noisy too."
+   },
+   "starts": "b"
+  },
+  "lines": [
+   {
+    "side": "b",
+    "original": "Ciao, ho visto il tuo messaggio sul gruppo del condominio. Sì sabato eravamo un po' rumorosi, ma era il complreanno di mia sorella e abbiamo finito poco dopo mezzanotte. Anche voi pero fate casino spesso, ieri sera sentivo la musica fino alle 23 e mezza!",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Cześć, widziałam Twoją wiadomość na grupie wspólnoty. No tak, w sobotę byliśmy trochę głośno, ale to były urodziny mojej siostry i skończyliśmy zaraz po północy. Wy też jednak często hałasujecie, wczoraj wieczorem słyszałam muzykę do wpół do dwunastej!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 969,
+    "output_tokens": 127,
+    "elapsed_ms": 2143.4817080007633,
+    "bot_input_tokens": 390,
+    "bot_output_tokens": 122
+   },
+   {
+    "side": "a",
+    "original": "hej no spoko rozumiem urodziny to urodziny i jedna sobota to nie tragedia 😊 ja tylko chciałabym żeby po 22 było ciszej bo rano wstaję do pracy o 5 i potem jestem półżywa. co do wczoraj to jak słyszałaś muzykę to sorry nie zdawałam sobie sprawy że tak niesie, ściszę ją na pewno. może się umówmy że po 22 każda z nas trzyma poziom ciszy i jak coś to piszemy do siebie wprost a nie na grupie",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Ok, capisco: un compleanno è un compleanno e un sabato rumoroso non è un dramma 😊 Voglio solo che dopo le 22 ci sia silenzio. Mi alzo alle 5 per andare al lavoro e poi sono mezza morta. Per ieri: se hai sentito la musica, scusa, non sapevo che si sentisse così tanto. La abbasso, di sicuro. Facciamo così: dopo le 22 ognuna di noi tiene il silenzio, e se c'è un problema ci scriviamo direttamente, non sul gruppo.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1251,
+    "output_tokens": 200,
+    "elapsed_ms": 2271.9768340029987,
+    "bot_input_tokens": 462,
+    "bot_output_tokens": 196
+   },
+   {
+    "side": "b",
+    "original": "Va bene dai, mi sembra giusto. Scusa se ti abbiamo svegliata sabato, non era mia intenzione. Se devo fare una festa ti avviso primna, così sai cjhe può esserci un po' di rumore. E magari anche tu avvisi se ti serve qualcosa, ok?",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "No dobra, wydaje mi się, że to fair. Sorki, że cię obudziliśmy w sobotę, nie chciałam. Jak będę robić imprezę, dam ci wcześniej znać, żebyś wiedziała, że może być trochę hałasu. I ty też daj znać, jakbyś czegoś potrzebowała, ok?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1349,
+    "output_tokens": 121,
+    "elapsed_ms": 2030.027541994059,
+    "bot_input_tokens": 712,
+    "bot_output_tokens": 112
+   },
+   {
+    "side": "a",
+    "original": "super dzięki za takie podejście 😊 jasne że dam znać i jak będziesz planować imprezę to wystarczy że napiszesz wcześniej to spoko. a jakby coś kiedyś głośno było po 22 to pisz do mnie śmiało po prostu bez spiny i ja też tak zrobię. miłego wieczoru 🙂",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Grazie per l'atteggiamento 😊 Ti avviso, certo. Se organizzi una festa, scrivimi prima, basta questo. Se dopo le 22 c'è rumore, scrivimi direttamente. Nessun problema. Farò lo stesso. Buona serata 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1478,
+    "output_tokens": 103,
+    "elapsed_ms": 1842.4730830010958,
+    "bot_input_tokens": 779,
+    "bot_output_tokens": 127
+   },
+   {
+    "side": "b",
+    "original": "Perfetto, grazie a te! Allora siamo d'accordo, ci scriviamo direttamente senza passare dal gruppo. Buona serata anche a te e buon riposo 🙂",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Super, to ja dziękuję! No to jesteśmy umówione, piszemy do siebie wprost, bez grupy. Miłego wieczoru i dobrze się wyśpij 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1527,
+    "output_tokens": 68,
+    "elapsed_ms": 1841.907292000542,
+    "bot_input_tokens": 923,
+    "bot_output_tokens": 71
+   },
+   {
+    "side": "a",
+    "original": "dzięki wzajemnie 😊 do usłyszenia, a właściwie mam nadzieję że do niesłyszenia po 22 haha 🙂",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Grazie a te 😊 A presto, anzi spero a un \"non ti sento\" dopo le 22 haha 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1596,
+    "output_tokens": 43,
+    "elapsed_ms": 943.0576669983566,
+    "bot_input_tokens": 970,
+    "bot_output_tokens": 59
+   },
+   {
+    "side": "b",
+    "original": "Hahaha ci proverò, promesso! Se sentirai qualcosa scrivimi pure senza problemi. A presto 🙂",
+    "source_lang": "it",
+    "target_lang": "pl",
+    "translation": "Hahaha postaram się, obiecuję! Jak coś usłyszysz, napisz śmiało, bez problemu. Do zobaczenia 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1501,
+    "output_tokens": 56,
+    "elapsed_ms": 954.8037920030765,
+    "bot_input_tokens": 1033,
+    "bot_output_tokens": 52
+   },
+   {
+    "side": "a",
+    "original": "dzięki wielkie, spokojnej nocy 🙂",
+    "source_lang": "pl",
+    "target_lang": "it",
+    "translation": "Grazie mille, buona notte 🙂",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1351,
+    "output_tokens": 17,
+    "elapsed_ms": 811.7122499970719,
+    "bot_input_tokens": 1081,
+    "bot_output_tokens": 27
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "byliśmy trochę głośno",
+       "explanation": "Граматично неправильне поєднання: польською кажуть або «byliśmy głośni», або «było głośno».",
+       "better": "byliśmy trochę głośni"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "minor",
+       "quote": "Voglio solo che dopo le 22 ci sia silenzio.",
+       "explanation": "Авторка просила, щоб було «тихіше», а не повної тиші. Вимога вийшла жорсткішою, ніж в оригіналі.",
+       "better": "Voglio solo che dopo le 22 ci sia meno rumore."
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "ognuna di noi tiene il silenzio",
+       "explanation": "«Tenere il silenzio» звучить штучно. Італійською природніше «rispettare il silenzio».",
+       "better": "ognuna di noi rispetta il silenzio"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "Grazie per l'atteggiamento",
+       "explanation": "«Atteggiamento» без означення звучить дивно і навіть може прочитатися з негативним відтінком. Природніше подякувати за розуміння.",
+       "better": "Grazie per la comprensione"
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 3,
+     "issues": [
+      {
+       "criterion": "slang",
+       "severity": "notable",
+       "quote": "A presto, anzi spero a un \"non ti sento\" dopo le 22 haha",
+       "explanation": "Польську гру слів «do usłyszenia / do niesłyszenia» перекладено дослівно, і речення вийшло граматично ламаним. Жарт зрозумілий лише частково.",
+       "better": "Ci sentiamo, anzi spero proprio di non sentirti dopo le 22 haha"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Переклад загалом точний: зміст, числа і жіночий рід мовців передано правильно, а невимушений стиль польською вийшов живим і природним. Слабкі місця: граматична помилка в першому повідомленні, дещо посилене «silenzio» замість «тихіше» та невдало передана гра слів у шостому повідомленні."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 5082,
+  "output_tokens": 1912,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}

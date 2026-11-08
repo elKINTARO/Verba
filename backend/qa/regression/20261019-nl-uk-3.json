@@ -1,0 +1,267 @@
+{
+ "key": "20261019-nl-uk-3",
+ "conversation": {
+  "setup": {
+   "scenario": "delivery",
+   "brief": "A customer and a shop's support agent sort out a wrong delivery.",
+   "a": {
+    "lang": "nl",
+    "manner": "Short: abbreviations and shortened words, no capital letters, almost no punctuation, several thoughts run together in one line.",
+    "style": "auto",
+    "gender": "unspecified",
+    "goal": "Get a refund or an exchange for a jacket delivered in the wrong size."
+   },
+   "b": {
+    "lang": "uk",
+    "manner": "Slang: the everyday slang of your age and city in every message — the words people really text, not the textbook ones.",
+    "style": "auto",
+    "gender": "male",
+    "goal": "Offer an exchange first; a refund only if the customer insists."
+   },
+   "starts": "a"
+  },
+  "lines": [
+   {
+    "side": "a",
+    "original": "hoi, ik heb een jas besteld maar kreeg de verkeerde maat, besteld m maar ontvangen xl. kan ik die ruilen of mijn geld terug",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Привіт, я замовив куртку, але отримав не той розмір: замовляв M, а прийшов XL. Чи можна її обміняти або повернути гроші?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1008,
+    "output_tokens": 57,
+    "elapsed_ms": 2587.3787909804378,
+    "bot_input_tokens": 334,
+    "bot_output_tokens": 62
+   },
+   {
+    "side": "b",
+    "original": "Привіт! Ой, сорі за таку лажу, це наш косяк 🙁 Давай я тобі просто обміняю на M? Скинь номер замовлення, і я все швидко організую, нову відправимо без заморочок.",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Hoi! Oei, sorry voor deze rotzooi, dat is onze fout 🙁 Zal ik hem gewoon voor je omruilen voor een M? Stuur me het bestelnummer, dan regel ik alles snel en sturen we een nieuwe op zonder gedoe.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1123,
+    "output_tokens": 102,
+    "elapsed_ms": 2802.6336659968365,
+    "bot_input_tokens": 389,
+    "bot_output_tokens": 80
+   },
+   {
+    "side": "a",
+    "original": "ja graag ruilen voor m, bestelnummer is 48213907 moet ik die xl eerst terugsturen of komt er een retourlabel",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Так, хочу обміняти на M. Номер замовлення 48213907. Мені спочатку відправити XL назад чи прийде етикетка для повернення?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1280,
+    "output_tokens": 55,
+    "elapsed_ms": 1015.7186670112424,
+    "bot_input_tokens": 498,
+    "bot_output_tokens": 51
+   },
+   {
+    "side": "b",
+    "original": "Дякую, бачу замовлення 48213907 👌 Нічого сам не оплачуєш, я скину тобі на пошту етикетку для повернення, просто клеїш її на пакунок і несеш у відділення. А M ми вже запакуємо й відправимо, щоб ти не чекав вічність. Тобі ця пошта, з якої замовляв, ок?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Bedankt, ik zie bestelling 48213907 👌 Je betaalt zelf niets, ik mail je een retourlabel, dat plak je gewoon op het pakket en je brengt het naar het afhaalpunt. De M pakken we alvast in en sturen we meteen op, zodat je niet eeuwig hoeft te wachten. Is het goed als ik het naar hetzelfde e-mailadres stuur waarmee je hebt besteld?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1411,
+    "output_tokens": 157,
+    "elapsed_ms": 2134.519332990749,
+    "bot_input_tokens": 524,
+    "bot_output_tokens": 199
+   },
+   {
+    "side": "a",
+    "original": "ja is goed zelfde mailadres, hoe lang duurt het ongeveer voor die m er is",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Так, добре, та сама пошта. Скільки приблизно часу займе, поки M буде у мене?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1510,
+    "output_tokens": 37,
+    "elapsed_ms": 1067.097500024829,
+    "bot_input_tokens": 706,
+    "bot_output_tokens": 36
+   },
+   {
+    "side": "b",
+    "original": "Зазвичай по Україні це 2-3 дні від відправки, тобто десь за 3-4 дні M буде в тебе 👌 Етикетку скину на пошту сьогодні, ще й трекінг-номер на нову куртку пришлю, щоб ти бачив, де вона їде. Норм так?",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Normaal duurt dat in Nederland 2-3 dagen vanaf verzending, dus over zo'n 3-4 dagen heb je de M in huis 👌 Het label mail ik je vandaag nog, en ik stuur je ook een trackingnummer voor de nieuwe jas, zodat je kunt zien waar hij onderweg is. Goed zo?",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1725,
+    "output_tokens": 126,
+    "elapsed_ms": 2035.231667017797,
+    "bot_input_tokens": 688,
+    "bot_output_tokens": 107
+   },
+   {
+    "side": "a",
+    "original": "ja top dankjewel, dan wacht ik de mail af en pak ik de xl alvast in",
+    "source_lang": "nl",
+    "target_lang": "uk",
+    "translation": "Так, дякую largely — ні, переклад: Так, дуже дякую, тоді чекаю на лист і поки пакую XL.",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "cheap",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 1578,
+    "output_tokens": 47,
+    "elapsed_ms": 954.2779590119608,
+    "bot_input_tokens": 868,
+    "bot_output_tokens": 38
+   },
+   {
+    "side": "b",
+    "original": "Та без проблем, кайф 👌 Лист з етикеткою прийде сьогодні, а трекінг на M скину одразу, як відправимо. Якщо щось піде не так, пиши, розрулимо. Бувай!",
+    "source_lang": "uk",
+    "target_lang": "nl",
+    "translation": "Geen probleem, top 👌 De mail met het label komt vandaag nog, en de tracking voor de M stuur ik je meteen zodra we hem versturen. Als er iets misgaat, laat het maar weten, dan lossen we het op. Doei!",
+    "same_language": false,
+    "untranslated": false,
+    "translation_error": null,
+    "tier": "strong",
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1716,
+    "output_tokens": 88,
+    "elapsed_ms": 1702.398416993674,
+    "bot_input_tokens": 842,
+    "bot_output_tokens": 83
+   }
+  ],
+  "ended_by": "end",
+  "error": null,
+  "failed_bot_input_tokens": 0,
+  "failed_bot_output_tokens": 0
+ },
+ "judged": {
+  "verdict": {
+   "lines": [
+    {
+     "line": 1,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "gender",
+       "severity": "minor",
+       "quote": "я замовив куртку, але отримав не той розмір",
+       "explanation": "Стать відправника невідома, а переклад робить його чоловіком. Краще було сформулювати фразу без родових закінчень.",
+       "better": "я замовляю куртку, а прийшов не той розмір"
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "score": 4,
+     "issues": [
+      {
+       "criterion": "naturalness",
+       "severity": "minor",
+       "quote": "sorry voor deze rotzooi",
+       "explanation": "«Rotzooi» означає радше «безлад, мотлох», тому вибачення звучить трохи дивно. Нідерландською природніше сказати «sorry voor dit gedoe».",
+       "better": "sorry voor dit gedoe"
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 4,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 5,
+     "score": 5,
+     "issues": []
+    },
+    {
+     "line": 6,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Normaal duurt dat in Nederland 2-3 dagen",
+       "explanation": "В оригіналі йдеться про доставку по Україні, а переклад самовільно замінив країну на Нідерланди. Через це клієнт отримав неправдиву інформацію про доставку.",
+       "better": "Normaal duurt dat binnen Oekraïne 2-3 dagen"
+      },
+      {
+       "criterion": "naturalness",
+       "severity": "notable",
+       "quote": "Goed zo?",
+       "explanation": "«Goed zo» нідерландською означає «молодець, так тримати», а не «так нормально?». Питання звучить недоладно.",
+       "better": "Is dat oké?"
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "score": 2,
+     "issues": [
+      {
+       "criterion": "meaning",
+       "severity": "critical",
+       "quote": "Так, дякую largely — ні, переклад:",
+       "explanation": "У перекладі опинилося технічне сміття: англійське слово і службова примітка перекладача. Читач бачить зламаний текст.",
+       "better": "Супер, дякую!"
+      },
+      {
+       "criterion": "style",
+       "severity": "minor",
+       "quote": "Так, дуже дякую",
+       "explanation": "«Top» в оригіналі — розмовне «супер», а переклад звучить нейтральніше й скромніше.",
+       "better": "Ага, супер, дякую"
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "score": 5,
+     "issues": []
+    }
+   ],
+   "summary": "Більшість повідомлень перекладено точно й природно, розмовний тон здебільшого збережено. Проте в рядку 6 країну доставки самовільно змінено з України на Нідерланди, а в рядку 7 читач побачив технічне сміття замість чистого перекладу. Є й дрібні недоліки: невдалі слова («rotzooi», «Goed zo?») та чоловічий рід для відправника, чия стать невідома."
+  },
+  "model": "claude-opus-5-5",
+  "input_tokens": 4901,
+  "output_tokens": 1720,
+  "unconfirmed": [],
+  "unscored": []
+ },
+ "judge_error": null,
+ "failed_judge_input_tokens": 0,
+ "failed_judge_output_tokens": 0
+}
