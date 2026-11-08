@@ -1,0 +1,76 @@
+# Free demo deployment: one web service + Render's free Key Value (Redis).
+# Postgres lives on Neon (free, does not expire) — see "Deploying" in README.md.
+#
+# Everything runs in one process (ROLE=all): API, WebSocket and the translation
+# workers. A free web service sleeps after ~15 min idle; while it sleeps nobody is
+# connected, so the workers have nothing to do anyway.
+services:
+  - type: web
+    name: verba
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ROLE
+        value: all
+      # `demo` relaxes the production guard on purpose: console SMS (the code is
+      # printed to the service log), one database role, no paid SMS gateway.
+      - key: ENVIRONMENT
+        value: demo
+      - key: WEB_DIST_DIR
+        value: /app/web
+      - key: TRUSTED_PROXIES
+        value: 10.0.0.0/8,100.64.0.0/10,172.16.0.0/12,192.168.0.0/16
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SMS_PROVIDER
+        value: console
+      # Two workers are plenty for a demo and keep a 512 MB instance comfortable.
+      - key: TRANSLATION_WORKERS
+        value: "2"
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: verba-redis
+          property: connectionString
+      # Neon, *direct* endpoint: postgresql+asyncpg://USER:PASS@HOST/DB?ssl=require
+      - key: DATABASE_URL
+        sync: false
+      # gemini has a free tier (key from aistudio.google.com); claude is paid.
+      - key: TRANSLATION_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # Optional: six digits that every number accepts — handy for the defence,
+      # but it is an auth bypass. Leave empty otherwise.
+      - key: DEMO_VERIFICATION_CODE
+        sync: false
+      # Optional: attachments, voice and documents stay off unless this is `r2`
+      # and the R2_* keys are filled in.
+      - key: STORAGE_PROVIDER
+        sync: false
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET
+        sync: false
+      - key: SENTRY_DSN
+        sync: false
+
+  - type: keyvalue
+    name: verba-redis
+    plan: free
+    region: frankfurt
+    # Internal connections only; nothing outside Render can reach it.
+    ipAllowList: []
+    # Same as local compose: only keys with a TTL (the translation cache) may be
+    # evicted, never the queues.
+    maxmemoryPolicy: volatile-lru
