@@ -46,7 +46,7 @@ export default function WelcomeScreen() {
       >
         <StepHeader step="welcome" />
         <LensHero
-          mark={<Logo size={tile.hero} />}
+          mark={<Logo size={tile.hero - spacing.sm} />}
           title={BRAND}
           subtitle={t("welcome_tagline")}
         />

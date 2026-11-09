@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, Text, View } from "react-native";
 
-import { font, spacing, type, type ThemeColors } from "@/constants/theme";
+import { font, radius, spacing, tile, type, type ThemeColors } from "@/constants/theme";
 import { useThemedStyles } from "@/hooks/useTheme";
 
 type Props = { mark: ReactNode; title: string; subtitle?: string };
@@ -52,9 +52,16 @@ const makeStyles = (colors: ThemeColors) =>
       marginBottom: spacing.md,
     },
     circle: { position: "absolute", width: CIRCLE, height: CIRCLE, borderRadius: CIRCLE / 2 },
-    sky: { start: 0, backgroundColor: colors.lensSky, opacity: 0.85 },
-    sand: { end: 0, backgroundColor: colors.lensSand, opacity: 0.85 },
-    mark: { alignItems: "center", justifyContent: "center" },
+    sky: { start: 0, backgroundColor: colors.lensSky, opacity: 0.6 },
+    sand: { end: 0, backgroundColor: colors.lensSand, opacity: 0.6 },
+    mark: {
+      width: tile.hero + spacing.md,
+      height: tile.hero + spacing.md,
+      borderRadius: radius.hero,
+      backgroundColor: colors.screen,
+      alignItems: "center",
+      justifyContent: "center",
+    },
     title: {
       fontSize: type.screen,
       fontFamily: font.extraBold,
