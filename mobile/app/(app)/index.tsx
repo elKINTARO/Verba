@@ -6,6 +6,8 @@ import {
   ActivityIndicator,
   BackHandler,
   FlatList,
+  type NativeScrollEvent,
+  type NativeSyntheticEvent,
   Pressable,
   ScrollView,
   SectionList,
@@ -22,7 +24,6 @@ import { ScreenTitle } from "@/components/ScreenTitle";
 import { SearchField } from "@/components/SearchField";
 import { SearchResultRow } from "@/components/SearchResultRow";
 import { control, layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
-import type { IconName } from "@/constants/icons.generated";
 import { useSession } from "@/hooks/useAuth";
 import {
   type ChatFilter,
@@ -49,12 +50,6 @@ import { feelHold } from "@/services/haptics";
 import type { Chat, DeleteScope, MessageHit } from "@/types/chat";
 
 const FILTERS: ChatFilter[] = ["all", "unread", "groups", "archived"];
-const FILTER_ICON: Record<ChatFilter, IconName> = {
-  all: "chats",
-  unread: "unread-chat",
-  groups: "users",
-  archived: "archive",
-};
 const FILTER_LABEL: Record<
   ChatFilter,
   "filter_all" | "filter_unread" | "filter_groups" | "filter_archived"
@@ -80,10 +75,16 @@ export default function ChatsScreen() {
   const [pulling, setPulling] = useState(false);
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [sheetOpen, setSheetOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const router = useRouter();
   const t = useT();
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
+
+  const onScroll = useCallback((e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    const away = e.nativeEvent.contentOffset.y > 0;
+    setScrolled((prev) => (prev === away ? prev : away));
+  }, []);
 
   const onRefresh = useCallback(async () => {
     setPulling(true);
@@ -213,8 +214,11 @@ export default function ChatsScreen() {
     );
   }
 
+  const hasToast = undoableDelete.pendingIds.length > 0;
+
   return (
     <View style={styles.container}>
+      <View style={scrolled ? styles.barScrolled : styles.bar}>
       {selecting ? (
         <ScreenTitle
           title={String(selected.size)}
@@ -260,50 +264,6 @@ export default function ChatsScreen() {
         <ScreenTitle title={t("chats_title")} />
       )}
 
-      {selecting || searching ? null : (
-        <View style={styles.filters}>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            style={styles.filterScroll}
-            contentContainerStyle={styles.filterTiles}
-          >
-          {FILTERS.map((value) => (
-            <Pressable
-              key={value}
-              testID={`filter-${value}`}
-              onPress={() => setFilter(value)}
-              accessibilityRole="button"
-              accessibilityState={{ selected: filter === value }}
-              accessibilityLabel={t(FILTER_LABEL[value])}
-              style={[styles.filter, filter === value && styles.filterActive]}
-            >
-              <Icon
-                name={FILTER_ICON[value]}
-                size={24}
-                color={filter === value ? colors.accent : colors.textSecondary}
-              />
-              <Text
-                numberOfLines={1}
-                style={filter === value ? styles.filterTextActive : styles.filterText}
-              >
-                {t(FILTER_LABEL[value])}
-              </Text>
-            </Pressable>
-          ))}
-          </ScrollView>
-          <Pressable
-            testID="new-chat-button"
-            onPress={() => router.push("/new-chat")}
-            accessibilityRole="button"
-            accessibilityLabel={t("new_chat_title")}
-            style={({ pressed }) => [styles.newChat, pressed && styles.newChatPressed]}
-          >
-            <Icon name="plus" size={24} color={colors.accent} />
-          </Pressable>
-        </View>
-      )}
-
       {selecting ? null : (
         <SearchField
           testID="chat-search"
@@ -314,9 +274,43 @@ export default function ChatsScreen() {
         />
       )}
 
+      {selecting || searching ? null : (
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          style={styles.filterScroll}
+          contentContainerStyle={styles.filterChips}
+        >
+          {FILTERS.map((value) => (
+            <Pressable
+              key={value}
+              testID={`filter-${value}`}
+              onPress={() => setFilter(value)}
+              accessibilityRole="button"
+              accessibilityState={{ selected: filter === value }}
+              accessibilityLabel={t(FILTER_LABEL[value])}
+              style={[styles.filter, filter === value && styles.filterActive]}
+            >
+              {filter === value ? (
+                <Ionicons name="checkmark-sharp" size={18} color={colors.text} />
+              ) : null}
+              <Text
+                numberOfLines={1}
+                style={filter === value ? styles.filterTextActive : styles.filterText}
+              >
+                {t(FILTER_LABEL[value])}
+              </Text>
+            </Pressable>
+          ))}
+        </ScrollView>
+      )}
+      </View>
+
       {searching ? (
         <SectionList
           sections={sections}
+          onScroll={onScroll}
+          scrollEventThrottle={16}
           contentContainerStyle={styles.clearOfToast}
           keyExtractor={(item) => (item.kind === "chat" ? item.chat.id : item.hit.message_id)}
           keyboardShouldPersistTaps="handled"
@@ -360,6 +354,8 @@ export default function ChatsScreen() {
         <FlatList
           data={visible}
           testID="chat-list"
+          onScroll={onScroll}
+          scrollEventThrottle={16}
           contentContainerStyle={styles.clearOfToast}
           keyExtractor={(chat) => chat.id}
           refreshing={pulling}
@@ -382,6 +378,23 @@ export default function ChatsScreen() {
             <Text style={styles.empty}>{t(emptyKey(filter, isError && !chats))}</Text>
           }
         />
+      )}
+
+      {selecting || searching ? null : (
+        <Pressable
+          testID="new-chat-button"
+          onPress={() => router.push("/new-chat")}
+          accessibilityRole="button"
+          accessibilityLabel={t("new_chat_title")}
+          style={({ pressed }) => [
+            styles.fab,
+            hasToast && styles.fabAboveToast,
+            pressed && styles.fabPressed,
+          ]}
+        >
+          <Icon name="plus" size={24} color={colors.onLens} />
+          <Text style={styles.fabLabel}>{t("new_chat_title")}</Text>
+        </Pressable>
       )}
 
       {undoableDelete.pendingIds.length > 0 && (
@@ -426,13 +439,8 @@ const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
     container: { flex: 1, backgroundColor: colors.screen },
     centered: { flex: 1, alignItems: "center", justifyContent: "center" },
-    filters: {
-      flexDirection: "row",
-      alignItems: "center",
-      gap: spacing.sm,
-      paddingHorizontal: layout.gutter,
-      paddingBottom: spacing.sm,
-    },
+    bar: { backgroundColor: colors.screen },
+    barScrolled: { backgroundColor: colors.surface },
     searchSpinner: { marginTop: spacing.lg },
     sectionHeader: {
       fontSize: type.caption,
@@ -452,31 +460,40 @@ const makeStyles = (colors: ThemeColors) =>
       paddingVertical: layout.gutter,
     },
     filterScroll: { flex: 1 },
-    filterTiles: {
-      flexGrow: 1,
-      justifyContent: "space-between",
-      gap: spacing.xs,
+    filterChips: {
+      gap: spacing.sm,
+      paddingHorizontal: layout.gutter,
+      paddingVertical: spacing.sm,
     },
     filter: {
-      minWidth: control.filterWidth,
-      paddingHorizontal: spacing.sm,
+      flexDirection: "row",
       alignItems: "center",
-      gap: spacing.xs,
-      paddingVertical: spacing.xs + 2,
-      borderRadius: radius.field,
+      gap: spacing.sm,
+      minHeight: control.chip,
+      paddingHorizontal: spacing.sm + spacing.xs,
+      borderRadius: radius.chip,
+      borderWidth: 1,
+      borderColor: colors.border,
     },
-    filterActive: { backgroundColor: colors.chip },
-    filterText: { color: colors.textSecondary, fontSize: type.micro, fontFamily: font.bold },
-    filterTextActive: { color: colors.accent, fontSize: type.micro, fontFamily: font.bold },
-    newChat: {
-      width: control.newChat,
-      height: control.newChat,
-      borderRadius: control.newChat / 2,
-      backgroundColor: colors.chip,
+    filterActive: { backgroundColor: colors.chip, borderColor: colors.chip },
+    filterText: { color: colors.text, fontSize: type.caption, fontFamily: font.bold },
+    filterTextActive: { color: colors.text, fontSize: type.caption, fontFamily: font.extraBold },
+    fab: {
+      position: "absolute",
+      end: layout.gutter,
+      bottom: spacing.md,
+      flexDirection: "row",
       alignItems: "center",
-      justifyContent: "center",
+      gap: spacing.sm + spacing.xs,
+      height: control.tall,
+      paddingStart: spacing.md,
+      paddingEnd: layout.gutter,
+      borderRadius: radius.card,
+      backgroundColor: colors.lensSky,
     },
-    newChatPressed: { opacity: 0.85 },
+    fabAboveToast: { bottom: spacing.md + control.tall + spacing.sm },
+    fabPressed: { opacity: 0.85 },
+    fabLabel: { color: colors.onLens, fontSize: type.body, fontFamily: font.extraBold },
     empty: { textAlign: "center", color: colors.textMuted, marginTop: spacing.xxl },
     clearOfToast: { paddingBottom: control.tall + spacing.xl },
     toast: {

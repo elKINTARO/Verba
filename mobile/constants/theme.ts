@@ -212,6 +212,7 @@ export const radius = {
   tile: 12,
   sheet: 28,
   check: 6,
+  chip: 8,
   button: 999,
   logo: 24,
   pill: 999,
