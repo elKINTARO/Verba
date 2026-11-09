@@ -12,6 +12,8 @@ export default function AppLayout() {
       screenOptions={{
         tabBarActiveTintColor: colors.accent,
         tabBarInactiveTintColor: colors.textMuted,
+        tabBarActiveBackgroundColor: colors.accentSoft,
+        tabBarItemStyle: { borderRadius: 16, marginHorizontal: 8, marginVertical: 4 },
         tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
         headerShown: false,
       }}

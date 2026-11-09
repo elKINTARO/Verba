@@ -372,7 +372,7 @@ export function Composer({
             disabled={!ready}
             style={[styles.sendButton, !ready && styles.sendDisabled]}
           >
-            <Ionicons name={editing ? "checkmark" : "arrow-up"} size={22} color={colors.onAccent} />
+            <Ionicons name={editing ? "checkmark" : "arrow-up"} size={22} color={colors.onLens} />
           </Pressable>
         )}
       </View>
@@ -437,7 +437,7 @@ const makeStyles = (colors: ThemeColors) =>
       height: control.composer,
       flexShrink: 0,
       borderRadius: control.composer / 2,
-      backgroundColor: colors.accent,
+      backgroundColor: colors.lensSky,
       alignItems: "center",
       justifyContent: "center",
     },
