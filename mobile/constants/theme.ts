@@ -8,6 +8,7 @@ export type ThemeColors = {
   onAccent: string;
   bubbleOwn: string;
   onBubbleOwn: string;
+  bubbleOwnGlow: string;
   bubbleOther: string;
   bubbleOtherBorder: string;
   chip: string;
@@ -20,6 +21,10 @@ export type ThemeColors = {
   ring: string;
   avatarBg: string;
   avatarText: string;
+  toneSand: string;
+  toneSandText: string;
+  toneNavy: string;
+  toneNavyText: string;
   danger: string;
   dangerFill: string;
   dangerSoft: string;
@@ -29,94 +34,134 @@ export type ThemeColors = {
   switchKnob: string;
   logoMid: string;
   logoSky: string;
+  lensSkyLight: string;
+  lensSky: string;
+  lensSandLight: string;
+  lensSand: string;
+  onLens: string;
+  online: string;
+  stripFrom: string;
+  stripTo: string;
+  stripText: string;
+  unreadFrom: string;
+  unreadTo: string;
   inverseSurface: string;
   onInverseSurface: string;
 };
 
 export const lightColors: ThemeColors = {
-  accent: "#12284A",
-  accentPressed: "#1C3A66",
-  accentSoft: "rgba(79, 143, 208, 0.13)",
+  accent: "#181A35",
+  accentPressed: "#2A2E58",
+  accentSoft: "rgba(161, 202, 237, 0.30)",
 
-  text: "#0C1320",
-  textSecondary: "#5C6A80",
-  textMuted: "#8A94A6",
+  text: "#181A35",
+  textSecondary: "#4A4F66",
+  textMuted: "#5C6275",
   onAccent: "#FFFFFF",
-  bubbleOwn: "#D9E8F8",
-  onBubbleOwn: "#12284A",
+  bubbleOwn: "#181A35",
+  onBubbleOwn: "#FFFFFF",
+  bubbleOwnGlow: "rgba(161, 202, 237, 0.34)",
   bubbleOther: "#FFFFFF",
-  bubbleOtherBorder: "rgba(20, 40, 80, 0.07)",
-  chip: "rgba(79, 143, 208, 0.14)",
-  micHalo: "rgba(79, 143, 208, 0.30)",
+  bubbleOtherBorder: "rgba(24, 26, 53, 0.06)",
+  chip: "#E3F0FA",
+  micHalo: "rgba(161, 202, 237, 0.45)",
 
-  screen: "#FFFFFF",
-  surface: "#F1F4F9",
-  field: "#F1F4F9",
-  border: "#DCE3EC",
-  hairline: "rgba(20, 40, 80, 0.06)",
-  ring: "#CFD6DE",
+  screen: "#F9F8F5",
+  surface: "#FFFFFF",
+  field: "#F1EEE7",
+  border: "#E3DFD6",
+  hairline: "rgba(24, 26, 53, 0.07)",
+  ring: "#C9C5BA",
 
-  avatarBg: "#DCEBF9",
-  avatarText: "#12284A",
+  avatarBg: "#D3E5F5",
+  avatarText: "#181A35",
+  toneSand: "#DCD6C9",
+  toneSandText: "#181A35",
+  toneNavy: "#181A35",
+  toneNavyText: "#FFFFFF",
 
-  danger: "#B9554E",
-  dangerFill: "#D64545",
-  dangerSoft: "rgba(214, 69, 69, 0.13)",
+  danger: "#A3342B",
+  dangerFill: "#B3392F",
+  dangerSoft: "rgba(163, 52, 43, 0.12)",
   onDanger: "#FFFFFF",
 
-  switchOn: "#34A870",
-  switchOff: "#DCE3EC",
+  switchOn: "#181A35",
+  switchOff: "#DCD6C9",
   switchKnob: "#FFFFFF",
-  logoMid: "#40699E",
-  logoSky: "#6EAAE1",
+  logoMid: "#DCD6C9",
+  logoSky: "#A1CAED",
+  lensSkyLight: "#CFE5F7",
+  lensSky: "#A1CAED",
+  lensSandLight: "#F1EDE4",
+  lensSand: "#DCD6C9",
+  onLens: "#181A35",
+  online: "#1F8A5F",
+  stripFrom: "#E3F0FA",
+  stripTo: "#F3F0E9",
+  stripText: "#4A4F66",
+  unreadFrom: "rgba(161, 202, 237, 0.38)",
+  unreadTo: "rgba(161, 202, 237, 0)",
 
-  inverseSurface: "#0C1320",
-  onInverseSurface: "#F1F4F9",
-
+  inverseSurface: "#181A35",
+  onInverseSurface: "#F1EEE7",
 };
 
 export const darkColors: ThemeColors = {
-  accent: "#BFD9F3",
-  accentPressed: "#A6C8EC",
-  accentSoft: "rgba(79, 143, 208, 0.24)",
+  accent: "#A1CAED",
+  accentPressed: "#8DB9E2",
+  accentSoft: "rgba(161, 202, 237, 0.18)",
 
-  text: "#E6EAEE",
-  textSecondary: "#A1A7AD",
-  textMuted: "#878C90",
-  onAccent: "#151A1F",
-  bubbleOwn: "#3E4D5D",
-  onBubbleOwn: "#BFD9F3",
-  bubbleOther: "#151A1F",
+  text: "#F1EEE7",
+  textSecondary: "#C9C5BA",
+  textMuted: "#A9AECB",
+  onAccent: "#181A35",
+  bubbleOwn: "#A1CAED",
+  onBubbleOwn: "#181A35",
+  bubbleOwnGlow: "rgba(255, 255, 255, 0.45)",
+  bubbleOther: "#262B58",
   bubbleOtherBorder: "rgba(255, 255, 255, 0.07)",
-  chip: "rgba(79, 143, 208, 0.22)",
-  micHalo: "rgba(79, 143, 208, 0.40)",
+  chip: "rgba(161, 202, 237, 0.20)",
+  micHalo: "rgba(161, 202, 237, 0.40)",
 
-  screen: "#151A1F",
-  surface: "#20272D",
-  field: "#20272D",
-  border: "#2E373F",
+  screen: "#0F1128",
+  surface: "#181A35",
+  field: "#20244A",
+  border: "#2C3050",
   hairline: "rgba(255, 255, 255, 0.07)",
-  ring: "#CFD6DE",
+  ring: "#A1CAED",
 
-  avatarBg: "#1D2A38",
-  avatarText: "#BFD9F3",
+  avatarBg: "#20244A",
+  avatarText: "#D3E5F5",
+  toneSand: "#3A3D5A",
+  toneSandText: "#F1EEE7",
+  toneNavy: "#A1CAED",
+  toneNavyText: "#181A35",
 
-  danger: "#E0837C",
-  dangerFill: "#C4544C",
-  dangerSoft: "rgba(214, 69, 69, 0.24)",
+  danger: "#E58B83",
+  dangerFill: "#B3392F",
+  dangerSoft: "rgba(229, 139, 131, 0.18)",
   onDanger: "#FFFFFF",
 
-  switchOn: "#34A870",
-  switchOff: "#2E373F",
-  switchKnob: "#D2D9DE",
-  logoMid: "#AECFEE",
-  logoSky: "#6EAAE1",
+  switchOn: "#A1CAED",
+  switchOff: "#2C3050",
+  switchKnob: "#F1EEE7",
+  logoMid: "#DCD6C9",
+  logoSky: "#A1CAED",
+  lensSkyLight: "#CFE5F7",
+  lensSky: "#A1CAED",
+  lensSandLight: "#F1EDE4",
+  lensSand: "#DCD6C9",
+  onLens: "#181A35",
+  online: "#3DBA85",
+  stripFrom: "#1E2250",
+  stripTo: "#262B58",
+  stripText: "#C4C9DD",
+  unreadFrom: "rgba(161, 202, 237, 0.22)",
+  unreadTo: "rgba(161, 202, 237, 0)",
 
-  inverseSurface: "#E6EAEE",
-  onInverseSurface: "#151A1F",
-
+  inverseSurface: "#F1EEE7",
+  onInverseSurface: "#181A35",
 };
-
 
 export const attachTiles = {
   light: {
@@ -140,12 +185,12 @@ export const viewer = {
 } as const;
 
 export const bubble = {
-  radius: 17,
-  tail: 5,
+  radius: 20,
+  tail: 4,
   hairline: 2,
-  paddingX: 14,
-  paddingY: 10,
-  line: 21,
+  paddingX: 16,
+  paddingY: 12,
+  line: 24,
 } as const;
 
 export const pill = {

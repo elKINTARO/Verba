@@ -1,4 +1,5 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 import { Avatar } from "@/components/Avatar";
@@ -98,6 +99,14 @@ export function ChatHeader({
         </View>
       </Pressable>
 
+      <LinearGradient
+        pointerEvents="none"
+        colors={["transparent", colors.logoSky, colors.logoMid, "transparent"]}
+        locations={[0, 0.3, 0.7, 1]}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 0 }}
+        style={styles.lensLine}
+      />
     </View>
   );
 }
@@ -115,6 +124,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     borderBottomColor: colors.border,
   },
   back: { paddingHorizontal: 2 },
+  lensLine: { position: "absolute", start: 0, end: 0, bottom: 0, height: 2 },
   person: { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: spacing.sm },
   pressed: { opacity: 0.6 },
   middle: { flex: 1, minWidth: 0, justifyContent: "center" },

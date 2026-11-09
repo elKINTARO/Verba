@@ -7,6 +7,21 @@ import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 
 const RING_WIDTH = 2;
 
+type Tone = { bg: string; text: string };
+
+const TONES: ((colors: ThemeColors) => Tone)[] = [
+  (c) => ({ bg: c.avatarBg, text: c.avatarText }),
+  (c) => ({ bg: c.toneSand, text: c.toneSandText }),
+  (c) => ({ bg: c.toneNavy, text: c.toneNavyText }),
+  (c) => ({ bg: c.avatarBg, text: c.avatarText }),
+];
+
+function hashName(name: string): number {
+  let hash = 0;
+  for (const char of name) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return hash;
+}
+
 export function Avatar({
   name,
   size = avatarSize.row,
@@ -31,6 +46,7 @@ export function Avatar({
     .map((part) => part[0]?.toUpperCase() ?? "")
     .join("");
 
+  const tone = TONES[hashName(name) % TONES.length](colors);
   const badge = Math.max(16, Math.round(size * 0.42));
   const inner = ring ? size - RING_WIDTH * 2 : size;
   const picture = preset === undefined ? undefined : AVATAR_PRESETS[preset - 1];
@@ -41,7 +57,7 @@ export function Avatar({
         testID="avatar-circle"
         style={[
           styles.circle,
-          { width: size, height: size, borderRadius: size / 2 },
+          { width: size, height: size, borderRadius: size / 2, backgroundColor: tone.bg },
           ring && styles.ring,
         ]}
       >
@@ -52,7 +68,7 @@ export function Avatar({
             style={{ width: inner, height: inner, borderRadius: inner / 2 }}
           />
         ) : (
-          <Text style={[styles.text, { fontSize: size * 0.38 }]}>{initials || "?"}</Text>
+          <Text style={[styles.text, { fontSize: size * 0.38, color: tone.text }]}>{initials || "?"}</Text>
         )}
       </View>
       {presence ? (
@@ -83,7 +99,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     width: control.dot,
     height: control.dot,
     borderRadius: control.dot / 2,
-    backgroundColor: colors.accent,
+    backgroundColor: colors.online,
     borderWidth: 2,
     borderColor: colors.screen,
   },

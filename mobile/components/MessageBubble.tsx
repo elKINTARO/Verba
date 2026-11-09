@@ -1,4 +1,5 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { LinearGradient } from "expo-linear-gradient";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -215,6 +216,15 @@ export function MessageBubble({
           pressed && onOpenActions && styles.bubblePressed,
         ]}
       >
+        {own ? (
+          <LinearGradient
+            pointerEvents="none"
+            colors={[colors.bubbleOwnGlow, "transparent"]}
+            start={{ x: 1, y: 1 }}
+            end={{ x: 0.35, y: 0.2 }}
+            style={StyleSheet.absoluteFill}
+          />
+        ) : null}
         {senderName && !own ? (
           <Text
             testID="bubble-sender"
@@ -284,7 +294,12 @@ export function MessageBubble({
       {extra}
 
       {showAlt && hasTranslation ? (
-        <View style={styles.originalBox}>
+        <LinearGradient
+          colors={[colors.stripFrom, colors.stripTo]}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 0 }}
+          style={styles.originalBox}
+        >
           <Text style={styles.originalLabel}>
             {preferOriginal
               ? t("translated_label")
@@ -295,7 +310,7 @@ export function MessageBubble({
           <Text style={[styles.originalText, contentDirection(altText)]}>
             <Linkified text={altText} />
           </Text>
-        </View>
+        </LinearGradient>
       ) : null}
 
       {reactions?.length ? (
@@ -358,6 +373,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     paddingHorizontal: bubble.paddingX,
     paddingVertical: bubble.paddingY,
     userSelect: "none",
+    overflow: "hidden",
   },
   bubblePressed: { opacity: 0.72 },
 
@@ -419,10 +435,6 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     marginTop: spacing.xs,
     padding: 10,
     borderRadius: radius.field,
-    borderWidth: 1,
-    borderStyle: "dashed",
-    borderColor: colors.accent,
-    backgroundColor: colors.accentSoft,
   },
   originalLabel: {
     fontSize: type.micro,
@@ -431,7 +443,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     color: colors.textSecondary,
     marginBottom: 3,
   },
-  originalText: { fontSize: type.caption, color: colors.textSecondary, lineHeight: 19 },
+  originalText: { fontSize: type.caption, color: colors.stripText, lineHeight: 19 },
 
   metaRow: {
     flexDirection: "row",

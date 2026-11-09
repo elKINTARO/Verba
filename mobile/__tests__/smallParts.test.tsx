@@ -101,12 +101,12 @@ it("draws the Verba mark in the theme's colours at the size it is given", async 
   expect(mark.props.accessibilityLabel).toBe("Verba");
 });
 
-it("keeps the three dots of the mark in a horizontal row, as in the source drawing", async () => {
+it("draws the mark as two overlapping bubbles with the letter V where they meet", async () => {
   const { Logo } = require("@/components/Logo");
   const view = await render(<Logo />);
 
-  const dots = JSON.stringify(view.toJSON());
-  expect(dots.match(/"cy":256/g)).toHaveLength(3);
-  expect(dots).toContain('"cx":200');
-  expect(dots).toContain('"cx":312');
+  const mark = JSON.stringify(view.toJSON());
+  expect(mark).toContain("M15 8H29A11 11 0 0 1 40 19");
+  expect(mark).toContain("M49 56H35A11 11 0 0 1 24 45");
+  expect(mark).toContain("M28.5 29.5L32 35L35.5 29.5");
 });

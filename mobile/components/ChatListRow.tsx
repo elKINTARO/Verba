@@ -1,5 +1,6 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
+import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 import { Avatar } from "@/components/Avatar";
@@ -64,6 +65,15 @@ export function ChatListRow({
       delayLongPress={300}
       style={({ pressed }) => [styles.row, (pressed || selected) && styles.pressed]}
     >
+      {unread ? (
+        <LinearGradient
+          pointerEvents="none"
+          colors={[colors.unreadFrom, colors.unreadTo]}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 0 }}
+          style={StyleSheet.absoluteFill}
+        />
+      ) : null}
       {selectionMode ? (
         <View style={[styles.check, selected && styles.checkOn]}>
           {selected ? <Ionicons name="checkmark" size={14} color={colors.onAccent} /> : null}
