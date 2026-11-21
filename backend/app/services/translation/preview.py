@@ -86,7 +86,9 @@ async def preview(
         return None
     reading_language, partner_gender, reads_translations, understood = partner
 
-    source_lang = await detect_language(text, sender.reading_language)
+    source_lang = await detect_language(
+        text, sender.reading_language, sender.understood_languages or ()
+    )
     if not reads_translations:
         return None
     if reading_language == source_lang or source_lang in (understood or []):

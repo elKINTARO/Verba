@@ -361,7 +361,9 @@ async def edit_message(
     session: AsyncSession = Depends(get_session),
 ) -> MessageRead:
     await rate_limit_edit(current_user.id)
-    source_lang = await detect_language(body.text, current_user.reading_language)
+    source_lang = await detect_language(
+        body.text, current_user.reading_language, current_user.understood_languages or ()
+    )
     message = await chat_service.edit_message(
         session, chat_id, current_user.id, message_id, body.text, source_lang
     )
