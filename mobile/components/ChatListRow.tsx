@@ -71,7 +71,7 @@ export function ChatListRow({
           colors={[colors.unreadFrom, colors.unreadTo]}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 0 }}
-          style={StyleSheet.absoluteFill}
+          style={[StyleSheet.absoluteFill, styles.wash]}
         />
       ) : null}
       {selectionMode ? (
@@ -123,7 +123,11 @@ export function ChatListRow({
 }
 
 const makeStyles = (colors: ThemeColors) => StyleSheet.create({
+  // zIndex 0 makes the row its own stack, so the wash at -1 stays behind the
+  // avatar and text instead of covering them on the web.
+  wash: { zIndex: -1 },
   row: {
+    zIndex: 0,
     flexDirection: "row",
     alignItems: "center",
     minHeight: control.chatRow,

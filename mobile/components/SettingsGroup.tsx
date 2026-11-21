@@ -21,8 +21,14 @@ export function SettingsGroup({ children, flat = false }: { children: ReactNode;
 
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
-    group: { backgroundColor: colors.surface, borderRadius: radius.card, overflow: "hidden" },
-    flat: { backgroundColor: "transparent", borderRadius: 0 },
+    group: {
+      backgroundColor: colors.surface,
+      borderRadius: radius.card,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.hairline,
+      overflow: "hidden",
+    },
+    flat: { backgroundColor: "transparent", borderRadius: 0, borderWidth: 0 },
     flatDivider: { marginHorizontal: 0 },
     divider: {
       height: StyleSheet.hairlineWidth,

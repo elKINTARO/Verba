@@ -222,7 +222,7 @@ export function MessageBubble({
             colors={[colors.bubbleOwnGlow, "transparent"]}
             start={{ x: 1, y: 1 }}
             end={{ x: 0.35, y: 0.2 }}
-            style={StyleSheet.absoluteFill}
+            style={[StyleSheet.absoluteFill, styles.glow]}
           />
         ) : null}
         {senderName && !own ? (
@@ -374,7 +374,10 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     paddingVertical: bubble.paddingY,
     userSelect: "none",
     overflow: "hidden",
+    zIndex: 0,
   },
+  // Behind the text: the bubble's zIndex 0 keeps the -1 inside the bubble.
+  glow: { zIndex: -1 },
   bubblePressed: { opacity: 0.72 },
 
 
