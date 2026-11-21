@@ -283,10 +283,12 @@ export function MessageBubble({
             onPress={chip.onPress}
             disabled={!chip.onPress}
             hitSlop={6}
-            style={styles.translationChip}
+            style={[styles.translationChip, own && styles.translationChipOwn]}
           >
-            <Ionicons name="globe-outline" size={13} color={colors.accent} />
-            <Text style={styles.translationChipText}>{chip.label}</Text>
+            <Ionicons name="globe-outline" size={13} color={own ? colors.onBubbleOwn : colors.accent} />
+            <Text style={[styles.translationChipText, own && styles.translationChipTextOwn]}>
+              {chip.label}
+            </Text>
           </Pressable>
         ) : null}
       </Pressable>
@@ -468,6 +470,10 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     backgroundColor: colors.chip,
   },
   translationChipText: { fontSize: type.micro, fontFamily: font.bold, color: colors.accent },
+  // On the author's own bubble the chip takes the bubble's ink: the accent is the
+  // bubble's own colour in the dark theme and would vanish into it.
+  translationChipOwn: { backgroundColor: colors.ownChip },
+  translationChipTextOwn: { color: colors.onBubbleOwn },
   metaText: { fontSize: type.caption, color: colors.textMuted },
   retryAction: { fontSize: type.caption, fontFamily: font.extraBold, color: colors.danger },
 });

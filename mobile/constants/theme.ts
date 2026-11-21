@@ -39,6 +39,7 @@ export type ThemeColors = {
   lensSandLight: string;
   lensSand: string;
   onLens: string;
+  ownChip: string;
   online: string;
   stripFrom: string;
   stripTo: string;
@@ -96,6 +97,7 @@ export const lightColors: ThemeColors = {
   lensSand: "#DCD6C9",
   onLens: "#181A35",
   online: "#1F8A5F",
+  ownChip: "rgba(255, 255, 255, 0.14)",
   stripFrom: "#E3F0FA",
   stripTo: "#F3F0E9",
   stripText: "#4A4F66",
@@ -153,6 +155,7 @@ export const darkColors: ThemeColors = {
   lensSand: "#DCD6C9",
   onLens: "#181A35",
   online: "#3DBA85",
+  ownChip: "rgba(24, 26, 53, 0.12)",
   stripFrom: "#1E2250",
   stripTo: "#262B58",
   stripText: "#C4C9DD",
