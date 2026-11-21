@@ -65,6 +65,7 @@ export default function PhoneScreen() {
       >
         <StepHeader step="phone" onBack={goBack} />
         <IconHero
+          align="start"
           icon="phone"
           title={t("phone_title")}
           subtitle={t("phone_subtitle")}
@@ -81,6 +82,7 @@ export default function PhoneScreen() {
 
         {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
 
+        <View style={styles.spacer} />
         <View style={styles.submit}>
           <PrimaryButton
             title={t("action_get_code")}
@@ -102,15 +104,14 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
   label: {
     fontSize: type.caption,
     fontFamily: font.bold,
-    letterSpacing: 0.6,
     color: colors.textSecondary,
-    textTransform: "uppercase",
     marginTop: spacing.xs,
     marginStart: spacing.xs,
     marginBottom: spacing.sm,
   },
   error: { fontSize: type.caption, color: colors.danger, marginTop: spacing.sm },
 
+  spacer: { flexGrow: 1 },
   submit: { marginTop: layout.cardRow },
   terms: {
     fontSize: type.caption,

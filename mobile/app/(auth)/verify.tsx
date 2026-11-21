@@ -99,6 +99,7 @@ export default function VerifyScreen() {
         <StepHeader step="verify" onBack={acceptedRoute ? undefined : goBack} />
 
         <IconHero
+          align="start"
           icon="lock"
           title={t("verify_title")}
           subtitle={`${t("code_sent_to")} ${formatE164(phone ?? "")}`}

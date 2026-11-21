@@ -65,7 +65,7 @@ export default function AboutScreen() {
         keyboardShouldPersistTaps="handled"
       >
         <StepHeader step="about" />
-        <IconHero icon="profile-card" title={t("about_title")} subtitle={t("about_subtitle")} />
+        <IconHero align="start" icon="profile-card" title={t("about_title")} subtitle={t("about_subtitle")} />
 
         <TextField
           label={t("field_name")}
