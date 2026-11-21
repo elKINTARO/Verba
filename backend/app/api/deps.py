@@ -28,6 +28,10 @@ EDIT_WINDOW_SECONDS = 60
 
 TRANSLATE_REQUEST_MAX = 30
 TRANSLATE_REQUEST_WINDOW_SECONDS = 60
+# The client asks once typing pauses, so a fast typist makes about one a second at
+# the very most. Past that the client is looping, and every call can cost a model call.
+TRANSLATION_PREVIEW_MAX = 60
+TRANSLATION_PREVIEW_WINDOW_SECONDS = 60
 TRANSLATION_REPORT_MAX = 20
 TRANSLATION_REPORT_WINDOW_SECONDS = 3600
 BLOCK_MAX = 30
@@ -185,6 +189,12 @@ async def rate_limit_edit(user_id) -> None:
 async def rate_limit_translation_request(user_id) -> None:
     await _rate_limit(
         f"rl:translate:{user_id}", TRANSLATE_REQUEST_MAX, TRANSLATE_REQUEST_WINDOW_SECONDS
+    )
+
+
+async def rate_limit_translation_preview(user_id) -> None:
+    await _rate_limit(
+        f"rl:tr-preview:{user_id}", TRANSLATION_PREVIEW_MAX, TRANSLATION_PREVIEW_WINDOW_SECONDS
     )
 
 

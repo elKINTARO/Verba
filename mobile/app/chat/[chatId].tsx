@@ -966,6 +966,11 @@ export function ChatView({
           onCancelEdit={() => setEditing(null)}
           chatStyle={chat?.style_preference ?? "auto"}
           onOpenStyle={() => setStylePickerOpen(true)}
+          preview={
+            !isGroup && partner && partner.reading_language !== user?.reading_language
+              ? { chatId, partnerName: title }
+              : undefined
+          }
         />
       )}
     </KeyboardAvoidingView>

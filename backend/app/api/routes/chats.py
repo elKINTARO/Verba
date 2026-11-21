@@ -1,3 +1,4 @@
+import logging
 import uuid
 from typing import Literal
 
@@ -11,6 +12,7 @@ from app.api.deps import (
     rate_limit_history,
     rate_limit_open_chat,
     rate_limit_search,
+    rate_limit_translation_preview,
     rate_limit_translation_request,
 )
 from app.core.fanout import post_commit_fanout
@@ -37,6 +39,8 @@ from app.schemas.message import (
     MessageRead,
     ReactionRead,
     SearchResults,
+    TranslationPreviewRead,
+    TranslationPreviewRequest,
 )
 from app.schemas.user import UserSummary
 from app.schemas.voice import VoiceTextRead
@@ -45,7 +49,12 @@ from app.services import documents
 from app.services import chat as chat_service
 from app.services import reactions as reaction_service
 from app.services import search as search_service
+from app.services.translation import preview as preview_service
 from app.services.translation.detect import detect_language
+from app.services.translation.preview import preview_provider
+from app.core.errors import AppError
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/chats", tags=["chats"])
 
@@ -456,6 +465,34 @@ async def request_translation(
     """Ask for an existing message to be translated into the caller's language."""
     await rate_limit_translation_request(current_user.id)
     await chat_service.request_translation(session, chat_id, current_user.id, message_id)
+
+
+@router.post("/{chat_id}/translation-preview", response_model=TranslationPreviewRead)
+async def translation_preview(
+    chat_id: uuid.UUID,
+    body: TranslationPreviewRequest,
+    current_user: User = Depends(get_current_user),
+    session: AsyncSession = Depends(get_session),
+) -> TranslationPreviewRead:
+    """What the partner in a direct chat will read for this draft.
+
+    A provider failure is answered with an empty preview, not an error: the strip is a
+    convenience, and the message itself still sends and translates as it always did.
+    """
+    await rate_limit_translation_preview(current_user.id)
+    provider = preview_provider()
+    if provider is None:
+        return TranslationPreviewRead()
+    try:
+        shown = await preview_service.preview(session, provider, current_user, chat_id, body.text)
+    except AppError:
+        raise
+    except Exception:
+        logger.exception("translation preview failed")
+        return TranslationPreviewRead()
+    if shown is None:
+        return TranslationPreviewRead()
+    return TranslationPreviewRead(target_lang=shown.target_lang, translated_text=shown.translated_text)
 
 
 @router.patch("/{chat_id}/style", response_model=StylePreferenceUpdate)
