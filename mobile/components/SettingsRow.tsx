@@ -55,7 +55,7 @@ export function SettingsRow({
               </Text>
             ) : null}
             {chevron ? (
-              <Icon name="chevron-right" size={8} color={colors.textMuted} mirror={MIRROR_ICONS} />
+              <Icon name="chevron-right" size={18} color={colors.textMuted} mirror={MIRROR_ICONS} />
             ) : null}
           </>
         ) : value ? (

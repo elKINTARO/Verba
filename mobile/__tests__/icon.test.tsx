@@ -18,14 +18,8 @@ it.each(names)("draws %s", async (name) => {
   expect(getByTestId(`svg-icon-${name}`)).toBeTruthy();
 });
 
-it("paints the two parts of a two-tone icon with the two colours it is given", () => {
-  expect(strokesOf("camera-translate", "#111111", "#222222")).toEqual(
-    new Set(["#111111", "#222222"]),
-  );
-});
-
-it("gives a one-colour caller one colour, even on a two-tone icon", () => {
-  expect(strokesOf("camera-translate", "#111111", "#111111")).toEqual(new Set(["#111111"]));
+it.each(names)("draws %s in the one ink, as the whole set is", (name) => {
+  expect(strokesOf(name, "#111111", "#222222")).toEqual(new Set(["#111111"]));
 });
 
 it("leaves a stroke-only shape unfilled", () => {
@@ -40,7 +34,7 @@ it("scales the drawing without changing its proportions", async () => {
   const svg = getByTestId("svg-icon-back");
 
   expect(svg.props.width).toBe(32);
-  expect(svg.props.height).toBeCloseTo((32 * 16) / 9);
+  expect(svg.props.height).toBe(32);
 });
 
 it("flips a drawing sideways only when asked to", async () => {
@@ -55,14 +49,14 @@ it("flips a drawing sideways only when asked to", async () => {
 });
 
 it.each(names)("keeps every shape of the source drawing in %s", (name) => {
-  const file = path.join(__dirname, "..", "assets/verba/icons", icons[name].source);
+  const file = path.join(__dirname, "..", "assets/verba/icons-v2", icons[name].source);
   const drawing = fs.readFileSync(file, "utf8").replace(/<defs>[\s\S]*?<\/defs>/g, "");
 
   expect(icons[name].nodes).toHaveLength((drawing.match(/<(path|circle|rect)\b/g) ?? []).length);
 });
 
-it("keeps the dimming the source group carried", () => {
-  expect(icons["chevron-up"].nodes.every((node) => node.props.opacity === 0.55)).toBe(true);
+it("draws every icon on the same 24px grid", () => {
+  expect(new Set(names.map((name) => icons[name].viewBox))).toEqual(new Set(["0 0 24 24"]));
 });
 
 it("lets a stroke run to the edge of its box without being cut", async () => {

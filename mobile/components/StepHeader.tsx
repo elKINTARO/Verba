@@ -22,7 +22,7 @@ export function StepHeader({ step, onBack }: Props) {
             testID="step-back"
             style={styles.side}
           >
-            <Icon name="back" size={11} mirror={MIRROR_ICONS} />
+            <Icon name="back" size={24} mirror={MIRROR_ICONS} />
           </Pressable>
         ) : null}
       </View>

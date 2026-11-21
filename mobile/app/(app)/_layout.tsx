@@ -1,6 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Tabs } from "expo-router/js-tabs";
 import { StyleSheet, useWindowDimensions, View } from "react-native";
+
+import { Icon } from "@/components/Icon";
 
 import { breakpoints } from "@/constants/theme";
 import { useTheme } from "@/hooks/useTheme";
@@ -50,31 +51,21 @@ export default function AppLayout() {
           // The chat list fills the width: it carries the open conversation beside it.
           sceneStyle: wide ? { backgroundColor: colors.screen } : undefined,
           title: t("chats_title"),
-          tabBarIcon: ({ color, size, focused }) => (
-            <Ionicons
-              name={focused ? "chatbubbles" : "chatbubbles-outline"}
-              color={color}
-              size={size}
-            />
-          ),
+          tabBarIcon: ({ color, size }) => <Icon name="chats" color={String(color)} size={size} />,
         }}
       />
       <Tabs.Screen
         name="contacts"
         options={{
           title: t("contacts_title"),
-          tabBarIcon: ({ color, size, focused }) => (
-            <Ionicons name={focused ? "people" : "people-outline"} color={color} size={size} />
-          ),
+          tabBarIcon: ({ color, size }) => <Icon name="users" color={String(color)} size={size} />,
         }}
       />
       <Tabs.Screen
         name="settings"
         options={{
           title: t("settings_title"),
-          tabBarIcon: ({ color, size, focused }) => (
-            <Ionicons name={focused ? "settings" : "settings-outline"} color={color} size={size} />
-          ),
+          tabBarIcon: ({ color, size }) => <Icon name="settings" color={String(color)} size={size} />,
         }}
       />
     </Tabs>

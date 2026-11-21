@@ -1,4 +1,5 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { Icon } from "@/components/Icon";
 import Svg, { Circle } from "react-native-svg";
 import { useEffect, useRef, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
@@ -301,7 +302,7 @@ export function Composer({
           <Text style={styles.styleChipText}>
             {t("composer_style").replace("{name}", t(`style_${chatStyle}` as TKey))}
           </Text>
-          <Ionicons name="chevron-down" size={12} color={colors.textSecondary} />
+          <Icon name="chevron-down" size={14} color={colors.textSecondary} />
         </Pressable>
       ) : null}
 
@@ -355,7 +356,7 @@ export function Composer({
             accessibilityLabel={t("attach_action")}
             style={styles.attachButton}
           >
-            <Ionicons name="add" size={26} color={colors.textSecondary} />
+            <Icon name="attach" size={24} color={colors.textSecondary} />
           </Pressable>
         )}
         <TextInput
@@ -393,7 +394,7 @@ export function Composer({
             accessibilityLabel={t("voice_record")}
             style={[styles.sendButton, styles.micButton]}
           >
-            <Ionicons name="mic" size={22} color={colors.onBubbleOwn} />
+            <Icon name="mic" size={22} color={colors.onBubbleOwn} />
           </Pressable>
         ) : (
           <Pressable
@@ -402,7 +403,7 @@ export function Composer({
             disabled={!ready}
             style={[styles.sendButton, !ready && styles.sendDisabled]}
           >
-            <Ionicons name={editing ? "checkmark" : "arrow-up"} size={22} color={colors.onLens} />
+            <Icon name={editing ? "check" : "send"} size={22} color={colors.onLens} />
           </Pressable>
         )}
       </View>

@@ -1,4 +1,5 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { Icon } from "@/components/Icon";
 import { LinearGradient } from "expo-linear-gradient";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
@@ -285,7 +286,7 @@ export function MessageBubble({
             hitSlop={6}
             style={[styles.translationChip, own && styles.translationChipOwn]}
           >
-            <Ionicons name="globe-outline" size={13} color={own ? colors.onBubbleOwn : colors.accent} />
+            <Icon name="translate" size={14} color={own ? colors.onBubbleOwn : colors.accent} />
             <Text style={[styles.translationChipText, own && styles.translationChipTextOwn]}>
               {chip.label}
             </Text>

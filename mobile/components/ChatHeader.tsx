@@ -80,7 +80,7 @@ export function ChatHeader({
             <Text style={styles.title} numberOfLines={1}>
               {title}
             </Text>
-            {onOpenProfile ? <Icon name="chevron-down" size={12} color={colors.textSecondary} /> : null}
+            {onOpenProfile ? <Icon name="chevron-down" size={16} color={colors.textSecondary} /> : null}
           </View>
           {typing ? (
             <Text testID="header-typing" style={styles.typing} numberOfLines={1}>
@@ -88,7 +88,7 @@ export function ChatHeader({
             </Text>
           ) : translatedFrom ? (
             <View style={styles.subtitleRow}>
-              <Ionicons name="globe-outline" size={11} color={colors.textSecondary} />
+              <Icon name="translate" size={14} color={colors.textSecondary} />
               <Text style={styles.subtitle} numberOfLines={1}>
                 {t("translation_label")} {pairLabel}
               </Text>

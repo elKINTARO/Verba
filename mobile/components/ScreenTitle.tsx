@@ -10,7 +10,7 @@ import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import { MIRROR_ICONS } from "@/services/layoutDirection";
 
-const BACK_ARROW_WIDTH = 11;
+const BACK_ARROW_WIDTH = 24;
 
 export function screenTopFor(safeAreaTop: number): number {
   return Math.max(safeAreaTop + layout.safeGap, layout.screenTop);

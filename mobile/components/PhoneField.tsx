@@ -51,7 +51,7 @@ export function PhoneField({
         <Pressable style={styles.countryPill} onPress={() => setPickerOpen(true)}>
           <Text style={styles.flag}>{country.flag}</Text>
           <Text style={styles.dial}>{country.dial}</Text>
-          <Icon name="chevron-down" size={12} color={colors.textSecondary} />
+          <Icon name="chevron-down" size={16} color={colors.textSecondary} />
         </Pressable>
 
         <TextInput
