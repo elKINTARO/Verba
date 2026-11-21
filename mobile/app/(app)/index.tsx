@@ -1,9 +1,11 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { useRouter } from "expo-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
+  Animated,
   BackHandler,
   FlatList,
   type NativeScrollEvent,
@@ -23,7 +25,7 @@ import { ChatView } from "@/app/chat/[chatId]";
 import { ChatListRow } from "@/components/ChatListRow";
 import { Logo } from "@/components/Logo";
 import { CountdownRing } from "@/components/CountdownRing";
-import { ScreenTitle } from "@/components/ScreenTitle";
+import { ScreenTitle, screenTopFor } from "@/components/ScreenTitle";
 import { SearchField } from "@/components/SearchField";
 import { SearchResultRow } from "@/components/SearchResultRow";
 import { breakpoints, control, layout, radius, spacing, tile, type, type ThemeColors, font } from "@/constants/theme";
@@ -64,6 +66,8 @@ const FILTER_LABEL: Record<
 };
 
 const LIST_COLUMN_WIDTH = 380;
+// The large "Chats" line plus the gap under it; this much scroll folds it away.
+const TITLE_HEIGHT = 44;
 
 type SearchRow = { kind: "chat"; chat: Chat } | { kind: "message"; hit: MessageHit };
 
@@ -82,6 +86,10 @@ export default function ChatsScreen() {
   const [sheetOpen, setSheetOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [openId, setOpenId] = useState<string | null>(null);
+  const [openAround, setOpenAround] = useState<string | undefined>(undefined);
+  // Bumped per opened search hit, so a new hit remounts the pane at that
+  // message, while leaving the anchor (after sending, scrolling down) does not.
+  const [hitNonce, setHitNonce] = useState(0);
   const { width } = useWindowDimensions();
   const wide = width >= breakpoints.wide;
   const router = useRouter();
@@ -89,10 +97,26 @@ export default function ChatsScreen() {
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
 
+  const insets = useSafeAreaInsets();
+  // The large title folds away as the list scrolls, so the search bar rises to
+  // the top, as a Material large top app bar does.
+  const scrollY = useRef(new Animated.Value(0)).current;
+  const titleHeight = scrollY.interpolate({
+    inputRange: [0, TITLE_HEIGHT],
+    outputRange: [TITLE_HEIGHT, 0],
+    extrapolate: "clamp",
+  });
+  const titleOpacity = scrollY.interpolate({
+    inputRange: [0, TITLE_HEIGHT * 0.7],
+    outputRange: [1, 0],
+    extrapolate: "clamp",
+  });
+
   const onScroll = useCallback((e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    scrollY.setValue(Math.max(0, e.nativeEvent.contentOffset.y));
     const away = e.nativeEvent.contentOffset.y > 0;
     setScrolled((prev) => (prev === away ? prev : away));
-  }, []);
+  }, [scrollY]);
 
   const onRefresh = useCallback(async () => {
     setPulling(true);
@@ -147,8 +171,16 @@ export default function ChatsScreen() {
   );
 
   const openHit = useCallback(
-    (hit: MessageHit) => router.push(`/chat/${hit.chat_id}?around=${hit.message_id}`),
-    [router],
+    (hit: MessageHit) => {
+      if (!wide) {
+        router.push(`/chat/${hit.chat_id}?around=${hit.message_id}`);
+        return;
+      }
+      setOpenId(hit.chat_id);
+      setOpenAround(hit.message_id);
+      setHitNonce((n) => n + 1);
+    },
+    [router, wide],
   );
 
   const selecting = selected.size > 0;
@@ -174,7 +206,10 @@ export default function ChatsScreen() {
   const onRowPress = useCallback(
     (chat: Chat) => {
       if (selecting) toggle(chat.id);
-      else if (wide) setOpenId(chat.id);
+      else if (wide) {
+        setOpenId(chat.id);
+        setOpenAround(undefined);
+      }
       else router.push(`/chat/${chat.id}`);
     },
     [selecting, toggle, router, wide],
@@ -270,7 +305,13 @@ export default function ChatsScreen() {
           }
         />
       ) : (
-        <ScreenTitle title={t("chats_title")} />
+        <View style={{ paddingTop: screenTopFor(insets.top) }}>
+          <Animated.View style={[styles.titleFold, { height: titleHeight, opacity: titleOpacity }]}>
+            <Text accessibilityRole="header" style={styles.bigTitle} numberOfLines={1}>
+              {t("chats_title")}
+            </Text>
+          </Animated.View>
+        </View>
       )}
 
       {selecting ? null : (
@@ -332,7 +373,7 @@ export default function ChatsScreen() {
                 chat={item.chat}
                 title={chatTitle(item.chat, user?.id, t, aliases)}
                 aliases={aliases}
-                onPress={() => router.push(`/chat/${item.chat.id}`)}
+                onPress={() => onRowPress(item.chat)}
               />
             ) : (
               <SearchResultRow
@@ -450,7 +491,13 @@ export default function ChatsScreen() {
       <View style={styles.listColumn}>{list}</View>
       <View style={styles.pane} testID="chat-pane">
         {openId ? (
-          <ChatView key={openId} chatId={openId} onClose={() => setOpenId(null)} />
+          <ChatView
+            key={`${openId}:${hitNonce}`}
+            chatId={openId}
+            around={openAround}
+            onClose={() => setOpenId(null)}
+            onLeaveAround={() => setOpenAround(undefined)}
+          />
         ) : (
           <View style={styles.paneEmpty}>
             <Logo size={tile.hero} />
@@ -464,6 +511,13 @@ export default function ChatsScreen() {
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
     container: { flex: 1, backgroundColor: colors.screen },
+    titleFold: { overflow: "hidden", justifyContent: "flex-start" },
+    bigTitle: {
+      paddingHorizontal: layout.gutter,
+      fontSize: type.screen,
+      fontFamily: font.extraBold,
+      color: colors.text,
+    },
     split: { flex: 1, flexDirection: "row", backgroundColor: colors.screen },
     listColumn: {
       width: LIST_COLUMN_WIDTH,

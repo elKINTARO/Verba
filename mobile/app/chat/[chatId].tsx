@@ -137,15 +137,24 @@ export function ChatView({
   chatId,
   around,
   onClose,
+  onLeaveAround,
 }: {
   chatId: string;
   around?: string;
   onClose?: () => void;
+  // Embedded only: drop the jump-to-message anchor and show the latest
+  // messages, the way the route does it by replacing its own URL.
+  onLeaveAround?: () => void;
 }) {
   const { data: user } = useSession();
   const { data: chats, isFetching: chatsFetching } = useChats();
   const routeBack = useGoBack("/");
   const goBack = onClose ?? routeBack;
+  const router = useRouter();
+  const leaveAround = useCallback(() => {
+    if (onLeaveAround) onLeaveAround();
+    else router.replace(`/chat/${chatId}`);
+  }, [onLeaveAround, router, chatId]);
   const {
     data,
     isLoading,
@@ -186,7 +195,6 @@ export function ChatView({
   const swapTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const scrollRetry = useRef<ReturnType<typeof setTimeout> | null>(null);
   const noticeSeq = useRef(0);
-  const router = useRouter();
   const aliases = useAliases();
   const rowsRef = useRef<ChatRow[]>([]);
   const jumpedTo = useRef<string | null>(null);
@@ -358,11 +366,11 @@ export function ChatView({
         ...prev,
       ]);
       setReplyTo(null);
-      if (around) router.replace(`/chat/${chatId}`);
+      if (around) leaveAround();
       else showMine.current = true;
       return true;
     },
-    [replyTo, submit, around, router, chatId, setPending],
+    [replyTo, submit, around, leaveAround, setPending],
   );
 
   const routerRef = useRef(router);
@@ -568,7 +576,7 @@ export function ChatView({
     listRef.current?.scrollToOffset({ offset: 0, animated: true });
     if (!around) return;
     if (swapTimer.current) clearTimeout(swapTimer.current);
-    swapTimer.current = setTimeout(() => router.replace(`/chat/${chatId}`), SWAP_AFTER_SCROLL_MS);
+    swapTimer.current = setTimeout(leaveAround, SWAP_AFTER_SCROLL_MS);
   };
 
   const saveEdit = (text: string) => {
