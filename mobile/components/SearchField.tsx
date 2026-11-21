@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useState } from "react";
 import { Pressable, StyleSheet, TextInput, View } from "react-native";
 
@@ -48,7 +47,7 @@ export function SearchField({
           hitSlop={10}
           accessibilityLabel={t("action_cancel")}
         >
-          <Ionicons name="close-circle" size={18} color={colors.textMuted} />
+          <Icon name="close-circle" size={18} color={colors.textMuted} />
         </Pressable>
       ) : null}
     </View>

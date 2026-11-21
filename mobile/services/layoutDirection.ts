@@ -76,6 +76,7 @@ export function mirrorX(x: number, width: number, windowWidth: number): number {
 
 export const RTL_LAYOUT = isRTL;
 export const MIRROR_ICONS = isRTL;
-export const BACK_ICON = isRTL ? "chevron-forward" : "chevron-back";
+// Drawn pointing left; MIRROR_ICONS flips them for right-to-left languages.
+export const BACK_ICON = "back" as const;
 export const FORWARD_ICON = isRTL ? "chevron-back" : "chevron-forward";
-export const REPLY_ICON = isRTL ? "arrow-redo-outline" : "arrow-undo-outline";
+export const REPLY_ICON = "reply" as const;

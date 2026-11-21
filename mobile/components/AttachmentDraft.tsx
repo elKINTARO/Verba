@@ -1,6 +1,6 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
@@ -32,7 +32,7 @@ export function AttachmentDraft({
         <Image source={{ uri: file.uri }} style={styles.thumb} />
       ) : (
         <View style={styles.icon}>
-          <Ionicons name="document-outline" size={20} color={colors.textSecondary} />
+          <Icon name="file" size={20} color={colors.textSecondary} />
         </View>
       )}
 
@@ -68,7 +68,7 @@ export function AttachmentDraft({
         hitSlop={10}
         accessibilityLabel={t("action_cancel")}
       >
-        <Ionicons name="close" size={20} color={colors.textMuted} />
+        <Icon name="close" size={20} color={colors.textMuted} />
       </Pressable>
     </View>
   );

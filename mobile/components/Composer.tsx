@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Icon } from "@/components/Icon";
 import Svg, { Circle } from "react-native-svg";
 import { useEffect, useRef, useState } from "react";
@@ -293,7 +292,7 @@ export function Composer({
           accessibilityRole="button"
           accessibilityLabel={`${t("style_title")}: ${t(`style_${chatStyle}` as TKey)}`}
         >
-          <Ionicons
+          <Icon
             testID={`style-icon-${chatStyle}`}
             name={STYLE_ICON[chatStyle as StylePreference] ?? STYLE_ICON.auto}
             size={16}

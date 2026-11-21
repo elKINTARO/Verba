@@ -1,6 +1,6 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Image, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { AVATAR_PRESETS } from "@/constants/avatarPresets";
 import { avatar as avatarSize, control, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
@@ -82,7 +82,7 @@ export function Avatar({
             { width: badge, height: badge, borderRadius: badge / 2 },
           ]}
         >
-          <Ionicons name="people" size={Math.round(badge * 0.6)} color={colors.onAccent} />
+          <Icon name="users" size={Math.round(badge * 0.6)} color={colors.onAccent} />
         </View>
       ) : null}
     </View>

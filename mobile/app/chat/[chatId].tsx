@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Stack, useIsFocused, useLocalSearchParams, useRouter } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -14,6 +13,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Icon } from "@/components/Icon";
 import { BlockedBar } from "@/components/BlockedBar";
 import { ChatHeader } from "@/components/ChatHeader";
 import { Composer } from "@/components/Composer";
@@ -706,7 +706,7 @@ export function ChatView({
             : [
                 {
                   key: "copy",
-                  icon: "copy-outline" as const,
+                  icon: "copy" as const,
                   label: t("action_copy"),
                   onPress: () => {
                     const copied =
@@ -721,7 +721,7 @@ export function ChatView({
             ? [
                 {
                   key: "report",
-                  icon: "flag-outline" as const,
+                  icon: "flag" as const,
                   label: t("action_report_translation"),
                   onPress: () => {
                     setReportTarget(actionTarget.id);
@@ -734,7 +734,7 @@ export function ChatView({
             ? [
                 {
                   key: "report-content",
-                  icon: "warning-outline" as const,
+                  icon: "warning" as const,
                   label: t("action_report_content"),
                   onPress: () => {
                     setContentReportTarget({
@@ -752,7 +752,7 @@ export function ChatView({
             ? [
                 {
                   key: "edit",
-                  icon: "create-outline" as const,
+                  icon: "edit" as const,
                   label: t("action_edit"),
                   onPress: () => {
                     setReplyTo(null);
@@ -766,7 +766,7 @@ export function ChatView({
             ? [
                 {
                   key: "delete",
-                  icon: "trash-outline" as const,
+                  icon: "trash" as const,
                   label: t("action_delete"),
                   destructive: true,
                   onPress: () => {
@@ -856,7 +856,7 @@ export function ChatView({
         contentContainerStyle={rows.length ? undefined : styles.emptyList}
         ListEmptyComponent={
           <View style={styles.emptyChat}>
-            <Ionicons name="language-outline" size={32} color={colors.textMuted} />
+            <Icon name="translate" size={32} color={colors.textMuted} />
             <Text testID="chat-empty" style={styles.emptyChatText}>
               {isGroup
                 ? t("chat_empty_group")
@@ -907,7 +907,7 @@ export function ChatView({
 
       {around || scrolledUp ? (
         <Pressable testID="jump-to-latest" style={styles.toLatest} onPress={backToLatest}>
-          <Ionicons name="arrow-down" size={16} color={colors.onAccent} />
+          <Icon name="arrow-down" size={16} color={colors.onAccent} />
           <Text style={styles.toLatestText}>{t("jump_to_latest")}</Text>
         </Pressable>
       ) : null}
@@ -928,7 +928,7 @@ export function ChatView({
             </Text>
           </View>
           <Pressable testID="cancel-edit" onPress={() => setEditing(null)} hitSlop={10}>
-            <Ionicons name="close" size={20} color={colors.textMuted} />
+            <Icon name="close" size={20} color={colors.textMuted} />
           </Pressable>
         </View>
       ) : null}
@@ -944,7 +944,7 @@ export function ChatView({
             </Text>
           </View>
           <Pressable onPress={() => setReplyTo(null)} hitSlop={10}>
-            <Ionicons name="close" size={20} color={colors.textMuted} />
+            <Icon name="close" size={20} color={colors.textMuted} />
           </Pressable>
         </View>
       ) : null}

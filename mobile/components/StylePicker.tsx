@@ -1,6 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
+import type { IconName } from "@/constants/icons.generated";
 import { Sheet } from "@/components/Sheet";
 import { font, layout, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
@@ -13,12 +14,12 @@ type Option = {
   hint: "style_casual_hint" | "style_auto_hint" | "style_business_hint" | "style_gentle_hint" | "style_blunt_hint";
 };
 
-export const STYLE_ICON: Record<StylePreference, keyof typeof Ionicons.glyphMap> = {
-  casual: "happy-outline",
-  auto: "chatbox-outline",
-  business: "briefcase-outline",
-  gentle: "heart-outline",
-  blunt: "sad-outline",
+export const STYLE_ICON: Record<StylePreference, IconName> = {
+  casual: "smile",
+  auto: "chats",
+  business: "briefcase",
+  gentle: "heart",
+  blunt: "sad",
 };
 
 const OPTIONS: Option[] = [
@@ -54,7 +55,7 @@ export function StylePicker({
           style={styles.row}
           onPress={() => onSelect(option.value)}
         >
-          <Ionicons
+          <Icon
             testID={`style-icon-${option.value}`}
             name={STYLE_ICON[option.value]}
             size={22}
@@ -64,7 +65,7 @@ export function StylePicker({
             {t(option.label)} · {t(option.hint)}
           </Text>
           {value === option.value ? (
-            <Ionicons testID={`style-check-${option.value}`} name="checkmark" size={20} color={colors.text} />
+            <Icon testID={`style-check-${option.value}`} name="check" size={20} color={colors.text} />
           ) : null}
         </Pressable>
       ))}

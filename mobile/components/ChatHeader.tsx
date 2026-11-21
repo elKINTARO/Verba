@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -8,7 +7,7 @@ import { avatar, spacing, type, type ThemeColors, font } from "@/constants/theme
 import { useGoBack } from "@/hooks/useGoBack";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
-import { BACK_ICON } from "@/services/layoutDirection";
+import { BACK_ICON, MIRROR_ICONS } from "@/services/layoutDirection";
 
 export function ChatHeader({
   title,
@@ -49,7 +48,7 @@ export function ChatHeader({
         accessibilityLabel={t("action_back")}
         style={styles.back}
       >
-        <Ionicons name={BACK_ICON} size={26} color={colors.text} />
+        <Icon name={BACK_ICON} size={26} color={colors.text} mirror={MIRROR_ICONS} />
       </Pressable>
 
       <Pressable

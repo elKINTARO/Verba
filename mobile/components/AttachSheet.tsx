@@ -1,6 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Modal, Platform, Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
+import type { IconName } from "@/constants/icons.generated";
 import { attachTiles, overlay, radius, spacing, type, type AttachTile, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import type { TKey } from "@/i18n/strings";
@@ -9,7 +10,7 @@ import { useT } from "@/i18n/useT";
 type Tile = {
   key: AttachTile;
   label: TKey;
-  icon: keyof typeof Ionicons.glyphMap;
+  icon: IconName;
   onPress: () => void;
 };
 
@@ -32,15 +33,15 @@ export function AttachSheet({
   const tints = attachTiles[scheme === "dark" ? "dark" : "light"];
 
   const tiles: Tile[] = [
-    { key: "file", label: "attach_file", icon: "document-outline", onPress: onFile },
-    { key: "gallery", label: "attach_gallery", icon: "images-outline", onPress: onGallery },
+    { key: "file", label: "attach_file", icon: "file", onPress: onFile },
+    { key: "gallery", label: "attach_gallery", icon: "gallery", onPress: onGallery },
     ...(Platform.OS === "web"
       ? []
       : [
           {
             key: "camera" as const,
             label: "attach_camera" as const,
-            icon: "camera-outline" as const,
+            icon: "camera" as const,
             onPress: onCamera,
           },
         ]),
@@ -62,7 +63,7 @@ export function AttachSheet({
                 style={styles.tile}
               >
                 <View style={[styles.badge, { backgroundColor: tints[tile.key].bg }]}>
-                  <Ionicons name={tile.icon} size={26} color={tints[tile.key].icon} />
+                  <Icon name={tile.icon} size={26} color={tints[tile.key].icon} />
                 </View>
                 <Text style={styles.label}>{t(tile.label)}</Text>
               </Pressable>

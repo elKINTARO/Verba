@@ -1,16 +1,16 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { radius, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import type { ChatEvent } from "@/types/chat";
 
 const ICON = {
-  member_added: "person-add-outline",
-  member_removed: "person-remove-outline",
-  member_left: "exit-outline",
-  group_renamed: "pencil-outline",
+  member_added: "user-plus",
+  member_removed: "user-minus",
+  member_left: "logout",
+  group_renamed: "edit",
 } as const;
 
 const SENTENCE = {
@@ -31,7 +31,7 @@ export function SystemEvent({ event }: { event: ChatEvent }) {
   return (
     <View style={styles.wrap}>
       <View testID={`system-event-${event.kind}`} style={styles.pill}>
-        <Ionicons name={ICON[event.kind]} size={13} color={colors.textSecondary} />
+        <Icon name={ICON[event.kind]} size={13} color={colors.textSecondary} />
         <Text style={styles.text}>
           {t(SENTENCE[event.kind])
             .replace("{actor}", actor)

@@ -1,8 +1,8 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Icon } from "@/components/Icon";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { LANGUAGES } from "@/constants/languages";
 import { layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
@@ -12,7 +12,7 @@ import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import { apiErrorText } from "@/services/api";
 import type { ReadingLanguage } from "@/types/user";
-import { BACK_ICON } from "@/services/layoutDirection";
+import { BACK_ICON, MIRROR_ICONS } from "@/services/layoutDirection";
 
 export default function LanguageScreen() {
   const { data: user } = useSession();
@@ -41,7 +41,7 @@ export default function LanguageScreen() {
         contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
       >
         <Pressable style={styles.back} onPress={goBack} hitSlop={8}>
-          <Ionicons name={BACK_ICON} size={22} color={colors.text} />
+          <Icon name={BACK_ICON} size={22} color={colors.text} mirror={MIRROR_ICONS} />
         </Pressable>
 
         <Text style={styles.title}>{t("reading_language_title")}</Text>
@@ -67,7 +67,7 @@ export default function LanguageScreen() {
               </View>
               {active ? (
                 <View style={styles.check}>
-                  <Ionicons name="checkmark" size={15} color={colors.onAccent} />
+                  <Icon name="check" size={15} color={colors.onAccent} />
                 </View>
               ) : null}
             </Pressable>

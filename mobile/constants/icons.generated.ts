@@ -1077,6 +1077,312 @@ export const icons = {
         stroke: "ink"
       }
     ]
+  },
+  share: {
+    source: "share.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M12 3v12M7.5 7.5L12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "arrow-down": {
+    source: "arrow-down.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M12 5v13M6 12.5l6 6 6-6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "close-circle": {
+    source: "close-circle.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M9 9l6 6M15 9l-6 6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "check-circle": {
+    source: "check-circle.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M8 12.5l3 3 5-6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "user-plus": {
+    source: "user-plus.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M6 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M3 21a7 7 0 0 1 14 0M19 8v6M16 11h6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "user-minus": {
+    source: "user-minus.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M6 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M3 21a7 7 0 0 1 14 0M16 11h6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  flag: {
+    source: "flag.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M5 21V4M5 4h11l-2 4 2 4H5",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  warning: {
+    source: "warning.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M12 4l9 16H3zM12 10v4M12 17v.01",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  more: {
+    source: "more.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M12 5v.01M12 12v.01M12 19v.01",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  play: {
+    source: "play.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.7l-10-6.6A1 1 0 0 0 8 5.5z",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  pause: {
+    source: "pause.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M7.5 5h1.0a1.5 1.5 0 0 1 1.5 1.5v11.0a1.5 1.5 0 0 1 -1.5 1.5h-1.0a1.5 1.5 0 0 1 -1.5 -1.5v-11.0a1.5 1.5 0 0 1 1.5 -1.5zM15.5 5h1.0a1.5 1.5 0 0 1 1.5 1.5v11.0a1.5 1.5 0 0 1 -1.5 1.5h-1.0a1.5 1.5 0 0 1 -1.5 -1.5v-11.0a1.5 1.5 0 0 1 1.5 -1.5z",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "radio-on": {
+    source: "radio-on.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "radio-off": {
+    source: "radio-off.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  smile: {
+    source: "smile.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M9 9.5v.01M15 9.5v.01M8.5 14a4 4 0 0 0 7 0",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  sad: {
+    source: "sad.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M9 9.5v.01M15 9.5v.01M8.5 16.5a4 4 0 0 1 7 0",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  briefcase: {
+    source: "briefcase.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M6 7h12a3 3 0 0 1 3 3v7a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-7a3 3 0 0 1 3 -3zM9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  flame: {
+    source: "flame.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M12 21a6.5 6.5 0 0 0 6.5-6.5c0-3.5-2.5-5.5-3.5-8.5-1.5 1.5-2 3-2 4.5-1-1-2.5-2.5-2.5-5.5C8 7 5.5 10 5.5 14.5A6.5 6.5 0 0 0 12 21z",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
   }
 } satisfies Record<string, IconDefinition>;
 

@@ -1,7 +1,7 @@
-import { Ionicons } from "@expo/vector-icons";
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { RowFrame } from "@/components/RowFrame";
 import { control, radius, type ThemeColors } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
@@ -22,7 +22,7 @@ export function CheckRow({ label, hint, checked, onPress, testID, leading }: Pro
       leading={leading}
       trailing={
         <View style={[styles.box, checked && styles.boxChecked]} testID="check-box">
-          {checked ? <Ionicons name="checkmark" size={control.mark - 8} color={colors.onAccent} /> : null}
+          {checked ? <Icon name="check" size={control.mark - 8} color={colors.onAccent} /> : null}
         </View>
       }
     />

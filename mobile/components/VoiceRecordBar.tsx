@@ -1,6 +1,6 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
@@ -30,7 +30,7 @@ export function VoiceRecordBar({
         hitSlop={8}
         style={styles.round}
       >
-        <Ionicons name={uploading ? "close" : "trash-outline"} size={22} color={colors.danger} />
+        <Icon name={uploading ? "close" : "trash"} size={22} color={colors.danger} />
       </Pressable>
 
       {uploading ? (
@@ -76,7 +76,7 @@ export function VoiceRecordBar({
           accessibilityLabel={t("voice_send")}
           style={[styles.round, styles.send]}
         >
-          <Ionicons name="arrow-up" size={22} color={colors.onAccent} />
+          <Icon name="send" size={22} color={colors.onAccent} />
         </Pressable>
       )}
     </View>

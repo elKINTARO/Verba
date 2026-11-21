@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Icon } from "@/components/Icon";
 import { LinearGradient } from "expo-linear-gradient";
 import { type ReactNode, useEffect, useRef, useState } from "react";
@@ -348,9 +347,9 @@ export function MessageBubble({
           </Text>
         ) : null}
         {own && !pending && !failed ? (
-          <Ionicons
+          <Icon
             testID={read ? "tick-read" : "tick-sent"}
-            name={read ? "checkmark-done" : "checkmark"}
+            name={read ? "check-all" : "check"}
             size={15}
             color={read ? colors.accent : colors.textMuted}
           />

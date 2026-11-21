@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useEffect, useState } from "react";
 import {
   ActivityIndicator,
@@ -14,6 +13,7 @@ import {
   View,
 } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { SettingsGroup } from "@/components/SettingsGroup";
 import { ToggleRow } from "@/components/ToggleRow";
 import { layout, overlay, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
@@ -114,8 +114,8 @@ export function ReportContentSheet({
                     style={styles.reasonRow}
                     onPress={() => setReason(option)}
                   >
-                    <Ionicons
-                      name={selected ? "radio-button-on" : "radio-button-off"}
+                    <Icon
+                      name={selected ? "radio-on" : "radio-off"}
                       size={20}
                       color={selected ? colors.accent : colors.textMuted}
                     />

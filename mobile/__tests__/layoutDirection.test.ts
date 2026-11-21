@@ -71,10 +71,12 @@ it("leaves a phone's own layout direction alone", () => {
 });
 
 it("points back and reply arrows the other way in a right to left layout", () => {
-  expect(loadWith(false).BACK_ICON).toBe("chevron-back");
-  expect(loadWith(true).BACK_ICON).toBe("chevron-forward");
+  // The Verba set draws both pointing left and turns them over in a mirrored layout.
+  expect(loadWith(true).BACK_ICON).toBe("back");
+  expect(loadWith(true).REPLY_ICON).toBe("reply");
+  expect(loadWith(false).MIRROR_ICONS).toBe(false);
+  expect(loadWith(true).MIRROR_ICONS).toBe(true);
   expect(loadWith(true).FORWARD_ICON).toBe("chevron-back");
-  expect(loadWith(true).REPLY_ICON).toBe("arrow-redo-outline");
 });
 
 it("says whether the layout runs right to left", () => {
@@ -150,7 +152,7 @@ describe("on the web", () => {
     expect(page.dir).toBe("rtl");
     expect(page.lang).toBe("ar");
     expect(reloadPage).not.toHaveBeenCalled();
-    expect(direction.BACK_ICON).toBe("chevron-forward");
+    expect(direction.MIRROR_ICONS).toBe(true);
   });
 
   it("tells react-native-web the direction, which it uses for every computed start and end", () => {

@@ -1,8 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
-import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { Avatar } from "@/components/Avatar";
 import { Badge } from "@/components/Badge";
 import { avatar, control, layout, spacing, type, type ThemeColors, font } from "@/constants/theme";
@@ -76,7 +75,7 @@ export function ChatListRow({
       ) : null}
       {selectionMode ? (
         <View style={[styles.check, selected && styles.checkOn]}>
-          {selected ? <Ionicons name="checkmark" size={14} color={colors.onAccent} /> : null}
+          {selected ? <Icon testID="row-selected-check" name="check" size={14} color={colors.onAccent} /> : null}
         </View>
       ) : null}
       <Avatar
@@ -96,7 +95,7 @@ export function ChatListRow({
         <View style={styles.bottomLine}>
           <View style={styles.previewWrap}>
             {translated ? (
-              <Ionicons testID="preview-globe" name="globe-outline" size={12} color={colors.accent} />
+              <Icon testID="preview-globe" name="translate" size={12} color={colors.accent} />
             ) : null}
             <Text style={[styles.preview, unread && styles.previewUnread]} numberOfLines={1}>
               {sender ? <Text style={styles.previewSender}>{sender}: </Text> : null}
@@ -113,7 +112,7 @@ export function ChatListRow({
             </Text>
           </View>
           {chat.pinned ? (
-            <MaterialCommunityIcons name="pin" size={14} color={colors.textMuted} />
+            <Icon name="pin" size={14} color={colors.textMuted} />
           ) : null}
           <Badge count={chat.unread_count} />
         </View>

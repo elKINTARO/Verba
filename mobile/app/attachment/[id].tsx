@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import {
@@ -12,6 +11,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Icon } from "@/components/Icon";
 import { spacing, type, viewer } from "@/constants/theme";
 import { useAttachmentSource } from "@/hooks/useAttachmentSource";
 import { useGoBack } from "@/hooks/useGoBack";
@@ -104,7 +104,7 @@ export default function AttachmentScreen() {
           accessibilityLabel={t("action_back")}
           style={styles.button}
         >
-          <Ionicons name="close" size={26} color={viewer.onBackdrop} />
+          <Icon name="close" size={26} color={viewer.onBackdrop} />
         </Pressable>
 
         <Pressable
@@ -115,7 +115,7 @@ export default function AttachmentScreen() {
           accessibilityLabel={t("action_share")}
           style={[styles.button, busy && styles.busy]}
         >
-          <Ionicons name="share-outline" size={24} color={viewer.onBackdrop} />
+          <Icon name="share" size={24} color={viewer.onBackdrop} />
         </Pressable>
       </View>
     </View>

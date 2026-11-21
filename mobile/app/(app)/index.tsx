@@ -1,5 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
-import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -274,8 +272,8 @@ export default function ChatsScreen() {
               hitSlop={8}
               accessibilityLabel={t(allPinned ? "action_unpin" : "action_pin")}
             >
-              <MaterialCommunityIcons
-                name={allPinned ? "pin-off-outline" : "pin-outline"}
+              <Icon
+                name={allPinned ? "pin" : "pin"}
                 size={24}
                 color={colors.text}
               />
@@ -285,8 +283,8 @@ export default function ChatsScreen() {
               hitSlop={8}
               accessibilityLabel={t(allArchived ? "action_unarchive" : "action_archive")}
             >
-              <MaterialCommunityIcons
-                name={allArchived ? "archive-arrow-up-outline" : "archive-arrow-down-outline"}
+              <Icon
+                name={allArchived ? "archive" : "archive"}
                 size={24}
                 color={colors.text}
               />
@@ -298,7 +296,7 @@ export default function ChatsScreen() {
                 hitSlop={8}
                 accessibilityLabel={t("action_delete")}
               >
-                <Ionicons name="trash-outline" size={24} color={colors.danger} />
+                <Icon name="trash" size={24} color={colors.danger} />
               </Pressable>
             )}
             </>
@@ -342,7 +340,7 @@ export default function ChatsScreen() {
               style={[styles.filter, filter === value && styles.filterActive]}
             >
               {filter === value ? (
-                <Ionicons name="checkmark-sharp" size={18} color={colors.text} />
+                <Icon name="check" size={18} color={colors.text} />
               ) : null}
               <Text
                 numberOfLines={1}
