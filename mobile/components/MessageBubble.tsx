@@ -1,4 +1,5 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
+import { Icon } from "@/components/Icon";
+import { LinearGradient } from "expo-linear-gradient";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -215,6 +216,15 @@ export function MessageBubble({
           pressed && onOpenActions && styles.bubblePressed,
         ]}
       >
+        {own ? (
+          <LinearGradient
+            pointerEvents="none"
+            colors={[colors.bubbleOwnGlow, "transparent"]}
+            start={{ x: 1, y: 1 }}
+            end={{ x: 0.35, y: 0.2 }}
+            style={[StyleSheet.absoluteFill, styles.glow]}
+          />
+        ) : null}
         {senderName && !own ? (
           <Text
             testID="bubble-sender"
@@ -273,10 +283,12 @@ export function MessageBubble({
             onPress={chip.onPress}
             disabled={!chip.onPress}
             hitSlop={6}
-            style={styles.translationChip}
+            style={[styles.translationChip, own && styles.translationChipOwn]}
           >
-            <Ionicons name="globe-outline" size={13} color={colors.accent} />
-            <Text style={styles.translationChipText}>{chip.label}</Text>
+            <Icon name="translate" size={14} color={own ? colors.onBubbleOwn : colors.accent} />
+            <Text style={[styles.translationChipText, own && styles.translationChipTextOwn]}>
+              {chip.label}
+            </Text>
           </Pressable>
         ) : null}
       </Pressable>
@@ -284,7 +296,12 @@ export function MessageBubble({
       {extra}
 
       {showAlt && hasTranslation ? (
-        <View style={styles.originalBox}>
+        <LinearGradient
+          colors={[colors.stripFrom, colors.stripTo]}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 0 }}
+          style={styles.originalBox}
+        >
           <Text style={styles.originalLabel}>
             {preferOriginal
               ? t("translated_label")
@@ -295,7 +312,7 @@ export function MessageBubble({
           <Text style={[styles.originalText, contentDirection(altText)]}>
             <Linkified text={altText} />
           </Text>
-        </View>
+        </LinearGradient>
       ) : null}
 
       {reactions?.length ? (
@@ -330,9 +347,9 @@ export function MessageBubble({
           </Text>
         ) : null}
         {own && !pending && !failed ? (
-          <Ionicons
+          <Icon
             testID={read ? "tick-read" : "tick-sent"}
-            name={read ? "checkmark-done" : "checkmark"}
+            name={read ? "check-all" : "check"}
             size={15}
             color={read ? colors.accent : colors.textMuted}
           />
@@ -358,7 +375,11 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     paddingHorizontal: bubble.paddingX,
     paddingVertical: bubble.paddingY,
     userSelect: "none",
+    overflow: "hidden",
+    zIndex: 0,
   },
+  // Behind the text: the bubble's zIndex 0 keeps the -1 inside the bubble.
+  glow: { zIndex: -1 },
   bubblePressed: { opacity: 0.72 },
 
 
@@ -419,10 +440,6 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     marginTop: spacing.xs,
     padding: 10,
     borderRadius: radius.field,
-    borderWidth: 1,
-    borderStyle: "dashed",
-    borderColor: colors.accent,
-    backgroundColor: colors.accentSoft,
   },
   originalLabel: {
     fontSize: type.micro,
@@ -431,7 +448,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     color: colors.textSecondary,
     marginBottom: 3,
   },
-  originalText: { fontSize: type.caption, color: colors.textSecondary, lineHeight: 19 },
+  originalText: { fontSize: type.caption, color: colors.stripText, lineHeight: 19 },
 
   metaRow: {
     flexDirection: "row",
@@ -453,6 +470,10 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     backgroundColor: colors.chip,
   },
   translationChipText: { fontSize: type.micro, fontFamily: font.bold, color: colors.accent },
+  // On the author's own bubble the chip takes the bubble's ink: the accent is the
+  // bubble's own colour in the dark theme and would vanish into it.
+  translationChipOwn: { backgroundColor: colors.ownChip },
+  translationChipTextOwn: { color: colors.onBubbleOwn },
   metaText: { fontSize: type.caption, color: colors.textMuted },
   retryAction: { fontSize: type.caption, fontFamily: font.extraBold, color: colors.danger },
 });

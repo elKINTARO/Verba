@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Stack, useIsFocused, useLocalSearchParams, useRouter } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -14,6 +13,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Icon } from "@/components/Icon";
 import { BlockedBar } from "@/components/BlockedBar";
 import { ChatHeader } from "@/components/ChatHeader";
 import { Composer } from "@/components/Composer";
@@ -127,9 +127,34 @@ function DateDivider({ iso }: { iso: string }) {
 
 export default function ChatScreen() {
   const { chatId, around } = useLocalSearchParams<{ chatId: string; around?: string }>();
+  return <ChatView chatId={chatId} around={around} />;
+}
+
+// The conversation itself. On a phone it is a route of its own; on a wide
+// screen the chat list shows it beside itself, passing onClose so "back"
+// and "the chat is gone" clear the pane instead of leaving the list.
+export function ChatView({
+  chatId,
+  around,
+  onClose,
+  onLeaveAround,
+}: {
+  chatId: string;
+  around?: string;
+  onClose?: () => void;
+  // Embedded only: drop the jump-to-message anchor and show the latest
+  // messages, the way the route does it by replacing its own URL.
+  onLeaveAround?: () => void;
+}) {
   const { data: user } = useSession();
   const { data: chats, isFetching: chatsFetching } = useChats();
-  const goBack = useGoBack("/");
+  const routeBack = useGoBack("/");
+  const goBack = onClose ?? routeBack;
+  const router = useRouter();
+  const leaveAround = useCallback(() => {
+    if (onLeaveAround) onLeaveAround();
+    else router.replace(`/chat/${chatId}`);
+  }, [onLeaveAround, router, chatId]);
   const {
     data,
     isLoading,
@@ -170,7 +195,6 @@ export default function ChatScreen() {
   const swapTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const scrollRetry = useRef<ReturnType<typeof setTimeout> | null>(null);
   const noticeSeq = useRef(0);
-  const router = useRouter();
   const aliases = useAliases();
   const rowsRef = useRef<ChatRow[]>([]);
   const jumpedTo = useRef<string | null>(null);
@@ -342,11 +366,11 @@ export default function ChatScreen() {
         ...prev,
       ]);
       setReplyTo(null);
-      if (around) router.replace(`/chat/${chatId}`);
+      if (around) leaveAround();
       else showMine.current = true;
       return true;
     },
-    [replyTo, submit, around, router, chatId, setPending],
+    [replyTo, submit, around, leaveAround, setPending],
   );
 
   const routerRef = useRef(router);
@@ -552,7 +576,7 @@ export default function ChatScreen() {
     listRef.current?.scrollToOffset({ offset: 0, animated: true });
     if (!around) return;
     if (swapTimer.current) clearTimeout(swapTimer.current);
-    swapTimer.current = setTimeout(() => router.replace(`/chat/${chatId}`), SWAP_AFTER_SCROLL_MS);
+    swapTimer.current = setTimeout(leaveAround, SWAP_AFTER_SCROLL_MS);
   };
 
   const saveEdit = (text: string) => {
@@ -594,10 +618,11 @@ export default function ChatScreen() {
       behavior="padding"
       keyboardVerticalOffset={0}
     >
-      <Stack.Screen options={{ headerShown: false }} />
+      {onClose ? null : <Stack.Screen options={{ headerShown: false }} />}
       <View style={{ paddingTop: insets.top }}>
         <ChatHeader
           title={title}
+          onBack={onClose}
           translatedFrom={isGroup ? undefined : translatedFrom}
           readingLanguage={user?.reading_language}
           typing={typingLabel}
@@ -681,7 +706,7 @@ export default function ChatScreen() {
             : [
                 {
                   key: "copy",
-                  icon: "copy-outline" as const,
+                  icon: "copy" as const,
                   label: t("action_copy"),
                   onPress: () => {
                     const copied =
@@ -696,7 +721,7 @@ export default function ChatScreen() {
             ? [
                 {
                   key: "report",
-                  icon: "flag-outline" as const,
+                  icon: "flag" as const,
                   label: t("action_report_translation"),
                   onPress: () => {
                     setReportTarget(actionTarget.id);
@@ -709,7 +734,7 @@ export default function ChatScreen() {
             ? [
                 {
                   key: "report-content",
-                  icon: "warning-outline" as const,
+                  icon: "warning" as const,
                   label: t("action_report_content"),
                   onPress: () => {
                     setContentReportTarget({
@@ -727,7 +752,7 @@ export default function ChatScreen() {
             ? [
                 {
                   key: "edit",
-                  icon: "create-outline" as const,
+                  icon: "edit" as const,
                   label: t("action_edit"),
                   onPress: () => {
                     setReplyTo(null);
@@ -741,7 +766,7 @@ export default function ChatScreen() {
             ? [
                 {
                   key: "delete",
-                  icon: "trash-outline" as const,
+                  icon: "trash" as const,
                   label: t("action_delete"),
                   destructive: true,
                   onPress: () => {
@@ -831,7 +856,7 @@ export default function ChatScreen() {
         contentContainerStyle={rows.length ? undefined : styles.emptyList}
         ListEmptyComponent={
           <View style={styles.emptyChat}>
-            <Ionicons name="language-outline" size={32} color={colors.textMuted} />
+            <Icon name="translate" size={32} color={colors.textMuted} />
             <Text testID="chat-empty" style={styles.emptyChatText}>
               {isGroup
                 ? t("chat_empty_group")
@@ -882,7 +907,7 @@ export default function ChatScreen() {
 
       {around || scrolledUp ? (
         <Pressable testID="jump-to-latest" style={styles.toLatest} onPress={backToLatest}>
-          <Ionicons name="arrow-down" size={16} color={colors.onAccent} />
+          <Icon name="arrow-down" size={16} color={colors.onAccent} />
           <Text style={styles.toLatestText}>{t("jump_to_latest")}</Text>
         </Pressable>
       ) : null}
@@ -903,7 +928,7 @@ export default function ChatScreen() {
             </Text>
           </View>
           <Pressable testID="cancel-edit" onPress={() => setEditing(null)} hitSlop={10}>
-            <Ionicons name="close" size={20} color={colors.textMuted} />
+            <Icon name="close" size={20} color={colors.textMuted} />
           </Pressable>
         </View>
       ) : null}
@@ -919,7 +944,7 @@ export default function ChatScreen() {
             </Text>
           </View>
           <Pressable onPress={() => setReplyTo(null)} hitSlop={10}>
-            <Ionicons name="close" size={20} color={colors.textMuted} />
+            <Icon name="close" size={20} color={colors.textMuted} />
           </Pressable>
         </View>
       ) : null}
@@ -941,6 +966,11 @@ export default function ChatScreen() {
           onCancelEdit={() => setEditing(null)}
           chatStyle={chat?.style_preference ?? "auto"}
           onOpenStyle={() => setStylePickerOpen(true)}
+          preview={
+            !isGroup && partner && partner.reading_language !== user?.reading_language
+              ? { chatId, partnerName: title }
+              : undefined
+          }
         />
       )}
     </KeyboardAvoidingView>

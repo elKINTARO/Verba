@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useCallback, useMemo, useState } from "react";
 import { ActivityIndicator, FlatList, Pressable, SectionList, StyleSheet, Text, View } from "react-native";
@@ -167,7 +166,7 @@ export default function ContactsScreen() {
             style={styles.plus}
           >
             {adding ? (
-              <Ionicons name="close" size={24} color={colors.accent} />
+              <Icon name="close" size={24} color={colors.accent} />
             ) : (
               <Icon name="plus" size={24} color={colors.accent} />
             )}
@@ -219,7 +218,7 @@ export default function ContactsScreen() {
           }
           ListEmptyComponent={
             <View style={styles.emptyBox}>
-              <Ionicons name="people-outline" size={44} color={colors.textMuted} />
+              <Icon name="users" size={44} color={colors.textMuted} />
               {total > 0 ? (
                 <Text testID="contacts-no-match" style={styles.emptyTitle}>
                   {t("search_nothing_found")}

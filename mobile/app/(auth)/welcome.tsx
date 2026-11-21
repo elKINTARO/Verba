@@ -4,7 +4,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ActionSheet } from "@/components/ActionSheet";
-import { IconHero } from "@/components/IconHero";
+import { LensHero } from "@/components/LensHero";
 import { BRAND, Logo } from "@/components/Logo";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { StepHeader } from "@/components/StepHeader";
@@ -45,8 +45,8 @@ export default function WelcomeScreen() {
         contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
       >
         <StepHeader step="welcome" />
-        <IconHero
-          mark={<Logo size={tile.heroIcon + 8} />}
+        <LensHero
+          mark={<Logo size={tile.hero - spacing.sm} />}
           title={BRAND}
           subtitle={t("welcome_tagline")}
         />

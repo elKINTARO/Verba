@@ -97,7 +97,11 @@ async function open(listLoaded = true) {
   return view;
 }
 
-function confirmBlock() {
+// The confirm dialog opens after the press settles, so wait for it rather than
+// reading the last alert straight away: under a loaded test run it was not
+// there yet, and the test failed now and then.
+async function confirmBlock() {
+  await waitFor(() => expect(alert).toHaveBeenCalled());
   const buttons = alert.mock.calls.at(-1)?.[2] as { text: string; onPress?: () => void }[];
   buttons.find((button) => button.text === "Заблокувати")?.onPress?.();
 }
@@ -115,7 +119,7 @@ it("blocks them once I say yes", async () => {
   const view = await open();
 
   await fireEvent.press(view.getByTestId("contact-block"));
-  confirmBlock();
+  await confirmBlock();
 
   await waitFor(() => expect(mockBlock).toHaveBeenCalledWith("pierre"));
 });
@@ -137,7 +141,7 @@ it("refreshes the chat list after blocking, because the chat screen reads it", a
   client.setQueryData(CHATS_KEY, []);
 
   await fireEvent.press(view.getByTestId("contact-block"));
-  confirmBlock();
+  await confirmBlock();
 
   await waitFor(() => expect(client.getQueryState(CHATS_KEY)?.isInvalidated).toBe(true));
 });
@@ -147,7 +151,7 @@ it("says so when blocking did not go through", async () => {
   const view = await open();
 
   await fireEvent.press(view.getByTestId("contact-block"));
-  confirmBlock();
+  await confirmBlock();
 
   await waitFor(() => expect(view.queryByTestId("contact-block-error")).not.toBeNull());
 });
@@ -166,7 +170,7 @@ it("does not take a second tap while the first is still going through", async ()
   const view = await open();
 
   await fireEvent.press(view.getByTestId("contact-block"));
-  confirmBlock();
+  await confirmBlock();
   await waitFor(() => expect(mockBlock).toHaveBeenCalledTimes(1));
   await fireEvent.press(view.getByTestId("contact-block"));
 
@@ -213,8 +217,13 @@ describe("someone met only in a group", () => {
   it("can be blocked from it", async () => {
     const view = await openStranger();
 
-    await fireEvent.press(view.getByTestId("contact-block"));
-    confirmBlock();
+    // The screen ignores the tap until it knows whether Marek is already
+    // blocked, so keep tapping until the question appears.
+    await waitFor(async () => {
+      await fireEvent.press(view.getByTestId("contact-block"));
+      expect(alert).toHaveBeenCalled();
+    });
+    await confirmBlock();
 
     await waitFor(() => expect(mockBlock).toHaveBeenCalledWith("marek"));
   });

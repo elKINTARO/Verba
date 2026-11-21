@@ -41,7 +41,7 @@ export default function GenderScreen() {
         contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
       >
         <StepHeader step="gender" />
-        <IconHero icon="address-book" title={t("gender_title")} subtitle={t("gender_hint")} />
+        <IconHero align="start" icon="address-book" title={t("gender_title")} subtitle={t("gender_hint")} />
         <GenderPicker value={selected} onChange={setSelected} disabled={update.isPending} />
         {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
         <View style={styles.submit}>

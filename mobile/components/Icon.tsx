@@ -17,6 +17,7 @@ type Props = {
   color?: string;
   secondary?: string;
   mirror?: boolean;
+  testID?: string;
 };
 
 const styles = StyleSheet.create({
@@ -42,7 +43,7 @@ export function paintedNodes(drawing: IconDefinition, ink: string, accent: strin
   }));
 }
 
-export function Icon({ name, size, color, secondary, mirror = false }: Props) {
+export function Icon({ name, size, color, secondary, mirror = false, testID }: Props) {
   const { colors } = useTheme();
   const drawing: IconDefinition = icons[name];
   const ink = color ?? colors.text;
@@ -55,7 +56,8 @@ export function Icon({ name, size, color, secondary, mirror = false }: Props) {
       width={width}
       height={height}
       viewBox={drawing.viewBox}
-      testID={`svg-icon-${name}`}
+      color={ink}
+      testID={testID ?? `svg-icon-${name}`}
       style={[styles.open, flipped && styles.mirrored]}
     >
       {paintedNodes(drawing, ink, secondary ?? ink).map((node, index) => {

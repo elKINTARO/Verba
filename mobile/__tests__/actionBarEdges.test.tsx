@@ -30,7 +30,7 @@ async function openOn(rect: BubbleRect) {
       chosen={null}
       onReact={jest.fn()}
       onClose={jest.fn()}
-      actions={[{ key: "reply", icon: "arrow-undo-outline", label: "Відповісти", onPress: jest.fn() }]}
+      actions={[{ key: "reply", icon: "reply", label: "Відповісти", onPress: jest.fn() }]}
     />,
   );
   const top = (id: string) =>

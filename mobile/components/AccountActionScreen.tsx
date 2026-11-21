@@ -53,13 +53,22 @@ export function AccountActionScreen({
     <View style={styles.screen}>
       <ScreenTitle title={heading} back />
       <ScrollView contentContainerStyle={styles.container}>
-        <IconHero icon={icon} tone={tone} title={question} subtitle={note} />
-        {errorText ? (
-          <Text testID="account-action-error" style={styles.error}>
-            {errorText}
-          </Text>
-        ) : null}
-        <PrimaryButton title={actionLabel} variant="danger" onPress={confirm} loading={busy} />
+        {/* The question sits in the middle of the screen and the choice at the
+            thumb, so the two buttons are never mistaken for part of the text. */}
+        <View style={styles.middle}>
+          <IconHero icon={icon} tone={tone} title={question} subtitle={note} />
+          {errorText ? (
+            <Text testID="account-action-error" style={styles.error}>
+              {errorText}
+            </Text>
+          ) : null}
+        </View>
+        <PrimaryButton
+          title={actionLabel}
+          variant={tone === "danger" ? "danger" : "primary"}
+          onPress={confirm}
+          loading={busy}
+        />
         <PrimaryButton title={t("action_cancel")} variant="secondary" onPress={goBack} disabled={busy} />
       </ScrollView>
     </View>
@@ -69,6 +78,12 @@ export function AccountActionScreen({
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
     screen: { flex: 1, backgroundColor: colors.screen },
-    container: { paddingHorizontal: layout.gutter, paddingBottom: layout.gutter, gap: spacing.sm },
+    container: {
+      flexGrow: 1,
+      paddingHorizontal: layout.gutter,
+      paddingBottom: layout.gutter,
+      gap: spacing.sm,
+    },
+    middle: { flexGrow: 1, justifyContent: "center" },
     error: { fontSize: type.caption, color: colors.danger, textAlign: "center" },
   });

@@ -88,7 +88,7 @@ describe("the line a group leaves behind", () => {
     const added = await show({ kind: "member_added" });
     const left = await show({ kind: "member_left" });
 
-    expect(added.queryByTestId("icon-person-add-outline")).not.toBeNull();
-    expect(left.queryByTestId("icon-exit-outline")).not.toBeNull();
+    expect(added.queryByTestId("svg-icon-user-plus")).not.toBeNull();
+    expect(left.queryByTestId("svg-icon-logout")).not.toBeNull();
   });
 });

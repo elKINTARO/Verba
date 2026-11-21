@@ -400,7 +400,9 @@ async def _store(user: User, websocket: WebSocket, payload: SendMessagePayload, 
     """Write the message. None when it was refused, with the refusal already sent."""
     async with SessionLocal() as session:
         sender = await session.get(User, user.id) or user
-        source_lang = await detect_language(payload.text, sender.reading_language)
+        source_lang = await detect_language(
+            payload.text, sender.reading_language, sender.understood_languages or ()
+        )
         try:
             message = await chat_service.send_message(
                 session,

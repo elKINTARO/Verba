@@ -309,7 +309,9 @@ const makeStyles = (colors: ThemeColors) =>
     tabTextActive: { fontSize: type.caption, color: colors.onAccent, fontFamily: font.bold },
     card: {
       backgroundColor: colors.surface,
-      borderRadius: radius.field,
+      borderRadius: radius.card,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.hairline,
       padding: spacing.md,
       marginBottom: spacing.md,
     },

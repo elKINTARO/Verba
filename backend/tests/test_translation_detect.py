@@ -73,3 +73,20 @@ async def test_a_confident_call_is_never_overridden_by_the_fallback():
 
 async def test_the_tie_break_only_applies_when_the_sender_is_a_candidate():
     assert await detect_language("Добре", "en") in {"uk", "ru"}
+
+
+async def test_a_one_word_greeting_is_taken_in_a_language_the_writer_knows():
+    """lingua alone ranks "Hello" Italian first, then Spanish, then English."""
+    assert await detect_language("Hello", "uk", known=["en", "fr"]) == "en"
+
+
+async def test_without_that_hint_a_short_text_keeps_linguas_answer():
+    assert await detect_language("Hello", "uk") == "it"
+
+
+async def test_a_confident_short_text_is_not_overruled_by_what_the_writer_knows():
+    assert await detect_language("Привіт", "en", known=["en"]) == "uk"
+
+
+async def test_a_longer_text_is_not_overruled_either():
+    assert await detect_language("Buongiorno a tutti, come state?", "uk", known=["en"]) == "it"

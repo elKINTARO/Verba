@@ -1,7 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useState } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { radius, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useVoicePlayer } from "@/hooks/useVoicePlayer";
@@ -74,7 +74,7 @@ export function VoicePlayer({
             color={colors.onAccent}
           />
         ) : (
-          <Ionicons name={icon} size={20} color={colors.onAccent} />
+          <Icon name={icon} size={20} color={colors.onAccent} />
         )}
       </Pressable>
 

@@ -1,7 +1,7 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useState } from "react";
 import { ActivityIndicator, Image, Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { overlay, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useAttachmentSource } from "@/hooks/useAttachmentSource";
 import { canBeTranslated } from "@/services/attachments";
@@ -72,7 +72,7 @@ export function AttachmentView({
             }}
             style={[styles.photo, box, styles.brokenPhoto]}
           >
-            <Ionicons name="refresh" size={20} color={colors.textSecondary} />
+            <Icon name="refresh" size={20} color={colors.textSecondary} />
             <Text style={styles.retry}>{t("action_retry")}</Text>
           </Pressable>
         ) : source ? (
@@ -115,8 +115,8 @@ export function AttachmentView({
           style={styles.file}
         >
           <View style={[styles.icon, own && styles.iconOwn]}>
-            <Ionicons
-              name="document-text-outline"
+            <Icon
+              name="file"
               size={22}
               color={own ? colors.onBubbleOwn : colors.accent}
             />
@@ -140,8 +140,8 @@ export function AttachmentView({
             accessibilityLabel={t("message_actions")}
             style={styles.more}
           >
-            <Ionicons
-              name="ellipsis-vertical"
+            <Icon
+              name="more"
               size={18}
               color={own ? colors.onBubbleOwn : colors.textSecondary}
             />
@@ -199,7 +199,7 @@ function DocumentAction({
   if (!ready) return <TranslateButton tint={tint} onPress={onTranslate} />;
   return (
     <Pressable testID="open-translation" onPress={onOpenTranslation} style={styles.action}>
-      <Ionicons name="language-outline" size={16} color={tint} />
+      <Icon name="translate" size={16} color={tint} />
       <Text style={[styles.actionLabel, { color: tint }]}>{t("doc_open_translation")}</Text>
     </Pressable>
   );
@@ -218,7 +218,7 @@ function TranslateButton({ tint, onPress }: { tint: string; onPress?: () => void
   const styles = useThemedStyles(makeStyles);
   return (
     <Pressable testID="translate-document" onPress={onPress} style={styles.action}>
-      <Ionicons name="sparkles-outline" size={16} color={tint} />
+      <Icon name="sparkles" size={16} color={tint} />
       <Text style={[styles.actionLabel, { color: tint }]}>{t("doc_translate")}</Text>
     </Pressable>
   );

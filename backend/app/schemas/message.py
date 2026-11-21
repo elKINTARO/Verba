@@ -149,3 +149,18 @@ class SearchResults(BaseModel):
     truncated: bool = False
 
 
+
+
+class TranslationPreviewRequest(BaseModel):
+    """A draft, as typed so far. The same ceiling as a message: a preview of text
+    that could not be sent would cost a translation nobody will ever read."""
+
+    text: str = Field(max_length=4000)
+
+
+class TranslationPreviewRead(BaseModel):
+    """Both null when there is nothing to preview: a group, a partner who reads the
+    draft as written, or translation switched off. The client then hides the strip."""
+
+    target_lang: str | None = None
+    translated_text: str | None = None

@@ -44,5 +44,5 @@ it("lists the five styles in the designed order and marks only the chosen one", 
 });
 
 it("draws the automatic style as a speech bubble, the same icon the composer chip uses", () => {
-  expect(STYLE_ICON.auto).toBe("chatbox-outline");
+  expect(STYLE_ICON.auto).toBe("chats");
 });

@@ -1,28 +1,32 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
-import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { useRouter } from "expo-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
+  Animated,
   BackHandler,
   FlatList,
+  type NativeScrollEvent,
+  type NativeSyntheticEvent,
   Pressable,
   ScrollView,
   SectionList,
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
 } from "react-native";
 
 import { ActionSheet } from "@/components/ActionSheet";
 import { Icon } from "@/components/Icon";
+import { ChatView } from "@/app/chat/[chatId]";
 import { ChatListRow } from "@/components/ChatListRow";
+import { Logo } from "@/components/Logo";
 import { CountdownRing } from "@/components/CountdownRing";
-import { ScreenTitle } from "@/components/ScreenTitle";
+import { ScreenTitle, screenTopFor } from "@/components/ScreenTitle";
 import { SearchField } from "@/components/SearchField";
 import { SearchResultRow } from "@/components/SearchResultRow";
-import { control, layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
-import type { IconName } from "@/constants/icons.generated";
+import { breakpoints, control, layout, radius, spacing, tile, type, type ThemeColors, font } from "@/constants/theme";
 import { useSession } from "@/hooks/useAuth";
 import {
   type ChatFilter,
@@ -49,12 +53,6 @@ import { feelHold } from "@/services/haptics";
 import type { Chat, DeleteScope, MessageHit } from "@/types/chat";
 
 const FILTERS: ChatFilter[] = ["all", "unread", "groups", "archived"];
-const FILTER_ICON: Record<ChatFilter, IconName> = {
-  all: "chats",
-  unread: "unread-chat",
-  groups: "users",
-  archived: "archive",
-};
 const FILTER_LABEL: Record<
   ChatFilter,
   "filter_all" | "filter_unread" | "filter_groups" | "filter_archived"
@@ -64,6 +62,10 @@ const FILTER_LABEL: Record<
   groups: "filter_groups",
   archived: "filter_archived",
 };
+
+const LIST_COLUMN_WIDTH = 380;
+// The large "Chats" line plus the gap under it; this much scroll folds it away.
+const TITLE_HEIGHT = 44;
 
 type SearchRow = { kind: "chat"; chat: Chat } | { kind: "message"; hit: MessageHit };
 
@@ -80,10 +82,39 @@ export default function ChatsScreen() {
   const [pulling, setPulling] = useState(false);
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [sheetOpen, setSheetOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [openAround, setOpenAround] = useState<string | undefined>(undefined);
+  // Bumped per opened search hit, so a new hit remounts the pane at that
+  // message, while leaving the anchor (after sending, scrolling down) does not.
+  const [hitNonce, setHitNonce] = useState(0);
+  const { width } = useWindowDimensions();
+  const wide = width >= breakpoints.wide;
   const router = useRouter();
   const t = useT();
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
+
+  const insets = useSafeAreaInsets();
+  // The large title folds away as the list scrolls, so the search bar rises to
+  // the top, as a Material large top app bar does.
+  const scrollY = useRef(new Animated.Value(0)).current;
+  const titleHeight = scrollY.interpolate({
+    inputRange: [0, TITLE_HEIGHT],
+    outputRange: [TITLE_HEIGHT, 0],
+    extrapolate: "clamp",
+  });
+  const titleOpacity = scrollY.interpolate({
+    inputRange: [0, TITLE_HEIGHT * 0.7],
+    outputRange: [1, 0],
+    extrapolate: "clamp",
+  });
+
+  const onScroll = useCallback((e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    scrollY.setValue(Math.max(0, e.nativeEvent.contentOffset.y));
+    const away = e.nativeEvent.contentOffset.y > 0;
+    setScrolled((prev) => (prev === away ? prev : away));
+  }, [scrollY]);
 
   const onRefresh = useCallback(async () => {
     setPulling(true);
@@ -138,8 +169,16 @@ export default function ChatsScreen() {
   );
 
   const openHit = useCallback(
-    (hit: MessageHit) => router.push(`/chat/${hit.chat_id}?around=${hit.message_id}`),
-    [router],
+    (hit: MessageHit) => {
+      if (!wide) {
+        router.push(`/chat/${hit.chat_id}?around=${hit.message_id}`);
+        return;
+      }
+      setOpenId(hit.chat_id);
+      setOpenAround(hit.message_id);
+      setHitNonce((n) => n + 1);
+    },
+    [router, wide],
   );
 
   const selecting = selected.size > 0;
@@ -165,9 +204,13 @@ export default function ChatsScreen() {
   const onRowPress = useCallback(
     (chat: Chat) => {
       if (selecting) toggle(chat.id);
+      else if (wide) {
+        setOpenId(chat.id);
+        setOpenAround(undefined);
+      }
       else router.push(`/chat/${chat.id}`);
     },
-    [selecting, toggle, router],
+    [selecting, toggle, router, wide],
   );
 
   const allPinned = useMemo(
@@ -213,8 +256,11 @@ export default function ChatsScreen() {
     );
   }
 
-  return (
+  const hasToast = undoableDelete.pendingIds.length > 0;
+
+  const list = (
     <View style={styles.container}>
+      <View style={scrolled ? styles.barScrolled : styles.bar}>
       {selecting ? (
         <ScreenTitle
           title={String(selected.size)}
@@ -226,8 +272,8 @@ export default function ChatsScreen() {
               hitSlop={8}
               accessibilityLabel={t(allPinned ? "action_unpin" : "action_pin")}
             >
-              <MaterialCommunityIcons
-                name={allPinned ? "pin-off-outline" : "pin-outline"}
+              <Icon
+                name={allPinned ? "pin" : "pin"}
                 size={24}
                 color={colors.text}
               />
@@ -237,8 +283,8 @@ export default function ChatsScreen() {
               hitSlop={8}
               accessibilityLabel={t(allArchived ? "action_unarchive" : "action_archive")}
             >
-              <MaterialCommunityIcons
-                name={allArchived ? "archive-arrow-up-outline" : "archive-arrow-down-outline"}
+              <Icon
+                name={allArchived ? "archive" : "archive"}
                 size={24}
                 color={colors.text}
               />
@@ -250,57 +296,19 @@ export default function ChatsScreen() {
                 hitSlop={8}
                 accessibilityLabel={t("action_delete")}
               >
-                <Ionicons name="trash-outline" size={24} color={colors.danger} />
+                <Icon name="trash" size={24} color={colors.danger} />
               </Pressable>
             )}
             </>
           }
         />
       ) : (
-        <ScreenTitle title={t("chats_title")} />
-      )}
-
-      {selecting || searching ? null : (
-        <View style={styles.filters}>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            style={styles.filterScroll}
-            contentContainerStyle={styles.filterTiles}
-          >
-          {FILTERS.map((value) => (
-            <Pressable
-              key={value}
-              testID={`filter-${value}`}
-              onPress={() => setFilter(value)}
-              accessibilityRole="button"
-              accessibilityState={{ selected: filter === value }}
-              accessibilityLabel={t(FILTER_LABEL[value])}
-              style={[styles.filter, filter === value && styles.filterActive]}
-            >
-              <Icon
-                name={FILTER_ICON[value]}
-                size={24}
-                color={filter === value ? colors.accent : colors.textSecondary}
-              />
-              <Text
-                numberOfLines={1}
-                style={filter === value ? styles.filterTextActive : styles.filterText}
-              >
-                {t(FILTER_LABEL[value])}
-              </Text>
-            </Pressable>
-          ))}
-          </ScrollView>
-          <Pressable
-            testID="new-chat-button"
-            onPress={() => router.push("/new-chat")}
-            accessibilityRole="button"
-            accessibilityLabel={t("new_chat_title")}
-            style={({ pressed }) => [styles.newChat, pressed && styles.newChatPressed]}
-          >
-            <Icon name="plus" size={24} color={colors.accent} />
-          </Pressable>
+        <View style={{ paddingTop: screenTopFor(insets.top) }}>
+          <Animated.View style={[styles.titleFold, { height: titleHeight, opacity: titleOpacity }]}>
+            <Text accessibilityRole="header" style={styles.bigTitle} numberOfLines={1}>
+              {t("chats_title")}
+            </Text>
+          </Animated.View>
         </View>
       )}
 
@@ -314,9 +322,43 @@ export default function ChatsScreen() {
         />
       )}
 
+      {selecting || searching ? null : (
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          style={styles.filterScroll}
+          contentContainerStyle={styles.filterChips}
+        >
+          {FILTERS.map((value) => (
+            <Pressable
+              key={value}
+              testID={`filter-${value}`}
+              onPress={() => setFilter(value)}
+              accessibilityRole="button"
+              accessibilityState={{ selected: filter === value }}
+              accessibilityLabel={t(FILTER_LABEL[value])}
+              style={[styles.filter, filter === value && styles.filterActive]}
+            >
+              {filter === value ? (
+                <Icon name="check" size={18} color={colors.text} />
+              ) : null}
+              <Text
+                numberOfLines={1}
+                style={filter === value ? styles.filterTextActive : styles.filterText}
+              >
+                {t(FILTER_LABEL[value])}
+              </Text>
+            </Pressable>
+          ))}
+        </ScrollView>
+      )}
+      </View>
+
       {searching ? (
         <SectionList
           sections={sections}
+          onScroll={onScroll}
+          scrollEventThrottle={16}
           contentContainerStyle={styles.clearOfToast}
           keyExtractor={(item) => (item.kind === "chat" ? item.chat.id : item.hit.message_id)}
           keyboardShouldPersistTaps="handled"
@@ -329,7 +371,7 @@ export default function ChatsScreen() {
                 chat={item.chat}
                 title={chatTitle(item.chat, user?.id, t, aliases)}
                 aliases={aliases}
-                onPress={() => router.push(`/chat/${item.chat.id}`)}
+                onPress={() => onRowPress(item.chat)}
               />
             ) : (
               <SearchResultRow
@@ -360,6 +402,8 @@ export default function ChatsScreen() {
         <FlatList
           data={visible}
           testID="chat-list"
+          onScroll={onScroll}
+          scrollEventThrottle={16}
           contentContainerStyle={styles.clearOfToast}
           keyExtractor={(chat) => chat.id}
           refreshing={pulling}
@@ -375,13 +419,30 @@ export default function ChatsScreen() {
                 toggle(item.id);
               }}
               selectionMode={selecting}
-              selected={selected.has(item.id)}
+              selected={selected.has(item.id) || (wide && !selecting && openId === item.id)}
             />
           )}
           ListEmptyComponent={
             <Text style={styles.empty}>{t(emptyKey(filter, isError && !chats))}</Text>
           }
         />
+      )}
+
+      {selecting || searching ? null : (
+        <Pressable
+          testID="new-chat-button"
+          onPress={() => router.push("/new-chat")}
+          accessibilityRole="button"
+          accessibilityLabel={t("new_chat_title")}
+          style={({ pressed }) => [
+            styles.fab,
+            hasToast && styles.fabAboveToast,
+            pressed && styles.fabPressed,
+          ]}
+        >
+          <Icon name="plus" size={24} color={colors.onLens} />
+          <Text style={styles.fabLabel}>{t("new_chat_title")}</Text>
+        </Pressable>
       )}
 
       {undoableDelete.pendingIds.length > 0 && (
@@ -420,19 +481,52 @@ export default function ChatsScreen() {
       />
     </View>
   );
+
+  if (!wide) return list;
+
+  return (
+    <View style={styles.split}>
+      <View style={styles.listColumn}>{list}</View>
+      <View style={styles.pane} testID="chat-pane">
+        {openId ? (
+          <ChatView
+            key={`${openId}:${hitNonce}`}
+            chatId={openId}
+            around={openAround}
+            onClose={() => setOpenId(null)}
+            onLeaveAround={() => setOpenAround(undefined)}
+          />
+        ) : (
+          <View style={styles.paneEmpty}>
+            <Logo size={tile.hero} />
+          </View>
+        )}
+      </View>
+    </View>
+  );
 }
 
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
     container: { flex: 1, backgroundColor: colors.screen },
-    centered: { flex: 1, alignItems: "center", justifyContent: "center" },
-    filters: {
-      flexDirection: "row",
-      alignItems: "center",
-      gap: spacing.sm,
+    titleFold: { overflow: "hidden", justifyContent: "flex-start" },
+    bigTitle: {
       paddingHorizontal: layout.gutter,
-      paddingBottom: spacing.sm,
+      fontSize: type.screen,
+      fontFamily: font.extraBold,
+      color: colors.text,
     },
+    split: { flex: 1, flexDirection: "row", backgroundColor: colors.screen },
+    listColumn: {
+      width: LIST_COLUMN_WIDTH,
+      borderEndWidth: StyleSheet.hairlineWidth,
+      borderEndColor: colors.border,
+    },
+    pane: { flex: 1, minWidth: 0 },
+    paneEmpty: { flex: 1, alignItems: "center", justifyContent: "center", opacity: 0.6 },
+    centered: { flex: 1, alignItems: "center", justifyContent: "center" },
+    bar: { backgroundColor: colors.screen },
+    barScrolled: { backgroundColor: colors.surface },
     searchSpinner: { marginTop: spacing.lg },
     sectionHeader: {
       fontSize: type.caption,
@@ -452,31 +546,41 @@ const makeStyles = (colors: ThemeColors) =>
       paddingVertical: layout.gutter,
     },
     filterScroll: { flex: 1 },
-    filterTiles: {
-      flexGrow: 1,
-      justifyContent: "space-between",
-      gap: spacing.xs,
+    filterChips: {
+      gap: spacing.sm,
+      paddingHorizontal: layout.gutter,
+      paddingVertical: spacing.sm,
     },
     filter: {
-      minWidth: control.filterWidth,
-      paddingHorizontal: spacing.sm,
+      flexDirection: "row",
       alignItems: "center",
-      gap: spacing.xs,
-      paddingVertical: spacing.xs + 2,
-      borderRadius: radius.field,
+      gap: spacing.sm,
+      minHeight: control.chip,
+      paddingHorizontal: spacing.sm + spacing.xs,
+      borderRadius: radius.chip,
+      borderWidth: 1,
+      borderColor: colors.border,
+      outlineWidth: 0,
     },
-    filterActive: { backgroundColor: colors.chip },
-    filterText: { color: colors.textSecondary, fontSize: type.micro, fontFamily: font.bold },
-    filterTextActive: { color: colors.accent, fontSize: type.micro, fontFamily: font.bold },
-    newChat: {
-      width: control.newChat,
-      height: control.newChat,
-      borderRadius: control.newChat / 2,
-      backgroundColor: colors.chip,
+    filterActive: { backgroundColor: colors.chip, borderColor: colors.chip },
+    filterText: { color: colors.text, fontSize: type.caption, fontFamily: font.bold },
+    filterTextActive: { color: colors.text, fontSize: type.caption, fontFamily: font.extraBold },
+    fab: {
+      position: "absolute",
+      end: layout.gutter,
+      bottom: spacing.md,
+      flexDirection: "row",
       alignItems: "center",
-      justifyContent: "center",
+      gap: spacing.sm + spacing.xs,
+      height: control.tall,
+      paddingStart: spacing.md,
+      paddingEnd: layout.gutter,
+      borderRadius: radius.card,
+      backgroundColor: colors.lensSky,
     },
-    newChatPressed: { opacity: 0.85 },
+    fabAboveToast: { bottom: spacing.md + control.tall + spacing.sm },
+    fabPressed: { opacity: 0.85 },
+    fabLabel: { color: colors.onLens, fontSize: type.body, fontFamily: font.extraBold },
     empty: { textAlign: "center", color: colors.textMuted, marginTop: spacing.xxl },
     clearOfToast: { paddingBottom: control.tall + spacing.xl },
     toast: {

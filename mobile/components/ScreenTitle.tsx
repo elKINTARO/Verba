@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import type { ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -10,7 +9,7 @@ import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import { MIRROR_ICONS } from "@/services/layoutDirection";
 
-const BACK_ARROW_WIDTH = 11;
+const BACK_ARROW_WIDTH = 24;
 
 export function screenTopFor(safeAreaTop: number): number {
   return Math.max(safeAreaTop + layout.safeGap, layout.screenTop);
@@ -45,7 +44,7 @@ export function ScreenTitle({
           style={({ pressed }) => [styles.back, pressed && styles.pressed]}
         >
           {onClose ? (
-            <Ionicons name="close" size={26} color={colors.text} />
+            <Icon name="close" size={26} color={colors.text} />
           ) : (
             <Icon name="back" size={BACK_ARROW_WIDTH} color={colors.text} mirror={MIRROR_ICONS} />
           )}

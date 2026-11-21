@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useState } from "react";
 import { Pressable, StyleSheet, TextInput, View } from "react-native";
 
@@ -27,7 +26,7 @@ export function SearchField({
 
   return (
     <View testID={`${testID}-field`} style={[styles.wrap, focused && styles.wrapFocused]}>
-      <Icon name="search" size={17} color={colors.textSecondary} />
+      <Icon name="search" size={20} color={colors.textSecondary} />
       <TextInput
         testID={testID}
         style={styles.input}
@@ -48,7 +47,7 @@ export function SearchField({
           hitSlop={10}
           accessibilityLabel={t("action_cancel")}
         >
-          <Ionicons name="close-circle" size={18} color={colors.textMuted} />
+          <Icon name="close-circle" size={18} color={colors.textMuted} />
         </Pressable>
       ) : null}
     </View>
@@ -63,7 +62,7 @@ const makeStyles = (colors: ThemeColors) =>
       gap: spacing.sm,
       marginHorizontal: layout.gutter,
       paddingHorizontal: spacing.sm + spacing.xs,
-      borderRadius: radius.field,
+      borderRadius: radius.pill,
       backgroundColor: colors.field,
       borderWidth: 1,
       borderColor: "transparent",
@@ -72,7 +71,7 @@ const makeStyles = (colors: ThemeColors) =>
     input: {
       flex: 1,
       minWidth: 0,
-      height: control.height,
+      height: control.tall,
       fontSize: type.body,
       fontFamily: font.regular,
       color: colors.text,

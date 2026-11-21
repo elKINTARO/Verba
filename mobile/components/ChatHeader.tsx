@@ -1,4 +1,4 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
+import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 import { Avatar } from "@/components/Avatar";
@@ -7,7 +7,7 @@ import { avatar, spacing, type, type ThemeColors, font } from "@/constants/theme
 import { useGoBack } from "@/hooks/useGoBack";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
-import { BACK_ICON } from "@/services/layoutDirection";
+import { BACK_ICON, MIRROR_ICONS } from "@/services/layoutDirection";
 
 export function ChatHeader({
   title,
@@ -17,6 +17,7 @@ export function ChatHeader({
   online = false,
   onOpenProfile,
   memberCount = null,
+  onBack,
 }: {
   title: string;
   translatedFrom?: string;
@@ -25,6 +26,7 @@ export function ChatHeader({
   online?: boolean;
   onOpenProfile?: () => void;
   memberCount?: number | null;
+  onBack?: () => void;
 }) {
   const goBack = useGoBack();
   const t = useT();
@@ -40,13 +42,13 @@ export function ChatHeader({
     <View style={styles.header}>
       <Pressable
         testID="screen-back"
-        onPress={goBack}
+        onPress={onBack ?? goBack}
         hitSlop={12}
         accessibilityRole="button"
         accessibilityLabel={t("action_back")}
         style={styles.back}
       >
-        <Ionicons name={BACK_ICON} size={26} color={colors.text} />
+        <Icon name={BACK_ICON} size={26} color={colors.text} mirror={MIRROR_ICONS} />
       </Pressable>
 
       <Pressable
@@ -77,7 +79,7 @@ export function ChatHeader({
             <Text style={styles.title} numberOfLines={1}>
               {title}
             </Text>
-            {onOpenProfile ? <Icon name="chevron-down" size={12} color={colors.textSecondary} /> : null}
+            {onOpenProfile ? <Icon name="chevron-down" size={16} color={colors.textSecondary} /> : null}
           </View>
           {typing ? (
             <Text testID="header-typing" style={styles.typing} numberOfLines={1}>
@@ -85,7 +87,7 @@ export function ChatHeader({
             </Text>
           ) : translatedFrom ? (
             <View style={styles.subtitleRow}>
-              <Ionicons name="globe-outline" size={11} color={colors.textSecondary} />
+              <Icon name="translate" size={14} color={colors.textSecondary} />
               <Text style={styles.subtitle} numberOfLines={1}>
                 {t("translation_label")} {pairLabel}
               </Text>
@@ -98,6 +100,14 @@ export function ChatHeader({
         </View>
       </Pressable>
 
+      <LinearGradient
+        pointerEvents="none"
+        colors={["transparent", colors.logoSky, colors.logoMid, "transparent"]}
+        locations={[0, 0.3, 0.7, 1]}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 0 }}
+        style={styles.lensLine}
+      />
     </View>
   );
 }
@@ -115,6 +125,7 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     borderBottomColor: colors.border,
   },
   back: { paddingHorizontal: 2 },
+  lensLine: { position: "absolute", start: 0, end: 0, bottom: 0, height: 2 },
   person: { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: spacing.sm },
   pressed: { opacity: 0.6 },
   middle: { flex: 1, minWidth: 0, justifyContent: "center" },

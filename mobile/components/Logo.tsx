@@ -1,36 +1,55 @@
-import Svg, { Circle, Path } from "react-native-svg";
+import Svg, { ClipPath, Defs, G, LinearGradient, Path, Stop } from "react-native-svg";
 
 import { useTheme } from "@/hooks/useTheme";
 
 const SIZE = 88;
-const STROKE = 58;
 export const BRAND = "Verba";
+
+// Two speech bubbles, one per language, overlap diagonally. The overlap is
+// where the translation happens, and it carries the letter V.
+const BUBBLE_SKY =
+  "M15 8H29A11 11 0 0 1 40 19V27A11 11 0 0 1 29 38H18L8 49V37.3A11 11 0 0 1 4 27V19A11 11 0 0 1 15 8Z";
+const BUBBLE_SAND =
+  "M49 56H35A11 11 0 0 1 24 45V37A11 11 0 0 1 35 26H46L56 15V26.7A11 11 0 0 1 60 37V45A11 11 0 0 1 49 56Z";
+const LETTER_V = "M28.5 29.5L32 35L35.5 29.5";
 
 export function Logo({ size = SIZE }: { size?: number }) {
   const { colors } = useTheme();
-  const stroke = { fill: "none", strokeWidth: STROKE, strokeLinecap: "round", strokeLinejoin: "round" } as const;
   return (
     <Svg
       testID="app-logo"
       width={size}
       height={size}
-      viewBox="0 0 512 512"
+      viewBox="0 0 64 64"
       accessibilityLabel={BRAND}
       style={{ alignSelf: "center" }}
     >
+      <Defs>
+        <LinearGradient id="verba-sky" x1="0" y1="0" x2="1" y2="1">
+          <Stop offset="0" stopColor={colors.lensSkyLight} />
+          <Stop offset="1" stopColor={colors.lensSky} />
+        </LinearGradient>
+        <LinearGradient id="verba-sand" x1="0" y1="0" x2="1" y2="1">
+          <Stop offset="0" stopColor={colors.lensSandLight} />
+          <Stop offset="1" stopColor={colors.lensSand} />
+        </LinearGradient>
+        <ClipPath id="verba-clip">
+          <Path d={BUBBLE_SKY} />
+        </ClipPath>
+      </Defs>
+      <Path d={BUBBLE_SKY} fill="url(#verba-sky)" />
+      <Path d={BUBBLE_SAND} fill="url(#verba-sand)" />
+      <G clipPath="url(#verba-clip)">
+        <Path d={BUBBLE_SAND} fill={colors.inverseSurface} />
+      </G>
       <Path
-        d="M100 422 L104 280 C108 185 142 156 222 156 L395 156"
-        stroke={colors.accent}
-        {...stroke}
+        d={LETTER_V}
+        fill="none"
+        stroke={colors.onInverseSurface}
+        strokeWidth={2.6}
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
-      <Path
-        d="M412 90 L408 232 C404 327 370 356 290 356 L117 356"
-        stroke={colors.logoSky}
-        {...stroke}
-      />
-      <Circle cx={200} cy={256} r={12} fill={colors.accent} />
-      <Circle cx={256} cy={256} r={17} fill={colors.logoMid} />
-      <Circle cx={312} cy={256} r={22} fill={colors.logoSky} />
     </Svg>
   );
 }

@@ -68,7 +68,7 @@ export default function SettingsScreen() {
             </Text>
             <Text style={styles.profileId}>{formatE164(user?.phone ?? "")}</Text>
           </View>
-          <Icon name="chevron-right" size={8} color={colors.textMuted} mirror={MIRROR_ICONS} />
+          <Icon name="chevron-right" size={18} color={colors.textMuted} mirror={MIRROR_ICONS} />
         </Pressable>
 
         {sectionLabel("settings_section_translation")}

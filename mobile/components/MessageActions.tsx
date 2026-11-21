@@ -1,4 +1,3 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useEffect, useRef } from "react";
 import {
   Animated,
@@ -11,6 +10,9 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Icon } from "@/components/Icon";
+import { MIRROR_ICONS } from "@/services/layoutDirection";
+import type { IconName } from "@/constants/icons.generated";
 import { QUICK_REACTION, REACTIONS } from "@/constants/reactions";
 import { quickToggle } from "@/hooks/useReactions";
 import { bubble, overlay, spacing, type, type ThemeColors } from "@/constants/theme";
@@ -20,7 +22,7 @@ export type BubbleRect = { x: number; y: number; width: number; height: number }
 
 export type MessageAction = {
   key: string;
-  icon: keyof typeof Ionicons.glyphMap;
+  icon: IconName;
   label: string;
   destructive?: boolean;
   onPress: () => void;
@@ -171,8 +173,9 @@ export function MessageActions({
                 accessibilityLabel={action.label}
                 style={styles.iconSlot}
               >
-                <Ionicons
+                <Icon
                   name={action.icon}
+                  mirror={action.icon === "reply" && MIRROR_ICONS}
                   size={20}
                   color={action.destructive ? colors.danger : colors.text}
                 />

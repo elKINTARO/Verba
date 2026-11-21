@@ -1,6 +1,6 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { Avatar } from "@/components/Avatar";
 import { avatar, layout, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
@@ -43,7 +43,7 @@ export function SelectableRow({
         testID={selected ? "row-selected" : "row-unselected"}
         style={[styles.tick, selected && { backgroundColor: colors.accent, borderColor: colors.accent }]}
       >
-        {selected ? <Ionicons name="checkmark" size={15} color={colors.onAccent} /> : null}
+        {selected ? <Icon name="check" size={15} color={colors.onAccent} /> : null}
       </View>
     </Pressable>
   );

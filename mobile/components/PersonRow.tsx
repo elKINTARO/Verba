@@ -1,12 +1,12 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { useEffect, useRef, useState } from "react";
 import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { Avatar } from "@/components/Avatar";
 import { formatE164 } from "@/constants/countries";
 import { avatar, control, font, layout, radius, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useIsOnline } from "@/hooks/usePresence";
-import { BACK_ICON } from "@/services/layoutDirection";
+import { BACK_ICON, MIRROR_ICONS } from "@/services/layoutDirection";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import { personName, type ContactPerson } from "@/types/contact";
@@ -40,10 +40,10 @@ function AddedThenRemove({ onRemove, label }: { onRemove: () => void; label: str
       style={styles.iconButton}
     >
       <Animated.View style={{ opacity: fade.interpolate({ inputRange: [0, 1], outputRange: [1, 0] }) }}>
-        <Ionicons name="checkmark-circle" size={26} color={colors.accent} />
+        <Icon name="check-circle" size={26} color={colors.accent} />
       </Animated.View>
       <Animated.View style={[StyleSheet.absoluteFill, styles.centred, { opacity: fade }]}>
-        <Ionicons name="person-remove-outline" size={24} color={colors.textSecondary} />
+        <Icon name="user-minus" size={24} color={colors.textSecondary} />
       </Animated.View>
     </Pressable>
   );
@@ -97,14 +97,14 @@ export function PersonRow({
           ) : null}
           {otherLanguage ? (
             <View testID="person-language" style={styles.languageChip}>
-              <Ionicons name="globe-outline" size={11} color={colors.accent} />
+              <Icon name="translate" size={11} color={colors.accent} />
               <Text style={styles.languageText}>{person.reading_language.toUpperCase()}</Text>
             </View>
           ) : null}
         </View>
       </View>
 
-      {settledContact ? <Ionicons name={BACK_ICON} size={18} color={colors.textMuted} /> : null}
+      {settledContact ? <Icon name={BACK_ICON} size={18} color={colors.textMuted} mirror={MIRROR_ICONS} /> : null}
 
       <Pressable
         testID="person-message"
@@ -114,7 +114,7 @@ export function PersonRow({
         style={styles.chatButton}
       >
         <View style={styles.chatCircle}>
-          <Ionicons name="chatbubble-outline" size={18} color={colors.accent} />
+          <Icon name="chats" size={18} color={colors.accent} />
         </View>
         <Text style={styles.chatLabel}>{t("action_chat")}</Text>
       </Pressable>
@@ -129,7 +129,7 @@ export function PersonRow({
           hitSlop={8}
           style={styles.iconButton}
         >
-          <Ionicons name="person-add-outline" size={24} color={colors.accent} />
+          <Icon name="user-plus" size={24} color={colors.accent} />
         </Pressable>
       )}
     </Pressable>

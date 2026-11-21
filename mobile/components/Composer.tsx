@@ -1,4 +1,5 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
+import { Icon } from "@/components/Icon";
+import Svg, { Circle } from "react-native-svg";
 import { useEffect, useRef, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 
@@ -10,6 +11,8 @@ import { hasHardwareKeyboard, shouldSendOnEnter, type ComposerKey } from "@/comp
 import { control, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useSession } from "@/hooks/useAuth";
+import { TypingDots } from "@/components/TypingDots";
+import { useTranslationPreview } from "@/hooks/useTranslationPreview";
 import { useVoiceRecorder } from "@/hooks/useVoiceRecorder";
 import type { TKey } from "@/i18n/strings";
 import { useT } from "@/i18n/useT";
@@ -52,6 +55,7 @@ export function Composer({
   onCancelEdit,
   chatStyle = "auto",
   onOpenStyle,
+  preview,
 }: {
   onSend: (text: string, attachment?: Attachment | null) => boolean;
   onTyping: () => void;
@@ -61,6 +65,9 @@ export function Composer({
   onCancelEdit?: () => void;
   chatStyle?: string;
   onOpenStyle?: () => void;
+  // A direct chat whose partner reads another language: the draft is previewed
+  // in their language above the field.
+  preview?: { chatId: string; partnerName: string };
 }) {
   const [draft, setDraft] = useState("");
   const [attachment, setAttachment] = useState<Draft | null>(null);
@@ -78,6 +85,7 @@ export function Composer({
   const t = useT();
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
+  const previewed = useTranslationPreview(editing ? undefined : preview?.chatId, draft);
 
   const loaded = useRef<string | null>(null);
   useEffect(() => {
@@ -253,6 +261,28 @@ export function Composer({
         </Text>
       ) : null}
 
+      {previewed && preview ? (
+        <View testID="translation-preview" style={styles.preview}>
+          <Svg width={24} height={16} viewBox="0 0 24 16" style={styles.previewLens}>
+            <Circle cx={8} cy={8} r={7} fill={colors.lensSky} />
+            <Circle cx={16} cy={8} r={7} fill={colors.lensSand} fillOpacity={0.85} />
+          </Svg>
+          <View style={styles.previewBody}>
+            <Text style={styles.previewLabel} numberOfLines={1}>
+              {t("composer_preview").replace("{name}", () => preview.partnerName)} ·{" "}
+              {previewed.targetLang.toUpperCase()}
+            </Text>
+            {previewed.state === "ready" ? (
+              <Text style={styles.previewText} numberOfLines={3}>
+                {previewed.text}
+              </Text>
+            ) : (
+              <TypingDots testID="translation-preview-typing" />
+            )}
+          </View>
+        </View>
+      ) : null}
+
       {onOpenStyle && !editing ? (
         <Pressable
           testID="style-chip"
@@ -262,7 +292,7 @@ export function Composer({
           accessibilityRole="button"
           accessibilityLabel={`${t("style_title")}: ${t(`style_${chatStyle}` as TKey)}`}
         >
-          <Ionicons
+          <Icon
             testID={`style-icon-${chatStyle}`}
             name={STYLE_ICON[chatStyle as StylePreference] ?? STYLE_ICON.auto}
             size={16}
@@ -271,7 +301,7 @@ export function Composer({
           <Text style={styles.styleChipText}>
             {t("composer_style").replace("{name}", t(`style_${chatStyle}` as TKey))}
           </Text>
-          <Ionicons name="chevron-down" size={12} color={colors.textSecondary} />
+          <Icon name="chevron-down" size={14} color={colors.textSecondary} />
         </Pressable>
       ) : null}
 
@@ -325,7 +355,7 @@ export function Composer({
             accessibilityLabel={t("attach_action")}
             style={styles.attachButton}
           >
-            <Ionicons name="add" size={26} color={colors.textSecondary} />
+            <Icon name="attach" size={24} color={colors.textSecondary} />
           </Pressable>
         )}
         <TextInput
@@ -363,7 +393,7 @@ export function Composer({
             accessibilityLabel={t("voice_record")}
             style={[styles.sendButton, styles.micButton]}
           >
-            <Ionicons name="mic" size={22} color={colors.onBubbleOwn} />
+            <Icon name="mic" size={22} color={colors.onBubbleOwn} />
           </Pressable>
         ) : (
           <Pressable
@@ -372,7 +402,7 @@ export function Composer({
             disabled={!ready}
             style={[styles.sendButton, !ready && styles.sendDisabled]}
           >
-            <Ionicons name={editing ? "checkmark" : "arrow-up"} size={22} color={colors.onAccent} />
+            <Icon name={editing ? "check" : "send"} size={22} color={colors.onLens} />
           </Pressable>
         )}
       </View>
@@ -401,6 +431,20 @@ const makeStyles = (colors: ThemeColors) =>
     attachError: { fontSize: type.caption, color: colors.danger, paddingBottom: spacing.xs },
     voiceProblem: { gap: spacing.xs },
     settingsLink: { fontSize: type.caption, fontFamily: font.bold, color: colors.accent },
+    preview: {
+      flexDirection: "row",
+      alignItems: "flex-start",
+      gap: spacing.sm + spacing.xs,
+      paddingHorizontal: spacing.sm + spacing.xs,
+      paddingVertical: spacing.sm,
+      marginBottom: spacing.sm,
+      borderRadius: radius.field,
+      backgroundColor: colors.stripFrom,
+    },
+    previewLens: { marginTop: spacing.xs / 2 },
+    previewBody: { flex: 1, minWidth: 0 },
+    previewLabel: { fontSize: type.micro, fontFamily: font.bold, color: colors.textSecondary },
+    previewText: { fontSize: type.caption, color: colors.text, marginTop: spacing.xs / 2 },
     styleChip: {
       flexDirection: "row",
       alignItems: "center",
@@ -437,7 +481,7 @@ const makeStyles = (colors: ThemeColors) =>
       height: control.composer,
       flexShrink: 0,
       borderRadius: control.composer / 2,
-      backgroundColor: colors.accent,
+      backgroundColor: colors.lensSky,
       alignItems: "center",
       justifyContent: "center",
     },

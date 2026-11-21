@@ -103,8 +103,11 @@ class Settings(BaseSettings):
     qa_bot_model: str = "claude-sonnet-5-5"
     qa_judge_model: str = "claude-opus-5-5"
     gemini_api_key: str = ""
-    gemini_model_cheap: str = "gemini-flash-lite-latest"
-    gemini_model_strong: str = "gemini-3.1-flash-lite"
+    # Pinned names, never `-latest`: the provider sends `thinking_budget=0`, which the
+    # 3.5 flash-lite generation rejects with a 400, and `gemini-flash-lite-latest` moved
+    # onto it. Chosen by running real chat lines through each model (2026-11-21).
+    gemini_model_cheap: str = "gemini-3.1-flash-lite"
+    gemini_model_strong: str = "gemini-3.6-flash"
     sms_provider: Literal["console", "twilio"] = "console"
     # Demo escape hatch: when set, every phone gets this code instead of a random
     # one. It is an authentication bypass — anyone who knows the number and the

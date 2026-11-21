@@ -1,8 +1,8 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
 import { ActionSheet } from "@/components/ActionSheet";
 import { Avatar } from "@/components/Avatar";
 import { ScreenTitle } from "@/components/ScreenTitle";
@@ -106,7 +106,7 @@ export default function GroupScreen() {
                 returnKeyType="done"
               />
               <Pressable testID="group-rename-save" onPress={saveName} hitSlop={8}>
-                <Ionicons name="checkmark" size={22} color={colors.accent} />
+                <Icon name="check" size={22} color={colors.accent} />
               </Pressable>
             </View>
           ) : (
@@ -121,7 +121,7 @@ export default function GroupScreen() {
               accessibilityLabel={t("group_rename_action")}
             >
               <Text style={styles.name}>{title}</Text>
-              <Ionicons name="pencil" size={16} color={colors.textSecondary} />
+              <Icon name="edit" size={16} color={colors.textSecondary} />
             </Pressable>
           )}
           <Text style={styles.muted}>
@@ -175,7 +175,7 @@ export default function GroupScreen() {
                     accessibilityRole="button"
                     accessibilityLabel={t("group_remove_action")}
                   >
-                    <Ionicons name="close" size={20} color={colors.textMuted} />
+                    <Icon name="close" size={20} color={colors.textMuted} />
                   </Pressable>
                 )}
               </View>

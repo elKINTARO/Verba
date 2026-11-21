@@ -81,7 +81,7 @@ describe("SearchField", () => {
     expect(getByTestId("svg-icon-search")).toBeTruthy();
     expect(styleOf(getByTestId("chat-search-field"))).toMatchObject({
       backgroundColor: lightColors.field,
-      borderRadius: radius.field,
+      borderRadius: radius.pill,
     });
   });
 });

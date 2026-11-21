@@ -1,5 +1,5 @@
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import {
   ActivityIndicator,
   Pressable,
@@ -62,6 +62,9 @@ export default function ContactScreen() {
   const blockedList = useBlockedUsers();
   const block = useBlockUser();
   const unblock = useUnblockUser();
+  // isPending only turns true on the next render, so a quick second tap could
+  // still start a second block. The ref is set the moment the block starts.
+  const blockStarted = useRef(false);
 
   const message = useCallback(() => {
     if (!userId) return;
@@ -106,12 +109,19 @@ export default function ContactScreen() {
     apiErrorText(unblock.error, t, "error_action_failed");
 
   const onBlockPress = () => {
-    if (blockBusy) return;
+    if (blockBusy || blockStarted.current) return;
     if (blocked) unblock.mutate(person.id);
     else
       confirm(
         t("block_confirm").replace("{name}", () => shown),
-        () => block.mutate(person.id),
+        () => {
+          blockStarted.current = true;
+          block.mutate(person.id, {
+            onSettled: () => {
+              blockStarted.current = false;
+            },
+          });
+        },
         "action_block",
       );
   };

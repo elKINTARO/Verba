@@ -50,5 +50,5 @@ it("a visit from Settings goes back to Settings", async () => {
 
 it("keeps the back arrow on the settings picker", async () => {
   const { queryByTestId } = await render(<LanguageScreen />);
-  expect(queryByTestId("icon-chevron-back")).not.toBeNull();
+  expect(queryByTestId("svg-icon-back")).not.toBeNull();
 });

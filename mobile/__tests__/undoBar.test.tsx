@@ -137,7 +137,7 @@ describe("Android's back button while chats are selected", () => {
     expect(handlers).toHaveLength(0);
 
     await fireEvent(view.getByText("Pierre"), "longPress");
-    expect(view.getByTestId("icon-checkmark")).toBeTruthy();
+    expect(view.getByTestId("row-selected-check")).toBeTruthy();
     expect(handlers).toHaveLength(1);
 
     let consumed = false;
@@ -146,7 +146,7 @@ describe("Android's back button while chats are selected", () => {
     });
 
     expect(consumed).toBe(true);
-    expect(view.queryByTestId("icon-checkmark")).toBeNull();
+    expect(view.queryByTestId("row-selected-check")).toBeNull();
     expect(handlers).toHaveLength(0);
     spy.mockRestore();
   });
