@@ -165,14 +165,14 @@ export const darkColors: ThemeColors = {
 
 export const attachTiles = {
   light: {
-    file: { bg: "#E6ECF5", icon: "#3C5A8A" },
-    gallery: { bg: "#E4EFFD", icon: "#2B7CD3" },
-    camera: { bg: "#DDF1F8", icon: "#2A9BC4" },
+    file: { bg: "#D3E5F5", icon: "#181A35" },
+    gallery: { bg: "#E9E4D8", icon: "#181A35" },
+    camera: { bg: "#181A35", icon: "#FFFFFF" },
   },
   dark: {
-    file: { bg: "rgba(92, 106, 128, 0.26)", icon: "#A9BEDC" },
-    gallery: { bg: "rgba(43, 124, 211, 0.20)", icon: "#7FB4F0" },
-    camera: { bg: "rgba(42, 155, 196, 0.22)", icon: "#7CCBE6" },
+    file: { bg: "rgba(161, 202, 237, 0.22)", icon: "#D3E5F5" },
+    gallery: { bg: "rgba(220, 214, 201, 0.18)", icon: "#F1EEE7" },
+    camera: { bg: "#A1CAED", icon: "#181A35" },
   },
 } as const;
 
@@ -200,8 +200,8 @@ export const pill = {
 } as const;
 
 export const overlay = {
-  sheet: "rgba(0, 0, 0, 0.35)",
-  menu: "rgba(0, 0, 0, 0.45)",
+  sheet: "rgba(15, 17, 40, 0.45)",
+  menu: "rgba(15, 17, 40, 0.55)",
   onPhoto: "rgba(255, 255, 255, 0.18)",
 } as const;
 
