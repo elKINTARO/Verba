@@ -163,6 +163,10 @@ export const darkColors: ThemeColors = {
   onInverseSurface: "#181A35",
 };
 
+// From this width the app uses its desktop layout: a side rail instead of the
+// bottom tabs, and the chat list with the open conversation beside it.
+export const breakpoints = { wide: 840 } as const;
+
 export const attachTiles = {
   light: {
     file: { bg: "#D3E5F5", icon: "#181A35" },

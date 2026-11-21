@@ -18,6 +18,7 @@ export function ChatHeader({
   online = false,
   onOpenProfile,
   memberCount = null,
+  onBack,
 }: {
   title: string;
   translatedFrom?: string;
@@ -26,6 +27,7 @@ export function ChatHeader({
   online?: boolean;
   onOpenProfile?: () => void;
   memberCount?: number | null;
+  onBack?: () => void;
 }) {
   const goBack = useGoBack();
   const t = useT();
@@ -41,7 +43,7 @@ export function ChatHeader({
     <View style={styles.header}>
       <Pressable
         testID="screen-back"
-        onPress={goBack}
+        onPress={onBack ?? goBack}
         hitSlop={12}
         accessibilityRole="button"
         accessibilityLabel={t("action_back")}

@@ -196,7 +196,9 @@ const makeStyles = (colors: ThemeColors) =>
 
     card: {
       backgroundColor: colors.surface,
-      borderRadius: radius.field,
+      borderRadius: radius.card,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.hairline,
       paddingHorizontal: spacing.md,
       paddingVertical: spacing.xs,
       marginBottom: spacing.md,
@@ -237,7 +239,12 @@ const makeStyles = (colors: ThemeColors) =>
       marginTop: spacing.md,
     },
     barSlot: { flex: 1, height: "100%", justifyContent: "flex-end" },
-    bar: { minHeight: 2, borderRadius: 2, backgroundColor: colors.accent },
+    bar: {
+      minHeight: 2,
+      borderTopLeftRadius: spacing.xs,
+      borderTopRightRadius: spacing.xs,
+      backgroundColor: colors.lensSky,
+    },
     barFree: { minHeight: 4, backgroundColor: colors.border },
     axis: {
       flexDirection: "row",

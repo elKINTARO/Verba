@@ -127,9 +127,25 @@ function DateDivider({ iso }: { iso: string }) {
 
 export default function ChatScreen() {
   const { chatId, around } = useLocalSearchParams<{ chatId: string; around?: string }>();
+  return <ChatView chatId={chatId} around={around} />;
+}
+
+// The conversation itself. On a phone it is a route of its own; on a wide
+// screen the chat list shows it beside itself, passing onClose so "back"
+// and "the chat is gone" clear the pane instead of leaving the list.
+export function ChatView({
+  chatId,
+  around,
+  onClose,
+}: {
+  chatId: string;
+  around?: string;
+  onClose?: () => void;
+}) {
   const { data: user } = useSession();
   const { data: chats, isFetching: chatsFetching } = useChats();
-  const goBack = useGoBack("/");
+  const routeBack = useGoBack("/");
+  const goBack = onClose ?? routeBack;
   const {
     data,
     isLoading,
@@ -594,10 +610,11 @@ export default function ChatScreen() {
       behavior="padding"
       keyboardVerticalOffset={0}
     >
-      <Stack.Screen options={{ headerShown: false }} />
+      {onClose ? null : <Stack.Screen options={{ headerShown: false }} />}
       <View style={{ paddingTop: insets.top }}>
         <ChatHeader
           title={title}
+          onBack={onClose}
           translatedFrom={isGroup ? undefined : translatedFrom}
           readingLanguage={user?.reading_language}
           typing={typingLabel}

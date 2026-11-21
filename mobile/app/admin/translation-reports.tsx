@@ -192,7 +192,9 @@ const makeStyles = (colors: ThemeColors) =>
 
     card: {
       backgroundColor: colors.surface,
-      borderRadius: radius.field,
+      borderRadius: radius.card,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.hairline,
       padding: spacing.md,
       marginBottom: spacing.md,
     },

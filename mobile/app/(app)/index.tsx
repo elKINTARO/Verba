@@ -13,17 +13,20 @@ import {
   SectionList,
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
 } from "react-native";
 
 import { ActionSheet } from "@/components/ActionSheet";
 import { Icon } from "@/components/Icon";
+import { ChatView } from "@/app/chat/[chatId]";
 import { ChatListRow } from "@/components/ChatListRow";
+import { Logo } from "@/components/Logo";
 import { CountdownRing } from "@/components/CountdownRing";
 import { ScreenTitle } from "@/components/ScreenTitle";
 import { SearchField } from "@/components/SearchField";
 import { SearchResultRow } from "@/components/SearchResultRow";
-import { control, layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
+import { breakpoints, control, layout, radius, spacing, tile, type, type ThemeColors, font } from "@/constants/theme";
 import { useSession } from "@/hooks/useAuth";
 import {
   type ChatFilter,
@@ -60,6 +63,8 @@ const FILTER_LABEL: Record<
   archived: "filter_archived",
 };
 
+const LIST_COLUMN_WIDTH = 380;
+
 type SearchRow = { kind: "chat"; chat: Chat } | { kind: "message"; hit: MessageHit };
 
 
@@ -76,6 +81,9 @@ export default function ChatsScreen() {
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [sheetOpen, setSheetOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const { width } = useWindowDimensions();
+  const wide = width >= breakpoints.wide;
   const router = useRouter();
   const t = useT();
   const { colors } = useTheme();
@@ -166,9 +174,10 @@ export default function ChatsScreen() {
   const onRowPress = useCallback(
     (chat: Chat) => {
       if (selecting) toggle(chat.id);
+      else if (wide) setOpenId(chat.id);
       else router.push(`/chat/${chat.id}`);
     },
-    [selecting, toggle, router],
+    [selecting, toggle, router, wide],
   );
 
   const allPinned = useMemo(
@@ -216,7 +225,7 @@ export default function ChatsScreen() {
 
   const hasToast = undoableDelete.pendingIds.length > 0;
 
-  return (
+  const list = (
     <View style={styles.container}>
       <View style={scrolled ? styles.barScrolled : styles.bar}>
       {selecting ? (
@@ -371,7 +380,7 @@ export default function ChatsScreen() {
                 toggle(item.id);
               }}
               selectionMode={selecting}
-              selected={selected.has(item.id)}
+              selected={selected.has(item.id) || (wide && !selecting && openId === item.id)}
             />
           )}
           ListEmptyComponent={
@@ -433,11 +442,36 @@ export default function ChatsScreen() {
       />
     </View>
   );
+
+  if (!wide) return list;
+
+  return (
+    <View style={styles.split}>
+      <View style={styles.listColumn}>{list}</View>
+      <View style={styles.pane} testID="chat-pane">
+        {openId ? (
+          <ChatView key={openId} chatId={openId} onClose={() => setOpenId(null)} />
+        ) : (
+          <View style={styles.paneEmpty}>
+            <Logo size={tile.hero} />
+          </View>
+        )}
+      </View>
+    </View>
+  );
 }
 
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
     container: { flex: 1, backgroundColor: colors.screen },
+    split: { flex: 1, flexDirection: "row", backgroundColor: colors.screen },
+    listColumn: {
+      width: LIST_COLUMN_WIDTH,
+      borderEndWidth: StyleSheet.hairlineWidth,
+      borderEndColor: colors.border,
+    },
+    pane: { flex: 1, minWidth: 0 },
+    paneEmpty: { flex: 1, alignItems: "center", justifyContent: "center", opacity: 0.6 },
     centered: { flex: 1, alignItems: "center", justifyContent: "center" },
     bar: { backgroundColor: colors.screen },
     barScrolled: { backgroundColor: colors.surface },
@@ -474,6 +508,7 @@ const makeStyles = (colors: ThemeColors) =>
       borderRadius: radius.chip,
       borderWidth: 1,
       borderColor: colors.border,
+      outlineWidth: 0,
     },
     filterActive: { backgroundColor: colors.chip, borderColor: colors.chip },
     filterText: { color: colors.text, fontSize: type.caption, fontFamily: font.bold },
