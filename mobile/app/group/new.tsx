@@ -72,6 +72,7 @@ export default function NewGroupScreen() {
           renderItem={({ item }) => (
             <SelectableRow
               name={personName(item)}
+              preset={item.avatar_preset ?? undefined}
               selected={picked.includes(item.id)}
               onPress={() => toggle(item.id)}
             />

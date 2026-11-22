@@ -83,7 +83,7 @@ export default function NewChatScreen() {
                 accessibilityLabel={name}
                 style={({ pressed }) => [styles.personRow, pressed && styles.pressed]}
               >
-                <Avatar name={name} size={avatar.row} />
+                <Avatar name={name} size={avatar.row} preset={item.avatar_preset ?? undefined} />
                 <Text style={styles.personName} numberOfLines={1}>
                   {name}
                 </Text>

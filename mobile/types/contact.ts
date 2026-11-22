@@ -5,6 +5,7 @@ export interface ContactPerson {
   phone: string | null;
   reading_language: string;
   avatar_url: string | null;
+  avatar_preset?: number | null;
   is_contact: boolean;
 }
 

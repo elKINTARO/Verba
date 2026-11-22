@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Icon } from "@/components/Icon";
 import { Avatar } from "@/components/Avatar";
 import { Badge } from "@/components/Badge";
-import { avatar, control, layout, spacing, type, type ThemeColors, font } from "@/constants/theme";
+import { avatar, control, layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useSession } from "@/hooks/useAuth";
 import { useIsOnline } from "@/hooks/usePresence";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
@@ -84,6 +84,7 @@ export function ChatListRow({
         group={!direct}
         ring={direct && online}
         presence={direct && online}
+        preset={direct ? (partner?.avatar_preset ?? undefined) : undefined}
       />
       <View style={styles.middle}>
         <View style={styles.topLine}>
@@ -95,7 +96,13 @@ export function ChatListRow({
         <View style={styles.bottomLine}>
           <View style={styles.previewWrap}>
             {translated ? (
-              <Icon testID="preview-globe" name="translate" size={12} color={colors.accent} />
+              last?.source_lang ? (
+                <Text testID="preview-globe" style={styles.langTag}>
+                  {last.source_lang.toUpperCase()}
+                </Text>
+              ) : (
+                <Icon testID="preview-globe" name="translate" size={12} color={colors.accent} />
+              )
             ) : null}
             <Text style={[styles.preview, unread && styles.previewUnread]} numberOfLines={1}>
               {sender ? <Text style={styles.previewSender}>{sender}: </Text> : null}
@@ -155,4 +162,15 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
   preview: { flexShrink: 1, fontSize: type.caption, color: colors.textSecondary },
   previewUnread: { fontFamily: font.bold, color: colors.text },
   previewSender: { color: colors.text, fontFamily: font.regular },
+  // The same tag that sits on the original strip in the chat, so a translated
+  // preview says where it came from in the one way the app always says it.
+  langTag: {
+    overflow: "hidden",
+    paddingHorizontal: spacing.xs + 2,
+    borderRadius: radius.check,
+    backgroundColor: colors.lensSky,
+    color: colors.onLens,
+    fontSize: type.micro,
+    fontFamily: font.extraBold,
+  },
 });

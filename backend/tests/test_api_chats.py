@@ -635,3 +635,22 @@ async def test_pressing_translate_with_the_switch_off_gets_that_reader_a_transla
     assert translated[0]["payload"]["target_lang"] == "fr"
     assert await take_askers(msg.id) == frozenset(), "the request is used up by the job that ran"
     await redis_client.delete(TRANSLATION_QUEUE)
+
+
+async def test_the_chat_list_says_what_language_the_last_message_was_written_in(client, session):
+    a_id, a_auth = await signup(client)
+    b_id, _ = await signup(client)
+    chat_id = (await client.post("/api/chats", json={"user_id": b_id}, headers=a_auth)).json()["id"]
+    session.add(
+        Message(
+            chat_id=uuid.UUID(chat_id),
+            sender_id=uuid.UUID(b_id),
+            source_lang="ja",
+            original_text="こんにちは",
+        )
+    )
+    await session.flush()
+
+    chats = (await client.get("/api/chats", headers=a_auth)).json()
+
+    assert chats[0]["last_message"]["source_lang"] == "ja"

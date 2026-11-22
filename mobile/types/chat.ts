@@ -7,6 +7,7 @@ export interface LastMessage {
   id: string;
   sender_id: string;
   original_text: string;
+  source_lang?: string | null;
   translated_text?: string | null;
   created_at: string;
   deleted_at: string | null;

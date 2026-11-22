@@ -51,7 +51,7 @@ export default function BlockedScreen() {
                 const shown = aliases.get(person.id) ?? person.display_name;
                 return (
                   <View key={person.id} testID={`blocked-row-${person.id}`} style={styles.row}>
-                    <Avatar name={shown} size={avatar.row} />
+                    <Avatar name={shown} size={avatar.row} preset={person.avatar_preset ?? undefined} />
                     <Text style={styles.name} numberOfLines={1}>
                       {shown}
                     </Text>

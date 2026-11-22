@@ -162,7 +162,7 @@ export default function GroupScreen() {
                   style={styles.memberTap}
                   accessibilityRole={isMe ? undefined : "button"}
                 >
-                  <Avatar name={shown} size={avatar.row} />
+                  <Avatar name={shown} size={avatar.row} preset={person.avatar_preset ?? undefined} />
                   <Text style={styles.memberName} numberOfLines={1}>
                     {isMe ? t("group_you") : shown}
                   </Text>
@@ -199,6 +199,7 @@ export default function GroupScreen() {
                 <SelectableRow
                   key={person.id}
                   name={personName(person)}
+                  preset={person.avatar_preset ?? undefined}
                   selected={false}
                   onPress={() => addMembers.mutate([person.id])}
                 />

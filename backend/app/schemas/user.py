@@ -21,6 +21,10 @@ def _stripped(value: object) -> object:
 DisplayName = Annotated[str, BeforeValidator(_stripped), Field(min_length=1, max_length=120)]
 
 
+# How many drawings the app ships. The database check says the same number.
+AVATAR_PRESETS = 14
+
+
 class UserRead(BaseModel):
     """What I see about myself. `is_admin` lives here and nowhere else — the client
     needs it to decide whether the panel exists at all, and that is the whole use."""
@@ -36,6 +40,7 @@ class UserRead(BaseModel):
     what I can read without a translation."""
     realtime_translation_enabled: bool
     avatar_url: str | None
+    avatar_preset: int | None = None
     is_admin: bool
     gender: str | None = None
     """None means never asked, and the app asks. Here and in no other schema: it is
@@ -84,6 +89,7 @@ class UserSummary(BaseModel):
     display_name: str
     reading_language: str
     avatar_url: str | None
+    avatar_preset: int | None = None
 
 
 def _without_repeats(languages: list[str]) -> list[str]:
@@ -98,6 +104,8 @@ class UserUpdate(BaseModel):
         | None
     ) = None
     realtime_translation_enabled: bool | None = None
+    avatar_preset: int | None = Field(default=None, ge=0, le=AVATAR_PRESETS)
+    """1..14 picks a drawing; 0 goes back to initials; absent or null leaves it."""
     gender: Gender | None = None
     """Absent or null leaves it as it is. There is no way back to "never asked" from
     here, on purpose: "unspecified" is how someone takes their answer back."""

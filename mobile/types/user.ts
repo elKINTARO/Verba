@@ -22,6 +22,7 @@ export interface User {
   understood_languages: string[];
   realtime_translation_enabled: boolean;
   avatar_url: string | null;
+  avatar_preset?: number | null;
   is_admin: boolean;
   manages_people?: boolean;
   voice_messages?: boolean;
@@ -34,6 +35,7 @@ export interface UserSummary {
   display_name: string;
   reading_language: string;
   avatar_url: string | null;
+  avatar_preset?: number | null;
 }
 
 export interface AuthResponse {
@@ -47,6 +49,8 @@ export interface PhoneAuthResponse extends AuthResponse {
 }
 
 export interface ProfileUpdate {
+  // 1..14 picks a drawing, 0 goes back to initials.
+  avatar_preset?: number;
   display_name?: string;
   reading_language?: ReadingLanguage;
   understood_languages?: ReadingLanguage[];

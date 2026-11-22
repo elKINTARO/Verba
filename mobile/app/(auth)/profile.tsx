@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 import { Avatar } from "@/components/Avatar";
+import { AvatarPicker } from "@/components/AvatarPicker";
 import { GenderPicker } from "@/components/GenderPicker";
 import { ScreenTitle } from "@/components/ScreenTitle";
 import { PrimaryButton } from "@/components/PrimaryButton";
@@ -32,8 +33,9 @@ export default function ProfileScreen() {
       <ScrollView contentContainerStyle={styles.container}>
 
       <View style={styles.avatarWrap}>
-        <Avatar name={user?.display_name ?? ""} size={avatar.profile} />
+        <Avatar name={user?.display_name ?? ""} size={avatar.profile} preset={user?.avatar_preset ?? undefined} />
       </View>
+      <AvatarPicker name={user?.display_name ?? ""} />
 
       <TextField
         label={t("field_name")}

@@ -130,6 +130,20 @@ describe("the chat list", () => {
     expect(view.queryByText("Bonjour")).toBeNull();
   });
 
+  it("tags a translated preview with the language it was written in", async () => {
+    const view = await render(
+      <ChatListRow
+        chat={chatWith(
+          lastMessage({ original_text: "Bonjour", translated_text: "Добрий день", source_lang: "fr" }),
+        )}
+        title="Pierre"
+        onPress={jest.fn()}
+      />,
+    );
+
+    expect(view.getByTestId("preview-globe").props.children).toBe("FR");
+  });
+
   it("marks a translated preview with a globe and an original one without", async () => {
     const translated = await render(
       <ChatListRow

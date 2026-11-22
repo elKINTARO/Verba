@@ -1,7 +1,7 @@
 import datetime as dt
 import uuid
 
-from sqlalchemy import Boolean, CheckConstraint, DateTime, Integer, String, func, text
+from sqlalchemy import Boolean, CheckConstraint, DateTime, Integer, SmallInteger, String, func, text
 from sqlalchemy.dialects.postgresql import ARRAY, UUID
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -13,6 +13,9 @@ class User(Base):
     __table_args__ = (
         CheckConstraint(
             "gender IN ('male', 'female', 'unspecified')", name="ck_users_gender"
+        ),
+        CheckConstraint(
+            "avatar_preset BETWEEN 1 AND 14", name="ck_users_avatar_preset"
         ),
     )
 
@@ -40,6 +43,11 @@ class User(Base):
     or never reach the ones who registered before the question existed.
     """
     avatar_url: Mapped[str | None] = mapped_column(String(1024), nullable=True)
+    avatar_preset: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)
+    """One of the drawings the app ships (1..14, as many as constants/avatarPresets.ts lists), or None for initials.
+
+    A number rather than an image: the pictures live in the app, so choosing one
+    uploads nothing and costs no storage, and a new set ships with a build."""
     is_admin: Mapped[bool] = mapped_column(Boolean, nullable=False, server_default=text("false"))
     token_version: Mapped[int] = mapped_column(Integer, nullable=False, server_default=text("0"))
     banned_at: Mapped[dt.datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)

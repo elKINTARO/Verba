@@ -254,6 +254,8 @@ async def update_profile(session: AsyncSession, user: User, data: UserUpdate) ->
         user.understood_languages = [code for code in extra if code != user.reading_language]
     if data.realtime_translation_enabled is not None:
         user.realtime_translation_enabled = data.realtime_translation_enabled
+    if data.avatar_preset is not None:
+        user.avatar_preset = data.avatar_preset or None
     if data.gender is not None:
         user.gender = data.gender
     await session.flush()

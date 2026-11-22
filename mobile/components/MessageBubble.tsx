@@ -1,6 +1,6 @@
 import { Icon } from "@/components/Icon";
 import { LinearGradient } from "expo-linear-gradient";
-import { type ReactNode, useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useRef } from "react";
 import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
 
 import { AttachmentView } from "@/components/AttachmentView";
@@ -115,7 +115,6 @@ export function MessageBubble({
   const uiLang = useUiLang();
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
-  const [showAlt, setShowAlt] = useState(false);
   const bubbleRef = useRef<View>(null);
   const pendingOpen = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -166,26 +165,26 @@ export function MessageBubble({
     );
   }
 
+  // A translated message carries its other version on a strip under the text,
+  // always in view: who wrote what is never one tap away.
+  const stripLang = preferOriginal
+    ? t("translated_label")
+    : sourceLang
+      ? sourceLang.toUpperCase()
+      : t("original_label");
+  const stripName = preferOriginal
+    ? t("translated_label")
+    : `${t("original_label")}${sourceLang ? ` · ${languageName(sourceLang, uiLang)}` : ""}`;
+
   let chip: { label: string; onPress?: () => void } | null = null;
   if (hasTranslation) {
-    const toggle = preferOriginal
-      ? showAlt
-        ? t("hide_translation")
-        : t("show_translation")
-      : showAlt
-        ? t("hide_original")
-        : t("show_original");
-    const from = sourceLang ? `${t("translated_from")} ${languageName(sourceLang, uiLang)} · ` : "";
-    chip = { label: `${from}${toggle}`, onPress: () => setShowAlt((v) => !v) };
+    chip = null;
   } else if (translating) {
     chip = { label: t("translating") };
   } else if (onTranslate) {
     chip = {
       label: t("action_translate"),
-      onPress: () => {
-        setShowAlt(true);
-        onTranslate();
-      },
+      onPress: onTranslate,
     };
   } else if (own && targetLang && targetLang !== sourceLang) {
     chip = { label: `→ ${languageName(targetLang, uiLang)}` };
@@ -291,29 +290,26 @@ export function MessageBubble({
             </Text>
           </Pressable>
         ) : null}
+        {hasTranslation ? (
+          <LinearGradient
+            testID="original-strip"
+            colors={[colors.stripFrom, colors.stripTo]}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 0 }}
+            style={styles.strip}
+            accessible
+            accessibilityLabel={`${stripName}: ${altText}`}
+          >
+            <Text style={styles.stripLang}>{stripLang}</Text>
+            <Text style={[styles.stripText, contentDirection(altText)]}>
+              <Linkified text={altText} />
+            </Text>
+          </LinearGradient>
+        ) : null}
       </Pressable>
 
       {extra}
 
-      {showAlt && hasTranslation ? (
-        <LinearGradient
-          colors={[colors.stripFrom, colors.stripTo]}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 0 }}
-          style={styles.originalBox}
-        >
-          <Text style={styles.originalLabel}>
-            {preferOriginal
-              ? t("translated_label")
-              : `${t("original_label")}${
-                  sourceLang ? ` · ${languageName(sourceLang, uiLang).toUpperCase()}` : ""
-                }`}
-          </Text>
-          <Text style={[styles.originalText, contentDirection(altText)]}>
-            <Linkified text={altText} />
-          </Text>
-        </LinearGradient>
-      ) : null}
 
       {reactions?.length ? (
         <View testID="reaction-chips" style={[styles.chips, own && styles.chipsOwn]}>
@@ -435,20 +431,29 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
   textOwn: { color: colors.onBubbleOwn, fontSize: type.body, lineHeight: bubble.line },
   textOther: { color: colors.text, fontSize: type.body, lineHeight: bubble.line },
 
-  originalBox: {
-    maxWidth: "82%",
-    marginTop: spacing.xs,
-    padding: 10,
-    borderRadius: radius.field,
+  // Edge to edge along the bottom of the bubble: the negative margins undo the
+  // bubble's padding, and its overflow clips the strip to the rounded corners.
+  strip: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    gap: spacing.sm,
+    marginTop: spacing.sm,
+    marginHorizontal: -bubble.paddingX,
+    marginBottom: -bubble.paddingY,
+    paddingHorizontal: bubble.paddingX,
+    paddingVertical: spacing.sm,
   },
-  originalLabel: {
+  stripLang: {
+    overflow: "hidden",
+    marginTop: bubble.hairline,
+    paddingHorizontal: spacing.xs + bubble.hairline,
+    borderRadius: radius.check,
+    backgroundColor: colors.lensSky,
+    color: colors.onLens,
     fontSize: type.micro,
     fontFamily: font.extraBold,
-    letterSpacing: 0.5,
-    color: colors.textSecondary,
-    marginBottom: 3,
   },
-  originalText: { fontSize: type.caption, color: colors.stripText, lineHeight: 19 },
+  stripText: { flex: 1, minWidth: 0, fontSize: type.caption, color: colors.stripText, lineHeight: 19 },
 
   metaRow: {
     flexDirection: "row",

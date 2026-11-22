@@ -27,7 +27,8 @@ it("typing takes the subtitle slot over the translated-from line", async () => {
 it("falls back to the translation pair when nobody is typing", async () => {
   const view = await render(<ChatHeader {...base} translatedFrom="fr" readingLanguage="uk" />);
   expect(view.queryByText("друкує…")).toBeNull();
-  expect(view.getByText("translation_label FR ⇄ UK")).toBeTruthy();
+  expect(view.getByTestId("translation-pair")).toBeTruthy();
+  expect(view.getByText("FR → UK")).toBeTruthy();
 });
 
 it("offers the chevron only when the name opens something", async () => {

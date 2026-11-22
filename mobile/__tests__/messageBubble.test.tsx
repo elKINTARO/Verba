@@ -12,7 +12,7 @@ jest.mock("@/i18n/useT", () => ({
 
 const AT = "2026-07-21T14:28:00.000Z";
 
-it("shows the translation, not the original, for an incoming message", async () => {
+it("shows the translation first, with the original on a strip under it", async () => {
   const view = await render(
     <MessageBubble
       text="Bonjour ! Tu es déjà à Lviv ?"
@@ -23,12 +23,13 @@ it("shows the translation, not the original, for an incoming message", async () 
     />,
   );
 
+  const strip = view.getByTestId("original-strip");
   expect(view.getByText("Привіт! Ти вже у Львові?")).toBeTruthy();
-  expect(view.queryByText("Bonjour ! Tu es déjà à Lviv ?")).toBeNull();
-  expect(view.getByText(/show_original/)).toBeTruthy();
+  expect(within(strip).getByText("Bonjour ! Tu es déjà à Lviv ?")).toBeTruthy();
+  expect(within(strip).queryByText("Привіт! Ти вже у Львові?")).toBeNull();
 });
 
-it("reveals the original alongside the translation, naming its language", async () => {
+it("names the original's language on the strip, with no tap needed", async () => {
   const view = await render(
     <MessageBubble
       text="Génial ! On se retrouve près de la place Rynok à 15 h ?"
@@ -39,15 +40,12 @@ it("reveals the original alongside the translation, naming its language", async 
     />,
   );
 
-  await fireEvent.press(view.getByText(/show_original/));
-
-  expect(view.getByText("Génial ! On se retrouve près de la place Rynok à 15 h ?")).toBeTruthy();
-  expect(view.getByText("Чудово! Зустрінемось біля площі Ринок о 15:00?")).toBeTruthy();
-  expect(view.getByText(/ФРАНЦУЗЬКА/)).toBeTruthy();
-  expect(view.getByText(/hide_original/)).toBeTruthy();
+  expect(within(view.getByTestId("original-strip")).getByText("FR")).toBeTruthy();
+  expect(view.getByTestId("original-strip").props.accessibilityLabel).toContain("французька");
+  expect(view.queryByText(/show_original/)).toBeNull();
 });
 
-it("puts the translation chip inside the bubble, under the text, naming the source language", async () => {
+it("keeps the strip inside the bubble, under the text", async () => {
   const view = await render(
     <MessageBubble
       text="Bonjour !"
@@ -58,8 +56,23 @@ it("puts the translation chip inside the bubble, under the text, naming the sour
     />,
   );
 
-  expect(within(view.getByTestId("message-bubble")).getByTestId("translation-chip")).toBeTruthy();
-  expect(view.getByText(/translated_from французька · show_original/)).toBeTruthy();
+  expect(within(view.getByTestId("message-bubble")).getByTestId("original-strip")).toBeTruthy();
+});
+
+it("shows the translation on the strip for someone who reads originals", async () => {
+  const view = await render(
+    <MessageBubble
+      text="Bonjour !"
+      translatedText="Привіт!"
+      sourceLang="fr"
+      createdAt={AT}
+      own={false}
+      preferOriginal
+    />,
+  );
+
+  expect(within(view.getByTestId("message-bubble")).getAllByText("Bonjour !").length).toBeGreaterThan(0);
+  expect(within(view.getByTestId("original-strip")).getByText("Привіт!")).toBeTruthy();
 });
 
 it("never translates your own words back to you", async () => {
@@ -159,23 +172,19 @@ describe("realtime translation OFF (preferOriginal)", () => {
     preferOriginal: true,
   };
 
-  it("defaults the bubble to the ORIGINAL even when a translation exists", async () => {
+  it("keeps the ORIGINAL in the bubble even when a translation exists", async () => {
     const view = await render(<MessageBubble {...incoming} />);
 
+    const strip = view.getByTestId("original-strip");
+    expect(within(strip).queryByText("Bonjour ! Tu es déjà à Lviv ?")).toBeNull();
     expect(view.getByText("Bonjour ! Tu es déjà à Lviv ?")).toBeTruthy();
-    expect(view.queryByText("Привіт! Ти вже у Львові?")).toBeNull();
-    expect(view.getByText(/show_translation/)).toBeTruthy();
   });
 
-  it("reveals the stored translation on demand and hides it again", async () => {
+  it("puts the translation they asked for on the strip under it, with no toggle", async () => {
     const view = await render(<MessageBubble {...incoming} />);
 
-    await fireEvent.press(view.getByText(/show_translation/));
-    expect(view.getByText("Привіт! Ти вже у Львові?")).toBeTruthy();
-    expect(view.getByText("Bonjour ! Tu es déjà à Lviv ?")).toBeTruthy();
-
-    await fireEvent.press(view.getByText(/hide_translation/));
-    expect(view.queryByText("Привіт! Ти вже у Львові?")).toBeNull();
+    expect(within(view.getByTestId("original-strip")).getByText("Привіт! Ти вже у Львові?")).toBeTruthy();
+    expect(view.queryByText(/show_translation|hide_translation/)).toBeNull();
   });
 
   it("a manual Translate press opens the box so the result shows on arrival", async () => {

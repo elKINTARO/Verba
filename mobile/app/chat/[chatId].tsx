@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Icon } from "@/components/Icon";
 import { BlockedBar } from "@/components/BlockedBar";
 import { ChatHeader } from "@/components/ChatHeader";
+import { TypingDots } from "@/components/TypingDots";
 import { Composer } from "@/components/Composer";
 import { buildRows, indexOfMessage, startOfDay, type ChatRow } from "@/components/chatRows";
 import { MessageActions, type BubbleRect } from "@/components/MessageActions";
@@ -623,6 +624,7 @@ export function ChatView({
         <ChatHeader
           title={title}
           onBack={onClose}
+          avatarPreset={isGroup ? undefined : (partner?.avatar_preset ?? undefined)}
           translatedFrom={isGroup ? undefined : translatedFrom}
           readingLanguage={user?.reading_language}
           typing={typingLabel}
@@ -852,6 +854,18 @@ export function ChatView({
             listRef.current?.scrollToIndex({ index, viewPosition: 0.5, animated: true });
           }, SCROLL_RETRY_MS);
         }}
+        ListHeaderComponent={
+          // The list is inverted, so its header sits under the newest message:
+          // where the next one will appear. Not while reading far back (around),
+          // where the end of the list is not the end of the chat.
+          typingIds.length && !around ? (
+            <View testID="typing-bubble" style={styles.typingWrap}>
+              <View style={styles.typingBubble}>
+                <TypingDots />
+              </View>
+            </View>
+          ) : null
+        }
         ListFooterComponent={isFetchingNextPage ? <ActivityIndicator style={styles.more} /> : null}
         contentContainerStyle={rows.length ? undefined : styles.emptyList}
         ListEmptyComponent={
@@ -999,6 +1013,16 @@ const makeStyles = (colors: ThemeColors) =>
     },
 
     dividerWrap: { alignItems: "center", marginVertical: spacing.sm },
+    typingWrap: { paddingHorizontal: spacing.md, paddingVertical: spacing.xs, alignItems: "flex-start" },
+    typingBubble: {
+      paddingHorizontal: bubble.paddingX,
+      paddingVertical: bubble.paddingY,
+      borderRadius: bubble.radius,
+      borderBottomStartRadius: bubble.tail,
+      backgroundColor: colors.bubbleOther,
+      borderWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.bubbleOtherBorder,
+    },
     dividerText: {
       fontSize: type.caption,
       color: colors.textSecondary,

@@ -61,7 +61,7 @@ export default function SettingsScreen() {
           accessibilityRole="button"
           style={styles.profileCard}
         >
-          <Avatar name={user?.display_name ?? ""} size={avatar.chat} />
+          <Avatar name={user?.display_name ?? ""} size={avatar.chat} preset={user?.avatar_preset ?? undefined} />
           <View style={styles.profileMiddle}>
             <Text style={styles.profileName} numberOfLines={1}>
               {user?.display_name}

@@ -1,4 +1,4 @@
-import { fireEvent, render } from "@testing-library/react-native";
+import { fireEvent, render, within } from "@testing-library/react-native";
 import { StyleSheet } from "react-native";
 import React from "react";
 
@@ -76,14 +76,14 @@ it("shows the Verba logo, not a stock leaf", async () => {
   expect(queryByTestId("icon-leaf")).toBeNull();
 });
 
-it("lists the three things the app does as plain rows with a line of explanation, without a chevron", async () => {
-  const { getByText, queryByTestId } = await render(<WelcomeScreen />);
+it("shows the app at work: a message read in my language, its original under it", async () => {
+  const { getByTestId, getByText } = await render(<WelcomeScreen />);
 
-  for (const key of ["live", "original", "style"] as const) {
-    expect(getByText(STRINGS[`welcome_${key}_title`].uk)).toBeTruthy();
-    expect(getByText(STRINGS[`welcome_${key}_hint`].uk)).toBeTruthy();
-  }
-  expect(queryByTestId("svg-icon-chevron-right")).toBeNull();
+  const demo = getByTestId("welcome-demo");
+  expect(within(demo).getByText(STRINGS.welcome_demo_in.uk)).toBeTruthy();
+  expect(within(demo).getByText("Wie war dein Wochenende?")).toBeTruthy();
+  expect(within(demo).getByText("DE")).toBeTruthy();
+  expect(getByText(STRINGS.welcome_demo_out.uk)).toBeTruthy();
 });
 
 it("puts the Verba name and tagline under the logo tile", async () => {
@@ -93,10 +93,10 @@ it("puts the Verba name and tagline under the logo tile", async () => {
   expect(getByText(STRINGS.welcome_tagline.uk)).toBeTruthy();
 });
 
-it("centres the feature list on a wide screen instead of leaving it against the start edge", async () => {
+it("centres the demo on a wide screen instead of leaving it against the start edge", async () => {
   const { getByTestId } = await render(<WelcomeScreen />);
 
-  expect(StyleSheet.flatten(getByTestId("welcome-points").props.style)).toMatchObject({
+  expect(StyleSheet.flatten(getByTestId("welcome-demo").props.style)).toMatchObject({
     alignSelf: "center",
     maxWidth: 420,
   });

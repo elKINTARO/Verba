@@ -264,6 +264,20 @@ describe("who is typing", () => {
 
     expect(view.getByTestId("header-typing")).toHaveTextContent(/^друкує…$/);
   });
+
+  it("shows hopping dots under the newest message while someone types", async () => {
+    mockTyping = ["partner"];
+    const view = await open();
+
+    expect(view.getByTestId("typing-bubble")).toBeTruthy();
+  });
+
+  it("shows no dots when nobody is typing", async () => {
+    mockTyping = [];
+    const view = await open();
+
+    expect(view.queryByTestId("typing-bubble")).toBeNull();
+  });
 });
 
 describe("the style chip above the composer", () => {

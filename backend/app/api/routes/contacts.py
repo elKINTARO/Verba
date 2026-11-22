@@ -32,6 +32,7 @@ def _person(user: User, contact: Contact | None) -> ContactPerson:
         phone=user.phone if contact and contact.phone_known else None,
         reading_language=user.reading_language,
         avatar_url=user.avatar_url,
+        avatar_preset=user.avatar_preset,
         is_contact=contact is not None,
     )
 
@@ -70,6 +71,7 @@ async def search_by_phone(
                 phone=u.phone if known.get(u.id) else None,
                 reading_language=u.reading_language,
                 avatar_url=u.avatar_url,
+                avatar_preset=u.avatar_preset,
                 is_contact=u.id in known,
             )
             for u in found
