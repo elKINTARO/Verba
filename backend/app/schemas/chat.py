@@ -59,6 +59,9 @@ class LastMessage(BaseModel):
     id: uuid.UUID
     sender_id: uuid.UUID
     original_text: str
+    source_lang: str | None = None
+    """The language it was written in, so the list can tag a translated preview
+    with where it came from (FR, JA) the way the chat does under each message."""
     created_at: datetime
     deleted_at: datetime | None = None
     attachment: AttachmentRead | None = None

@@ -1,9 +1,10 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { Pressable, StyleSheet, Text, View } from "react-native";
+import Svg, { Circle } from "react-native-svg";
 
 import { Avatar } from "@/components/Avatar";
 import { Icon } from "@/components/Icon";
-import { avatar, spacing, type, type ThemeColors, font } from "@/constants/theme";
+import { avatar, control, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useGoBack } from "@/hooks/useGoBack";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
@@ -36,7 +37,7 @@ export function ChatHeader({
   const pairLabel = [translatedFrom, readingLanguage]
     .filter((code): code is string => !!code)
     .map((code) => code.toUpperCase())
-    .join(" ⇄ ");
+    .join(" → ");
 
   return (
     <View style={styles.header}>
@@ -85,13 +86,6 @@ export function ChatHeader({
             <Text testID="header-typing" style={styles.typing} numberOfLines={1}>
               {typing}
             </Text>
-          ) : translatedFrom ? (
-            <View style={styles.subtitleRow}>
-              <Icon name="translate" size={14} color={colors.textSecondary} />
-              <Text style={styles.subtitle} numberOfLines={1}>
-                {t("translation_label")} {pairLabel}
-              </Text>
-            </View>
           ) : memberCount !== null ? (
             <Text testID="member-count" style={styles.subtitle} numberOfLines={1}>
               {t("group_member_count").replace("{n}", String(memberCount))}
@@ -99,6 +93,21 @@ export function ChatHeader({
           ) : null}
         </View>
       </Pressable>
+
+      {translatedFrom && readingLanguage && !typing ? (
+        <View
+          testID="translation-pair"
+          style={styles.pair}
+          accessible
+          accessibilityLabel={`${t("translation_label")} ${pairLabel}`}
+        >
+          <Svg width={20} height={14} viewBox="0 0 24 16">
+            <Circle cx={8} cy={8} r={7} fill={colors.lensSky} />
+            <Circle cx={16} cy={8} r={7} fill={colors.lensSand} fillOpacity={0.85} />
+          </Svg>
+          <Text style={styles.pairText}>{pairLabel}</Text>
+        </View>
+      ) : null}
 
       <LinearGradient
         pointerEvents="none"
@@ -125,6 +134,16 @@ const makeStyles = (colors: ThemeColors) => StyleSheet.create({
     borderBottomColor: colors.border,
   },
   back: { paddingHorizontal: 2 },
+  pair: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.xs + 2,
+    minHeight: control.chip,
+    paddingHorizontal: spacing.sm + spacing.xs,
+    borderRadius: radius.pill,
+    backgroundColor: colors.chip,
+  },
+  pairText: { fontSize: type.micro, fontFamily: font.extraBold, color: colors.text },
   lensLine: { position: "absolute", start: 0, end: 0, bottom: 0, height: 2 },
   person: { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: spacing.sm },
   pressed: { opacity: 0.6 },
