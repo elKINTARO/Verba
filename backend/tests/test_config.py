@@ -347,6 +347,59 @@ def test_the_worker_half_does():
         Settings(**_prod(role="worker", stt_provider="openai", stt_api_key=""))
 
 
+def test_gemini_speech_recognition_boots_on_the_translation_key():
+    s = Settings(
+        **_prod(stt_provider="gemini", stt_model="gemini-3.5-transcribe", gemini_api_key="a-key")
+    )
+
+    assert (s.stt_provider, s.stt_model) == ("gemini", "gemini-3.5-transcribe")
+
+
+def test_gemini_speech_recognition_boots_on_a_key_of_its_own():
+    s = Settings(
+        **_prod(stt_provider="gemini", stt_model="gemini-3.5-transcribe", stt_api_key="a-key")
+    )
+
+    assert s.stt_provider == "gemini"
+
+
+def test_production_rejects_gemini_speech_recognition_without_any_key():
+    with pytest.raises(ValueError, match="STT_API_KEY or GEMINI_API_KEY"):
+        Settings(
+            **_prod(
+                stt_provider="gemini",
+                stt_model="gemini-3.5-transcribe",
+                translation_provider="claude",
+                anthropic_api_key="a-key",
+                gemini_api_key="",
+            )
+        )
+
+
+def test_the_api_half_does_not_need_the_gemini_key_the_worker_uses():
+    s = Settings(**_prod(role="api", stt_provider="gemini", stt_model="gemini-3.5-transcribe"))
+
+    assert s.stt_provider == "gemini"
+
+
+def test_gemini_left_on_the_openai_default_model_stops_the_start_in_any_environment():
+    with pytest.raises(ValueError, match="not a Gemini model"):
+        Settings(**_BASE, environment="development", stt_provider="gemini", gemini_api_key="a-key")
+
+
+@pytest.mark.parametrize("environment", ["production", "development"])
+def test_an_unpriced_gemini_model_stops_the_start_in_any_environment(environment):
+    with pytest.raises(ValueError, match="no price"):
+        Settings(
+            **_prod(
+                environment=environment,
+                stt_provider="gemini",
+                stt_model="gemini-9-unpriced",
+                gemini_api_key="a-key",
+            )
+        )
+
+
 @pytest.mark.parametrize("environment", ["production", "development"])
 def test_a_model_nobody_priced_stops_the_start_in_any_environment(environment):
     with pytest.raises(ValueError, match="no price"):

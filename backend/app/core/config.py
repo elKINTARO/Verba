@@ -120,7 +120,7 @@ class Settings(BaseSettings):
     twilio_account_sid: str = ""
     twilio_auth_token: str = ""
     twilio_from_number: str = ""
-    stt_provider: Literal["", "openai", "mock"] = ""
+    stt_provider: Literal["", "openai", "gemini", "mock"] = ""
     stt_api_key: str = ""
     stt_model: str = "gpt-transcribe"
     voice_daily_budget_usd: float = 5.0
@@ -208,10 +208,15 @@ class Settings(BaseSettings):
         """
         from app.services.transcription.pricing import STT_PRICES_PER_MINUTE
 
-        if self.stt_provider == "openai" and self.stt_model not in STT_PRICES_PER_MINUTE:
+        if self.stt_provider in ("openai", "gemini") and self.stt_model not in STT_PRICES_PER_MINUTE:
             raise ValueError(
                 f"STT_MODEL {self.stt_model!r} has no price in STT_PRICES_PER_MINUTE: "
                 "add one from the provider's price page before using it"
+            )
+        if self.stt_provider == "gemini" and not self.stt_model.startswith("gemini"):
+            raise ValueError(
+                f"STT_MODEL {self.stt_model!r} is not a Gemini model: with "
+                "STT_PROVIDER=gemini set STT_MODEL=gemini-3.5-transcribe"
             )
         return self
 
@@ -265,6 +270,10 @@ class Settings(BaseSettings):
                     problems.append("STT_PROVIDER=mock would show invented transcripts to people")
                 if self.stt_provider == "openai" and not self.stt_api_key:
                     problems.append("STT_API_KEY is required when STT_PROVIDER=openai")
+                if self.stt_provider == "gemini" and not (self.stt_api_key or self.gemini_api_key):
+                    problems.append(
+                        "STT_API_KEY or GEMINI_API_KEY is required when STT_PROVIDER=gemini"
+                    )
             problems += _storage_problems(self.storage_provider, self)
             problems += _credential_problems("DATABASE_URL", self.database_url)
             if not self.app_database_url:

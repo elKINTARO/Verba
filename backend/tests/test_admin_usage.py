@@ -123,10 +123,10 @@ async def test_a_model_with_no_price_is_shown_apart_and_never_as_free(client, ad
     _, auth = admin
     before = await _usage(client, auth)
 
-    await _translation(session, lang="ru", model="gemini-3.1-flash-lite")
+    await _translation(session, lang="ru", model="some-model-nobody-priced")
 
     after = await _usage(client, auth)
-    row = next(m for m in after["models"] if m["model"] == "gemini-3.1-flash-lite")
+    row = next(m for m in after["models"] if m["model"] == "some-model-nobody-priced")
 
     assert row["cost_usd"] is None
     assert row["translations"] == 1
@@ -140,7 +140,7 @@ async def test_a_cached_translation_of_an_unpriced_model_is_not_money_we_cannot_
     _, auth = admin
     before = (await _usage(client, auth))["unpriced_translations"]
 
-    await _translation(session, lang="ru", model="gemini-3.1-flash-lite", cached=True)
+    await _translation(session, lang="ru", model="some-model-nobody-priced", cached=True)
 
     assert (await _usage(client, auth))["unpriced_translations"] == before
 
