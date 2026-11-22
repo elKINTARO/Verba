@@ -2,6 +2,7 @@ import { fireEvent, render } from "@testing-library/react-native";
 import React from "react";
 
 const mockReplace = jest.fn();
+const mockPush = jest.fn();
 const mockMutate = jest.fn();
 let mockUser: Record<string, unknown> = {
   id: "me",
@@ -13,7 +14,7 @@ let mockUser: Record<string, unknown> = {
 let mockError: unknown = null;
 
 jest.mock("expo-router", () => ({
-  useRouter: () => ({ back: jest.fn(), replace: mockReplace, canGoBack: () => true }),
+  useRouter: () => ({ back: jest.fn(), replace: mockReplace, push: mockPush, canGoBack: () => true }),
 }));
 
 jest.mock("react-native-safe-area-context", () => ({
@@ -41,6 +42,7 @@ import ProfileScreen from "@/app/(auth)/profile";
 
 beforeEach(() => {
   mockReplace.mockReset();
+  mockPush.mockReset();
   mockMutate.mockReset();
   mockUser = { ...mockUser, gender: null };
   mockError = null;
@@ -64,7 +66,7 @@ describe("the question itself", () => {
   it("will not go on until something is chosen", async () => {
     const view = await render(<GenderScreen />);
 
-    await fireEvent.press(view.getByText("Продовжити"));
+    await fireEvent.press(view.getByText("Далі"));
 
     expect(mockMutate).not.toHaveBeenCalled();
   });
@@ -73,17 +75,28 @@ describe("the question itself", () => {
     const view = await render(<GenderScreen />);
 
     await fireEvent.press(view.getByTestId("gender-unspecified"));
-    await fireEvent.press(view.getByText("Продовжити"));
+    await fireEvent.press(view.getByText("Далі"));
 
     expect(mockMutate).toHaveBeenCalledWith({ gender: "unspecified" });
     expect(mockReplace).toHaveBeenCalledWith("/");
   });
 });
 
-it("comes right after the about-you screen during sign-up", async () => {
+it("comes before the name during sign-up, and leads on to it", async () => {
+  mockUser = { ...mockUser, display_name: "" };
+  const view = await render(<GenderScreen />);
+
+  await fireEvent.press(view.getByTestId("gender-female"));
+  await fireEvent.press(view.getByText("Далі"));
+
+  expect(mockPush).toHaveBeenCalledWith("/(auth)/about");
+  mockUser = { ...mockUser, display_name: "Olena" };
+});
+
+it("still follows the name for an older account sent here from the app", async () => {
   const view = await render(<AboutScreen />);
 
-  await fireEvent.press(view.getByText("Далі"));
+  await fireEvent.press(view.getByText("Почати спілкування"));
 
   expect(mockReplace).toHaveBeenCalledWith("/(auth)/gender");
 });

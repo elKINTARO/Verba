@@ -13,6 +13,7 @@ const actions: MessageRowActions = {
   openAttachment: jest.fn(),
   translateDocument: jest.fn(),
   openDocumentTranslation: jest.fn(),
+    showDocument: jest.fn(),
   openReaction: jest.fn(),
   openActions: jest.fn(),
   quickReact: jest.fn(),

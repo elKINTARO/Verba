@@ -179,7 +179,7 @@ describe("the menu that opens on a long press", () => {
     expect(view.queryByTestId("action-delete")).not.toBeNull();
   });
 
-  it("is anchored to the message, not parked at the bottom of the screen", async () => {
+  it("anchors the reactions to the message and rests the list below it", async () => {
     const view = await open();
 
     await longPressTheirs(view);
@@ -188,8 +188,7 @@ describe("the menu that opens on a long press", () => {
       (StyleSheet.flatten(view.getByTestId(id).props.style as never) as { top: number }).top;
     expect(top("reaction-bar")).toBeGreaterThan(220);
     expect(top("reaction-bar")).toBeLessThan(300);
-    expect(top("message-action-bar")).toBeGreaterThan(360);
-    expect(top("message-action-bar")).toBeLessThan(420);
+    expect(top("message-action-bar")).toBeGreaterThan(top("reaction-bar") + 100);
   });
 
   it("closes on a tap outside", async () => {

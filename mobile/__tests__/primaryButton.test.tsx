@@ -51,12 +51,13 @@ describe("variants", () => {
 });
 
 describe("when it cannot be pressed", () => {
-  it("dims and ignores a press while disabled", async () => {
-    const { style, button, onPress } = await renderButton({ disabled: true });
+  it("goes flat sand with quiet text and ignores a press while disabled", async () => {
+    const { style, button, onPress, getByText } = await renderButton({ disabled: true });
 
     fireEvent.press(button);
 
-    expect(style.opacity).toBe(0.45);
+    expect(style.backgroundColor).toBe(lightColors.field);
+    expect(StyleSheet.flatten(getByText("Далі").props.style).color).toBe(lightColors.textSecondary);
     expect(onPress).not.toHaveBeenCalled();
     expect(button.props.accessibilityState).toMatchObject({ disabled: true });
   });

@@ -10,6 +10,8 @@ import {
   View,
 } from "react-native";
 
+import { LinearGradient } from "expo-linear-gradient";
+
 import { ActionSheet } from "@/components/ActionSheet";
 import { Icon } from "@/components/Icon";
 import {
@@ -49,7 +51,19 @@ export function PhoneField({
     <>
       <View style={styles.row}>
         <Pressable style={styles.countryPill} onPress={() => setPickerOpen(true)}>
-          <Text style={styles.flag}>{country.flag}</Text>
+          {country === OTHER_COUNTRY ? (
+            <Text style={styles.flag}>{country.flag}</Text>
+          ) : (
+            <View style={styles.codeTag}>
+              <LinearGradient
+                colors={[colors.lensSky, colors.lensSand]}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 1 }}
+                style={styles.codeTagFill}
+              />
+              <Text style={styles.code}>{country.code}</Text>
+            </View>
+          )}
           <Text style={styles.dial}>{country.dial}</Text>
           <Icon name="chevron-down" size={16} color={colors.textSecondary} />
         </Pressable>
@@ -114,31 +128,40 @@ const makeStyles = (colors: ThemeColors) =>
     countryPill: {
       flexDirection: "row",
       alignItems: "center",
-      gap: 6,
-      height: control.field,
-      paddingHorizontal: spacing.md,
-      borderWidth: 1.5,
+      gap: spacing.sm,
+      height: control.entry,
+      paddingHorizontal: spacing.sm + spacing.xs,
+      borderWidth: 2,
       borderColor: "transparent",
-      borderRadius: radius.field,
+      borderRadius: radius.entry,
       backgroundColor: colors.field,
     },
     flag: { fontSize: type.entry },
+    codeTag: {
+      borderRadius: radius.check,
+      overflow: "hidden",
+      paddingHorizontal: spacing.xs + 2,
+      zIndex: 0,
+    },
+    codeTagFill: { ...StyleSheet.absoluteFill, zIndex: -1 },
+    code: { fontSize: type.micro, fontFamily: font.extraBold, color: colors.onLens, letterSpacing: 0.4 },
     dial: { fontSize: type.body, fontFamily: font.bold, color: colors.text },
     input: {
       flex: 1,
       minWidth: 0,
-      minHeight: control.field,
+      minHeight: control.entry,
       paddingHorizontal: spacing.md,
-      borderWidth: 1.5,
+      borderWidth: 2,
       borderColor: "transparent",
-      borderRadius: radius.field,
+      borderRadius: radius.entry,
       backgroundColor: colors.field,
-      fontSize: type.body,
-      fontFamily: font.regular,
-      letterSpacing: 0.5,
+      fontSize: type.entry,
+      fontFamily: font.bold,
+      letterSpacing: 0.4,
       color: colors.text,
+      outlineWidth: 0,
     },
-    inputFocused: { borderColor: colors.accent },
+    inputFocused: { borderColor: colors.lensSky, backgroundColor: colors.surface },
     inputError: { borderColor: colors.danger },
     doneBar: {
       alignItems: "flex-end",

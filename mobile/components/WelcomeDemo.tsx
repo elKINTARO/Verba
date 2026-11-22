@@ -1,11 +1,8 @@
-import { StyleSheet, View } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
+import { StyleSheet, Text, View } from "react-native";
 
-import { MessageBubble } from "@/components/MessageBubble";
-import { spacing } from "@/constants/theme";
+import { bubble, font, radius, spacing, type, welcome } from "@/constants/theme";
 import { useT, useUiLang } from "@/i18n/useT";
-
-// A fixed hour, so the demo reads the same on every screen and in every test.
-const SHOWN_AT = "2026-05-16T10:24:00.000Z";
 
 // The question arrives in German; for a German reader it arrives in French, or
 // the demo would show a "translation" identical to its original.
@@ -14,10 +11,17 @@ const ORIGINAL: Record<"de" | "fr", string> = {
   fr: "Comment s'est passé ton week-end ?",
 };
 
-// The welcome screen's picture of the app: a message from another language,
-// read in yours with the original on the strip under it, and your answer,
-// marked with the language it is delivered in. Drawn by the chat's own bubble,
-// so it is exactly what the app looks like.
+const ANSWER: Record<"de" | "fr", string> = {
+  de: "Super, ich war in den Bergen!",
+  fr: "Super, j'étais à la montagne !",
+};
+
+const MAX_WIDTH = 280;
+const TAG_LINE = 18;
+
+// The welcome screen's picture of the app, on night navy: a message from
+// another language with its translation under it, and your answer with the
+// language it is delivered in.
 export function WelcomeDemo() {
   const t = useT();
   const uiLang = useUiLang();
@@ -25,31 +29,68 @@ export function WelcomeDemo() {
 
   return (
     <View testID="welcome-demo" style={styles.demo} pointerEvents="none">
-      <MessageBubble
-        text={ORIGINAL[from]}
-        translatedText={t("welcome_demo_in")}
-        sourceLang={from}
-        createdAt={SHOWN_AT}
-        own={false}
-      />
-      <MessageBubble
-        text={t("welcome_demo_out")}
-        sourceLang={uiLang}
-        targetLang={from}
-        createdAt={SHOWN_AT}
-        own
-        read
-      />
+      <View style={[styles.bubble, styles.incoming]}>
+        <Text style={styles.incomingText}>{ORIGINAL[from]}</Text>
+        <View style={styles.line}>
+          <View style={styles.tag}>
+            <LinearGradient
+              colors={[welcome.sky, welcome.sand]}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              style={styles.fill}
+            />
+            <Text style={styles.tagText}>{uiLang.toUpperCase()}</Text>
+          </View>
+          <Text style={styles.incomingLine}>{t("welcome_demo_in")}</Text>
+        </View>
+      </View>
+
+      <View style={[styles.bubble, styles.outgoing]}>
+        <LinearGradient
+          colors={[welcome.ownFrom, welcome.ownTo]}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 0.4, y: 1 }}
+          style={styles.fill}
+        />
+        <Text style={styles.outgoingText}>{t("welcome_demo_out")}</Text>
+        <View style={styles.line}>
+          <View style={[styles.tag, styles.tagNight]}>
+            <Text style={[styles.tagText, styles.tagTextNight]}>{from.toUpperCase()}</Text>
+          </View>
+          <Text style={styles.outgoingLine}>{ANSWER[from]}</Text>
+        </View>
+      </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  demo: {
-    alignSelf: "center",
-    maxWidth: 420,
-    width: "100%",
-    gap: spacing.xs,
-    marginBottom: spacing.md,
+  demo: { gap: spacing.sm + spacing.xs },
+  // Behind the text on web too, where a positioned layer paints over static ones.
+  fill: { ...StyleSheet.absoluteFill, zIndex: -1 },
+  bubble: {
+    maxWidth: MAX_WIDTH,
+    borderRadius: bubble.radius,
+    paddingHorizontal: bubble.paddingX,
+    paddingVertical: bubble.paddingY,
+    overflow: "hidden",
+    zIndex: 0,
   },
+  incoming: {
+    alignSelf: "flex-start",
+    borderBottomStartRadius: bubble.tail + 2,
+    backgroundColor: welcome.glass,
+    borderWidth: 1,
+    borderColor: welcome.glassBorder,
+  },
+  outgoing: { alignSelf: "flex-end", borderBottomEndRadius: bubble.tail + 2 },
+  incomingText: { fontSize: type.body, fontFamily: font.bold, color: welcome.text },
+  outgoingText: { fontSize: type.body, fontFamily: font.extraBold, color: welcome.ownText },
+  line: { flexDirection: "row", alignItems: "center", gap: spacing.sm, marginTop: spacing.sm },
+  tag: { borderRadius: radius.check, overflow: "hidden", paddingHorizontal: spacing.xs + 2, zIndex: 0 },
+  tagNight: { backgroundColor: welcome.background },
+  tagText: { fontSize: type.micro, lineHeight: TAG_LINE, fontFamily: font.extraBold, color: welcome.background },
+  tagTextNight: { color: welcome.sky },
+  incomingLine: { flexShrink: 1, fontSize: type.caption, fontFamily: font.bold, color: welcome.text },
+  outgoingLine: { flexShrink: 1, fontSize: type.caption, fontFamily: font.regular, color: welcome.ownSoft },
 });

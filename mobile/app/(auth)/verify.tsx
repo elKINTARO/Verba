@@ -1,22 +1,14 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import {
-  KeyboardAvoidingView,
-  Platform,
-  ScrollView,
-  StyleSheet,
-  Text,
-  View,
-} from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import Svg, { Circle } from "react-native-svg";
 
 import { CodeInput } from "@/components/CodeInput";
 import { Icon } from "@/components/Icon";
-import { IconHero } from "@/components/IconHero";
-import { StepHeader } from "@/components/StepHeader";
+import { OnboardingScreen } from "@/components/OnboardingScreen";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { formatE164 } from "@/constants/countries";
-import { control, font, layout, radius, spacing, type, type ThemeColors } from "@/constants/theme";
+import { font, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useGoBack } from "@/hooks/useGoBack";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 import { useRequestPhoneCode, useVerifyPhoneCode } from "@/hooks/useAuth";
@@ -34,14 +26,15 @@ function mmss(total: number): string {
 export default function VerifyScreen() {
   const { phone } = useLocalSearchParams<{ phone: string }>();
   const [code, setCode] = useState("");
-  const [resendAt, setResendAt] = useState(() => Date.now() + RESEND_COOLDOWN_SECONDS * 1000);
+  const [resendAt, setResendAt] = useState(
+    () => Date.now() + RESEND_COOLDOWN_SECONDS * 1000,
+  );
   const [now, setNow] = useState(() => Date.now());
   const cooldown = Math.max(0, Math.ceil((resendAt - now) / 1000));
   const verify = useVerifyPhoneCode();
   const resend = useRequestPhoneCode();
   const router = useRouter();
   const goBack = useGoBack("/(auth)/phone");
-  const insets = useSafeAreaInsets();
   const t = useT();
   const { colors } = useTheme();
   const styles = useThemedStyles(makeStyles);
@@ -67,7 +60,10 @@ export default function VerifyScreen() {
     if (verify.isPending || acceptedRoute) return;
     verify.mutate(
       { phone, code: value },
-      { onSuccess: (data) => setAcceptedRoute(data.is_new_user ? "/(auth)/about" : "/") },
+      {
+        onSuccess: (data) =>
+          setAcceptedRoute(data.is_new_user ? "/(auth)/reading" : "/"),
+      },
     );
   };
 
@@ -88,91 +84,134 @@ export default function VerifyScreen() {
     apiErrorText(resend.error, t, "error_save_failed");
 
   return (
-    <KeyboardAvoidingView
-      style={styles.flex}
-      behavior={Platform.OS === "ios" ? "padding" : "height"}
+    <OnboardingScreen
+      step="verify"
+      onBack={acceptedRoute ? undefined : goBack}
+      title={t("verify_title")}
+      subtitle={
+        <>
+          {`${t("code_sent_to")} `}
+          <Text style={styles.phone}>{formatE164(phone ?? "")}</Text>
+        </>
+      }
+      footer={
+        <PrimaryButton
+          title={t("action_verify")}
+          onPress={onVerify}
+          loading={verify.isPending}
+          disabled={code.length < CODE_LENGTH}
+        />
+      }
     >
-      <ScrollView
-        contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
-        keyboardShouldPersistTaps="handled"
-      >
-        <StepHeader step="verify" onBack={acceptedRoute ? undefined : goBack} />
+      <CodeInput
+        value={code}
+        onChange={(next) => {
+          if (verify.error) verify.reset();
+          setCode(next);
+        }}
+        onComplete={verifyCode}
+        length={CODE_LENGTH}
+        accessibilityLabel={t("field_code")}
+        invalid={!!verify.error}
+        accepted={!!acceptedRoute}
+        autoFocus
+      />
 
-        <IconHero
-          align="start"
-          icon="lock"
-          title={t("verify_title")}
-          subtitle={`${t("code_sent_to")} ${formatE164(phone ?? "")}`}
-        />
+      {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
 
-        <Text style={styles.label}>{t("field_code")}</Text>
-        <CodeInput
-          value={code}
-          onChange={(next) => {
-            if (verify.error) verify.reset();
-            setCode(next);
-          }}
-          onComplete={verifyCode}
-          length={CODE_LENGTH}
-          placeholder={t("code_hint").replace("{n}", String(CODE_LENGTH))}
-          invalid={!!verify.error}
-          accepted={!!acceptedRoute}
-          autoFocus
-        />
-
-        {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
-
-        <View style={styles.actions}>
-          <PrimaryButton
-            title={t("action_verify")}
-            onPress={onVerify}
-            loading={verify.isPending}
-            disabled={code.length < CODE_LENGTH}
-          />
-          {cooldown > 0 ? (
-            <View style={styles.wait}>
-              <Icon name="clock" size={16} color={colors.accent} />
-              <Text style={styles.waitLabel}>{t("resend_in")}</Text>
-              <Text style={styles.countdown}>{mmss(cooldown)}</Text>
-            </View>
-          ) : (
-            <PrimaryButton
-              variant="secondary"
-              title={t("action_resend")}
-              onPress={onResend}
-              disabled={resend.isPending}
-            />
-          )}
+      {cooldown > 0 ? (
+        <View style={styles.wait}>
+          <ResendRing left={cooldown / RESEND_COOLDOWN_SECONDS} />
+          <Text style={styles.waitLabel}>{t("resend_in")}</Text>
+          <Text style={styles.countdown}>{mmss(cooldown)}</Text>
         </View>
-      </ScrollView>
-    </KeyboardAvoidingView>
+      ) : (
+        <Pressable
+          style={styles.wait}
+          onPress={onResend}
+          disabled={resend.isPending}
+          accessibilityRole="button"
+          hitSlop={8}
+        >
+          <Icon name="refresh" size={20} color={colors.link} />
+          <Text style={styles.link}>{t("action_resend")}</Text>
+        </Pressable>
+      )}
+      {acceptedRoute ? null : (
+        <Pressable
+          onPress={goBack}
+          accessibilityRole="button"
+          hitSlop={8}
+          style={styles.change}
+        >
+          <Text style={styles.link}>{t("change_number")}</Text>
+        </Pressable>
+      )}
+    </OnboardingScreen>
   );
 }
 
-const makeStyles = (colors: ThemeColors) => StyleSheet.create({
-  flex: { flex: 1, backgroundColor: colors.screen },
-  container: { paddingHorizontal: layout.gutter, paddingBottom: spacing.lg, flexGrow: 1 },
-  label: {
-    fontSize: type.caption,
-    fontFamily: font.bold,
-    letterSpacing: 0.6,
-    color: colors.textSecondary,
-    textTransform: "uppercase",
-    marginTop: spacing.xs,
-    marginStart: spacing.xs,
-    marginBottom: spacing.sm,
-  },
-  error: { fontSize: type.caption, color: colors.danger, marginTop: spacing.sm },
-  actions: { gap: spacing.sm, marginTop: layout.cardRow },
-  wait: {
-    minHeight: control.button,
-    borderRadius: radius.button,
-    backgroundColor: colors.field,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 6,
-  },
-  waitLabel: { fontSize: type.caption, color: colors.textSecondary },
-  countdown: { fontSize: type.caption, fontFamily: font.extraBold, color: colors.text },
-});
+const RING = 36;
+const RING_STROKE = 4;
+const RING_R = (RING - RING_STROKE) / 2;
+const RING_LENGTH = 2 * Math.PI * RING_R;
+
+// How much of the wait is left, as a ring that empties towards the resend.
+function ResendRing({ left }: { left: number }) {
+  const { colors } = useTheme();
+  return (
+    <View
+      testID="resend-ring"
+      accessibilityElementsHidden
+      importantForAccessibility="no-hide-descendants"
+    >
+      <Svg width={RING} height={RING}>
+        <Circle
+          cx={RING / 2}
+          cy={RING / 2}
+          r={RING_R}
+          stroke={colors.border}
+          strokeWidth={RING_STROKE}
+          fill="none"
+        />
+        <Circle
+          cx={RING / 2}
+          cy={RING / 2}
+          r={RING_R}
+          stroke={colors.lensSky}
+          strokeWidth={RING_STROKE}
+          strokeLinecap="round"
+          fill="none"
+          strokeDasharray={RING_LENGTH}
+          strokeDashoffset={RING_LENGTH * (1 - left)}
+          transform={`rotate(-90 ${RING / 2} ${RING / 2})`}
+        />
+      </Svg>
+    </View>
+  );
+}
+
+const makeStyles = (colors: ThemeColors) =>
+  StyleSheet.create({
+    phone: { fontFamily: font.bold, color: colors.text },
+    error: {
+      fontSize: type.caption,
+      color: colors.danger,
+      marginTop: spacing.sm,
+    },
+    wait: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: spacing.sm,
+      marginTop: spacing.lg,
+      alignSelf: "flex-start",
+    },
+    waitLabel: { fontSize: type.small, color: colors.textSecondary },
+    countdown: {
+      fontSize: type.small,
+      fontFamily: font.extraBold,
+      color: colors.text,
+    },
+    change: { marginTop: spacing.md, alignSelf: "flex-start" },
+    link: { fontSize: type.small, fontFamily: font.bold, color: colors.link },
+  });

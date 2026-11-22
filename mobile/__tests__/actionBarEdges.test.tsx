@@ -19,8 +19,8 @@ import { bubble } from "@/constants/theme";
 const NOTCHED = { top: 59, bottom: 34, left: 0, right: 0 };
 const FLAT = { top: 0, bottom: 0, left: 0, right: 0 };
 
-const EMOJI_BAR_HEIGHT = 48;
-const ICON_BAR_HEIGHT = 46;
+const EMOJI_BAR_HEIGHT = 60;
+const ROW_HEIGHT = 52;
 
 async function openOn(rect: BubbleRect) {
   const view = await render(
@@ -51,28 +51,35 @@ describe("where the bars land at the edges of a notched screen", () => {
     expect(emoji).toBeGreaterThanOrEqual(NOTCHED.top);
   });
 
-  it("keeps the icon row clear of the home indicator", async () => {
+  it("rests the list at the bottom, clear of the home indicator", async () => {
     mockInsets = NOTCHED;
 
-    const { icons } = await openOn({ x: 20, y: 760, width: 200, height: 40 });
+    const { icons } = await openOn({ x: 20, y: 400, width: 200, height: 40 });
 
-    expect(icons + ICON_BAR_HEIGHT).toBeLessThanOrEqual(844 - NOTCHED.bottom);
+    expect(icons + ROW_HEIGHT).toBeLessThanOrEqual(844 - NOTCHED.bottom);
+    expect(icons + ROW_HEIGHT).toBeGreaterThan(844 - NOTCHED.bottom - 20);
   });
 
-  it("still hugs the edges on a flat screen, where nothing is in the way", async () => {
-    const { emoji, icons } = await openOn({ x: 20, y: 0, width: 200, height: 844 });
-
-    expect(emoji).toBeLessThan(NOTCHED.top);
-    expect(icons + ICON_BAR_HEIGHT).toBeGreaterThan(844 - NOTCHED.bottom);
-  });
-
-  it("leaves a bubble in the middle alone — the clamps are for the edges only", async () => {
+  it("puts the reactions right above a bubble in the middle", async () => {
     mockInsets = NOTCHED;
 
-    const { emoji, icons } = await openOn({ x: 20, y: 400, width: 200, height: 40 });
+    const { emoji } = await openOn({ x: 20, y: 400, width: 200, height: 40 });
 
-    expect(emoji).toBe(400 - 10 - EMOJI_BAR_HEIGHT);
-    expect(icons).toBe(400 + 40 + 10);
+    expect(emoji).toBe(400 - 12 - EMOJI_BAR_HEIGHT);
+  });
+
+  it("lifts the list above the reactions when it would cover a low message", async () => {
+    mockInsets = NOTCHED;
+
+    const { emoji, icons } = await openOn({ x: 20, y: 760, width: 200, height: 40 });
+
+    expect(icons + ROW_HEIGHT).toBeLessThanOrEqual(emoji);
+  });
+
+  it("falls back to the bottom for a message taller than the room above it", async () => {
+    const { icons } = await openOn({ x: 20, y: 0, width: 200, height: 844 });
+
+    expect(icons + ROW_HEIGHT).toBeGreaterThan(844 - 20);
   });
 });
 

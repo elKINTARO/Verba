@@ -412,6 +412,12 @@ export function ChatView({
     [flashNotice, t],
   );
 
+  const showDocument = useCallback(
+    (messageId: string) =>
+      routerRef.current.push({ pathname: "/document/[messageId]", params: { messageId, chatId } }),
+    [chatId],
+  );
+
   const askForTranslation = useCallback(
     (messageId: string, attachment: Attachment) => {
       askRef.current(
@@ -545,8 +551,13 @@ export function ChatView({
   const rowActions = useMemo(
     () => ({
       openAttachment,
-      translateDocument: askForTranslation,
+      // The document screen follows the translation while it runs.
+      translateDocument: (messageId: string, attachment: Attachment) => {
+        askForTranslation(messageId, attachment);
+        showDocument(messageId);
+      },
       openDocumentTranslation: openTranslation,
+      showDocument,
       openReaction: (message: Message, emoji: string) => {
         const group = message.reactions?.find((g) => g.emoji === emoji);
         if (group) setReactionTarget({ emoji, userIds: group.user_ids, messageId: message.id });
@@ -560,7 +571,7 @@ export function ChatView({
       requestTranslation: (messageId: string) => translateRef.current(messageId),
       requestVoiceText: (messageId: string) => voiceTextRef.current(messageId),
     }),
-    [openAttachment, askForTranslation, openTranslation, react, myId],
+    [openAttachment, askForTranslation, openTranslation, showDocument, react, myId],
   );
 
   if (isLoading) {

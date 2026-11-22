@@ -26,7 +26,6 @@ jest.mock("@/hooks/useAuth", () => ({
   useUpdateProfile: () => ({ mutate: jest.fn(), isPending: false, error: null }),
 }));
 
-import AboutScreen from "@/app/(auth)/about";
 import WelcomeScreen from "@/app/(auth)/welcome";
 import { STRINGS } from "@/i18n/strings";
 
@@ -40,17 +39,16 @@ beforeEach(() => {
 it("speaks the device's language, not English, before anyone has signed in", async () => {
   const { getByText, queryByText } = await render(<WelcomeScreen />);
 
-  expect(getByText("Почати")).toBeTruthy();
-  expect(queryByText("Get started")).toBeNull();
+  expect(getByText(STRINGS.action_continue_phone.uk)).toBeTruthy();
+  expect(queryByText(STRINGS.action_continue_phone.en)).toBeNull();
 });
 
-it("offers 'I already have an account' next to 'Get started', both leading to sign-in", async () => {
+it("has one way in, by phone number, for a new account and an old one alike", async () => {
   const { getByText } = await render(<WelcomeScreen />);
 
-  await fireEvent.press(getByText("У мене вже є акаунт"));
-  await fireEvent.press(getByText("Почати"));
+  await fireEvent.press(getByText(STRINGS.action_continue_phone.uk));
 
-  expect(mockPush).toHaveBeenCalledTimes(2);
+  expect(mockSetPreferred).toHaveBeenCalledWith("uk");
   expect(mockPush).toHaveBeenCalledWith("/(auth)/phone");
 });
 
@@ -61,12 +59,6 @@ it("carries the chosen language on to sign-up", async () => {
 
   expect(mockSetPreferred).toHaveBeenCalledWith("en");
   expect(mockPush).toHaveBeenCalledWith("/(auth)/phone");
-});
-
-it("starts the about-you language choice on the one made on the welcome screen", async () => {
-  const { getByTestId } = await render(<AboutScreen />);
-
-  expect(getByTestId("reading-uk").props.accessibilityState.selected).toBe(true);
 });
 
 it("shows the Verba logo, not a stock leaf", async () => {
@@ -93,11 +85,9 @@ it("puts the Verba name and tagline under the logo tile", async () => {
   expect(getByText(STRINGS.welcome_tagline.uk)).toBeTruthy();
 });
 
-it("centres the demo on a wide screen instead of leaving it against the start edge", async () => {
+it("keeps the page in one centred column on a wide screen", async () => {
   const { getByTestId } = await render(<WelcomeScreen />);
+  const column = getByTestId("welcome-column");
 
-  expect(StyleSheet.flatten(getByTestId("welcome-demo").props.style)).toMatchObject({
-    alignSelf: "center",
-    maxWidth: 420,
-  });
+  expect(StyleSheet.flatten(column.props.style)).toMatchObject({ alignSelf: "center", maxWidth: 480 });
 });
