@@ -19,6 +19,7 @@ export function ChatHeader({
   onOpenProfile,
   memberCount = null,
   onBack,
+  avatarPreset,
 }: {
   title: string;
   translatedFrom?: string;
@@ -28,6 +29,7 @@ export function ChatHeader({
   onOpenProfile?: () => void;
   memberCount?: number | null;
   onBack?: () => void;
+  avatarPreset?: number;
 }) {
   const goBack = useGoBack();
   const t = useT();
@@ -66,6 +68,7 @@ export function ChatHeader({
             size={avatar.compact}
             ring={memberCount === null && online}
             presence={memberCount === null && online}
+            preset={avatarPreset}
           />
           {memberCount === null && !online ? (
             <View

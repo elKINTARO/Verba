@@ -27,6 +27,16 @@ export const STRINGS = {
     ar: "كيف ستظهر",
   },
 
+  avatar_picker: {
+    uk: "Аватар", en: "Avatar", fr: "Avatar", es: "Avatar", de: "Avatar",
+    pl: "Awatar", ru: "Аватар", it: "Avatar", nl: "Avatar", tr: "Avatar",
+    ro: "Avatar", ar: "الصورة الرمزية",
+  },
+  avatar_initials: {
+    uk: "Ініціали", en: "Initials", fr: "Initiales", es: "Iniciales", de: "Initialen",
+    pl: "Inicjały", ru: "Инициалы", it: "Iniziali", nl: "Initialen", tr: "Baş harfler",
+    ro: "Inițiale", ar: "الأحرف الأولى",
+  },
   gender_title: {
     uk: "Стать", en: "Gender", fr: "Genre", es: "Género", de: "Geschlecht",
     pl: "Płeć", ru: "Пол", it: "Genere",

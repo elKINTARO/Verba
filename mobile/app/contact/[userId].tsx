@@ -133,7 +133,13 @@ export default function ContactScreen() {
 
       <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
         <View style={styles.head}>
-          <Avatar name={shown} size={avatar.profile} ring={online} presence={online} />
+          <Avatar
+            name={shown}
+            size={avatar.profile}
+            ring={online}
+            presence={online}
+            preset={person?.avatar_preset ?? undefined}
+          />
           <Text style={styles.name}>{shown}</Text>
         </View>
 

@@ -623,6 +623,7 @@ export function ChatView({
         <ChatHeader
           title={title}
           onBack={onClose}
+          avatarPreset={isGroup ? undefined : (partner?.avatar_preset ?? undefined)}
           translatedFrom={isGroup ? undefined : translatedFrom}
           readingLanguage={user?.reading_language}
           typing={typingLabel}

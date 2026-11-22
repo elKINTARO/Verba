@@ -84,6 +84,7 @@ export function ChatListRow({
         group={!direct}
         ring={direct && online}
         presence={direct && online}
+        preset={direct ? (partner?.avatar_preset ?? undefined) : undefined}
       />
       <View style={styles.middle}>
         <View style={styles.topLine}>

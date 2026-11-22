@@ -10,8 +10,10 @@ export function SelectableRow({
   subtitle,
   selected,
   onPress,
+  preset,
 }: {
   name: string;
+  preset?: number;
   subtitle?: string;
   selected: boolean;
   onPress: () => void;
@@ -28,7 +30,7 @@ export function SelectableRow({
       accessibilityLabel={name}
       style={({ pressed }) => [styles.row, pressed && styles.pressed]}
     >
-      <Avatar name={name} size={avatar.row} />
+      <Avatar name={name} size={avatar.row} preset={preset} />
       <View style={styles.middle}>
         <Text style={styles.name} numberOfLines={1}>
           {name}

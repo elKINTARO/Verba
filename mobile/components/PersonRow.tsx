@@ -84,7 +84,13 @@ export function PersonRow({
       delayLongPress={300}
       style={({ pressed }) => [styles.row, pressed && styles.pressed]}
     >
-      <Avatar name={name} size={avatar.chat} ring={online} presence={online} />
+      <Avatar
+        name={name}
+        size={avatar.chat}
+        ring={online}
+        presence={online}
+        preset={person.avatar_preset ?? undefined}
+      />
       <View style={styles.middle}>
         <Text style={styles.name} numberOfLines={1}>
           {name}

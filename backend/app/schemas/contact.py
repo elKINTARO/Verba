@@ -21,6 +21,7 @@ class ContactPerson(BaseModel):
     phone: str | None = None
     reading_language: str
     avatar_url: str | None = None
+    avatar_preset: int | None = None
     is_contact: bool = False
 
 

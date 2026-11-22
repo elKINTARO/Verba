@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Chip } from "@/components/Chip";
 import { IconHero } from "@/components/IconHero";
+import { AvatarPicker } from "@/components/AvatarPicker";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { StepHeader } from "@/components/StepHeader";
 import { TextField } from "@/components/TextField";
@@ -66,6 +67,9 @@ export default function AboutScreen() {
       >
         <StepHeader step="about" />
         <IconHero align="start" icon="profile-card" title={t("about_title")} subtitle={t("about_subtitle")} />
+        <View style={styles.avatars}>
+          <AvatarPicker name={name} />
+        </View>
 
         <TextField
           label={t("field_name")}
@@ -130,6 +134,7 @@ export default function AboutScreen() {
 
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
+    avatars: { marginBottom: spacing.md },
     flex: { flex: 1, backgroundColor: colors.screen },
     container: { paddingHorizontal: layout.gutter, paddingBottom: spacing.lg, flexGrow: 1 },
     label: {

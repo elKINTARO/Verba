@@ -68,7 +68,13 @@ export function Avatar({
             style={{ width: inner, height: inner, borderRadius: inner / 2 }}
           />
         ) : (
-          <Text style={[styles.text, { fontSize: size * 0.38, color: tone.text }]}>{initials || "?"}</Text>
+          initials ? (
+            <Text style={[styles.text, { fontSize: size * 0.38, color: tone.text }]}>{initials}</Text>
+          ) : (
+            // No name yet, as on the sign-up screen before one is typed: a person,
+            // not a question mark.
+            <Icon name="user" size={Math.round(size * 0.5)} color={tone.text} />
+          )
         )}
       </View>
       {presence ? (
