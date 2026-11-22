@@ -1,3 +1,4 @@
+import { LinearGradient } from "expo-linear-gradient";
 import { useEffect, useRef } from "react";
 import {
   Animated,
@@ -15,7 +16,7 @@ import { MIRROR_ICONS } from "@/services/layoutDirection";
 import type { IconName } from "@/constants/icons.generated";
 import { QUICK_REACTION, REACTIONS } from "@/constants/reactions";
 import { quickToggle } from "@/hooks/useReactions";
-import { bubble, overlay, spacing, type, type ThemeColors } from "@/constants/theme";
+import { bubble, font, overlay, radius, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useTheme, useThemedStyles } from "@/hooks/useTheme";
 
 export type BubbleRect = { x: number; y: number; width: number; height: number };
@@ -28,10 +29,12 @@ export type MessageAction = {
   onPress: () => void;
 };
 
-const EMOJI_BAR_HEIGHT = 48;
-const ICON_BAR_HEIGHT = 46;
-const GAP = 10;
-const EDGE = spacing.md;
+const EMOJI = 44;
+const EMOJI_BAR_HEIGHT = EMOJI + 2 * spacing.sm;
+const ROW_HEIGHT = 52;
+const LIST_MAX_WIDTH = 380;
+const GAP = 12;
+const EDGE = spacing.sm + spacing.xs;
 const RISE_MS = 160;
 const RING = bubble.radius;
 
@@ -71,12 +74,13 @@ export function MessageActions({
   const emojiTop = rect
     ? Math.max(insets.top + EDGE, rect.y - GAP - EMOJI_BAR_HEIGHT)
     : screenHeight / 2 - EMOJI_BAR_HEIGHT - GAP;
-  const iconsTop = rect
-    ? Math.min(
-        screenHeight - insets.bottom - EDGE - ICON_BAR_HEIGHT,
-        rect.y + rect.height + GAP,
-      )
-    : screenHeight / 2 + GAP;
+  const listTop = placeList({
+    rect,
+    emojiTop,
+    listHeight: actions.length * ROW_HEIGHT,
+    top: insets.top + EDGE,
+    bottom: screenHeight - insets.bottom - EDGE,
+  });
   const align = rect ? sideOf(rect.x + rect.width / 2, screenWidth) : ("center" as const);
   const appear = {
     opacity: rise,
@@ -140,17 +144,28 @@ export function MessageActions({
           pointerEvents="box-none"
           style={[styles.layer, { top: emojiTop, alignItems: align }, appear]}
         >
-          <View style={[styles.bar, styles.emojiBar]}>
+          <View style={styles.emojiBar}>
             {REACTIONS.map((emoji) => (
               <Pressable
                 key={emoji}
                 testID={`react-${emoji}`}
                 onPress={() => onReact(emoji === chosen ? null : emoji)}
-                hitSlop={4}
+                hitSlop={2}
                 accessibilityRole="button"
                 accessibilityLabel={emoji}
-                style={[styles.emojiSlot, emoji === chosen && styles.emojiChosen]}
+                accessibilityState={{ selected: emoji === chosen }}
+                style={styles.emojiSlot}
               >
+                <LinearGradient
+                  colors={
+                    emoji === chosen
+                      ? [colors.lensSky, colors.lensSand]
+                      : [colors.chip, colors.field]
+                  }
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 1 }}
+                  style={styles.wash}
+                />
                 <Text style={styles.emoji}>{emoji}</Text>
               </Pressable>
             ))}
@@ -160,28 +175,42 @@ export function MessageActions({
         <Animated.View
           testID="message-action-bar"
           pointerEvents="box-none"
-          style={[styles.layer, { top: iconsTop, alignItems: align }, appear]}
+          style={[styles.layer, { top: listTop, alignItems: rect ? align : "center" }, appear]}
         >
-          <View style={[styles.bar, styles.iconBar]}>
+          <View style={styles.list} accessibilityRole="menu">
             {actions.map((action) => (
               <Pressable
                 key={action.key}
                 testID={`action-${action.key}`}
                 onPress={action.onPress}
-                hitSlop={4}
-                accessibilityRole="button"
+                accessibilityRole="menuitem"
                 accessibilityLabel={action.label}
-                style={styles.iconSlot}
+                style={styles.row}
               >
-                <Icon
-                  name={action.icon}
-                  mirror={action.icon === "reply" && MIRROR_ICONS}
-                  size={20}
-                  color={action.destructive ? colors.danger : colors.text}
-                />
-                <Text style={[styles.iconLabel, action.destructive && styles.destructive]}>
-                  {action.label}
-                </Text>
+                {({ pressed, hovered }: { pressed: boolean; hovered?: boolean }) => (
+                  <>
+                    {pressed || hovered ? (
+                      <LinearGradient
+                        colors={[colors.selectFrom, colors.selectTo]}
+                        start={{ x: 0, y: 0 }}
+                        end={{ x: 1, y: 0 }}
+                        style={styles.wash}
+                      />
+                    ) : null}
+                    <Icon
+                      name={action.icon}
+                      mirror={action.icon === "reply" && MIRROR_ICONS}
+                      size={22}
+                      color={action.destructive ? colors.danger : colors.text}
+                    />
+                    <Text
+                      style={[styles.rowLabel, action.destructive && styles.destructive]}
+                      numberOfLines={1}
+                    >
+                      {action.label}
+                    </Text>
+                  </>
+                )}
               </Pressable>
             ))}
           </View>
@@ -229,6 +258,28 @@ function bubbleCorners(rect: BubbleRect, own: boolean) {
   });
 }
 
+// The list rests at the bottom of the screen, under the thumb, as long as it
+// leaves the message visible. A message low on the screen gets the list above
+// its reactions instead; one taller than the screen gets it at the bottom anyway.
+export function placeList({
+  rect,
+  emojiTop,
+  listHeight,
+  top,
+  bottom,
+}: {
+  rect: BubbleRect | null;
+  emojiTop: number;
+  listHeight: number;
+  top: number;
+  bottom: number;
+}): number {
+  const resting = bottom - listHeight;
+  if (!rect || resting >= rect.y + rect.height + GAP) return resting;
+  const above = emojiTop - GAP - listHeight;
+  return above >= top ? above : resting;
+}
+
 function sideOf(centre: number, screenWidth: number) {
   const third = screenWidth / 3;
   if (centre < third) return "flex-start" as const;
@@ -243,30 +294,41 @@ const makeStyles = (colors: ThemeColors) =>
     corner: { position: "absolute", overflow: "hidden" },
     cornerRing: { position: "absolute", borderWidth: RING, borderColor: overlay.menu },
     layer: { position: "absolute", start: EDGE, end: EDGE },
-    bar: {
+    wash: { ...StyleSheet.absoluteFill, zIndex: -1 },
+    emojiBar: {
       flexDirection: "row",
-      alignItems: "center",
+      gap: spacing.xs + 2,
+      padding: spacing.sm,
+      paddingHorizontal: spacing.sm + spacing.xs,
+      borderRadius: radius.sheet,
       backgroundColor: colors.surface,
-      borderRadius: 24,
-      paddingHorizontal: 4,
-      shadowColor: "#000",
-      shadowOpacity: 0.18,
-      shadowRadius: 12,
-      shadowOffset: { width: 0, height: 4 },
-      elevation: 6,
     },
-    emojiBar: { height: EMOJI_BAR_HEIGHT },
-    iconBar: { height: ICON_BAR_HEIGHT },
     emojiSlot: {
-      width: 40,
-      height: 40,
-      borderRadius: 20,
+      width: EMOJI,
+      height: EMOJI,
+      borderRadius: EMOJI / 2,
       alignItems: "center",
       justifyContent: "center",
+      overflow: "hidden",
+      zIndex: 0,
     },
-    emojiChosen: { backgroundColor: colors.field },
-    emoji: { fontSize: type.entry, lineHeight: 30 },
-    iconSlot: { paddingHorizontal: 14, alignItems: "center", justifyContent: "center", gap: 2 },
-    iconLabel: { fontSize: type.micro, color: colors.textSecondary },
+    emoji: { fontSize: type.entry, lineHeight: 28 },
+    list: {
+      width: "100%",
+      maxWidth: LIST_MAX_WIDTH,
+      borderRadius: radius.sheet,
+      backgroundColor: colors.surface,
+      overflow: "hidden",
+    },
+    row: {
+      height: ROW_HEIGHT,
+      flexDirection: "row",
+      alignItems: "center",
+      gap: spacing.sm + 2,
+      paddingHorizontal: spacing.lg - spacing.xs,
+      zIndex: 0,
+      outlineWidth: 0,
+    },
+    rowLabel: { flex: 1, fontSize: type.body, fontFamily: font.bold, color: colors.text },
     destructive: { color: colors.danger },
   });

@@ -73,7 +73,14 @@ jest.mock("expo-router", () => ({
     ),
 }));
 
-jest.mock("@/hooks/useAdmin", () => ({ useAdminUsage: () => mockUsage }));
+const mockAskedFor: number[] = [];
+jest.mock("@/hooks/useAdmin", () => ({
+  ...jest.requireActual("@/hooks/useAdmin"),
+  useAdminUsage: (days: number) => {
+    mockAskedFor.push(days);
+    return mockUsage;
+  },
+}));
 
 jest.mock("@/hooks/useAuth", () => ({ useSession: () => ({ data: mockMe }) }));
 
@@ -82,12 +89,14 @@ import AdminUsageScreen, {
   cachePercent,
   formatCount,
   formatUsd,
-  isFreeDay,
   shortDay,
+  weekday,
 } from "@/app/admin/usage";
+import { fireEvent } from "@testing-library/react-native";
 import { STRINGS, UI_LANGS } from "@/i18n/strings";
 
 beforeEach(() => {
+  mockAskedFor.length = 0;
   mockUsage = { data: EMPTY, isLoading: false, error: null };
   mockMe = { id: "me", reading_language: "uk", is_admin: true };
 });
@@ -109,12 +118,6 @@ describe("drawing a bar out of a View", () => {
   it("draws nothing at all when there is no busiest day to scale against", () => {
     expect(barPercent(0, 0)).toBe(0);
   });
-
-  it("tells a day that was busy and free from a day when nothing happened", () => {
-    expect(isFreeDay({ day: "2026-08-17", translations: 40, cost_usd: 0 })).toBe(true);
-    expect(isFreeDay({ day: "2026-08-17", translations: 0, cost_usd: 0 })).toBe(false);
-    expect(isFreeDay({ day: "2026-08-17", translations: 40, cost_usd: 3 })).toBe(false);
-  });
 });
 
 describe("reading the numbers", () => {
@@ -128,11 +131,19 @@ describe("reading the numbers", () => {
     expect(formatUsd(0.005)).toBe("$0.01");
   });
 
-  it("keeps the window in the caption and in the code from drifting apart", () => {
-    const { ADMIN_USAGE_DAYS } = jest.requireActual("@/hooks/useAdmin");
+  it("offers only windows the server accepts, each with a label in every language", () => {
+    const { USAGE_PERIODS } = jest.requireActual("@/hooks/useAdmin");
 
-    expect(ADMIN_USAGE_DAYS).toBe(30);
-    for (const lang of UI_LANGS) expect(STRINGS.usage_estimate[lang]).toContain("30");
+    expect(Math.max(...USAGE_PERIODS)).toBeLessThanOrEqual(90);
+    for (const days of USAGE_PERIODS) {
+      const key = `usage_days_${days}` as keyof typeof STRINGS;
+      for (const lang of UI_LANGS) expect(STRINGS[key][lang]).toContain(String(days));
+    }
+  });
+
+  it("names a week's days the way the reader says them", () => {
+    expect(weekday("2026-08-17", "uk")).toBe("Пн");
+    expect(weekday("2026-08-23", "en")).toBe("Sun");
   });
 
   it("groups thousands so a token count can be read at a glance", () => {
@@ -227,15 +238,29 @@ describe("documents on the usage screen", () => {
 
     const view = await render(<AdminUsageScreen />);
 
-    expect(view.queryByText("З них документів")).toBeTruthy();
+    expect(view.queryByText("Документів")).toBeTruthy();
     expect(view.queryByText("42")).toBeTruthy();
   });
+});
 
-  it("stays out of the way when nobody has translated a document", async () => {
+describe("choosing the window", () => {
+  it("opens on the last week and asks for a month when told to", async () => {
+    const view = await render(<AdminUsageScreen />);
+
+    expect(mockAskedFor.at(-1)).toBe(7);
+    await fireEvent.press(view.getByTestId("usage-period-30"));
+    expect(mockAskedFor.at(-1)).toBe(30);
+    expect(view.getByTestId("usage-period-30").props.accessibilityState).toMatchObject({
+      selected: true,
+    });
+  });
+
+  it("labels a week by day names and a longer window by its dates", async () => {
     mockUsage = { data: BUSY, isLoading: false, error: null };
 
     const view = await render(<AdminUsageScreen />);
 
-    expect(view.queryByText("З них документів")).toBeNull();
+    expect(view.queryByText("Пн")).toBeTruthy();
+    expect(view.queryByText("17.08")).toBeNull();
   });
 });

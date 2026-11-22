@@ -3,6 +3,7 @@ import { useState } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
 import { ScreenTitle } from "@/components/ScreenTitle";
+import { Segmented } from "@/components/Segmented";
 import { layout, radius, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useReviewTranslationReport, useTranslationReports } from "@/hooks/useAdmin";
 import { useSession } from "@/hooks/useAuth";
@@ -61,23 +62,12 @@ export default function TranslationReportsScreen() {
       <ScreenTitle title={t("admin_reports")} back />
       <ScrollView contentContainerStyle={styles.container}>
         <View style={styles.tabs}>
-          {TABS.map((option) => {
-            const active = tab === option.key;
-            return (
-              <Pressable
-                key={option.key}
-                testID={`reports-tab-${option.key}`}
-                accessibilityRole="button"
-                accessibilityState={{ selected: active }}
-                onPress={() => setTab(option.key)}
-                style={[styles.tab, active && styles.tabActive]}
-              >
-                <Text style={active ? styles.tabTextActive : styles.tabText}>
-                  {t(option.label)}
-                </Text>
-              </Pressable>
-            );
-          })}
+          <Segmented
+            testIDPrefix="reports-tab"
+            value={tab}
+            onChange={setTab}
+            options={TABS.map((option) => ({ key: option.key, label: t(option.label) }))}
+          />
         </View>
 
         {error ? (
@@ -172,23 +162,7 @@ const makeStyles = (colors: ThemeColors) =>
       marginTop: spacing.xl,
     },
 
-    tabs: {
-      flexDirection: "row",
-      gap: spacing.xs,
-      backgroundColor: colors.field,
-      borderRadius: radius.field,
-      padding: spacing.xs,
-      marginBottom: spacing.md,
-    },
-    tab: {
-      flex: 1,
-      paddingVertical: spacing.sm,
-      borderRadius: radius.field - 4,
-      alignItems: "center",
-    },
-    tabActive: { backgroundColor: colors.accent },
-    tabText: { fontSize: type.caption, color: colors.textSecondary, fontFamily: font.bold },
-    tabTextActive: { fontSize: type.caption, color: colors.onAccent, fontFamily: font.bold },
+    tabs: { marginBottom: spacing.md },
 
     card: {
       backgroundColor: colors.surface,

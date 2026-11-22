@@ -4,16 +4,19 @@ import { adminService } from "@/services/admin";
 
 export const ADMIN_PEOPLE_KEY = ["admin", "people"];
 
-export const ADMIN_USAGE_DAYS = 30;
+// The windows the usage screen offers. The server caps a window at 90 days.
+export const USAGE_PERIODS = [7, 30, 90] as const;
+export type UsagePeriod = (typeof USAGE_PERIODS)[number];
 
 export function useAdminPeople() {
   return useQuery({ queryKey: ADMIN_PEOPLE_KEY, queryFn: () => adminService.people() });
 }
 
-export function useAdminUsage() {
+export function useAdminUsage(days: UsagePeriod) {
   return useQuery({
-    queryKey: ["admin", "usage", ADMIN_USAGE_DAYS],
-    queryFn: () => adminService.usage(ADMIN_USAGE_DAYS),
+    queryKey: ["admin", "usage", days],
+    queryFn: () => adminService.usage(days),
+    placeholderData: (previous) => previous,
   });
 }
 
