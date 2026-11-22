@@ -20,6 +20,7 @@ import {
 import { ActionSheet } from "@/components/ActionSheet";
 import { Icon } from "@/components/Icon";
 import { ChatView } from "@/app/chat/[chatId]";
+import { ChatInfoPanel } from "@/components/ChatInfoPanel";
 import { ChatListRow } from "@/components/ChatListRow";
 import { Logo } from "@/components/Logo";
 import { CountdownRing } from "@/components/CountdownRing";
@@ -64,6 +65,7 @@ const FILTER_LABEL: Record<
 };
 
 const LIST_COLUMN_WIDTH = 380;
+const INFO_COLUMN_WIDTH = 320;
 // The large "Chats" line plus the gap under it; this much scroll folds it away.
 const TITLE_HEIGHT = 44;
 
@@ -90,6 +92,9 @@ export default function ChatsScreen() {
   const [hitNonce, setHitNonce] = useState(0);
   const { width } = useWindowDimensions();
   const wide = width >= breakpoints.wide;
+  // Room for a fourth column: the rail, the list, the chat at a readable width,
+  // and the panel about the chat.
+  const roomy = width >= breakpoints.roomy;
   const router = useRouter();
   const t = useT();
   const { colors } = useTheme();
@@ -502,6 +507,11 @@ export default function ChatsScreen() {
           </View>
         )}
       </View>
+      {roomy && openId ? (
+        <View style={styles.infoColumn}>
+          <ChatInfoPanel chatId={openId} />
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -523,6 +533,12 @@ const makeStyles = (colors: ThemeColors) =>
       borderEndColor: colors.border,
     },
     pane: { flex: 1, minWidth: 0 },
+    infoColumn: {
+      width: INFO_COLUMN_WIDTH,
+      borderStartWidth: StyleSheet.hairlineWidth,
+      borderStartColor: colors.border,
+      backgroundColor: colors.surface,
+    },
     paneEmpty: { flex: 1, alignItems: "center", justifyContent: "center", opacity: 0.6 },
     centered: { flex: 1, alignItems: "center", justifyContent: "center" },
     bar: { backgroundColor: colors.screen },
