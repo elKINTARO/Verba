@@ -14,7 +14,9 @@ ACCESS_KEY = "AKIAIOSFODNN7EXAMPLE"
 SECRET_KEY = "wJalrXUtnFEMI/K7MDENG+bPxRfiCYEXAMPLEKEY"
 REGION = "auto"
 NOW = dt.datetime(2026, 8, 21, 12, 34, 56, tzinfo=dt.timezone.utc)
-URL = "https://acct123.r2.cloudflarestorage.com/verba/att/9f1c/8b2e.jpg"
+# "mova" is a test vector, not branding: the bucket is part of the path that gets signed,
+# and the expected signatures below were computed for exactly this URL.
+URL = "https://acct123.r2.cloudflarestorage.com/mova/att/9f1c/8b2e.jpg"
 BODY = b"the bytes of a small photo"
 
 PUT_AUTHORIZATION = (
@@ -251,7 +253,7 @@ def test_no_module_outside_the_package_reaches_for_a_provider():
 
 
 def test_a_key_that_needs_encoding_is_signed_the_way_aws_signs_it():
-    url = "https://acct.r2.cloudflarestorage.com/verba/att/a%20b/%D0%97.jpg"
+    url = "https://acct.r2.cloudflarestorage.com/mova/att/a%20b/%D0%97.jpg"  # see URL above
 
     signed = sigv4.presign_url(
         url=url,
