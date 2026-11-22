@@ -2,12 +2,12 @@ import { Tabs } from "expo-router/js-tabs";
 import { StyleSheet, useWindowDimensions, View } from "react-native";
 
 import { Icon } from "@/components/Icon";
+import { RAIL_WIDTH, SideRail } from "@/components/SideRail";
 
 import { breakpoints } from "@/constants/theme";
 import { useTheme } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 
-const RAIL_WIDTH = 120;
 const CONTENT_MAX_WIDTH = 760;
 
 export default function AppLayout() {
@@ -25,23 +25,14 @@ export default function AppLayout() {
   return (
     <View style={[styles.page, { backgroundColor: colors.screen }]}>
     <Tabs
+      // On a wide screen the bar becomes the night-navy rail from the web board.
+      tabBar={wide ? (props) => <SideRail {...props} /> : undefined}
       screenOptions={{
         tabBarPosition: wide ? "left" : "bottom",
-        tabBarVariant: wide ? "material" : "uikit",
-        tabBarLabelPosition: wide ? "below-icon" : undefined,
         sceneStyle: wide ? scene : undefined,
         tabBarActiveTintColor: colors.accent,
         tabBarInactiveTintColor: colors.textMuted,
-        tabBarActiveBackgroundColor: colors.accentSoft,
-        tabBarItemStyle: {
-          borderRadius: 16,
-          marginHorizontal: 8,
-          marginVertical: 4,
-          outlineWidth: 0,
-        },
-        tabBarStyle: wide
-          ? { backgroundColor: colors.surface, borderColor: colors.border, width: RAIL_WIDTH }
-          : { backgroundColor: colors.surface, borderTopColor: colors.border },
+        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
         headerShown: false,
       }}
     >

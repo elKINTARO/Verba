@@ -1,22 +1,12 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import {
-  Keyboard,
-  KeyboardAvoidingView,
-  Platform,
-  ScrollView,
-  StyleSheet,
-  Text,
-  View,
-} from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Keyboard, StyleSheet, Text } from "react-native";
 
 import { PhoneField } from "@/components/PhoneField";
-import { IconHero } from "@/components/IconHero";
-import { StepHeader } from "@/components/StepHeader";
+import { OnboardingScreen } from "@/components/OnboardingScreen";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import { DEFAULT_COUNTRY, toE164, type Country } from "@/constants/countries";
-import { font, layout, spacing, type, type ThemeColors } from "@/constants/theme";
+import { font, spacing, type, type ThemeColors } from "@/constants/theme";
 import { useGoBack } from "@/hooks/useGoBack";
 import { useThemedStyles } from "@/hooks/useTheme";
 import { useRequestPhoneCode } from "@/hooks/useAuth";
@@ -29,7 +19,6 @@ export default function PhoneScreen() {
   const request = useRequestPhoneCode();
   const router = useRouter();
   const goBack = useGoBack("/(auth)/welcome");
-  const insets = useSafeAreaInsets();
   const t = useT();
   const styles = useThemedStyles(makeStyles);
 
@@ -55,68 +44,43 @@ export default function PhoneScreen() {
   const errorText = apiErrorText(request.error, t, "error_invalid_phone");
 
   return (
-    <KeyboardAvoidingView
-      style={styles.flex}
-      behavior={Platform.OS === "ios" ? "padding" : "height"}
-    >
-      <ScrollView
-        contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
-        keyboardShouldPersistTaps="handled"
-      >
-        <StepHeader step="phone" onBack={goBack} />
-        <IconHero
-          align="start"
-          icon="phone"
-          title={t("phone_title")}
-          subtitle={t("phone_subtitle")}
-        />
-
-        <Text style={styles.label}>{t("field_phone")}</Text>
-        <PhoneField
-          country={country}
-          digits={digits}
-          onChange={onChange}
-          errored={!!errorText}
-          autoFocus
-        />
-
-        {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
-
-        <View style={styles.spacer} />
-        <View style={styles.submit}>
+    <OnboardingScreen
+      step="phone"
+      onBack={goBack}
+      title={t("phone_title")}
+      subtitle={t("phone_subtitle")}
+      footer={
+        <>
           <PrimaryButton
             title={t("action_get_code")}
             onPress={onSubmit}
             loading={request.isPending}
             disabled={!complete}
           />
-        </View>
-        <Text style={styles.terms}>{t("terms_notice")}</Text>
-      </ScrollView>
-
-    </KeyboardAvoidingView>
+          <Text style={styles.terms}>{t("terms_notice")}</Text>
+        </>
+      }
+    >
+      <Text style={styles.label}>{t("field_phone")}</Text>
+      <PhoneField
+        country={country}
+        digits={digits}
+        onChange={onChange}
+        errored={!!errorText}
+        autoFocus
+      />
+      {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
+    </OnboardingScreen>
   );
 }
 
 const makeStyles = (colors: ThemeColors) => StyleSheet.create({
-  flex: { flex: 1, backgroundColor: colors.screen },
-  container: { paddingHorizontal: layout.gutter, paddingBottom: spacing.lg, flexGrow: 1 },
   label: {
     fontSize: type.caption,
     fontFamily: font.bold,
     color: colors.textSecondary,
-    marginTop: spacing.xs,
-    marginStart: spacing.xs,
     marginBottom: spacing.sm,
   },
   error: { fontSize: type.caption, color: colors.danger, marginTop: spacing.sm },
-
-  spacer: { flexGrow: 1 },
-  submit: { marginTop: layout.cardRow },
-  terms: {
-    fontSize: type.caption,
-    color: colors.textMuted,
-    textAlign: "center",
-    marginTop: spacing.md,
-  },
+  terms: { fontSize: type.caption, color: colors.textMuted, textAlign: "center" },
 });

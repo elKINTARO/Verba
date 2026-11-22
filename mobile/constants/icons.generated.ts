@@ -1078,6 +1078,60 @@ export const icons = {
       }
     ]
   },
+  "gender-male": {
+    source: "gender-male.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M5 14a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M13.5 10.5L20 4M15 4h5v5",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  "gender-female": {
+    source: "gender-female.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M7 9a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M12 14v8M9 19h6",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
+  minus: {
+    source: "minus.svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    nodes: [
+      {
+        tag: "path",
+        props: {
+          d: "M5 12h14",
+          strokeWidth: 1.75,
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        },
+        stroke: "ink"
+      }
+    ]
+  },
   share: {
     source: "share.svg",
     width: 24,

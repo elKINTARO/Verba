@@ -22,13 +22,13 @@ describe("TextField", () => {
     return { ...view, input: view.getByTestId("name") };
   }
 
-  it("fills the field with the surface tone and rounds it like the mockup", async () => {
+  it("fills the field with the sand tone and rounds it like the mockup", async () => {
     const { input } = await renderField();
 
     expect(styleOf(input)).toMatchObject({
       backgroundColor: lightColors.field,
-      borderRadius: radius.field,
-      minHeight: control.field,
+      borderRadius: radius.entry,
+      minHeight: control.entry,
     });
   });
 
@@ -38,13 +38,16 @@ describe("TextField", () => {
     expect(getByText("Ім'я")).toBeTruthy();
   });
 
-  it("outlines the field in the accent while it has focus", async () => {
+  it("turns white with a sky outline while it has focus", async () => {
     const { input, getByTestId } = await renderField();
 
     expect(styleOf(input).borderColor).toBe("transparent");
     await fireEvent(input, "focus");
 
-    expect(styleOf(getByTestId("name")).borderColor).toBe(lightColors.accent);
+    expect(styleOf(getByTestId("name"))).toMatchObject({
+      borderColor: lightColors.lensSky,
+      backgroundColor: lightColors.surface,
+    });
   });
 
   it("outlines the field in red when it holds a mistake", async () => {
@@ -66,10 +69,10 @@ describe("TextField", () => {
   });
 });
 
-it("sets the label of a text field in spaced capitals", async () => {
+it("sets the label of a text field in plain case, as the mockup does", async () => {
   const { getByText } = await render(<TextField label="Ім'я" />);
 
-  expect(styleOf(getByText("Ім'я"))).toMatchObject({ letterSpacing: 1.1, textTransform: "uppercase" });
+  expect(styleOf(getByText("Ім'я")).textTransform).toBeUndefined();
 });
 
 describe("SearchField", () => {
@@ -89,15 +92,24 @@ describe("SearchField", () => {
 describe("PhoneField", () => {
   const ukraine = COUNTRIES[0];
 
-  it("fills both the country pill and the number with the field tone", async () => {
+  it("fills the number with the field tone at the mockup's height", async () => {
     const { getByTestId } = await render(
       <PhoneField country={ukraine} digits="" onChange={jest.fn()} />,
     );
 
     expect(styleOf(getByTestId("phone-input"))).toMatchObject({
       backgroundColor: lightColors.field,
-      minHeight: control.field,
+      minHeight: control.entry,
     });
+  });
+
+  it("names the country by its code on a lens tag, not a flag", async () => {
+    const { getByText, queryByText } = await render(
+      <PhoneField country={ukraine} digits="" onChange={jest.fn()} />,
+    );
+
+    expect(getByText("UA")).toBeTruthy();
+    expect(queryByText(ukraine.flag)).toBeNull();
   });
 
   it("shows the little arrow that says the country pill opens a list", async () => {
@@ -118,42 +130,36 @@ describe("PhoneField", () => {
 });
 
 describe("CodeInput", () => {
-  it("is one field that shows the hint it is given", async () => {
-    const { getByTestId } = await render(
-      <CodeInput value="" onChange={jest.fn()} placeholder="6 цифр" />,
-    );
+  it("draws one cell per digit and fills them from what is typed", async () => {
+    const { getByTestId, getByText } = await render(<CodeInput value="481" onChange={jest.fn()} />);
 
-    expect(getByTestId("code-input").props.placeholder).toBe("6 цифр");
-  });
-
-  it("shows what is typed as plain text in that one field", async () => {
-    const { getByTestId } = await render(<CodeInput value="481" onChange={jest.fn()} />);
-
+    expect(getByTestId("code-cell-5")).toBeTruthy();
     expect(getByTestId("code-input").props.value).toBe("481");
+    expect(getByText("4")).toBeTruthy();
+    expect(getByText("1")).toBeTruthy();
   });
 
-  it("spaces out the digits it holds but not the hint it shows while empty", async () => {
-    const empty = await render(<CodeInput value="" onChange={jest.fn()} placeholder="6 цифр" />);
-    const filled = await render(<CodeInput value="48" onChange={jest.fn()} placeholder="6 цифр" />);
+  it("marks the cell the next digit goes into while the field has focus", async () => {
+    const { getByTestId } = await render(<CodeInput value="48" onChange={jest.fn()} />);
 
-    expect(styleOf(empty.getByTestId("code-input")).letterSpacing).toBeUndefined();
-    expect(styleOf(filled.getByTestId("code-input")).letterSpacing).toBe(2);
+    await fireEvent(getByTestId("code-input"), "focus");
+
+    expect(styleOf(getByTestId("code-cell-2")).borderColor).toBe(lightColors.lensSky);
+    expect(styleOf(getByTestId("code-cell-3")).borderColor).toBe("transparent");
   });
 
-  it("outlines the field in red when the code was refused", async () => {
+  it("outlines every cell in red when the code was refused", async () => {
     const { getByTestId } = await render(<CodeInput value="481592" onChange={jest.fn()} invalid />);
 
-    expect(styleOf(getByTestId("code-input")).borderColor).toBe(lightColors.danger);
+    expect(styleOf(getByTestId("code-cell-0")).borderColor).toBe(lightColors.danger);
+    expect(styleOf(getByTestId("code-cell-5")).borderColor).toBe(lightColors.danger);
   });
 
-  it("tints the field once the code is accepted", async () => {
+  it("tints the cells once the code is accepted", async () => {
     const { getByTestId } = await render(
       <CodeInput value="481592" onChange={jest.fn()} accepted />,
     );
 
-    expect(styleOf(getByTestId("code-input"))).toMatchObject({
-      backgroundColor: lightColors.accentSoft,
-      borderColor: lightColors.accent,
-    });
+    expect(styleOf(getByTestId("code-cell-0")).backgroundColor).toBe(lightColors.accentSoft);
   });
 });

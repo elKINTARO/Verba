@@ -4,7 +4,7 @@ import { Keyboard } from "react-native";
 
 const mockPush = jest.fn();
 jest.mock("expo-router", () => ({
-  useRouter: () => ({ push: mockPush }),
+  useRouter: () => ({ push: mockPush, replace: jest.fn(), back: jest.fn(), canGoBack: () => false }),
 }));
 
 jest.mock("react-native-safe-area-context", () => ({

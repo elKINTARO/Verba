@@ -72,8 +72,8 @@ it("rounds the chat's corners from the scale, so bubbles and pills cannot drift 
 });
 
 it("keeps the scale small enough to be a scale", () => {
-  expect(Object.keys(type)).toHaveLength(6);
-  expect(Object.keys(avatar)).toHaveLength(4);
+  expect(Object.keys(type)).toHaveLength(8);
+  expect(Object.keys(avatar)).toHaveLength(5);
 });
 
 it("sets no font weight by hand — weight comes from the font family", () => {

@@ -4,6 +4,38 @@ export const UI_LANGS = [
 export type UiLang = (typeof UI_LANGS)[number];
 
 export const STRINGS = {
+  search_language: {
+    uk: "Знайти мову", en: "Find a language", fr: "Chercher une langue", es: "Buscar idioma",
+    de: "Sprache suchen", pl: "Znajdź język", ru: "Найти язык", it: "Cerca una lingua",
+    nl: "Taal zoeken", tr: "Dil ara", ro: "Caută o limbă", ar: "ابحث عن لغة",
+  },
+  action_start_chatting: {
+    uk: "Почати спілкування", en: "Start chatting", fr: "Commencer à discuter", es: "Empezar a chatear",
+    de: "Loslegen", pl: "Zacznij rozmawiać", ru: "Начать общение", it: "Inizia a chattare",
+    nl: "Begin met chatten", tr: "Sohbete başla", ro: "Începe conversația", ar: "ابدأ المحادثة",
+  },
+  action_continue_phone: {
+    uk: "Продовжити з номером телефону", en: "Continue with phone number",
+    fr: "Continuer avec un numéro", es: "Continuar con el teléfono",
+    de: "Weiter mit Telefonnummer", pl: "Kontynuuj z numerem telefonu",
+    ru: "Продолжить с номером телефона", it: "Continua con il numero di telefono",
+    nl: "Doorgaan met telefoonnummer", tr: "Telefon numarasıyla devam et",
+    ro: "Continuă cu numărul de telefon", ar: "المتابعة برقم الهاتف",
+  },
+  welcome_subtitle: {
+    uk: "Оригінал лишається під перекладом, тож завжди видно, що саме написала людина.",
+    en: "The original stays under the translation, so you always see what was really written.",
+    fr: "L'original reste sous la traduction : tu vois toujours ce qui a vraiment été écrit.",
+    es: "El original queda bajo la traducción, así siempre ves lo que se escribió de verdad.",
+    de: "Das Original bleibt unter der Übersetzung, so siehst du immer, was wirklich geschrieben wurde.",
+    pl: "Oryginał zostaje pod tłumaczeniem, więc zawsze widać, co naprawdę napisano.",
+    ru: "Оригинал остаётся под переводом, поэтому всегда видно, что именно написал человек.",
+    it: "L'originale resta sotto la traduzione, così vedi sempre cosa è stato scritto davvero.",
+    nl: "Het origineel blijft onder de vertaling, zodat je altijd ziet wat er echt staat.",
+    tr: "Orijinal metin çevirinin altında kalır, böylece gerçekte ne yazıldığını hep görürsünüz.",
+    ro: "Originalul rămâne sub traducere, așa că vezi mereu ce s-a scris de fapt.",
+    ar: "يبقى النص الأصلي تحت الترجمة، فترى دائمًا ما كُتب فعلًا.",
+  },
 
   field_name: {
     uk: "Ім'я", en: "Name", fr: "Nom", es: "Nombre", de: "Name", pl: "Imię",

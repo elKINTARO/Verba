@@ -112,20 +112,20 @@ describe("the verify screen", () => {
     await waitFor(() => expect(mockReplace).toHaveBeenCalledWith("/"));
   });
 
-  it("sends a new account to the about-you screen instead", async () => {
+  it("sends a new account on to the reading language step instead", async () => {
     const { getByTestId } = await render(<VerifyScreen />);
     await type(getByTestId("code-input"), "481592");
     await act(async () => mockVerify.mock.calls[0][1].onSuccess({ is_new_user: true }));
 
-    await waitFor(() => expect(mockReplace).toHaveBeenCalledWith("/(auth)/about"));
+    await waitFor(() => expect(mockReplace).toHaveBeenCalledWith("/(auth)/reading"));
   });
 
-  it("leaves nothing behind the about-you screen to go back to — the person is signed in", async () => {
+  it("leaves nothing behind the reading step to go back to — the person is signed in", async () => {
     const { getByTestId } = await render(<VerifyScreen />);
     await type(getByTestId("code-input"), "481592");
     await act(async () => mockVerify.mock.calls[0][1].onSuccess({ is_new_user: true }));
 
-    await waitFor(() => expect(mockReplace).toHaveBeenCalledWith("/(auth)/about"));
+    await waitFor(() => expect(mockReplace).toHaveBeenCalledWith("/(auth)/reading"));
     expect(mockDismissAll).toHaveBeenCalledTimes(1);
     expect(mockDismissAll.mock.invocationCallOrder[0]).toBeLessThan(
       mockReplace.mock.invocationCallOrder[0],

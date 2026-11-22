@@ -6,7 +6,7 @@ export default function AuthLayout() {
   const { colors } = useTheme();
   return (
     <Stack
-      screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.screen } }}
+      screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.surface } }}
     />
   );
 }

@@ -92,10 +92,10 @@ it("leaves a hand-typed national number exactly as typed", async () => {
   expect(mockMutate.mock.calls[0][0]).toBe("+380671234567");
 });
 
-it("introduces the screen with the phone icon on a tile, not a stock leaf", async () => {
-  const { getByTestId, queryByTestId } = await render(<PhoneScreen />);
+it("opens on the big title over the soft backdrop, with no icon tile", async () => {
+  const { getByRole, getByTestId, queryByTestId } = await render(<PhoneScreen />);
 
-  expect(getByTestId("icon-hero-tile")).toBeTruthy();
-  expect(getByTestId("svg-icon-phone")).toBeTruthy();
-  expect(queryByTestId("icon-leaf")).toBeNull();
+  expect(getByRole("header").props.children).toBe("phone_title");
+  expect(getByTestId("onboarding-backdrop", { includeHiddenElements: true })).toBeTruthy();
+  expect(queryByTestId("icon-hero-tile")).toBeNull();
 });

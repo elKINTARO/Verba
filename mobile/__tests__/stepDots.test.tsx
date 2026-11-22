@@ -14,7 +14,7 @@ it("draws one dot for each step the sign-up really has", async () => {
   const { getAllByTestId } = await render(<StepDots step="phone" />);
 
   expect(getAllByTestId(/^step-dot-/)).toHaveLength(ONBOARDING_STEPS.length);
-  expect(ONBOARDING_STEPS).toEqual(["welcome", "phone", "verify", "about", "gender"]);
+  expect(ONBOARDING_STEPS).toEqual(["phone", "verify", "reading", "gender"]);
 });
 
 it("stretches the current dot and paints it and the passed ones in the accent colour", async () => {
@@ -24,22 +24,22 @@ it("stretches the current dot and paints it and the passed ones in the accent co
     width: stepDots.active,
     backgroundColor: lightColors.accent,
   });
-  expect(styleOf(getByTestId("step-dot-welcome")).backgroundColor).toBe(lightColors.accent);
-  expect(styleOf(getByTestId("step-dot-about"))).toMatchObject({
+  expect(styleOf(getByTestId("step-dot-phone")).backgroundColor).toBe(lightColors.accent);
+  expect(styleOf(getByTestId("step-dot-reading"))).toMatchObject({
     width: stepDots.size,
     backgroundColor: lightColors.border,
   });
 });
 
 it("tells a screen reader which step this is, without any words", async () => {
-  const { getByRole } = await render(<StepDots step="about" />);
+  const { getByRole } = await render(<StepDots step="reading" />);
 
-  expect(getByRole("progressbar").props.accessibilityValue).toEqual({ min: 1, max: 5, now: 4 });
+  expect(getByRole("progressbar").props.accessibilityValue).toEqual({ min: 1, max: 4, now: 3 });
 });
 
 it("shows a back arrow only when there is somewhere to go back to", async () => {
   const onBack = jest.fn();
-  const first = await render(<StepHeader step="welcome" />);
+  const first = await render(<StepHeader step="gender" />);
   const second = await render(<StepHeader step="phone" onBack={onBack} />);
 
   expect(first.queryByTestId("step-back")).toBeNull();

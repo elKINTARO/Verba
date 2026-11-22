@@ -48,6 +48,17 @@ export type ThemeColors = {
   unreadTo: string;
   inverseSurface: string;
   onInverseSurface: string;
+  // Where the primary button's gradient starts; it ends on the accent.
+  accentFrom: string;
+  // The two soft lights behind the sign-up screens: sky in the top corner,
+  // sand in the bottom one.
+  backdropSky: string;
+  backdropSand: string;
+  // The wash across a chosen row, sky fading towards the end edge.
+  selectFrom: string;
+  selectTo: string;
+  // A tappable word in running text, such as "Change number".
+  link: string;
 };
 
 export const lightColors: ThemeColors = {
@@ -106,6 +117,12 @@ export const lightColors: ThemeColors = {
 
   inverseSurface: "#181A35",
   onInverseSurface: "#F1EEE7",
+  accentFrom: "#272B58",
+  backdropSky: "rgba(161, 202, 237, 0.38)",
+  backdropSand: "rgba(220, 214, 201, 0.6)",
+  selectFrom: "rgba(161, 202, 237, 0.5)",
+  selectTo: "rgba(161, 202, 237, 0.14)",
+  link: "#2F6798",
 };
 
 export const darkColors: ThemeColors = {
@@ -164,6 +181,12 @@ export const darkColors: ThemeColors = {
 
   inverseSurface: "#F1EEE7",
   onInverseSurface: "#181A35",
+  accentFrom: "#CFE5F7",
+  backdropSky: "rgba(161, 202, 237, 0.16)",
+  backdropSand: "rgba(220, 214, 201, 0.10)",
+  selectFrom: "rgba(161, 202, 237, 0.30)",
+  selectTo: "rgba(161, 202, 237, 0.08)",
+  link: "#A1CAED",
 };
 
 // From this width the app uses its desktop layout: a side rail instead of the
@@ -223,6 +246,9 @@ export const radius = {
   button: 999,
   logo: 24,
   pill: 999,
+  entry: 18,
+  option: 22,
+  optionTile: 16,
 } as const;
 
 export const font = {
@@ -251,7 +277,7 @@ export const tile = {
 
 export const stepDots = {
   size: 6,
-  active: 20,
+  active: 22,
   gap: 6,
 } as const;
 
@@ -267,6 +293,7 @@ export const avatar = {
   row: 44,
   chat: 62,
   profile: 96,
+  hero: 112,
 } as const;
 
 export const type = {
@@ -276,12 +303,17 @@ export const type = {
   body: 16,
   entry: 21,
   screen: 26,
+  display: 32,
+  hero: 36,
 } as const;
 
 export const control = {
   height: 44,
   tall: 56,
-  button: 50,
+  button: 56,
+  entry: 58,
+  codeCell: 64,
+  check: 26,
   field: 46,
   composer: 42,
   mark: 22,
@@ -302,4 +334,24 @@ export const layout = {
   rowVertical: 10,
   cardRow: 14,
   headerBar: 56,
+} as const;
+
+// The welcome screen is night navy in both themes: the one place the app opens
+// on its own colours before anyone has chosen light or dark.
+export const welcome = {
+  background: "#181A35",
+  fadeFrom: "rgba(24, 26, 53, 0)",
+  railTop: "#1F2347",
+  railGlow: "rgba(161, 202, 237, 0.22)",
+  text: "#FFFFFF",
+  soft: "#DCD6C9",
+  muted: "#C9C5BA",
+  sky: "#A1CAED",
+  sand: "#DCD6C9",
+  glass: "rgba(255, 255, 255, 0.12)",
+  glassBorder: "rgba(255, 255, 255, 0.22)",
+  ownFrom: "#FFFFFF",
+  ownTo: "#DCEBF8",
+  ownText: "#181A35",
+  ownSoft: "#3A4566",
 } as const;

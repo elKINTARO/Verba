@@ -1,14 +1,13 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { StyleSheet, Text } from "react-native";
 
-import { GenderPicker } from "@/components/GenderPicker";
-import { IconHero } from "@/components/IconHero";
+import { GenderCards } from "@/components/GenderCards";
+import { OnboardingScreen } from "@/components/OnboardingScreen";
 import { PrimaryButton } from "@/components/PrimaryButton";
-import { StepHeader } from "@/components/StepHeader";
-import { layout, spacing, type, type ThemeColors } from "@/constants/theme";
+import { type, type ThemeColors } from "@/constants/theme";
 import { useSession, useUpdateProfile } from "@/hooks/useAuth";
+import { useGoBack } from "@/hooks/useGoBack";
 import { useThemedStyles } from "@/hooks/useTheme";
 import { useT } from "@/i18n/useT";
 import { apiErrorText } from "@/services/api";
@@ -19,48 +18,47 @@ export default function GenderScreen() {
   const [selected, setSelected] = useState<Gender | null>(user?.gender ?? null);
   const update = useUpdateProfile();
   const router = useRouter();
-  const insets = useSafeAreaInsets();
+  const goBack = useGoBack("/(auth)/reading");
   const t = useT();
   const styles = useThemedStyles(makeStyles);
+  // Reached from the reading step during sign-up, or straight from the app when
+  // an older account never answered it: only the first has a step to go back to.
+  const named = !!user?.display_name.trim();
 
   const onContinue = () => {
     if (!selected) return;
     update.mutate(
       { gender: selected },
-      {
-        onSuccess: () => router.replace("/"),
-      },
+      { onSuccess: () => (named ? router.replace("/") : router.push("/(auth)/about")) },
     );
   };
 
   const errorText = apiErrorText(update.error, t, "error_save_failed");
 
   return (
-    <View style={styles.flex}>
-      <ScrollView
-        contentContainerStyle={[styles.container, { paddingTop: insets.top + spacing.md }]}
-      >
-        <StepHeader step="gender" />
-        <IconHero align="start" icon="address-book" title={t("gender_title")} subtitle={t("gender_hint")} />
-        <GenderPicker value={selected} onChange={setSelected} disabled={update.isPending} />
-        {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
-        <View style={styles.submit}>
+    <OnboardingScreen
+      step="gender"
+      onBack={named ? undefined : goBack}
+      title={t("gender_title")}
+      subtitle={t("gender_hint")}
+      footer={
+        <>
+          {errorText ? <Text style={styles.error}>{errorText}</Text> : null}
           <PrimaryButton
-            title={t("action_continue")}
+            title={t("action_next")}
             onPress={onContinue}
             loading={update.isPending}
             disabled={!selected}
           />
-        </View>
-      </ScrollView>
-    </View>
+        </>
+      }
+    >
+      <GenderCards value={selected} onChange={setSelected} disabled={update.isPending} />
+    </OnboardingScreen>
   );
 }
 
 const makeStyles = (colors: ThemeColors) =>
   StyleSheet.create({
-    flex: { flex: 1, backgroundColor: colors.screen },
-    container: { paddingHorizontal: layout.gutter, paddingBottom: spacing.lg, flexGrow: 1 },
-    error: { fontSize: type.caption, color: colors.danger, marginTop: spacing.sm },
-    submit: { marginTop: spacing.lg },
+    error: { fontSize: type.caption, color: colors.danger },
   });

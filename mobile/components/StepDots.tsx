@@ -3,7 +3,9 @@ import { StyleSheet, View } from "react-native";
 import { radius, stepDots, type ThemeColors } from "@/constants/theme";
 import { useThemedStyles } from "@/hooks/useTheme";
 
-export const ONBOARDING_STEPS = ["welcome", "phone", "verify", "about", "gender"] as const;
+// The steps with a progress mark. The name and photo come last, unnumbered:
+// by then the account works and the rest is how others will see it.
+export const ONBOARDING_STEPS = ["phone", "verify", "reading", "gender"] as const;
 
 export type OnboardingStep = (typeof ONBOARDING_STEPS)[number];
 
