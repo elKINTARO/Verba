@@ -9,6 +9,7 @@ import { SearchField } from "@/components/SearchField";
 import { PhoneField } from "@/components/PhoneField";
 import { DEFAULT_COUNTRY, toE164, type Country } from "@/constants/countries";
 import { Icon } from "@/components/Icon";
+import { InviteCard } from "@/components/InviteCard";
 import { control, layout, spacing, type, type ThemeColors, font } from "@/constants/theme";
 import { useSession } from "@/hooks/useAuth";
 import { useChats, useDeleteChat, useOpenDirectChat } from "@/hooks/useChats";
@@ -210,11 +211,14 @@ export default function ContactsScreen() {
             <Text style={styles.letter}>{section.title}</Text>
           )}
           ListHeaderComponent={
-            total > 0 ? (
-              <Text testID="contacts-count" style={styles.count}>
-                {t("contacts_count").replace("{n}", String(total))}
-              </Text>
-            ) : null
+            <>
+              {query ? null : <InviteCard />}
+              {total > 0 ? (
+                <Text testID="contacts-count" style={styles.count}>
+                  {t("contacts_count").replace("{n}", String(total))}
+                </Text>
+              ) : null}
+            </>
           }
           ListEmptyComponent={
             <View style={styles.emptyBox}>

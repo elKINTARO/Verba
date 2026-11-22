@@ -103,7 +103,6 @@ export function PersonRow({
           ) : null}
           {otherLanguage ? (
             <View testID="person-language" style={styles.languageChip}>
-              <Icon name="translate" size={11} color={colors.accent} />
               <Text style={styles.languageText}>{person.reading_language.toUpperCase()}</Text>
             </View>
           ) : null}
@@ -160,12 +159,13 @@ const makeStyles = (colors: ThemeColors) =>
       flexDirection: "row",
       alignItems: "center",
       gap: spacing.xs,
-      paddingHorizontal: spacing.sm,
-      paddingVertical: 2,
-      borderRadius: radius.pill,
-      backgroundColor: colors.chip,
+      paddingHorizontal: spacing.xs + 2,
+      borderRadius: radius.check,
+      backgroundColor: colors.lensSky,
     },
-    languageText: { fontSize: type.micro, fontFamily: font.bold, color: colors.accent },
+    // The language tag the app uses everywhere: on the original strip, in the
+    // chat list, here.
+    languageText: { fontSize: type.micro, fontFamily: font.extraBold, color: colors.onLens },
     chatButton: { alignItems: "center", gap: 2, minWidth: control.height },
     chatCircle: {
       width: control.chip,
