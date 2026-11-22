@@ -20,9 +20,15 @@ def test_a_translation_that_used_no_tokens_costs_zero_and_is_still_priced():
 def test_the_models_this_app_ships_with_all_have_a_price():
     fields = Settings.model_fields
     shipped = {fields["claude_model_cheap"].default, fields["claude_model_strong"].default}
+    shipped |= {fields["gemini_model_cheap"].default, fields["gemini_model_strong"].default}
 
     assert shipped <= MODEL_PRICES.keys()
 
 
 def test_haiku_5_5_is_priced_per_the_published_rate():
     assert cost_usd("claude-haiku-5-5", 1_000_000, 1_000_000) == 0.60
+
+
+def test_the_gemini_models_are_priced_per_million_tokens():
+    assert cost_usd("gemini-3.1-flash-lite", 1_000_000, 1_000_000) == 1.75
+    assert cost_usd("gemini-3.6-flash", 1_000_000, 1_000_000) == 9.00

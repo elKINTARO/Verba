@@ -4,7 +4,14 @@ MODEL_PRICES: dict[str, tuple[float, float]] = {
     "claude-sonnet-5": (2.00, 10.00),
     "claude-sonnet-5-5": (2.00, 10.00),
     "claude-opus-5-5": (4.00, 20.00),
+    "gemini-3.1-flash-lite": (0.25, 1.50),
+    # Standard rate, which starts 2027-01-01. Until 2026-12-31 Google charges the
+    # introductory 0.75 / 3.75, so costs shown before then are twice the bill: left high
+    # on purpose, because a price that doubles unnoticed is the worse mistake.
+    "gemini-3.6-flash": (1.50, 7.50),
 }
+"""Dollars per million tokens, (input, output), text. The Gemini rows were taken from a
+pricing summary on 2026-11-22, not from Google's own page — recheck them there."""
 
 TOKENS_PER_PRICE_UNIT = 1_000_000
 
