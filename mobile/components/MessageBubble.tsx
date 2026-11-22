@@ -80,6 +80,7 @@ export function MessageBubble({
   onOpenAttachment,
   onTranslateDocument,
   onOpenDocumentTranslation,
+  onShowDocument,
   extra,
 }: {
   text: string;
@@ -109,6 +110,7 @@ export function MessageBubble({
   onOpenAttachment?: () => void;
   onTranslateDocument?: () => void;
   onOpenDocumentTranslation?: () => void;
+  onShowDocument?: () => void;
   extra?: ReactNode;
 }) {
   const t = useT();
@@ -262,6 +264,7 @@ export function MessageBubble({
             onMore={onOpenActions ? openActions : undefined}
             onTranslate={onTranslateDocument}
             onOpenTranslation={onOpenDocumentTranslation}
+            onShowDocument={onShowDocument}
           />
         ) : null}
         {body ? (

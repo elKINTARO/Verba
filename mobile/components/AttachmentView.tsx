@@ -36,6 +36,7 @@ export function AttachmentView({
   onLongPress,
   onTranslate,
   onOpenTranslation,
+  onShowDocument,
   onMore,
 }: {
   attachment: Attachment;
@@ -44,6 +45,7 @@ export function AttachmentView({
   onLongPress?: () => void;
   onTranslate?: () => void;
   onOpenTranslation?: () => void;
+  onShowDocument?: () => void;
   onMore?: () => void;
 }) {
   const t = useT();
@@ -149,7 +151,7 @@ export function AttachmentView({
         ) : null}
       </View>
       {offered ? (
-        <DocumentAction {...{ translation, own, onTranslate, onOpenTranslation }} />
+        <DocumentAction {...{ translation, own, onTranslate, onOpenTranslation, onShowDocument }} />
       ) : null}
     </View>
   );
@@ -160,11 +162,13 @@ function DocumentAction({
   own,
   onTranslate,
   onOpenTranslation,
+  onShowDocument,
 }: {
   translation: DocumentTranslation | null;
   own: boolean;
   onTranslate?: () => void;
   onOpenTranslation?: () => void;
+  onShowDocument?: () => void;
 }) {
   const t = useT();
   const { colors } = useTheme();
@@ -173,10 +177,16 @@ function DocumentAction({
 
   if (translation?.status === "pending") {
     return (
-      <View testID="document-translating" style={styles.action}>
+      <Pressable
+        testID="document-translating"
+        onPress={onShowDocument}
+        disabled={!onShowDocument}
+        accessibilityRole="button"
+        style={styles.action}
+      >
         <ActivityIndicator size="small" color={tint} />
         <Text style={[styles.actionLabel, { color: tint }]}>{t("doc_translating")}</Text>
-      </View>
+      </Pressable>
     );
   }
 
@@ -205,13 +215,13 @@ function DocumentAction({
   );
 }
 
-const FILE_REFUSALS: Record<string, TKey> = {
+export const FILE_REFUSALS: Record<string, TKey> = {
   document_too_large: "doc_too_large",
   document_unreadable: "doc_unreadable",
   translation_budget_spent: "doc_budget_spent",
 };
 
-const PERMANENT_REFUSALS = new Set(["document_too_large", "document_unreadable"]);
+export const PERMANENT_REFUSALS = new Set(["document_too_large", "document_unreadable"]);
 
 function TranslateButton({ tint, onPress }: { tint: string; onPress?: () => void }) {
   const t = useT();

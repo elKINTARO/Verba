@@ -14,6 +14,7 @@ export type MessageRowActions = {
   openAttachment: (attachment: Attachment) => void;
   translateDocument: (messageId: string, attachment: Attachment) => void;
   openDocumentTranslation: (attachment: Attachment) => void;
+  showDocument: (messageId: string) => void;
   openReaction: (message: Message, emoji: string) => void;
   openActions: (message: Message, rect: BubbleRect | null) => void;
   quickReact: (message: Message) => void;
@@ -78,6 +79,7 @@ export const MessageRow = React.memo(function MessageRow({
       onOpenDocumentTranslation={
         attachment ? () => actions.openDocumentTranslation(attachment) : undefined
       }
+      onShowDocument={attachment ? () => actions.showDocument(message.id) : undefined}
       quote={quote}
       extra={
         !own && attachment?.kind === "audio" && !message.deleted_at ? (
