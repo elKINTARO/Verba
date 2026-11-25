@@ -15,14 +15,14 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://verba.onrender.com",
+        "EXPO_PUBLIC_API_URL": "https://verba-86fl.onrender.com",
         "SENTRY_DISABLE_AUTO_UPLOAD": "true"
       }
     },
     "production": {
       "channel": "production",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://verba.onrender.com",
+        "EXPO_PUBLIC_API_URL": "https://verba-86fl.onrender.com",
         "SENTRY_DISABLE_AUTO_UPLOAD": "true"
       }
     }
