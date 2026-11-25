@@ -65,6 +65,12 @@ services:
         sync: false
       - key: R2_BUCKET
         sync: false
+      # Voice messages to text. The key is GEMINI_API_KEY above; needs STORAGE_PROVIDER=r2.
+      # Google allows 10 requests a minute for this model.
+      - key: STT_PROVIDER
+        value: gemini
+      - key: STT_MODEL
+        value: gemini-3.5-transcribe
       - key: SENTRY_DSN
         sync: false
 
