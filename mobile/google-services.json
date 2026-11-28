@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:693392909238:android:798ee76b8574ac522ad717",
+        "mobilesdk_app_id": "1:693392909238:android:b56651f9f6d26fe72ad717",
         "android_client_info": {
-          "package_name": "com.verbaa.app"
+          "package_name": "com.verba.app"
         }
       },
       "oauth_client": [],
