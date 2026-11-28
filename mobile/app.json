@@ -30,7 +30,13 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -71,7 +77,10 @@
       ]
     ],
     "extra": {
-      "router": {}
+      "router": {},
+      "eas": {
+        "projectId": "a23625f4-6a4c-4a71-9ce9-beb2868562b8"
+      }
     },
     "locales": {
       "uk": "./locales/uk.json",
@@ -86,6 +95,7 @@
       "tr": "./locales/tr.json",
       "ro": "./locales/ro.json",
       "ar": "./locales/ar.json"
-    }
+    },
+    "owner": "elkintaro"
   }
 }
