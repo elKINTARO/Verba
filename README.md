@@ -1,171 +1,332 @@
-# Verba
+# 📘 Verba
 
-Internal corporate messenger with real-time AI translation. Someone writes in
-their own language; every recipient reads it in theirs. Both the original and
-each reader's translation are stored, so the UI can always show the source.
+> *Кросплатформний месенджер із живим перекладом у чаті: кожен пише своєю мовою, а співрозмовник читає своєю. Підтримує вкладення та переклад файлів, які зберігаються у сховищі S3.*
 
-- **Backend** — Python 3.12, FastAPI, WebSocket + REST, async SQLAlchemy, PostgreSQL, Redis
-- **Client** — React Native via Expo (iOS and web), TypeScript, Expo Router, React Query
-- **Translation** — a commercial LLM API behind a swappable adapter, with a
-  cheap/strong model router and a Redis cache
+---
 
-## Requirements
+## 👤 Автор
 
-Docker with Compose. For the client and the test suites also Node 20+ and
-[uv](https://docs.astral.sh/uv/).
+- **ПІБ**: Федотов Кирил Олександрович
+- **Група**: ФеІ-36
+- **Керівник**: Каськун О. Д., асистент
+- **Дата виконання**: 10.12.2026
 
-## Running it
+---
+
+## 📌 Загальна інформація
+
+- **Тип проєкту**: Кросплатформний застосунок (iOS, Android, веб) із серверною частиною
+- **Мова програмування**: Python 3.12 (сервер), TypeScript (клієнт)
+- **Фреймворки / Бібліотеки**:
+  - сервер: FastAPI, Uvicorn, SQLAlchemy 2 (asyncpg), Alembic, Pydantic, redis-py, httpx, Lingua, pypdf, Pillow
+  - клієнт: React Native 0.86, Expo SDK 57, Expo Router, TanStack Query, react-native-web
+  - сховища: PostgreSQL 16, Redis 7, S3-сумісне сховище файлів (Cloudflare R2)
+  - переклад: Gemini API або Claude API (за спільним інтерфейсом)
+- **Тема курсової роботи**: Розробка кросплатформного месенджера з живим перекладом у чаті, підтримкою вкладень та перекладом файлів, які зберігаються у сховищі S3, на базі мови Python та React Native (Expo)
+
+---
+
+## 🧠 Опис функціоналу
+
+- 🔐 Вхід за номером телефону з одноразовим кодом із SMS; вихід з усіх пристроїв; видалення облікового запису
+- 💬 Особисті та групові чати в реальному часі (WebSocket): відповіді, редагування, видалення, реакції, позначки прочитання, індикатор набору, статус «у мережі»
+- 🌐 Живий переклад кожного повідомлення мовою читача між 12 мовами; оригінал завжди видно під перекладом
+- 🎚️ П’ять стилів перекладу (нейтральний, діловий, дружній, прямий, м’який) та врахування граматичного роду
+- 👀 Попередній перегляд перекладу під час набору повідомлення
+- 📎 Вкладення: зображення, документи, голосові повідомлення; файли зберігаються у сховищі S3 і видаються за підписаними посиланнями
+- 📄 Переклад файлів DOCX, XLSX, PDF, TXT, CSV мовою читача зі збереженням структури документа
+- 🎙️ Розшифрування голосових повідомлень у текст та його переклад
+- 🔎 Контакти, пошук людей за номером, пошук у повідомленнях, блокування користувачів
+- 🔔 Push-сповіщення на телефоні та сповіщення в браузері
+- 🛠️ Панель адміністратора: облік витрат на переклад, розгляд скарг, керування доступом
+- 📱 Один клієнтський код для iOS, Android і браузера; інтерфейс 12 мовами, світла й темна теми
+
+---
+
+## 🧱 Опис основних класів / файлів
+
+| Клас / Файл | Призначення |
+|-------------|-------------|
+| `backend/app/main.py` | Точка входу сервера: створення застосунку FastAPI, план фонових задач, реєстрація маршрутів |
+| `backend/app/core/config.py` | Налаштування зі змінних середовища та перевірка їх безпечності |
+| `backend/app/api/routes/*.py` | REST-маршрути: `auth`, `users`, `chats`, `contacts`, `attachments`, `voice`, `admin` |
+| `backend/app/api/ws/routes.py` | WebSocket: автентифікація з’єднання, диспетчер кадрів, надсилання повідомлень |
+| `backend/app/models/*.py` | Моделі SQLAlchemy, по одній таблиці у файлі (18 таблиць) |
+| `backend/app/services/chat.py` | Логіка чатів: створення, учасники, повідомлення, історія |
+| `backend/app/services/queue.py` | Надійна черга завдань на Redis (переклад, документи, розшифрування) |
+| `backend/app/services/presence.py` | Реєстр з’єднань, присутність, розсилання кадрів через Redis Pub/Sub |
+| `backend/app/services/translation/service.py` | Переклад повідомлення: читачі, контекст, перевірка відповіді моделі |
+| `backend/app/services/translation/prompts.py` | Побудова запитів до мовної моделі: стилі, рід, захист від ін’єкцій |
+| `backend/app/services/translation/router.py` | Вибір дешевої або сильної моделі |
+| `backend/app/services/translation/cache.py` | Кеш перекладів у Redis |
+| `backend/app/services/translation/providers/` | Постачальники перекладу: Gemini, Claude, тестовий |
+| `backend/app/services/attachments.py` | Приймання файлів, перевірка типу, запис у сховище, підписані посилання |
+| `backend/app/services/storage/providers/r2.py`, `sigv4.py` | Клієнт S3-сумісного сховища та підпис запитів Signature V4 |
+| `backend/app/services/documents/` | Розбирання та збирання DOCX, XLSX, PDF, TXT, CSV; обробник перекладу документів |
+| `backend/alembic/versions/` | 39 міграцій схеми бази даних |
+| `backend/tests/` | 2487 тестів сервера (pytest) |
+| `backend/qa/` | Оцінювання якості перекладу мовними моделями |
+| `mobile/app/` | Екрани застосунку (файлова маршрутизація Expo Router) |
+| `mobile/app/chat/[chatId].tsx` | Екран розмови |
+| `mobile/components/MessageBubble.tsx` | Бульбашка повідомлення з перекладом та оригіналом |
+| `mobile/components/Composer.tsx` | Поле вводу з попереднім переглядом перекладу |
+| `mobile/services/ws.ts` | WebSocket-з’єднання з повторним під’єднанням |
+| `mobile/hooks/useChatSocket.ts` | Оновлення кешу даних за кадрами WebSocket |
+| `mobile/locales/*.json` | Переклади інтерфейсу 12 мовами |
+| `mobile/__tests__/` | 1821 тест клієнта (Jest) |
+| `docker-compose.yml`, `Makefile` | Локальне середовище та команди для типових дій |
+| `render.yaml` | Опис демонстраційного розгортання |
+
+---
+
+## ▶️ Як запустити проєкт "з нуля"
+
+### 1. Встановлення інструментів
+
+- Docker із Docker Compose (сервер, PostgreSQL, Redis)
+- Node.js 20 або новіший + npm (клієнт і його тести)
+- [uv](https://docs.astral.sh/uv/) (залежності Python для тестів сервера)
+- для мобільного застосунку: симулятор iOS (Xcode) або емулятор Android
+
+### 2. Клонування репозиторію
 
 ```bash
-cp .env.example .env      # then fill it in — see Configuration below
-make up                   # db, redis, backend
-make migrate              # required: nothing migrates on startup
-make health               # {"status":"ok","db":true,"redis":true}
+git clone https://github.com/elKINTARO/Verba.git
+cd Verba
 ```
 
-The API is on <http://localhost:8000>, OpenAPI docs at `/docs`.
-
-`make` with no arguments lists every target.
-
-## Configuration
-
-All of it lives in `.env`, which is gitignored. `.env.example` lists every key;
-these are the ones without a usable default:
-
-| Key | Notes |
-|---|---|
-| `POSTGRES_PASSWORD`, `APP_DB_PASSWORD`, `REDIS_PASSWORD` | any random strings — Compose refuses to start without them |
-| `JWT_SECRET` | long random string |
-| `TRANSLATION_PROVIDER` | `mock` by default; set to `claude` for real translation |
-| `ANTHROPIC_API_KEY` | required once the provider is `claude` |
-| `SMS_PROVIDER` | `console` prints the verification code to the backend log; `twilio` actually sends it |
-
-Never commit `.env`.
-
-## Web client
-
-The Expo app also builds for the browser, and the backend serves it from its own
-origin — so there is no second host and no CORS to configure:
+### 3. Встановлення залежностей
 
 ```bash
-make web-deploy           # export into backend/web, then restart the backend
-```
+# Сервер: образ Docker збирається сам під час запуску.
+# Для тестів сервера на власному комп'ютері:
+make backend-install
 
-Then open <http://localhost:8000>.
-
-## Mobile client
-
-```bash
+# Клієнт
 make mobile-install
-make mobile-start         # Expo dev server; press i for the iOS simulator
 ```
 
-Verba is a fresh app, so it has no Expo/EAS project and no Firebase project yet.
-Before the first native build:
-
-1. `cd mobile && npx eas-cli login`, then `npx eas-cli init` — this links the app to
-   your Expo account and writes `extra.eas.projectId` into `app.json` (push
-   notifications need it).
-2. In the Firebase console create a project, add an **Android** app with the
-   package name `com.verba.app`, download `google-services.json` and put it at
-   `mobile/google-services.json`. Android builds fail without it. Then upload the
-   FCM service-account key to Expo: `npx eas-cli credentials` → Android →
-   Google Service Account / FCM V1.
-3. iOS uses the bundle id `com.verba.app`; EAS creates the push key itself during
-   the first iOS build.
-4. `make build-android` (or `make build-ios`) produces an installable test build.
-
-Release builds talk to the URL in `mobile/eas.json` (`EXPO_PUBLIC_API_URL`); set
-it to your Render service URL first.
-
-## Tests
+### 4. Створення `.env` файлів
 
 ```bash
-make test                 # pytest + jest
-make mobile-typecheck
+cp .env.example .env
 ```
 
-## Deploying (free, for a demo)
-
-`render.yaml` is a Render Blueprint for a deployment that costs nothing:
-
-| Piece | Where | Free tier |
-|---|---|---|
-| API + WebSocket + translation workers + web client | Render web service `verba`, `ROLE=all` | yes, sleeps after ~15 min idle |
-| Redis | Render Key Value `verba-redis` | yes, 25 MB, no persistence (only cache and queues live there) |
-| Postgres | [Neon](https://neon.tech) | yes, does not expire |
-| Translation | Gemini API ([AI Studio](https://aistudio.google.com) key) | yes, rate-limited |
-
-The image builds the web client itself, so a deploy is just a push — the served
-bundle reads its own origin at runtime and needs no build-time API URL.
-
-Steps:
-
-1. **Neon** — create a project and copy the **direct** connection string (not the
-   `-pooler` one: the pooled endpoint puts PgBouncer in transaction mode, which
-   breaks the prepared statements asyncpg uses). Turn it into
-   `postgresql+asyncpg://USER:PASS@HOST/DB?ssl=require` — `asyncpg` wants
-   `ssl=require`, not `sslmode=require`, and no `channel_binding`.
-2. **Migrate it from your machine** (nothing migrates on startup, and a free plan has
-   no shell):
-   ```bash
-   DATABASE_URL='postgresql+asyncpg://…?ssl=require' make migrate-remote
-   ```
-   Environment variables win over `.env`, so this does not touch your local database.
-3. **Render** — push the repo to GitHub, then *New → Blueprint* and pick it. Render
-   asks for the `sync: false` values: `DATABASE_URL` (from step 1) and
-   `GEMINI_API_KEY`. The rest may stay empty.
-4. **Sign in and become admin.** Sign-up is open (`INVITE_ONLY=false`): any number can
-   sign in at the service URL, and the SMS code is printed in the service's **Logs**
-   tab, since `SMS_PROVIDER=console`. Sign in once, then make your number admin:
-   ```bash
-   psql 'postgresql://…?sslmode=require' -v admin_phone='+380…' -f scripts/make-admin.sql
-   ```
-   (`psql` wants the plain `postgresql://` URL.) With sign-up open the "people" part
-   of the admin panel is hidden on purpose; costs, reports and appointing further
-   admins by number still work. Set `INVITE_ONLY=true` to go back to an allow-list.
-5. Put the service URL (e.g. `https://verba.onrender.com` — Render adds a suffix if
-   the name is taken) into `mobile/eas.json` before building the mobile app.
-
-Things to know:
-
-- **`ENVIRONMENT=demo`** relaxes the production guard on purpose: console SMS, one
-  database role, wildcard CORS. Fine for coursework, not for real users.
-- **`DEMO_VERIFICATION_CODE`** (six digits) makes every allowed number accept that
-  code — convenient at the defence, but anyone who knows an allowed number can sign
-  in as that person. Clear it afterwards.
-- **The free service sleeps after ~15 minutes idle.** The cold start takes 30–60 s
-  and open WebSockets drop. Before a demo, open the site a few minutes early, or
-  have a free pinger (cron-job.org, UptimeRobot) hit `/health` every 10 minutes.
-  One always-awake service fits in Render's 750 free hours a month.
-- **Attachments, voice messages and documents are off** unless you set
-  `STORAGE_PROVIDER=r2` and the `R2_*` keys (Cloudflare R2 has a free tier but asks
-  for a card). Text chat and translation work without it.
-- **Redis must be priced per instance, not per command.** The workers hold the queue
-  open with a blocking pop — roughly 80k commands a day with nobody connected — so a
-  per-command free tier such as Upstash's 10k/day does not fit. Render's Key Value does.
-- Render's own free Postgres is deliberately not used: it is deleted after about a
-  month.
-
-## Layout
+#### Для сервера (файл `.env` у корені репозиторію):
 
 ```
-backend/app/api           routers — REST and WebSocket
-backend/app/services      business logic; translation/ is the critical path
-backend/app/models        one SQLAlchemy model per file
-backend/alembic           migrations
-mobile/app                Expo Router screens
-mobile/services           API and WebSocket clients
-scripts/backup-db.sh      pg_dump into ~/verba-backups, meant for cron
+ENVIRONMENT=development
+POSTGRES_PASSWORD=<випадковий рядок>
+APP_DB_PASSWORD=<випадковий рядок>
+REDIS_PASSWORD=<випадковий рядок>
+JWT_SECRET=<довгий випадковий рядок, наприклад: openssl rand -hex 32>
+
+# mock - тестовий переклад без ключів; gemini або claude - справжній
+TRANSLATION_PROVIDER=mock
+GEMINI_API_KEY=
+
+# console - код підтвердження друкується в журналі сервера (make logs)
+SMS_PROVIDER=console
+
+# Вкладення, голосові та переклад документів: memory (локально) або r2
+STORAGE_PROVIDER=memory
 ```
 
-## Before changing anything
+#### Для клієнта (файл `mobile/.env`, зразок у `mobile/.env.example`):
 
-- **Translation is asynchronous.** The sender is acked immediately and the
-  translation arrives later over the WebSocket. Nothing in the UI waits on it.
-- **No provider SDK is imported outside `services/translation/providers/`.**
-  Swapping providers must not touch anything else.
-- **Reading language is per user.** Translation style is per chat member and
-  shapes that member's *outgoing* messages, not what they receive.
-- **A backup is only real once you have restored it.** `scripts/backup-db.sh`
-  documents the restore command in its header.
+```
+EXPO_PUBLIC_API_URL=http://localhost:8000
+```
+
+### 5. Запуск
+
+```bash
+# Сервер, PostgreSQL і Redis
+make up
+make migrate        # обов'язково: міграції не застосовуються автоматично
+make health         # {"status":"ok"}
+
+# Вебверсія відкривається за адресою http://localhost:8000
+# Документація API (у режимі розробки): http://localhost:8000/docs
+
+# Мобільний клієнт
+make mobile-start   # сервер розробки Expo
+make mobile-ios     # симулятор iOS
+make mobile-android # Android
+```
+
+### 6. Тести
+
+```bash
+make backend-test      # pytest
+make mobile-test       # jest
+make mobile-typecheck  # tsc --noEmit
+```
+
+---
+
+## 🔌 API приклади
+
+Усі REST-маршрути мають префікс `/api`. Після входу запити надсилаються із заголовком `Authorization: Bearer <access_token>`.
+
+### 🔐 Авторизація
+
+**POST /api/auth/phone/request-code**
+
+```json
+{
+  "phone": "+380501234567",
+  "language": "uk"
+}
+```
+
+**POST /api/auth/phone/verify**
+
+```json
+{
+  "phone": "+380501234567",
+  "code": "123456"
+}
+```
+
+**Response:**
+
+```json
+{
+  "access_token": "jwt_token_here",
+  "token_type": "bearer",
+  "is_new_user": true,
+  "user": { "id": "…", "display_name": "", "reading_language": "uk" }
+}
+```
+
+**PATCH /api/users/me** — профіль і мова читання
+
+```json
+{
+  "display_name": "Кирил",
+  "reading_language": "uk",
+  "understood_languages": ["en"]
+}
+```
+
+---
+
+### 💬 Чати та повідомлення
+
+**POST /api/chats** — відкрити особистий чат
+
+```json
+{
+  "user_id": "3f0c2a5e-…"
+}
+```
+
+**GET /api/chats** — список чатів.
+
+**GET /api/chats/{chat_id}/messages** — історія повідомлень (з перекладом мовою читача).
+
+**POST /api/chats/{chat_id}/translation-preview** — попередній перегляд перекладу чернетки
+
+```json
+{
+  "text": "Привіт, як справи?"
+}
+```
+
+**Response:**
+
+```json
+{
+  "target_lang": "en",
+  "translated_text": "Hi, how are you?"
+}
+```
+
+**PATCH /api/chats/{chat_id}/style** — стиль перекладу вихідних повідомлень
+
+```json
+{
+  "style_preference": "business"
+}
+```
+
+**WebSocket /api/ws** — надсилання повідомлення та отримання перекладу
+
+```json
+{ "type": "auth", "payload": { "token": "jwt_token_here" } }
+{ "type": "message.send", "payload": { "chat_id": "…", "text": "Привіт!", "client_msg_id": "c1" } }
+```
+
+Сервер відповідає кадрами `message.ack` (відправникові), `message.new` (оригінал усім учасникам) і `message.translated` (переклад читачам певної мови).
+
+---
+
+### 📎 Вкладення та переклад файлів
+
+**POST /api/attachments** — завантажити файл (тіло запиту — сам файл; тип у `Content-Type`, ім’я в заголовку `X-File-Name`). Відповідь містить `id`, який передається в кадрі `message.send` як `attachment_id`.
+
+**GET /api/attachments/{id}** — перенаправлення (302) на короткочасне підписане посилання у сховищі S3.
+
+**POST /api/attachments/{id}/translate** — замовити переклад документа мовою читача.
+
+**GET /api/attachments/{id}/translated** — перекладений файл (перенаправлення на сховище).
+
+---
+
+## 🖱️ Інструкція для користувача
+
+1. **Перший запуск** — екран вітання:
+   - `Продовжити з номером телефону` — увести номер і шестизначний код із SMS
+   - далі вказати ім’я, обрати мову читання та, за бажанням, стать (для правильних граматичних форм у перекладі)
+
+2. **Список чатів**:
+   - Кнопка `➕ Новий чат` — знайти людину за номером телефону й почати розмову або створити групу
+   - Пошук угорі шукає в чатах і повідомленнях
+
+3. **У чаті**:
+   - Пишіть своєю мовою — співрозмовник побачить переклад, а під ним оригінал
+   - Над полем вводу показано, що саме прочитає співрозмовник
+   - Кнопка `Стиль` змінює тон перекладу ваших повідомлень
+   - `📎` — надіслати фото, документ; `🎙️` — записати голосове повідомлення
+   - Під документом: `Перекласти документ`; під голосовим: показати текст і переклад
+   - Довге натискання на повідомленні: відповісти, реакція, редагувати, видалити, поскаржитися на переклад
+
+4. **Налаштування**:
+   - Увімкнути або вимкнути переклад у реальному часі
+   - `Мови, які я розумію` — повідомлення цими мовами не перекладаються
+   - Тема оформлення: світла, темна, авто
+   - `🚪 Вийти`, `Вийти на всіх пристроях`, `Видалити акаунт`
+
+---
+
+## 🧪 Проблеми і рішення
+
+| Проблема | Рішення |
+|----------|---------|
+| `docker compose` не стартує: «set POSTGRES_PASSWORD in .env» | Створити `.env` з `.env.example` і заповнити паролі |
+| Сервер відповідає помилкою про відсутні таблиці | Виконати `make migrate`: міграції не застосовуються під час запуску |
+| Не приходить SMS із кодом | У режимі `SMS_PROVIDER=console` код друкується в журналі сервера: `make logs` |
+| Переклад має вигляд `[en] текст` | Увімкнено тестовий постачальник; задати `TRANSLATION_PROVIDER=gemini` і `GEMINI_API_KEY`, потім `make restart` |
+| Немає кнопки вкладень | Сховище не налаштовано: задати `STORAGE_PROVIDER=memory` (локально) або `r2` з ключами `R2_*` |
+| Мобільний застосунок не бачить сервер | У `EXPO_PUBLIC_API_URL` вказати адресу комп’ютера в локальній мережі, а не `localhost` |
+| Демо на Render відкривається довго | Безкоштовний сервіс засинає після простою; перший запит триває до хвилини |
+| Помилка під’єднання до Neon | Використати пряму адресу (не `-pooler`) і параметр `ssl=require` |
+
+---
+
+## 🧾 Використані джерела / література
+
+- FastAPI — офіційна документація: https://fastapi.tiangolo.com/
+- React Native — офіційна документація: https://reactnative.dev/
+- Expo — документація: https://docs.expo.dev/
+- PostgreSQL 16 — документація: https://www.postgresql.org/docs/16/
+- Redis — документація: https://redis.io/docs/latest/
+- Gemini API — документація: https://ai.google.dev/gemini-api/docs
+- Claude Platform Docs: https://platform.claude.com/docs/en/home
+- Amazon S3 — підписані посилання та Signature Version 4: https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html
+- Cloudflare R2 — документація: https://developers.cloudflare.com/r2/
+- RFC 6455 The WebSocket Protocol: https://datatracker.ietf.org/doc/html/rfc6455
+- Claude Code (Anthropic) — використано для створення програмного коду: моделі Claude Opus 5.5, Sonnet 5.5, Haiku 5.5
+
+---
