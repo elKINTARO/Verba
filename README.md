@@ -300,6 +300,22 @@ make mobile-typecheck  # tsc --noEmit
 
 ---
 
+## 📷 Приклади / скриншоти
+
+Знімки екрана лежать у теці `/screenshots/`:
+
+- `welcome.jpg`, `phone.jpg`, `code.jpg` — вітання та вхід
+- `lang.jpg`, `gender.jpg`, `about.jpg` — реєстрація
+- `chats.jpg` — список чатів
+- `conv.jpg` — чат із перекладом та оригіналом
+- `prev_uk.jpg`, `prev_fr.jpg` — попередній перегляд перекладу
+- `group.jpg` — груповий чат трьома мовами
+- `voice.jpg`, `doc.jpg`, `docscreen.jpg` — голосове повідомлення та переклад документа
+- `web.jpg` — вебверсія
+- `settings.jpg`, `admin.jpg`, `usage.jpg` — налаштування та панель адміністратора
+
+---
+
 ## 🧪 Проблеми і рішення
 
 | Проблема | Рішення |
@@ -330,3 +346,11 @@ make mobile-typecheck  # tsc --noEmit
 - Claude Code (Anthropic) — використано для створення програмного коду: моделі Claude Opus 5.5, Sonnet 5.5, Haiku 5.5
 
 ---
+
+## Screenshots
+
+| Чат із перекладом | Груповий чат | Переклад документа |
+|---|---|---|
+| ![Чат](screenshots/conv.jpg) | ![Група](screenshots/group.jpg) | ![Документ](screenshots/docscreen.jpg) |
+
+![Вебверсія](screenshots/web.jpg)
